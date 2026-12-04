@@ -1,0 +1,207 @@
+/* /ring-app/ — the Vilo Ring App page. Section width: SECTIONS.md (145rem pattern). */
+.ring-app-section {
+  width: calc(100% - 2 * var(--page-padding-inline));
+  max-width: 145rem;
+  margin-inline: auto;
+  padding-top: 6rem;
+  display: block;
+}
+
+.ring-app-heading.heading-section-content-holder {
+  max-width: 62rem;
+}
+
+.ring-app-eyebrow {
+  font-size: 1.3rem;
+  line-height: 1.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-color-tertiary);
+  padding-bottom: 1.2rem;
+}
+
+.ring-app-cta {
+  display: inline-flex;
+  margin-top: 3rem;
+}
+
+.ring-app-section.ring-app-hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.2rem;
+  padding-top: 4rem;
+}
+
+.ring-app-shot {
+  margin: 0;
+  border-radius: var(--border-radius-20);
+  overflow: hidden;
+  aspect-ratio: 1;
+}
+
+.ring-app-shot img,
+.ring-app-feature img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ring-app-section-heading {
+  text-align: center;
+  padding-bottom: 3rem;
+}
+
+.ring-app-section-heading .title,
+.ring-app-start-card .title {
+  font-size: 2.8rem;
+  line-height: 3.4rem;
+  color: var(--text-color);
+}
+
+.ring-app-section-heading .subtitle {
+  font-size: 1.5rem;
+  line-height: 2.1rem;
+  color: var(--text-color-secondary);
+  padding-top: 0.9rem;
+}
+
+.ring-app-features,
+.ring-app-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.2rem;
+}
+
+.ring-app-feature,
+.ring-app-step {
+  background: var(--white);
+  border-radius: var(--border-radius-20);
+  overflow: hidden;
+}
+
+.ring-app-feature img {
+  height: auto;
+  aspect-ratio: 1;
+}
+
+.ring-app-feature h3,
+.ring-app-step h3 {
+  font-size: 2rem;
+  line-height: 2.6rem;
+  color: var(--text-color);
+}
+
+.ring-app-feature h3 {
+  padding: 2rem 2rem 0;
+}
+
+.ring-app-feature p,
+.ring-app-step p {
+  font-size: 1.5rem;
+  line-height: 2.2rem;
+  color: var(--text-color-tertiary);
+}
+
+.ring-app-feature p {
+  padding: 0.8rem 2rem 2.4rem;
+}
+
+.ring-app-step {
+  padding: 2.4rem 2rem;
+}
+
+.ring-app-step h3 {
+  padding: 1.4rem 0 0.8rem;
+}
+
+.ring-app-step-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.6rem;
+  height: 3.6rem;
+  border-radius: var(--border-radius-full);
+  background: var(--primary-color);
+  color: var(--primary-color-inverse);
+  font-size: 1.6rem;
+}
+
+.ring-app-start {
+  padding-bottom: 8rem;
+}
+
+.ring-app-start-card {
+  background: var(--white);
+  border-radius: var(--border-radius-30);
+  padding: 4rem 2.4rem;
+  text-align: center;
+}
+
+.ring-app-start-card p {
+  font-size: 1.6rem;
+  line-height: 2.4rem;
+  color: var(--text-color-tertiary);
+  max-width: 64rem;
+  margin-inline: auto;
+  padding-top: 1.6rem;
+}
+
+.ring-app-start-ctas {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.8rem;
+  padding-top: 3rem;
+}
+
+.ring-app-link {
+  font-size: 1.5rem;
+  line-height: 2rem;
+  color: var(--primary-color);
+  text-decoration: underline;
+  text-underline-offset: 0.3rem;
+}
+
+@media (min-width: 768px) {
+  .ring-app-section.ring-app-hero,
+  .ring-app-features {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+
+  .ring-app-steps {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+
+  .ring-app-section-heading .title,
+  .ring-app-start-card .title {
+    font-size: 4rem;
+    line-height: 4.8rem;
+  }
+
+  .ring-app-start-card {
+    padding: 7rem 4rem;
+  }
+
+  .ring-app-start-ctas {
+    flex-direction: row;
+    justify-content: center;
+    gap: 3rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .ring-app-section {
+    width: calc(100% - 2 * var(--layout-gutter-desktop));
+    padding-top: 9rem;
+  }
+
+  .ring-app-steps {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
