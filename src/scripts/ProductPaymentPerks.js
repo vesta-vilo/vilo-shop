@@ -59,6 +59,14 @@ class ProductPaymentPerks extends HTMLElement {
     for (let i = lists.length - 1; i >= needed; i--) lists[i].remove();
 
     row.style.setProperty('--perks-loop-duration', `${listWidth / SPEED}s`);
+
+    // Clones start their CSS animation from 0, but the original list has been
+    // running since first paint (the island loads later). Line them all up with
+    // the original, or the copies drift out of phase and overlap.
+    const time = list.getAnimations()[0]?.currentTime;
+    if (time != null) {
+      row.getAnimations({ subtree: true }).forEach(a => { a.currentTime = time; });
+    }
   }
 
   disconnectedCallback() {
