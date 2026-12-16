@@ -32,7 +32,8 @@
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 1,
       "published_at": "2026-12-15",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-15",
+      "cover_image": "/images/blog/what-happens-during-deep-sleep.jpg"
     },
     {
       "article_id": "VILO-SLP-002",
@@ -48,7 +49,8 @@
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 1,
       "published_at": "2026-12-15",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-15",
+      "cover_image": "/images/blog/why-do-i-wake-up-at-3am.jpg"
     },
     {
       "article_id": "VILO-REC-003",
@@ -64,7 +66,8 @@
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 1,
       "published_at": "2026-12-15",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-15",
+      "cover_image": "/images/blog/why-is-my-recovery-score-low-after-good-sleep.jpg"
     },
     {
       "article_id": "VILO-HRV-004",
@@ -80,7 +83,8 @@
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 1,
       "published_at": "2026-12-15",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-15",
+      "cover_image": "/images/blog/what-is-heart-rate-variability.jpg"
     },
     {
       "article_id": "VILO-STR-005",
@@ -96,7 +100,8 @@
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 1,
       "published_at": "2026-12-15",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-15",
+      "cover_image": "/images/blog/why-does-my-wearable-show-stress-after-eating.jpg"
     },
     {
       "article_id": "VILO-WH-006",
@@ -112,7 +117,8 @@
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 1,
       "published_at": "2026-12-15",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-15",
+      "cover_image": "/images/blog/how-hrv-changes-during-the-menstrual-cycle.jpg"
     },
     {
       "article_id": "VILO-CIR-007",
@@ -128,7 +134,8 @@
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 1,
       "published_at": "2026-12-15",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-15",
+      "cover_image": "/images/blog/when-to-stop-drinking-coffee-before-bed.jpg"
     },
     {
       "article_id": "VILO-WEA-008",
@@ -144,7 +151,8 @@
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 1,
       "published_at": "2026-12-15",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-15",
+      "cover_image": "/images/blog/how-accurate-are-wearable-sleep-stages.jpg"
     },
     {
       "article_id": "VILO-SLP-009",
@@ -160,7 +168,8 @@
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 1,
       "published_at": "2026-12-15",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-15",
+      "cover_image": "/images/blog/why-am-i-tired-after-9-hours-of-sleep.jpg"
     },
     {
       "article_id": "VILO-SLP-010",
@@ -176,7 +185,8 @@
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 1,
       "published_at": "2026-12-15",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-15",
+      "cover_image": "/images/blog/how-to-build-a-consistent-sleep-schedule.jpg"
     },
     {
       "article_id": "VILO-DSR-011",
@@ -192,7 +202,8 @@
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 2,
       "published_at": "2026-12-15",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-15",
+      "cover_image": "/images/blog/why-is-my-deep-sleep-low-after-8-hours.jpg"
     },
     {
       "article_id": "VILO-HRV-012",
@@ -208,7 +219,8 @@
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 2,
       "published_at": "2026-12-15",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-15",
+      "cover_image": "/images/blog/why-does-my-hrv-drop-after-a-rest-day.jpg"
     },
     {
       "article_id": "VILO-HRV-013",
@@ -224,7 +236,8 @@
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 2,
       "published_at": "2026-12-15",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-15",
+      "cover_image": "/images/blog/how-alcohol-affects-hrv-and-sleep.jpg"
     },
     {
       "article_id": "VILO-STR-014",
@@ -240,7 +253,8 @@
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 2,
       "published_at": "2026-12-15",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-15",
+      "cover_image": "/images/blog/slow-breathing-and-stress.jpg"
     },
     {
       "article_id": "VILO-REC-015",
@@ -256,7 +270,8 @@
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 2,
       "published_at": "2026-12-15",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-15",
+      "cover_image": "/images/blog/does-exercise-timing-affect-sleep.jpg"
     },
     {
       "article_id": "VILO-WH-016",
@@ -272,7 +287,8 @@
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 2,
       "published_at": "2026-12-15",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-15",
+      "cover_image": "/images/blog/how-the-menstrual-cycle-affects-sleep.jpg"
     },
     {
       "article_id": "VILO-CIR-017",
@@ -288,7 +304,8 @@
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 2,
       "published_at": "2026-12-15",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-15",
+      "cover_image": "/images/blog/why-does-my-sleep-score-change-after-traveling.jpg"
     },
     {
       "article_id": "VILO-SLP-018",
@@ -304,7 +321,8 @@
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 2,
       "published_at": "2026-12-15",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-15",
+      "cover_image": "/images/blog/sleep-regularity-and-health.jpg"
     },
     {
       "article_id": "VILO-STR-019",
@@ -320,7 +338,8 @@
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 2,
       "published_at": "2026-12-15",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-15",
+      "cover_image": "/images/blog/why-is-my-hrv-low-when-i-dont-feel-stressed.jpg"
     },
     {
       "article_id": "VILO-REC-020",
@@ -336,7 +355,8 @@
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 2,
       "published_at": "2026-12-15",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-15",
+      "cover_image": "/images/blog/what-to-track-to-understand-recovery.jpg"
     }
   ]
 }

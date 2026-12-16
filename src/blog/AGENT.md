@@ -117,9 +117,14 @@ status.
    </a>
    ```
 
-   An optional `<div class="blog-post-image"><img ... loading="lazy" decoding="async"></div>`
-   goes before `.blog-post-content`. Use only real Vilo imagery; do not use stock or generated
-   images that imply clinical settings or people who do not exist.
+   The card and the article page both use the article's cover, `/images/blog/<slug>.jpg`
+   (a `.blog-post-image` block before `.blog-post-content` on the card, an `.article-cover`
+   image above the article body, plus `og:image` and the JSON-LD `image`). Covers are
+   generative art, one sketch per pillar, rendered by `tools/blog-covers/render.sh` from
+   sketches adapted from Kjetil Golid's MIT-licensed p5ycho (generated.space). Render the
+   cover for a new article with that script; set `cover_seed` on its registry entry to pick
+   a different variation. Do not use stock or AI-generated images that imply clinical
+   settings or people who do not exist.
 4. Update the article's entry in `registry.json` (`publication_status: "PUBLISHED"`,
    `published_at`, `updated_at`, `content_hash`).
 5. Run the build and look at the page at mobile and desktop widths.
