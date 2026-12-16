@@ -38,6 +38,13 @@ export const islands = [
     load: () => import('../Subscription.js'),
   },
 
+  // Blog
+  {
+    id: 'blog-filter',
+    selector: '.js-blog-filter',
+    load: () => import('../blog-filter.js'),
+  },
+
   // Custom elements
   {
     id: 'faq-tabs',

@@ -1,0 +1,487 @@
+{
+  "article_id": "VILO-SLP-002",
+  "title": "Why Do I Wake Up at 3 AM Every Night?",
+  "slug": "why-do-i-wake-up-at-3am",
+  "meta_title": "Why Do I Wake Up at 3 AM Every Night?",
+  "meta_description": "Waking around 3 AM is usually normal sleep structure: lighter sleep between cycles late in the night. What matters is how long you stay awake.",
+  "category": "sleep",
+  "pillar": "sleep",
+  "cluster": "Sleep Disruption",
+  "format": "real-world-signal",
+  "primary_query": "Why do I wake up at 3 AM every night?",
+  "secondary_queries": [
+    "why do I keep waking up at 3am",
+    "is waking up at 3am a sign of insomnia",
+    "does cortisol wake you up at 3am",
+    "waking up at the same time every night",
+    "can a sleep tracker tell why I wake up at night"
+  ],
+  "research_brief": "src/blog/_drafts/why-do-i-wake-up-at-3am/brief.md",
+  "body_markdown": "src/blog/_drafts/why-do-i-wake-up-at-3am/article.md",
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "sources": [
+    {
+      "source_id": 1,
+      "citation": "NHLBI. How Sleep Works: Sleep Phases and Stages",
+      "year": 2022,
+      "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+      "evidence_type": "guideline",
+      "access": "full page"
+    },
+    {
+      "source_id": 2,
+      "citation": "Ohayon MM. Nocturnal awakenings and comorbid disorders in the American general population. J Psychiatr Res. 2008;43(1):48-54",
+      "year": 2008,
+      "url": "https://doi.org/10.1016/j.jpsychires.2008.02.001",
+      "evidence_type": "cross-sectional",
+      "access": "abstract only"
+    },
+    {
+      "source_id": 3,
+      "citation": "Ohayon MM, Krystal A, Roehrs TA, Roth T, Vitiello MV. Using difficulty resuming sleep to define nocturnal awakenings. Sleep Med. 2010;11(3):236-241",
+      "year": 2010,
+      "url": "https://doi.org/10.1016/j.sleep.2009.11.004",
+      "evidence_type": "cross-sectional",
+      "access": "full text (PMC2830306 author manuscript)"
+    },
+    {
+      "source_id": 4,
+      "citation": "NHLBI. How Sleep Works: Your Sleep/Wake Cycle",
+      "year": 2022,
+      "url": "https://www.nhlbi.nih.gov/health/sleep/sleep-wake-cycle",
+      "evidence_type": "guideline",
+      "access": "full page"
+    },
+    {
+      "source_id": 5,
+      "citation": "Oster H, et al. The functional and clinical significance of the 24-hour rhythm of circulating glucocorticoids. Endocr Rev. 2017;38(1):3-45",
+      "year": 2017,
+      "url": "https://doi.org/10.1210/er.2015-1080",
+      "evidence_type": "narrative review",
+      "access": "partial full text (PMC5563520, sections I to VI.D read)"
+    },
+    {
+      "source_id": 6,
+      "citation": "Ebrahim IO, Shapiro CM, Williams AJ, Fenwick PB. Alcohol and sleep I: effects on normal sleep. Alcohol Clin Exp Res. 2013;37(4):539-549",
+      "year": 2013,
+      "url": "https://doi.org/10.1111/acer.12006",
+      "evidence_type": "qualitative review",
+      "access": "abstract only"
+    },
+    {
+      "source_id": 7,
+      "citation": "Gardiner C, et al. The effect of alcohol on subsequent sleep in healthy adults: a systematic review and meta-analysis. Sleep Med Rev. 2025;80:102030",
+      "year": 2025,
+      "url": "https://doi.org/10.1016/j.smrv.2024.102030",
+      "evidence_type": "systematic review, meta-analysis",
+      "access": "abstract only"
+    },
+    {
+      "source_id": 8,
+      "citation": "Ohayon MM, Carskadon MA, Guilleminault C, Vitiello MV. Meta-analysis of quantitative sleep parameters from childhood to old age in healthy individuals. Sleep. 2004;27(7):1255-1273",
+      "year": 2004,
+      "url": "https://doi.org/10.1093/sleep/27.7.1255",
+      "evidence_type": "meta-analysis",
+      "access": "abstract only"
+    },
+    {
+      "source_id": 9,
+      "citation": "NHLBI. What Is Insomnia?",
+      "year": 2022,
+      "url": "https://www.nhlbi.nih.gov/health/insomnia",
+      "evidence_type": "guideline",
+      "access": "full page"
+    },
+    {
+      "source_id": 10,
+      "citation": "NHLBI. Sleep Apnea: Symptoms",
+      "year": 2025,
+      "url": "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms",
+      "evidence_type": "guideline",
+      "access": "full page"
+    },
+    {
+      "source_id": 11,
+      "citation": "Robbins R, et al. Accuracy of three commercial wearable devices for sleep tracking in healthy adults. Sensors. 2024;24(20):6532",
+      "year": 2024,
+      "url": "https://doi.org/10.3390/s24206532",
+      "evidence_type": "experimental (device validation vs PSG)",
+      "access": "full text body (PMC11511193; tables 2-5 not read)"
+    },
+    {
+      "source_id": 12,
+      "citation": "Chee NIYN, et al. Multi-night validation of a sleep tracking ring in adolescents compared with a research actigraph and polysomnography. Nat Sci Sleep. 2021;13:177-190",
+      "year": 2021,
+      "url": "https://doi.org/10.2147/NSS.S286070",
+      "evidence_type": "experimental (device validation vs PSG)",
+      "access": "full text (PMC7894804)"
+    },
+    {
+      "source_id": 13,
+      "citation": "Edinger JD, et al. Behavioral and psychological treatments for chronic insomnia disorder in adults: an AASM clinical practice guideline. J Clin Sleep Med. 2021;17(2):255-262",
+      "year": 2021,
+      "url": "https://doi.org/10.5664/jcsm.8986",
+      "evidence_type": "guideline",
+      "access": "abstract only"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-SLP-002",
+      "claim": "Sleep runs in cycles of roughly 80 to 100 minutes, and people can wake briefly between them",
+      "source_id": 1,
+      "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: re-opened; verbatim 'The cycle starts over every 80 to 100 minutes.' and 'You may wake up briefly between cycles.'"
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-SLP-002",
+      "claim": "By 3 AM most of the night's deep sleep is behind you, which, by our inference, makes those wakings easier to notice.",
+      "source_id": 1,
+      "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-15: NHLBI page re-opened; verbatim 'You usually spend more time in this stage early in the night.' The 'easier to notice' part has no direct source and is now labelled in the text as our inference."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-SLP-002",
+      "claim": "In a US survey of 8,937 adults, 35.5% said they woke at least three nights a week",
+      "source_id": 2,
+      "url": "https://doi.org/10.1016/j.jpsychires.2008.02.001",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: confirmed verbatim in source 3 full text: '8,937 individuals aged 18 years or older'; '35.5% of the sample reported awakening at least 3 nights per week'. Source 2 itself read as abstract only; figure matches."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-SLP-002",
+      "claim": "What separates a quirk from a problem is whether you fall back asleep and how you function the next day",
+      "source_id": 3,
+      "url": "https://doi.org/10.1016/j.sleep.2009.11.004",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; paraphrases the authors' conclusion. Observational association, self-report."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-SLP-002",
+      "claim": "Most people move through four to six sleep cycles a night. Deep sleep is concentrated early in the night, and REM sleep takes up more of the later cycles",
+      "source_id": 1,
+      "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: re-opened; verbatim 'Usually there are four to six cycles per night.'; 'Dreaming usually happens during REM sleep.'"
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-SLP-002",
+      "claim": "Your need for sleep builds the longer you have been awake",
+      "source_id": 4,
+      "url": "https://www.nhlbi.nih.gov/health/sleep/sleep-wake-cycle",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: source supports only the build-up while awake. The next sentence (less drive left by 3 AM) is labelled in the text as an assumption from the standard model, with the note that it has not been measured for 3 AM."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-SLP-002",
+      "claim": "Cortisol is lowest around midnight, starts climbing two to three hours after sleep begins, and peaks between about 6 and 10 AM",
+      "source_id": 5,
+      "url": "https://doi.org/10.1210/er.2015-1080",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: re-opened sections III.A and V.E; verbatim 'quiescent period of minimal secretory activity usually centered around midnight'; 'the circadian rise of ACTH and cortisol occurs roughly 2-3 hours after sleep onset'; 'the acrophase of pituitary-adrenal periodicity occurs between 6 and 10 AM'. Description 'helps prepare the body to wake up' now cited to source 4 (NHLBI: 'naturally prepares your body to wake up')."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-SLP-002",
+      "claim": "Nighttime awakenings coincide with pulses of cortisol, and an overactive stress-hormone system may fragment sleep while poor sleep may in turn raise cortisol",
+      "source_id": 5,
+      "url": "https://doi.org/10.1210/er.2015-1080",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: re-opened V.E and VI.C; verbatim 'Nighttime awakenings coincide with cortisol pulses and CRH release'; 'There is a bidirectional relationship between HPA activity and sleep'; 'excessive HPA activity promotes sleep fragmentation'; 'insufficient sleep and poor sleep quality can result in elevated GC levels'."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-SLP-002",
+      "claim": "Our reading is that the normal nightly rise has not been shown to wake healthy sleepers; that is an interpretation of the review, not a finding it states.",
+      "source_id": 5,
+      "url": "https://doi.org/10.1210/er.2015-1080",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: softened. Could not be confirmed as a statement of the review (about 200,000 of 573,000 characters read), so the article now labels it as the writers' interpretation. FAQ answer reworded to match. The uncited sentence 'no consumer wearable measures cortisol' was narrowed to 'these devices do not measure cortisol'; no source cited for it."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-SLP-002",
+      "claim": "At every dose studied, alcohol shortened the time to fall asleep, consolidated the first half of the night and increased disruption in the second half",
+      "source_id": 6,
+      "url": "https://doi.org/10.1111/acer.12006",
+      "evidence_type": "qualitative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; matches abstract. Qualitative review, no numbers. QA pass: abstract is the only text available; the figures and wording cited are taken directly from the abstract and none are conversions or inferences."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-SLP-002",
+      "claim": "A 2025 meta-analysis of 27 studies confirmed that about two standard drinks is enough to cut into REM sleep, but could not pin down the size of the effect on time awake during the night",
+      "source_id": 7,
+      "url": "https://doi.org/10.1016/j.smrv.2024.102030",
+      "evidence_type": "systematic review, meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; matches (low dose <=0.50 g/kg; WASO effect undetermined). QA pass: abstract is the only text available; the figures and wording cited are taken directly from the abstract and none are conversions or inferences."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-SLP-002",
+      "claim": "A meta-analysis of 65 studies covering 3,577 healthy people found that time awake after first falling asleep increases with age in adults",
+      "source_id": 8,
+      "url": "https://doi.org/10.1093/sleep/27.7.1255",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; matches. No effect size in abstract. QA pass: abstract is the only text available; the figures and wording cited are taken directly from the abstract and none are conversions or inferences."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-SLP-002",
+      "claim": "23% of all adults reported waking every night, and 34.6% of those 65 and older did",
+      "source_id": 3,
+      "url": "https://doi.org/10.1016/j.sleep.2009.11.004",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: confirmed verbatim: '23.0% of the sample reported a nightly occurrence'; 'reaching 34.6% in subjects aged 65 years or older'."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-SLP-002",
+      "claim": "43% of the people who woke at least three nights a week had difficulty getting back to sleep, and 77.5% of that group reported daytime impairment",
+      "source_id": 3,
+      "url": "https://doi.org/10.1016/j.sleep.2009.11.004",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: confirmed verbatim: 'A total of 43% of subjects with nocturnal awakenings reported having difficulty resuming sleep'; '77.5% reported daytime impairment' refers to those with difficulty resuming sleep."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-SLP-002",
+      "claim": "People who woke but resumed sleep easily, with no other insomnia symptoms, were unlikely to report daytime problems",
+      "source_id": 3,
+      "url": "https://doi.org/10.1016/j.sleep.2009.11.004",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: confirmed verbatim: 'In the absence of other insomnia symptoms, nocturnal awakenings alone are unlikely to be associated with daytime impairments.'"
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-SLP-002",
+      "claim": "Chronic insomnia is trouble sleeping on three or more nights a week for more than three months that another health problem does not fully explain",
+      "source_id": 9,
+      "url": "https://www.nhlbi.nih.gov/health/insomnia",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full page read; matches."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-SLP-002",
+      "claim": "Breathing that repeatedly stops and starts, loud snoring, gasping for air and waking often to urinate are listed symptoms of sleep apnea, which may need a sleep study to diagnose",
+      "source_id": 10,
+      "url": "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full page read; matches."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-SLP-002",
+      "claim": "Three consumer devices matched polysomnography on sleep versus wake in 91% to 93% of 30-second scoring periods; kappa 0.52 to 0.60; authors note wearables can score quiet wakefulness as sleep; funded by one of the device makers",
+      "source_id": 11,
+      "url": "https://doi.org/10.3390/s24206532",
+      "evidence_type": "experimental (device validation vs PSG)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: re-opened results; verbatim two-stage figures: Oura '92.0% of all 30 s epochs ... (Kappa = 0.60)', Fitbit '91% ... (Kappa = 0.52)', Apple '93% ... (Kappa = 0.60)'. Limitation verbatim: 'This overestimates concordance, since wearables erroneously score quiet wakefulness'. Funding verbatim: 'This research was funded by Oura Ring Inc.' 'Moderate' is the writers' label for kappa 0.52-0.60. n=35, one night."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-SLP-002",
+      "claim": "A study of 53 adolescents found a sleep ring overestimated time awake during the night by 31 to 46 minutes on average",
+      "source_id": 12,
+      "url": "https://doi.org/10.2147/NSS.S286070",
+      "evidence_type": "experimental (device validation vs PSG)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: confirmed against abstract and Table 2: 'Oura significantly overestimated WASO by an average of 30.7 to 46.3 minutes'; Table 2 bias 30.71, 41.64, 46.33 min (positive = overestimation). 53 adolescents aged 15-19; second-generation ring."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-SLP-002",
+      "claim": "The American Academy of Sleep Medicine strongly recommends CBT-I and advises against relying on sleep hygiene tips alone",
+      "source_id": 13,
+      "url": "https://doi.org/10.5664/jcsm.8986",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. CBT-I: strong recommendation. Sleep hygiene as single-component therapy: conditional recommendation against. QA pass: abstract is the only text available; the figures and wording cited are taken directly from the abstract and none are conversions or inferences."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-WEA-008",
+    "VILO-HRV-013",
+    "VILO-SLP-010",
+    "VILO-DSR-001"
+  ],
+  "parent_article": null,
+  "sibling_article_ids": [
+    "VILO-SLP-009",
+    "VILO-SLP-010",
+    "VILO-SLP-018"
+  ],
+  "internal_links": [
+    {
+      "slug": "how-accurate-are-wearable-sleep-stages",
+      "anchor": "how accurate wearable sleep stages are",
+      "placement": "body, keep reading"
+    },
+    {
+      "slug": "how-alcohol-affects-hrv-and-sleep",
+      "anchor": "how alcohol affects HRV and sleep",
+      "placement": "body, keep reading"
+    },
+    {
+      "slug": "how-to-build-a-consistent-sleep-schedule",
+      "anchor": "how to build a consistent sleep schedule",
+      "placement": "body, keep reading"
+    },
+    {
+      "slug": "what-happens-during-deep-sleep",
+      "anchor": "What Actually Happens During Deep Sleep?",
+      "placement": "keep reading"
+    }
+  ],
+  "internal_links_note": "All four targets are RESEARCH_REQUIRED in registry.json on 2026-12-15. Remove or hold any that are not public at publish time (AGENT.md section 3, step 2).",
+  "faq": [
+    {
+      "question": "Is waking up at 3 AM every night a sign of insomnia?",
+      "answer": "Not by itself. In a survey of 8,937 US adults, about a third woke at least three nights a week, and those who fell back asleep easily were unlikely to report daytime problems. Chronic insomnia means trouble sleeping three or more nights a week for more than three months that another health problem does not explain. Only a clinician can diagnose it."
+    },
+    {
+      "question": "Does cortisol wake you up at 3 AM?",
+      "answer": "It has not been shown to. Cortisol is lowest around midnight and starts rising about two to three hours after sleep begins as part of its normal daily rhythm. Awakenings and cortisol pulses occur together, and stress hormones and sleep influence each other in both directions, which is not the same as the normal rise causing the waking."
+    },
+    {
+      "question": "Can my sleep tracker tell me why I wake up at 3 AM?",
+      "answer": "No. A tracker can show when you tend to wake and estimate how long you were awake, but validation studies show it can miss quiet wakefulness or overestimate awake time. It does not measure cortisol and cannot diagnose a sleep disorder."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "PUBLISHED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessed by the writing agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 21,
+        "max": 25,
+        "note": "After QA pass: all figures from full-text sources re-opened and matched to verbatim quotes. Three interpretive statements remain and are labelled as inference in the text (wakings easier to notice; less sleep drive by 3 AM; cortisol rise not shown to cause waking)."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "Two meta-analyses, a guideline, a large survey and two validation studies. Five of 13 sources read as abstract only; prevalence data are self-report from the 2000s; one validation study is manufacturer-funded."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers the exact question, then normal versus not, then what to do."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Timing arithmetic, cortisol causation and wake-detection accuracy were absent from the three competing pages opened. Cause list overlaps with them."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Answer inside the first 100 words; three self-contained FAQ answers; descriptive headings."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; technical terms defined on first use."
+      }
+    },
+    "total": 86,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "evidence_check_notes": "Every cited source was opened and the cited figure located. PubMed and PMC pages were bot-blocked, so text came through the NCBI E-utilities API and was summarized by the fetch tool's model; a human should recheck each number against the source. No Reddit or forum material is used as evidence. QA pass 2026-12-15: sources 1, 3, 5, 11, 12 re-opened and each figure matched to a verbatim quote (see ledger notes). No figure was changed. One conclusion (cortisol) was softened to a labelled interpretation.",
+    "safety_check_notes": "No diagnosis from wearable data; correlation between cortisol and waking is stated as non-causal; no medication advice; insomnia and sleep apnea are referred to a clinician; no Vilo product claims.",
+    "word_count": 1064,
+    "word_count_scope": "article body from the opening scenario to the end of 'What to observe', excluding title, dek, FAQ and references",
+    "known_gaps": [
+      "Reddit communities could not be accessed; community context is limited to search snippets of one Mayo Clinic Connect thread",
+      "Blood sugar explanation seen in a competing article was not researched and is not addressed",
+      "Sources 2, 6, 7, 8, 13 read as abstract only"
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to publish all 20 drafts, given in chat on 2026-12-15)",
+    "approved_at": "2026-12-15",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Published on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-15",
+  "updated_at": "2026-12-15",
+  "published_at": "2026-12-15",
+  "content_hash": "dc7466b039d7db72ddf910b133a5982e17bf41ed24d25bda80fb2403ba032467",
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-15",
+      "reason": "Initial publication",
+      "sources_added": [],
+      "sources_removed": [],
+      "reviewer": null,
+      "approval_status": "Owner-approved; scientific review pending"
+    }
+  ]
+}

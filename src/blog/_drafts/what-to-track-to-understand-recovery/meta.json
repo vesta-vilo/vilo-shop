@@ -1,0 +1,548 @@
+{
+  "article_id": "VILO-REC-020",
+  "title": "What Can You Track to Understand Recovery?",
+  "slug": "what-to-track-to-understand-recovery",
+  "meta_title": "What to Track to Understand Recovery: 5 Signals",
+  "meta_description": "Five signals worth tracking for recovery: how you feel, resting heart rate, HRV, sleep and training load. How to read trends, and what the evidence says.",
+  "category": "recovery",
+  "pillar": "recovery",
+  "cluster": "Recovery Tracking",
+  "format": "action-lab",
+  "primary_query": "What Can You Track to Understand Recovery?",
+  "secondary_queries": [
+    "which recovery metrics matter",
+    "HRV vs resting heart rate for recovery",
+    "best metric for recovery",
+    "how to read HRV trends",
+    "how to tell if you are recovered",
+    "how many days of HRV data do I need"
+  ],
+  "research_brief": "src/blog/_drafts/what-to-track-to-understand-recovery/brief.md",
+  "body_markdown": "src/blog/_drafts/what-to-track-to-understand-recovery/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "title": "Monitoring the athlete training response: subjective self-reported measures trump commonly used objective measures: a systematic review",
+      "authors": "Saw AE, Main LC, Gastin PB",
+      "year": 2016,
+      "journal": "British Journal of Sports Medicine",
+      "citation": "2016;50(5):281-291",
+      "doi": "10.1136/bjsports-2015-094758",
+      "url": "https://doi.org/10.1136/bjsports-2015-094758",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4789708",
+      "evidence_type": "systematic review",
+      "sample_size": "56 studies",
+      "access": "full text (body read; reference list not read)"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "title": "Monitoring Training Load to Understand Fatigue in Athletes",
+      "authors": "Halson SL",
+      "year": 2014,
+      "journal": "Sports Medicine",
+      "citation": "2014;44(Suppl 2):139-147",
+      "doi": "10.1007/s40279-014-0253-z",
+      "url": "https://doi.org/10.1007/s40279-014-0253-z",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4213373",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "full text"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "title": "Heart Rate Variability-Guided Training for Enhancing Cardiac-Vagal Modulation, Aerobic Fitness, and Endurance Performance: A Methodological Systematic Review with Meta-Analysis",
+      "authors": "Manresa-Rocamora A, Sarabia JM, Javaloyes A, Flatt AA, Moya-Ramon M",
+      "year": 2021,
+      "journal": "International Journal of Environmental Research and Public Health",
+      "citation": "2021;18(19):10299",
+      "doi": "10.3390/ijerph181910299",
+      "url": "https://doi.org/10.3390/ijerph181910299",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8507742/",
+      "evidence_type": "meta-analysis",
+      "sample_size": "8 studies, 199 participants",
+      "access": "full text (body read; reference list truncated)"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "title": "Validation of nocturnal resting heart rate and heart rate variability in consumer wearables",
+      "authors": "Dial MB, Hollander ME, Vatne EA, Emerson AM, Edwards NA, Hagen JA",
+      "year": 2025,
+      "journal": "Physiological Reports",
+      "citation": "2025;13(16):e70527",
+      "doi": "10.14814/phy2.70527",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12367097/",
+      "evidence_type": "experimental (device validation)",
+      "sample_size": "13 adults, 536 nights",
+      "access": "full text"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "title": "Monitoring training status with HR measures: do all roads lead to Rome?",
+      "authors": "Buchheit M",
+      "year": 2014,
+      "journal": "Frontiers in Physiology",
+      "citation": "2014;5:73",
+      "doi": "10.3389/fphys.2014.00073",
+      "url": "https://doi.org/10.3389/fphys.2014.00073",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3936188",
+      "evidence_type": "narrative review (technology report)",
+      "sample_size": null,
+      "access": "full text body (text after the Limitations section and reference list not read)"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "title": "Is heart rate a convenient tool to monitor over-reaching? A systematic review of the literature",
+      "authors": "Bosquet L, Merkari S, Arvisais D, Aubert AE",
+      "year": 2008,
+      "journal": "British Journal of Sports Medicine",
+      "citation": "2008;42(9):709-714",
+      "doi": "10.1136/bjsm.2007.042200",
+      "url": "https://doi.org/10.1136/bjsm.2007.042200",
+      "read_at": "PubMed record PMID 18308872 (NCBI E-utilities)",
+      "evidence_type": "meta-analysis",
+      "sample_size": null,
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "title": "Wearable technologies: I want to track recovery metrics",
+      "authors": "Australian Sports Commission, Australian Institute of Sport",
+      "year": null,
+      "journal": "ausport.gov.au (official guidance page)",
+      "citation": "accessed 2026-12-15",
+      "doi": null,
+      "url": "https://www.ausport.gov.au/ais/gmr/mental_performance_in_competition/science/wearables/scenario/i-want-to-track-recovery-metrics",
+      "read_at": "same URL",
+      "evidence_type": "guideline (official guidance)",
+      "sample_size": null,
+      "access": "full page; exact page title not confirmed"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "title": "Recommended Amount of Sleep for a Healthy Adult: A Joint Consensus Statement of the American Academy of Sleep Medicine and Sleep Research Society",
+      "authors": "Watson NF, Badr MS, Belenky G, Bliwise DL, Buxton OM, Buysse D, Dinges DF, Gangwisch J, Grandner MA, Kushida C, Malhotra RK, Martin JL, Patel SR, Quan SF, Tasali E",
+      "year": 2015,
+      "journal": "Sleep",
+      "citation": "2015;38(6):843-844",
+      "doi": "10.5665/sleep.4716",
+      "url": "https://doi.org/10.5665/sleep.4716",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4434546/",
+      "evidence_type": "guideline (consensus statement)",
+      "sample_size": null,
+      "access": "full text"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "title": "HRV in mid-2026... Still A Big Deal?",
+      "authors": "TrainerRoad Forum users",
+      "year": 2026,
+      "journal": "TrainerRoad Forum (user thread)",
+      "citation": "July 2026",
+      "doi": null,
+      "url": "https://www.trainerroad.com/forum/t/hrv-in-mid-2026-still-a-big-deal/114320",
+      "read_at": "same URL",
+      "evidence_type": "community discussion (anecdote only)",
+      "sample_size": null,
+      "access": "thread read"
+    },
+    {
+      "source_id": "S10",
+      "ref_number": 10,
+      "title": "Prevention, diagnosis, and treatment of the overtraining syndrome: joint consensus statement of the European College of Sport Science and the American College of Sports Medicine",
+      "authors": "Meeusen R, Duclos M, Foster C, Fry A, Gleeson M, Nieman D, Raglin J, Rietjens G, Steinacker J, Urhausen A",
+      "year": 2013,
+      "journal": "Medicine & Science in Sports & Exercise",
+      "citation": "2013;45(1):186-205",
+      "doi": "10.1249/MSS.0b013e318279a10a",
+      "url": "https://doi.org/10.1249/MSS.0b013e318279a10a",
+      "read_at": "PubMed record PMID 23247672 (NCBI E-utilities)",
+      "evidence_type": "guideline (consensus statement)",
+      "sample_size": null,
+      "access": "abstract only (repository full-text copies refused the fetch tool)"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-REC-020",
+      "claim": "A systematic review of 56 studies in athletes compared self-reported measures with objective ones such as heart rate and blood markers; in 22 of the 54 studies analysed, the self-reported measures tracked training load more sensitively and consistently",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1136/bjsports-2015-094758",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-15: source re-opened (full text). Results: 'subjective measures were more sensitive and consistent than objective measures in 22 of the 54 studies'. Sentence corrected from an overall claim to this exact count."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-REC-020",
+      "claim": "Sports science has not found a single definitive marker of fatigue",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1007/s40279-014-0253-z",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; source: 'there is yet to be a single, definitive marker of fatigue described in the literature'. Narrative review from 2014."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-REC-020",
+      "claim": "Self-reported well-being typically worsened when training load went up and improved when it came down. Subjective and objective measures generally did not correlate with each other",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1136/bjsports-2015-094758",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; matches abstract. The source also reports impairment with chronic training, omitted for brevity. 'Not two views of the same thing' is the writer's interpretation."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-REC-020",
+      "claim": "The review could not pool its results statistically, and its authors note that publication bias may have inflated the findings",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1136/bjsports-2015-094758",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; 'Meta-analysis was precluded due to heterogeneity' and publication bias listed as limitation."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-REC-020",
+      "claim": "Self-reports can also be over- or underestimated by the person filling them in",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1007/s40279-014-0253-z",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; source sentence is about athletes manipulating data or over/underestimating training load in diaries and questionnaires."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-REC-020",
+      "claim": "A meta-analysis of eight trials (199 participants) compared HRV-guided training, where the day's session is adjusted to a recent HRV reading, with fixed plans. Differences in aerobic fitness and endurance performance were small and not statistically significant (for performance, a standardized mean difference of 0.20, 95% CI −0.09 to 0.48). The authors concluded that if the approach is better at all, it is \"only by a small margin\"",
+      "source_id": "S3",
+      "url": "https://doi.org/10.3390/ijerph181910299",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: full text read. 8 studies, 199 participants; VO2max SMD 0.13 (-0.12, 0.39), performance 0.20 (-0.09, 0.48). Wording made conditional to match the source ('if ... superior ... it is only by a small margin'); 'that morning's HRV' changed to 'a recent HRV reading' because one of eight studies did not measure in the morning. The review's positive finding for RMSSD-type HRV (0.50; 0.09, 0.91) is not mentioned in the article."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-REC-020",
+      "claim": "In 13 healthy adults over 536 nights, consumer wearables differed from an ECG chest strap by roughly 2% to 3% for nocturnal resting heart rate and 6% to 16% for HRV, depending on the device",
+      "source_id": "S4",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "evidence_type": "experimental (device validation)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. RHR MAPE 1.67-3.00% (four devices), RMSSD MAPE 5.96-16.32% (five devices); reference Polar H10. Same figures as sibling drafts VILO-REC-003 and VILO-HRV-004."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-REC-020",
+      "claim": "In the HRV-guided trials, a reading was judged against a band built from the person's own earlier readings, for example their average plus or minus half a standard deviation",
+      "source_id": "S3",
+      "url": "https://doi.org/10.3390/ijerph181910299",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. Thresholds reported: mean - 1 SD, mean +/- 0.5 SD, or 70% of previous day's value; references were fixed baselines or moving 10-day windows. 'Let a baseline form before you interpret' is the writer's practical inference; no source fixes a baseline length."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-REC-020",
+      "claim": "A review of heart rate monitoring in athletes describes day-to-day variation of 10% to 20% in a common HRV index, notes that averaging four readings halves the noise, and recommends averaging at least three or four days. Those figures come from short morning recordings in athletes; applying them to overnight wearable data is an extrapolation",
+      "source_id": "S5",
+      "url": "https://doi.org/10.3389/fphys.2014.00073",
+      "evidence_type": "narrative review (technology report)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: source re-opened twice. Confirmed 'CV = 10-20% for Ln rMSSD' (day-to-day variation), 'using 4 tests halves the noise' (1/sqrt(n)), 'average of at least 3-4 days'. The article now states in the text that these are athlete morning-recording figures being extrapolated to overnight wearable data. FAQ answers reworded the same way."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-REC-020",
+      "claim": "A meta-analysis of overload studies in competitive athletes concluded that heart rate and HRV changes may fall within normal day-to-day variation, and are meaningful only alongside other signs",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1136/bjsm.2007.042200",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY. QA pass: wording changed to the abstract's 'may fall within the day-to-day variability'. No figure is quoted from this source."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-REC-020",
+      "claim": "HRV has been observed to rise, not fall, in the day after heavy training in the heat",
+      "source_id": "S5",
+      "url": "https://doi.org/10.3389/fphys.2014.00073",
+      "evidence_type": "narrative review (technology report)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text body read; source: increased vagal-related HRV within 24 h following heavy training loads in the heat, despite reduced perceived wellness."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-REC-020",
+      "claim": "The Australian Institute of Sport notes that recovery scores are built with private algorithms that are hard to validate, and advises checking whether sleep or HRV changed at the same time",
+      "source_id": "S7",
+      "url": "https://www.ausport.gov.au/ais/gmr/mental_performance_in_competition/science/wearables/scenario/i-want-to-track-recovery-metrics",
+      "evidence_type": "guideline (official guidance)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page read in full. Official guidance without references."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-REC-020",
+      "claim": "Measures of mood, perceived stress and recovery were the ones the review found most useful",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1136/bjsports-2015-094758",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; Discussion names mood disturbance (POMS) and perceived stress and recovery (RESTQ-S). The 1-to-5 scale and the four items (fatigue, soreness, mood, stress) are the writer's practical suggestion, not from a source; the article says so."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-REC-020",
+      "claim": "In competitive athletes, a meta-analysis found that resting heart rate rose after less than two weeks of overload training, but resting values did not change in longer interventions",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1136/bjsm.2007.042200",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY. QA pass: the erratum (BJSM 2008;42(12):1016) could not be opened (publisher HTTP 403; not found in search), so the effect size (SMD 0.55) was removed and the finding is stated qualitatively with its scope (competitive athletes, under 2 weeks vs longer). A reviewer with access should read the erratum."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-REC-020",
+      "claim": "In one validation study it was the more accurately measured heart signal on wearables",
+      "source_id": "S4",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "evidence_type": "experimental (device validation)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; scope now stated (one study, 13 adults): RHR MAPE 1.67-3.00% vs RMSSD 5.96-16.32%."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-REC-020",
+      "claim": "A consensus of the American Academy of Sleep Medicine and Sleep Research Society recommends 7 or more hours a night for adults and acknowledges that individual need varies",
+      "source_id": "S8",
+      "url": "https://doi.org/10.5665/sleep.4716",
+      "evidence_type": "guideline (consensus statement)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-REC-020",
+      "claim": "Self-rated sleep quality did not respond to training load in the review",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1136/bjsports-2015-094758",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; sleep quality is listed among unresponsive subscales. 'Treat sleep as an input to recovery, not a readout of it' is the writer's interpretation."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-REC-020",
+      "claim": "After a session, rate effort from 1 to 10 and multiply by minutes. This \"session RPE\" (rating of perceived exertion) is a low-tech measure of load used in sport",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1007/s40279-014-0253-z",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; 'multiplying the athlete's RPE (on a 1-10 scale) by the duration of the session (in minutes)'. Writer's word 'standard' removed."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-REC-020",
+      "claim": "In a 2026 TrainerRoad forum thread, several endurance athletes said they rely mainly on resting heart rate and how they feel, with HRV as a secondary check",
+      "source_id": "S9",
+      "url": "https://www.trainerroad.com/forum/t/hrv-in-mid-2026-still-a-big-deal/114320",
+      "evidence_type": "community discussion (anecdote only)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Thread read. Anecdote only; labelled as such in the article."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-REC-020",
+      "claim": "The joint consensus statement of the European College of Sport Science and the American College of Sports Medicine says no marker is generally accepted for that purpose, and that assessment involves excluding illness and other causes",
+      "source_id": "S10",
+      "url": "https://doi.org/10.1249/MSS.0b013e318279a10a",
+      "evidence_type": "guideline (consensus statement)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY. Abstract: markers 'are used, but none of them meet all the criteria to make their use generally accepted'; exclusion of organic diseases or infections and nutritional factors."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-REC-003",
+    "VILO-HRV-004",
+    "VILO-HRV-012",
+    "VILO-SLP-010"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-REC-003",
+      "slug": "why-is-my-recovery-score-low-after-good-sleep",
+      "url": "/blog/why-is-my-recovery-score-low-after-good-sleep/",
+      "anchor": "why a recovery score can be low after a good night's sleep",
+      "placement": "body and keep-reading",
+      "relation": "sibling (recovery)"
+    },
+    {
+      "article_id": "VILO-HRV-004",
+      "slug": "what-is-heart-rate-variability",
+      "url": "/blog/what-is-heart-rate-variability/",
+      "anchor": "what heart rate variability measures",
+      "placement": "body and keep-reading",
+      "relation": "related (hrv), definition"
+    },
+    {
+      "article_id": "VILO-HRV-012",
+      "slug": "why-does-my-hrv-drop-after-a-rest-day",
+      "url": "/blog/why-does-my-hrv-drop-after-a-rest-day/",
+      "anchor": "Why Does My HRV Drop After a Rest Day?",
+      "placement": "keep-reading",
+      "relation": "related (hrv), a specific trend pattern"
+    },
+    {
+      "article_id": "VILO-SLP-010",
+      "slug": "how-to-build-a-consistent-sleep-schedule",
+      "url": "/blog/how-to-build-a-consistent-sleep-schedule/",
+      "anchor": "How Can You Build a More Consistent Sleep Schedule?",
+      "placement": "keep-reading",
+      "relation": "related (sleep), acting on the sleep signal"
+    }
+  ],
+  "internal_links_note": "All four targets are unpublished in registry.json on 2026-12-15. Hold or remove any link whose target is not public at publish time (AGENT.md section 3, step 2).",
+  "knowledge_graph": {
+    "parent": null,
+    "role": "Practical hub of the recovery pillar's Recovery Tracking cluster",
+    "siblings": [
+      "VILO-REC-003",
+      "VILO-REC-015"
+    ]
+  },
+  "faq": [
+    {
+      "question": "What is the single best metric for recovery?",
+      "answer": "There isn't one. Researchers have not identified a single definitive marker of fatigue. In a review of athlete studies, self-reported measures tracked training load more sensitively than objective ones in 22 of 54 studies, so a daily self-rating is worth as much attention as any sensor value."
+    },
+    {
+      "question": "Is HRV or resting heart rate better for tracking recovery?",
+      "answer": "Neither works alone. Resting heart rate is measured more accurately by consumer wearables (about 2% to 3% error against ECG, versus 6% to 16% for HRV). In athlete research, HRV varies more from day to day and is read as a multi-day average. A meta-analysis in athletes concluded that changes in either one are meaningful only alongside other signs."
+    },
+    {
+      "question": "How many days of data do I need before a trend means something?",
+      "answer": "A single reading is weak evidence. A review of morning heart rate monitoring in athletes recommends averaging at least three or four days of readings, and HRV-guided training trials used 3- or 7-day rolling averages compared with the person's own earlier baseline."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "PUBLISHED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessment by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 21,
+        "max": 25,
+        "note": "Claims follow the sources read; two sources abstract-only and no figure is quoted from either; the athlete-to-wearable extrapolation is stated in the article text."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "One systematic review, two meta-analyses, two consensus statements, but nearly all in athletes; two narrative reviews carry the practical rules; the self-rating scale itself is not a validated instrument."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Names the signals in the first paragraph, then how to read them and how good each one is."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Grades each signal, gives device error and noise figures, and reports the weak case for HRV-guided decisions, which the competing summaries seen did not; no original data."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Direct answer block, descriptive headings, numbered steps, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; two standardized mean differences may be dense for a general reader."
+      }
+    },
+    "total": 85,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "Self-assessed, after an evidence QA pass on 2026-12-15. Every cited source was opened and each citation checked against the text read. Flagged items resolved: C1 corrected to the exact study count; C9 kept with the extrapolation stated in the text; C14 effect size removed because the erratum could not be read; C6 and C10 wording matched to the sources. Still open for a human: full texts of S6 and S10 (abstract only) and the S6 erratum.",
+    "safety_check": "pass",
+    "safety_check_note": "Self-assessed. No diagnosis from wearable data, associations not presented as causation, no medication advice, wearable estimates distinguished from ECG, persistent symptoms directed to a clinician, no Vilo product claims.",
+    "word_count": 966,
+    "word_count_note": "Body from the short answer to the end of the limits section, counted by whitespace split of article.md (Markdown markers included); the one-line dek adds about 20 words. FAQ and references excluded.",
+    "known_gaps": [
+      "Reddit could not be opened with the available tools (old.reddit.com fetch refused); community context is one TrainerRoad forum thread.",
+      "Bosquet 2008 and Meeusen 2013 were read as abstracts only; the Bosquet erratum could not be opened, so no number from that paper is used.",
+      "The Doherty 2025 composite-score review cited by VILO-REC-003 could not be opened (publisher returned HTTP 405) and is not cited here.",
+      "Competing articles other than the AIS page were read only as search-result summaries.",
+      "No source fixes a baseline length for a general user; the article does not state one.",
+      "No search volume or difficulty data was available; none is stated."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to publish all 20 drafts, given in chat on 2026-12-15)",
+    "approved_at": "2026-12-15",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Published on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-15",
+  "updated_at": "2026-12-15",
+  "published_at": "2026-12-15",
+  "content_hash": "b4e0515b9f9504ef6dbe6256b1185f8e83636c6ddc6307ab9b2fe5be7a80172b",
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-15",
+      "reason": "Initial publication",
+      "sources_added": [],
+      "sources_removed": [],
+      "reviewer": null,
+      "approval_status": "Owner-approved; scientific review pending"
+    }
+  ]
+}

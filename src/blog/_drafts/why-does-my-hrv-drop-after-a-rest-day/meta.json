@@ -1,0 +1,434 @@
+{
+  "article_id": "VILO-HRV-012",
+  "title": "Why Does My HRV Drop After a Rest Day?",
+  "slug": "why-does-my-hrv-drop-after-a-rest-day",
+  "meta_title": "Why Does My HRV Drop After a Rest Day?",
+  "meta_description": "HRV usually rises slightly after a rest day. When it drops, delayed recovery from a hard session, alcohol, a late night or normal day-to-day variation can explain it.",
+  "category": "hrv",
+  "pillar": "hrv",
+  "cluster": "HRV Trends",
+  "format": "real-world-signal",
+  "primary_query": "Why Does My HRV Drop After a Rest Day?",
+  "secondary_queries": [
+    "HRV lower after rest day",
+    "why is my HRV low after a day off",
+    "HRV drops two days after hard workout",
+    "how long does HRV take to recover after exercise",
+    "should I train if my HRV is low after resting"
+  ],
+  "research_brief": "src/blog/_drafts/why-does-my-hrv-drop-after-a-rest-day/brief.md",
+  "body_markdown": "src/blog/_drafts/why-does-my-hrv-drop-after-a-rest-day/article.md",
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "What Is behind Changes in Resting Heart Rate and Heart Rate Variability? A Large-Scale Analysis of Longitudinal Measurements Acquired in Free-Living",
+      "authors": "Altini M, Plews D",
+      "year": 2021,
+      "journal": "Sensors (Basel) 21(23):7932",
+      "url": "https://doi.org/10.3390/s21237932",
+      "evidence_type": "large observational analysis of self-annotated app data",
+      "sample": "28,175 users, 9,032,749 morning measurements",
+      "access": "full text read (PMC8659706)",
+      "notes": "Self-reported training and alcohol; health-conscious, mostly male app users; one author develops the app."
+    },
+    {
+      "id": 2,
+      "title": "Cardiac parasympathetic reactivation following exercise: implications for training prescription",
+      "authors": "Stanley J, Peake JM, Buchheit M",
+      "year": 2013,
+      "journal": "Sports Medicine 43(12):1259-1277",
+      "url": "https://doi.org/10.1007/s40279-013-0083-4",
+      "evidence_type": "quantitative review",
+      "sample": null,
+      "access": "abstract only (PubMed via NCBI E-utilities and Europe PMC; not open access)",
+      "notes": "Number of included studies not stated in the abstract."
+    },
+    {
+      "id": 3,
+      "title": "Effects of exercise intensity and duration on nocturnal heart rate variability and sleep quality",
+      "authors": "Myllymäki T, Rusko H, Syväoja H, Juuti T, Kinnunen ML, Kyröläinen H",
+      "year": 2012,
+      "journal": "European Journal of Applied Physiology 112(3):801-809",
+      "url": "https://doi.org/10.1007/s00421-011-2034-9",
+      "evidence_type": "controlled within-subject experiment",
+      "sample": "14 healthy men",
+      "access": "abstract only (PubMed via NCBI E-utilities)",
+      "notes": "Small male-only sample; measures the night of the exercise."
+    },
+    {
+      "id": 4,
+      "title": "Monitoring training status with HR measures: do all roads lead to Rome?",
+      "authors": "Buchheit M",
+      "year": 2014,
+      "journal": "Frontiers in Physiology 5:73",
+      "url": "https://doi.org/10.3389/fphys.2014.00073",
+      "evidence_type": "narrative expert review",
+      "sample": null,
+      "access": "open-access full text (PMC3936188); the fetch tool returned only the first half of the page, quotes taken from that part",
+      "notes": "Athlete populations; single-author review."
+    },
+    {
+      "id": 5,
+      "title": "Acute Effect of Alcohol Intake on Cardiovascular Autonomic Regulation During the First Hours of Sleep in a Large Real-World Sample of Finnish Employees: Observational Study",
+      "authors": "Pietilä J, Helander E, Korhonen I, Myllymäki T, Kujala UM, Lindholm H",
+      "year": 2018,
+      "journal": "JMIR Mental Health 5(1):e23",
+      "url": "https://doi.org/10.2196/mental.9519",
+      "evidence_type": "large observational study (within-subject comparison)",
+      "sample": "4,098 Finnish employees, 12,411 recording days",
+      "access": "full text read (PMC5878366)",
+      "notes": "Self-reported alcohol; observational."
+    },
+    {
+      "id": 6,
+      "title": "Deviations from normal bedtimes are associated with short-term increases in resting heart rate",
+      "authors": "Faust L, Feldman K, Mattingly SM, Hachen D, Chawla NV",
+      "year": 2020,
+      "journal": "npj Digital Medicine 3:39",
+      "url": "https://doi.org/10.1038/s41746-020-0250-6",
+      "evidence_type": "observational cohort (wearable data)",
+      "sample": "557 college students, 255,736 nights",
+      "access": "full text read (PMC7090013)",
+      "notes": "HRV not measured; students only."
+    },
+    {
+      "id": 7,
+      "title": "Evaluating the Typical Day-to-Day Variability of WHOOP-Derived Heart Rate Variability in Olympic Water Polo Athletes",
+      "authors": "Bellenger CR, Miller D, Halson SL, Roach GD, Maclennan M, Sargent C",
+      "year": 2022,
+      "journal": "Sensors (Basel) 22(18):6723",
+      "url": "https://doi.org/10.3390/s22186723",
+      "evidence_type": "retrospective observational analysis",
+      "sample": "11 elite male water polo players, 16 weeks",
+      "access": "full text read (PMC9505647)",
+      "notes": "CV is of log-transformed RMSSD; 3-13% range is cited from earlier studies."
+    },
+    {
+      "id": 8,
+      "title": "Training adaptation and heart rate variability in elite endurance athletes: opening the door to effective monitoring",
+      "authors": "Plews DJ, Laursen PB, Stanley J, Kilding AE, Buchheit M",
+      "year": 2013,
+      "journal": "Sports Medicine 43(9):773-781",
+      "url": "https://doi.org/10.1007/s40279-013-0071-8",
+      "evidence_type": "narrative review with case examples",
+      "sample": null,
+      "access": "abstract only (PubMed via NCBI E-utilities)",
+      "notes": "Elite endurance athletes only."
+    },
+    {
+      "id": 9,
+      "title": "Validation of nocturnal resting heart rate and heart rate variability in consumer wearables",
+      "authors": "Dial MB, Hollander ME, Vatne EA, Emerson AM, Edwards NA, Hagen JA",
+      "year": 2025,
+      "journal": "Physiological Reports 13(16):e70527",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "evidence_type": "device validation study against ECG chest strap",
+      "sample": "13 healthy adults, 536 nights, five devices",
+      "access": "full text read (PMC12367097)",
+      "notes": "Reference was a Polar H10 chest strap, not clinical ECG."
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-HRV-012",
+      "claim": "In app data from 28,175 people, morning HRV was about 1.6% higher after rest days. Across 28,175 users and about 9 million measurements, RMSSD was 1.6% higher and resting heart rate 0.6% lower after rest days. After hard training days, RMSSD was 4.8% lower.",
+      "source_id": 1,
+      "url": "https://doi.org/10.3390/s21237932",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check 2026-12-15: full text re-opened (Europe PMC XML). Text reads 'an improved physiological profile after rest days (-0.6% heart rate, +1.6% rMSSD, p < 0.05) and increased physiological stress after hard training (+1% heart rate, -4.8% rMSSD, p < 0.05)'. Figures confirmed. Training category is self-annotated."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-HRV-012",
+      "claim": "Training was self-reported, and the users chose to download an HRV app, so they are not a cross-section of the public.",
+      "source_id": 1,
+      "url": "https://doi.org/10.3390/s21237932",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Matches the limitations the authors state."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-HRV-012",
+      "claim": "A 2013 review of studies in athletes and healthy adults estimated that the heart's parasympathetic control takes up to 24 hours to recover fully after low-intensity aerobic exercise, 24 to 48 hours after threshold-intensity exercise, and at least 48 hours after high-intensity exercise, with faster recovery in fitter people.",
+      "source_id": 2,
+      "url": "https://doi.org/10.1007/s40279-013-0083-4",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only (not open access); the three time windows and the fitness statement are stated in the abstract and match it. The following sentence (a reading the morning after a rest day can fall inside that window) is our inference, worded as a possibility."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-HRV-012",
+      "claim": "In a small experiment, 14 healthy men ran in the evening on separate days. After a 90-minute moderate run, HRV during sleep was lower than on a control day; 30-minute runs at higher intensity raised sleeping heart rate without changing HRV.",
+      "source_id": 3,
+      "url": "https://doi.org/10.1007/s00421-011-2034-9",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; matches the abstract (sessions started at 6 p.m.; intensity tested at 30 min). Full text not read."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-HRV-012",
+      "claim": "A review of heart rate monitoring in athletes notes that low-intensity exercise tends to raise parasympathetic HRV measures within 24 hours, and that the rise in blood plasma volume that typically follows intense aerobic exercise tends to raise beat-to-beat HRV independently of clear changes in fatigue or fitness.",
+      "source_id": 4,
+      "url": "https://doi.org/10.3389/fphys.2014.00073",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check: source re-opened on the Frontiers full-text page and both sentences read in context. Low-intensity exercise is the subject of the 'within 24 h after exercise' sentence (confirmed). The plasma volume sentence refers to rises that typically follow intense aerobic exercise and heat acclimatization, so the article wording was corrected from 'follows exercise' to 'typically follows intense aerobic exercise'. The 'comparison effect' built on this remains our hypothesis and is labeled as one in the article."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-HRV-012",
+      "claim": "In the app dataset, high self-reported alcohol intake was followed by 12% lower RMSSD, more than twice the change seen after hard training.",
+      "source_id": 1,
+      "url": "https://doi.org/10.3390/s21237932",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check: 'rMSSD reduced by 12% after high alcohol intake' and -4.8% after hard training both confirmed in full text. 'More than twice' is our arithmetic (12 / 4.8 = 2.5). 'High' intake is not defined in the text read."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-HRV-012",
+      "claim": "In a separate observational study of 4,098 Finnish employees wearing a chest ECG monitor, RMSSD in the first three hours of sleep was lower by 2.0, 5.7 and 12.9 ms after low, moderate and high intake, compared with the same person's alcohol-free nights.",
+      "source_id": 5,
+      "url": "https://doi.org/10.2196/mental.9519",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; figures match. Device was a two-electrode chest R-R recorder (Firstbeat Bodyguard); 'chest ECG monitor' is our plain-language description."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-HRV-012",
+      "claim": "Among 557 college students tracked with a wrist device over 255,736 nights, going to bed one to two hours later than usual was associated with a resting heart rate 1.11 beats per minute higher during sleep. That study did not measure HRV.",
+      "source_id": 6,
+      "url": "https://doi.org/10.1038/s41746-020-0250-6",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; figures match. Indirect for HRV, stated in the article."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-HRV-012",
+      "claim": "A 2022 paper summarizing earlier athlete studies put typical day-to-day variation in log-transformed RMSSD at 3% to 13%; in its own data, from 11 Olympic water polo players wearing a wrist sensor overnight for 16 weeks, the weekly figure averaged 5.4%.",
+      "source_id": 7,
+      "url": "https://doi.org/10.3390/s22186723",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check: full text re-opened. 'ranges between 3 and 13% measured via coefficient of variation' (literature range, introduction); 'mean weekly lnRMSSD CV ... 5.4 +/- 0.7%'; 11 players, 16 weeks, WHOOP 3.0 'wrist-based photoplethysmography during overnight sleep'. Confirmed."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-HRV-012",
+      "claim": "In elite endurance athletes, HRV has sometimes fallen while fitness improved, and both rises and falls have been linked to poor adaptation.",
+      "source_id": 8,
+      "url": "https://doi.org/10.1007/s40279-013-0071-8",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. Trimmed to the abstract's wording: 'and performance' removed. No numbers."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-HRV-012",
+      "claim": "One review lists a decrease in RMSSD alongside a higher resting heart rate during a taper as a possible sign of readiness to perform.",
+      "source_id": 4,
+      "url": "https://doi.org/10.3389/fphys.2014.00073",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check: Table 2 row re-read. HR up, rMSSD down, 'Frequent during tapering', mechanism 'Increased sympathetic activity', interpretation: if during tapering, increased readiness to perform; if not, accumulated fatigue. Confirmed; 'alongside a higher resting heart rate' added to match the row."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-HRV-012",
+      "claim": "Against a chest-strap ECG over 536 nights in 13 healthy adults, five consumer devices had average errors of about 6% to 16% for nightly RMSSD, depending on the device.",
+      "source_id": 9,
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; MAPE 5.96% to 16.32%. Consistent with sibling drafts."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-HRV-012",
+      "claim": "The athlete-monitoring review notes that links between HRV and running performance appeared only when at least three to four days of data were averaged, not with isolated single-day values.",
+      "source_id": 4,
+      "url": "https://doi.org/10.3389/fphys.2014.00073",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check: sentence re-read in context. It describes earlier findings (correlations with running performance found only with the average of at least 3-4 days of data), not a recommendation, so 'recommends' was corrected in the body and in the FAQ."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-HRV-012",
+      "claim": "Wearables usually report HRV as RMSSD, a figure in milliseconds that mainly reflects the parasympathetic branch of the nervous system.",
+      "source_id": null,
+      "url": null,
+      "evidence_type": "background definition, uncited in the article",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Same wording as sibling drafts VILO-HRV-004 and VILO-REC-003; linked to the HRV explainer instead of cited."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-HRV-004",
+    "VILO-HRV-013",
+    "VILO-REC-003",
+    "VILO-REC-020",
+    "VILO-STR-019"
+  ],
+  "internal_links": [
+    {
+      "slug": "what-is-heart-rate-variability",
+      "url": "/blog/what-is-heart-rate-variability/",
+      "anchor": "what HRV actually measures",
+      "placement": "body and Keep reading"
+    },
+    {
+      "slug": "how-alcohol-affects-hrv-and-sleep",
+      "url": "/blog/how-alcohol-affects-hrv-and-sleep/",
+      "anchor": "how alcohol affects HRV and sleep",
+      "placement": "body and Keep reading"
+    },
+    {
+      "slug": "what-to-track-to-understand-recovery",
+      "url": "/blog/what-to-track-to-understand-recovery/",
+      "anchor": "what you can track to understand recovery",
+      "placement": "body and Keep reading"
+    },
+    {
+      "slug": "why-is-my-hrv-low-when-i-dont-feel-stressed",
+      "url": "/blog/why-is-my-hrv-low-when-i-dont-feel-stressed/",
+      "anchor": "why HRV can be low when you don't feel stressed",
+      "placement": "body"
+    },
+    {
+      "slug": "why-is-my-recovery-score-low-after-good-sleep",
+      "url": "/blog/why-is-my-recovery-score-low-after-good-sleep/",
+      "anchor": "Why Is My Recovery Score Low After a Good Night's Sleep?",
+      "placement": "Keep reading"
+    }
+  ],
+  "knowledge_graph": {
+    "parent": "HRV & Cardiovascular Health pillar; parent article VILO-HRV-004",
+    "siblings": [
+      "VILO-HRV-013",
+      "VILO-STR-019",
+      "VILO-REC-003"
+    ],
+    "note": "All internal link targets are unpublished as of 2026-12-15. Check them at publish time (AGENT.md 3.2)."
+  },
+  "faq": [
+    {
+      "question": "Is it normal for HRV to be lower after a rest day?",
+      "answer": "It happens, but it is not the average pattern. In a dataset of 28,175 app users, morning RMSSD was about 1.6% higher after rest days. A single lower reading can come from delayed recovery, alcohol, a late night or ordinary day-to-day variation, and a wearable cannot tell you which."
+    },
+    {
+      "question": "How long does HRV take to recover after a hard workout?",
+      "answer": "A 2013 review estimated up to 24 hours after low-intensity aerobic exercise, 24 to 48 hours after threshold-intensity exercise and at least 48 hours after high-intensity exercise, with faster recovery in fitter people. These are estimates across studies, not a rule for any one person."
+    },
+    {
+      "question": "Should I skip training if my HRV is low after a rest day?",
+      "answer": "One low reading is not enough to decide. In athlete research, links between HRV and running performance appeared only when several days of data were averaged, not with single-day values. Check how you feel and whether the dip lasts. If you have symptoms of illness, rest and see a clinician if they persist."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "PUBLISHED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "self_assessed": true,
+    "scores": {
+      "scientific_accuracy": {
+        "score": 21,
+        "max": 25,
+        "note": "Figures checked against the sources opened; sources 1, 4 and 7 re-opened in an evidence QA pass and three wordings corrected. Sources 2, 3 and 8 read as abstracts only; one explanation is our own hypothesis and is labeled so."
+      },
+      "evidence_quality": {
+        "score": 14,
+        "max": 20,
+        "note": "No study tests the rest-day pattern directly. Support is one large self-reported app dataset, two reviews, one small experiment, two observational studies (one indirect, no HRV), and small athlete and validation studies."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers the question directly, corrects the premise and gives a next step."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Leads with rest-day data that the search results seen did not use, and separates measured findings from inference."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Answer inside the first 100 words, descriptive headings, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language, terms defined; the recovery-window paragraph is dense."
+      }
+    },
+    "total": 85,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_notes": "Every numbered citation was opened and matches its sentence at the level read. QA pass on 2026-12-15 re-confirmed C1, C5, C9 and C11 against full text and corrected C5 (plasma volume wording), C13 ('recommends' was not what the source says) and C10 (trimmed to abstract wording). Sources 2, 3 and 8 remain abstract-only; their figures are stated in the abstracts. The article states that no study examines the pattern directly. Reddit could not be accessed.",
+    "safety_check": "pass",
+    "safety_check_notes": "No diagnosis from wearable data, associations described as associations, no medication advice, clinician referral for persistent changes with symptoms, disclaimer kept. No Vilo product claims.",
+    "word_count": 1098,
+    "word_count_scope": "article body in article.md, excluding title line, byline, FAQ and references",
+    "priority_review_claims": [
+      "C3",
+      "C4",
+      "C10"
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to publish all 20 drafts, given in chat on 2026-12-15)",
+    "approved_at": "2026-12-15",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Published on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-15",
+  "updated_at": "2026-12-15",
+  "published_at": "2026-12-15",
+  "content_hash": "0f33d3427d7fdb99b1c6a80b322551b185744eb3bbe18078f9cdb1fc240e6476",
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-15",
+      "reason": "Initial publication",
+      "sources_added": [],
+      "sources_removed": [],
+      "reviewer": null,
+      "approval_status": "Owner-approved; scientific review pending"
+    }
+  ]
+}

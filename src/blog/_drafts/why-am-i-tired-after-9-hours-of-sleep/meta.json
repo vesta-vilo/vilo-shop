@@ -1,0 +1,486 @@
+{
+  "article_id": "VILO-SLP-009",
+  "title": "Why Do I Feel Tired After Sleeping Nine Hours?",
+  "slug": "why-am-i-tired-after-9-hours-of-sleep",
+  "meta_title": "Why Am I Tired After 9 Hours of Sleep?",
+  "meta_description": "Still tired after nine hours of sleep? Sleep inertia, fragmented sleep, sleep debt and overcounted hours are common reasons. Here is when to see a clinician.",
+  "category": "sleep",
+  "pillar": "sleep",
+  "cluster": "Sleep Duration",
+  "format": "real-world-signal",
+  "primary_query": "Why Do I Feel Tired After Sleeping Nine Hours?",
+  "secondary_queries": [
+    "why am I tired after 9 hours of sleep",
+    "still tired after sleeping 9 hours",
+    "can you sleep too much",
+    "wake up tired after a full night of sleep",
+    "is 7.5 hours of sleep better than 9",
+    "good sleep score but still tired"
+  ],
+  "research_brief": "src/blog/_drafts/why-am-i-tired-after-9-hours-of-sleep/brief.md",
+  "body_markdown": "src/blog/_drafts/why-am-i-tired-after-9-hours-of-sleep/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "title": "Recommended amount of sleep for a healthy adult: a joint consensus statement of the American Academy of Sleep Medicine and Sleep Research Society",
+      "authors": "Watson NF, Badr MS, Belenky G, Bliwise DL, Buxton OM, Buysse D, Dinges DF, Gangwisch J, Grandner MA, Kushida C, Malhotra RK, Martin JL, Patel SR, Quan SF, Tasali E",
+      "year": 2015,
+      "journal": "Sleep",
+      "url": "https://doi.org/10.5665/sleep.4716",
+      "evidence_type": "guideline (expert consensus)",
+      "access": "full text (short statement, via PMC)",
+      "accessed": "2026-12-15"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "title": "Long sleep duration and health outcomes: A systematic review, meta-analysis and meta-regression",
+      "authors": "Jike M, Itani O, Watanabe N, Buysse DJ, Kaneita Y",
+      "year": 2018,
+      "journal": "Sleep Medicine Reviews",
+      "url": "https://doi.org/10.1016/j.smrv.2017.06.011",
+      "evidence_type": "systematic review and meta-analysis",
+      "access": "abstract only",
+      "accessed": "2026-12-15"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "title": "Sleep inertia: current insights",
+      "authors": "Hilditch CJ, McHill AW",
+      "year": 2019,
+      "journal": "Nature and Science of Sleep",
+      "url": "https://doi.org/10.2147/NSS.S188911",
+      "evidence_type": "narrative review",
+      "access": "full text (via PMC)",
+      "accessed": "2026-12-15"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "title": "The effect of sleep fragmentation on daytime function",
+      "authors": "Stepanski EJ",
+      "year": 2002,
+      "journal": "Sleep",
+      "url": "https://doi.org/10.1093/sleep/25.3.268",
+      "evidence_type": "narrative review",
+      "access": "abstract only",
+      "accessed": "2026-12-15"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "title": "Self-reported and measured sleep duration: how similar are they?",
+      "authors": "Lauderdale DS, Knutson KL, Yan LL, Liu K, Rathouz PJ",
+      "year": 2008,
+      "journal": "Epidemiology",
+      "url": "https://doi.org/10.1097/EDE.0b013e318187a7b0",
+      "evidence_type": "cross-sectional measurement study",
+      "access": "abstract only",
+      "accessed": "2026-12-15"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "title": "Sleep Apnea: Symptoms",
+      "authors": "National Heart, Lung, and Blood Institute",
+      "year": 2025,
+      "journal": "NIH web page",
+      "url": "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms",
+      "evidence_type": "official guidance",
+      "access": "full page",
+      "accessed": "2026-12-15"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "title": "Depression (NIH Publication No. 24-MH-8079)",
+      "authors": "National Institute of Mental Health",
+      "year": 2024,
+      "journal": "NIH publication",
+      "url": "https://www.nimh.nih.gov/health/publications/depression",
+      "evidence_type": "official guidance",
+      "access": "full page",
+      "accessed": "2026-12-15"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "title": "Hypothyroidism (Underactive Thyroid)",
+      "authors": "National Institute of Diabetes and Digestive and Kidney Diseases",
+      "year": 2021,
+      "journal": "NIH web page",
+      "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism",
+      "evidence_type": "official guidance",
+      "access": "full page",
+      "accessed": "2026-12-15"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "title": "Idiopathic hypersomnia",
+      "authors": "MedlinePlus Medical Encyclopedia, National Library of Medicine",
+      "year": 2025,
+      "journal": "MedlinePlus",
+      "url": "https://medlineplus.gov/ency/article/000803.htm",
+      "evidence_type": "official health reference",
+      "access": "full page",
+      "accessed": "2026-12-15"
+    },
+    {
+      "source_id": "S10",
+      "ref_number": 10,
+      "title": "A performance validation of six commercial wrist-worn wearable sleep-tracking devices for sleep stage scoring compared to polysomnography",
+      "authors": "Schyvens AM, Peters B, Van Oost NC, Aerts JM, Masci F, Neven A, Dirix H, Wets G, Ross V, Verbraecken J",
+      "year": 2025,
+      "journal": "Sleep Advances",
+      "url": "https://doi.org/10.1093/sleepadvances/zpaf021",
+      "evidence_type": "experimental validation study",
+      "access": "full text of article body (via PMC; references and supplement not read)",
+      "accessed": "2026-12-15"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-SLP-009",
+      "claim": "Needing nine hours is not a problem in itself.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.5665/sleep.4716",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check 2026-12-15: editorial paraphrase; consensus box re-read verbatim (statements 4 and 5)."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-SLP-009",
+      "claim": "The consensus statement of the American Academy of Sleep Medicine and the Sleep Research Society recommends seven or more hours a night for adults.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.5665/sleep.4716",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check 2026-12-15: confirmed verbatim: 'Adults should sleep 7 or more hours per night on a regular basis to promote optimal health.' Methodology gives ages 18 to 60."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-SLP-009",
+      "claim": "Regularly sleeping more than nine hours \"may be appropriate\" for young adults, people recovering from sleep debt and people who are ill, and for everyone else it is uncertain whether doing so carries a health risk.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.5665/sleep.4716",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check 2026-12-15: confirmed verbatim: 'may be appropriate for young adults, individuals recovering from sleep debt, and individuals with illnesses' and 'For others, it is uncertain whether sleeping more than 9 hours per night is associated with health risk.'"
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-SLP-009",
+      "claim": "A meta-analysis of 137 prospective cohort studies found higher mortality among long sleepers (risk ratio 1.39); the authors say it still has to be established whether the relationship is causal.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1016/j.smrv.2017.06.011",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check 2026-12-15: abstract only, retrieved verbatim from the NCBI API; 137 prospective cohort studies and RR 1.39 (95% CI 1.31-1.47) match the abstract exactly. Full text not read. The unsourced 'illness makes people sleep longer' hypothesis was removed from the article."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-SLP-009",
+      "claim": "Sleep inertia is the temporary sleepiness, disorientation and slower thinking that follows waking; performance usually returns to baseline within 30 minutes of waking, sometimes within 15, although full recovery may take at least an hour.",
+      "source_id": "S3",
+      "url": "https://doi.org/10.2147/NSS.S188911",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check 2026-12-15: corrected wording to match the source: 'within 30 mins of awakening', 'sometimes as soon as 15 mins after awakening', 'full recovery does not appear to be complete until at least an hour after awakening'. Definition confirmed verbatim from the Introduction."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-SLP-009",
+      "claim": "Inertia is worse after prior sleep loss, and worse when you wake during your biological night, near the daily low in core body temperature.",
+      "source_id": "S3",
+      "url": "https://doi.org/10.2147/NSS.S188911",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check 2026-12-15: confirmed verbatim: 'Sleep inertia is worse under conditions of prior sleep loss.' and 'Sleep inertia effects are greatest during the biological night, near the circadian low in core body temperature.'"
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-SLP-009",
+      "claim": "Whether waking from deep sleep makes inertia worse is less clear: the review found the evidence mixed.",
+      "source_id": "S3",
+      "url": "https://doi.org/10.2147/NSS.S188911",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check 2026-12-15: confirmed: 'Mixed observations have been reported', 'some studies have reported no association', 'Overall, it is difficult to synthesize a clear conclusion as to the role of SWS in sleep inertia.' Article says only 'mixed'. The 90-minute-cycle framing in the FAQ comes from competing articles, not this source."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-SLP-009",
+      "claim": "Fragmented sleep is less restorative than consolidated sleep and leads to daytime sleepiness.",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1093/sleep/25.3.268",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check 2026-12-15: abstract only, verbatim from the NCBI API; sentence matches near-verbatim. Qualitative claim, no figure. Full text not read."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-SLP-009",
+      "claim": "In a study of 669 middle-aged adults in Chicago who wore wrist actigraphs, people reported sleeping 6.8 hours on average while the devices measured 6 hours (correlation 0.47).",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1097/EDE.0b013e318187a7b0",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check 2026-12-15: abstract only, verbatim from the NCBI API; n = 669, 6 hours measured, 6.8 hours reported, correlation 0.47 all match exactly ('6.0' changed to '6' to match the source). Full text not read."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-SLP-009",
+      "claim": "Recovery from sleep debt is a case where more than nine hours may be appropriate, and inertia is stronger after accumulated sleep loss.",
+      "source_id": "S1; S3",
+      "url": "https://doi.org/10.5665/sleep.4716; https://doi.org/10.2147/NSS.S188911",
+      "evidence_type": "guideline; narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check 2026-12-15: both source sentences confirmed verbatim (S1 statement 4; S3 'Sleep inertia is also worsened by cumulative sleep loss.'). 'You may simply be catching up' is interpretation."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-SLP-009",
+      "claim": "Sleep apnea: frequent loud snoring, gasping for air and daytime sleepiness are symptoms; you may not know about them until someone tells you; diagnosis may require a sleep study.",
+      "source_id": "S6",
+      "url": "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full page read; matches. QA 2026-12-15: wording taken from quotes captured when the page was read; not re-fetched."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-SLP-009",
+      "claim": "Depression: NIMH lists oversleeping and fatigue among common signs; diagnosis involves symptoms most of the day, nearly every day, for at least two weeks.",
+      "source_id": "S7",
+      "url": "https://www.nimh.nih.gov/health/publications/depression",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full page read; matches. QA 2026-12-15: wording taken from quotes captured when the page was read; not re-fetched."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-SLP-009",
+      "claim": "Hypothyroidism: fatigue is a common symptom; nearly 5 in 100 Americans aged 12 and older have it, mostly in mild form; it cannot be diagnosed from symptoms alone; thyroid blood tests are needed.",
+      "source_id": "S8",
+      "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page read; page reviewed March 2021, prevalence figure may be dated. Source says 'most cases are mild or have few obvious symptoms'. QA 2026-12-15: wording taken from quotes captured when the page was read; not re-fetched."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-SLP-009",
+      "claim": "Idiopathic hypersomnia: excessive daytime sleepiness, great difficulty waking from a long sleep, naps that do not relieve drowsiness; clinicians first rule out other causes including certain medicines and alcohol or drug use.",
+      "source_id": "S9",
+      "url": "https://medlineplus.gov/ency/article/000803.htm",
+      "evidence_type": "official health reference",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full page read; matches. QA 2026-12-15: wording taken from quotes captured when the page was read; not re-fetched."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-SLP-009",
+      "claim": "In 62 adults, with 20 to 41 people wearing each device, six wrist-worn consumer devices correctly identified 92% to 96% of sleep periods but only 29% to 52% of wake periods compared with polysomnography.",
+      "source_id": "S10",
+      "url": "https://doi.org/10.1093/sleepadvances/zpaf021",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check 2026-12-15: confirmed against the full-text XML (Europe PMC): 'Sixty-two adults participated'; Table 7 sensitivity 91.68%-96.27%, specificity 29.39%-52.15%; per-device n = 20 to 41 (Tables 3 and 7). Percentages rounded. 'Periods' = 30-second epochs."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-SLP-009",
+      "claim": "All six underestimated time awake during the night, and four significantly overestimated total sleep time, by roughly 20 to 40 minutes.",
+      "source_id": "S10",
+      "url": "https://doi.org/10.1093/sleepadvances/zpaf021",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check 2026-12-15: confirmed against Table 3 and text in the full-text XML: significant TST overestimation for Whoop +24.46, Withings +39.87, Garmin +38.44, Apple Watch +19.60 min; Fitbit Sense (p = 0.285) and Charge 5 (p = 0.051) not significant. Text: 'all the wearable devices significantly underestimated WASO by 12.38-47.94 minutes'. The paper itself is inconsistent on the Charge 5 bias (Table 3 +11.12, text -5.74); both are non-significant, so the article's statement is unaffected and no Charge 5 figure is used."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-SLP-009",
+      "claim": "Agreement with the laboratory test tended to fall as sleep apnea became more severe. Our inference, which this study does not prove for every device, is that a tracker is more likely to overstate a nine-hour night than understate it.",
+      "source_id": "S10",
+      "url": "https://doi.org/10.1093/sleepadvances/zpaf021",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check 2026-12-15: first sentence confirmed verbatim ('the agreement between the wearables and PSG tend to decrease as sleep apnea severity increases'; authors caution about unequal subgroup sizes). Second sentence is now labelled in the article as an inference; no ring was tested."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-SLP-009",
+      "claim": "The consensus statement advises anyone concerned that they are sleeping too much to consult a healthcare provider.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.5665/sleep.4716",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check 2026-12-15: confirmed verbatim: 'People concerned they are sleeping too little or too much should consult their healthcare provider.' The unsourced 'more than a few weeks' threshold was removed from the body, FAQ and card; the advice is now qualitative."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-SLP-010",
+    "VILO-DSR-011",
+    "VILO-WEA-008",
+    "VILO-SLP-018"
+  ],
+  "internal_links": [
+    {
+      "slug": "how-accurate-are-wearable-sleep-stages",
+      "article_id": "VILO-WEA-008",
+      "anchor": "how accurate wearable sleep stages are",
+      "placement": "body"
+    },
+    {
+      "slug": "how-to-build-a-consistent-sleep-schedule",
+      "article_id": "VILO-SLP-010",
+      "anchor": "more consistent sleep schedule",
+      "placement": "body"
+    },
+    {
+      "slug": "why-is-my-deep-sleep-low-after-8-hours",
+      "article_id": "VILO-DSR-011",
+      "anchor": "Why Is My Deep Sleep Low Even After Eight Hours?",
+      "placement": "keep-reading"
+    },
+    {
+      "slug": "sleep-regularity-and-health",
+      "article_id": "VILO-SLP-018",
+      "anchor": "What Is the Relationship Between Sleep Regularity and Health?",
+      "placement": "keep-reading"
+    }
+  ],
+  "knowledge_graph": {
+    "parent": "Sleep Optimization > Sleep Duration",
+    "siblings": [
+      "VILO-SLP-010",
+      "VILO-SLP-018",
+      "VILO-SLP-002"
+    ],
+    "note": "All linked articles are still RESEARCH_REQUIRED in registry.json; hold or remove links at publish time if they are not public."
+  },
+  "faq": [
+    {
+      "question": "Can you sleep too much?",
+      "answer": "Some people need more than nine hours, including young adults, people recovering from sleep debt and people who are ill. Observational studies associate habitual long sleep with worse health outcomes, but they have not shown that the extra sleep is the cause. A new or growing need for sleep is worth mentioning to a clinician."
+    },
+    {
+      "question": "Would I feel better waking after 7.5 hours instead of 9?",
+      "answer": "Not reliably. The idea rests on waking at the end of a 90-minute cycle rather than from deep sleep, but a 2019 review found mixed evidence that the sleep stage at waking determines how groggy you feel. Prior sleep loss and waking during your biological night have clearer effects."
+    },
+    {
+      "question": "When should I see a doctor about waking up tired?",
+      "answer": "When it keeps happening despite a regular schedule and enough time in bed, or sooner if you doze off unintentionally during the day, someone notices loud snoring or pauses in your breathing, or you also have low mood lasting two weeks or more. A clinician can arrange a sleep study or blood tests, which a wearable cannot replace."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "PUBLISHED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "label": "Self-assessment by the drafting agent; not a review.",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 21,
+        "max": 25,
+        "note": "Flagged claims re-checked against sources on 2026-12-15; three sources still abstract only; one labelled inference."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "One meta-analysis, three reviews, one consensus statement, four official pages, one validation study. No study directly tests tiredness after nine-hour nights."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers the exact question and the 'is this a concern' follow-up."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Adds measured time-asleep data, tracker wake-detection limits and a correction of the sleep-cycle explanation; the cause list overlaps with competing pages."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Answer in the first 100 words, descriptive headings, three self-contained FAQs."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language, terms defined on first use."
+      }
+    },
+    "total": 86,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_notes": "QA pass 2026-12-15: flagged claims re-opened. Wearable figures confirmed against the full-text tables; sleep inertia timings reworded to match the source; consensus statement confirmed verbatim; unsourced time threshold and unsourced hypothesis removed; tracker generalisation labelled as inference. S2, S4, S5 remain abstract-only (figures match abstracts verbatim).",
+    "safety_check": "pass",
+    "safety_check_notes": "No diagnosis from wearable data; associations labelled as associations; no medication advice; clinician referral stated in the short answer, the medical section, the observation section and the FAQ.",
+    "word_count": 1090,
+    "word_count_scope": "Article body from the scenario to the end of 'What to observe', headings included; excludes title, dek, FAQ and references. Range for this format: 700-1100.",
+    "known_gaps": [
+      "Community research (Reddit) could not be done: reddit.com refuses the web tools. No community anecdote is used in the article.",
+      "S2, S4 and S5 were read as abstracts only; their figures match the abstracts exactly but the full texts were not read.",
+      "Schyvens 2025 tested wrist devices only; no ring validation study was read. The generalisation to trackers is labelled as an inference in the article."
+    ]
+  },
+  "created_at": "2026-12-15",
+  "updated_at": "2026-12-15",
+  "published_at": "2026-12-15",
+  "content_hash": "c581e625d6133bff734236f57b96decf437c27e63407792caf21b4c41ddd725a",
+  "content_hash_algorithm": "sha256 of article.md",
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-15",
+      "reason": "Initial publication",
+      "sources_added": [],
+      "sources_removed": [],
+      "reviewer": null,
+      "approval_status": "Owner-approved; scientific review pending"
+    }
+  ],
+  "approval": {
+    "approved_by": "Site owner (instruction to publish all 20 drafts, given in chat on 2026-12-15)",
+    "approved_at": "2026-12-15",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Published on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  }
+}

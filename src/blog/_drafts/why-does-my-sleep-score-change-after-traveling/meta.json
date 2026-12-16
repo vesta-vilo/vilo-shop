@@ -1,0 +1,612 @@
+{
+  "article_id": "VILO-CIR-017",
+  "title": "Why Does My Sleep Score Change After Traveling?",
+  "slug": "why-does-my-sleep-score-change-after-traveling",
+  "meta_title": "Why Does My Sleep Score Change After Traveling?",
+  "meta_description": "Travel shortens sleep, shifts your body clock and puts you in a new bedroom. See what large wearable datasets show and how long sleep takes to recover.",
+  "category": "circadian",
+  "pillar": "circadian",
+  "cluster": "Jet Lag and Travel",
+  "format": "real-world-signal",
+  "primary_query": "Why Does My Sleep Score Change After Traveling?",
+  "secondary_queries": [
+    "why is my sleep score low after traveling",
+    "how long does jet lag affect sleep tracker data",
+    "sleep score low in hotel first night",
+    "why do I sleep badly the first night in a new place",
+    "is jet lag worse flying east or west"
+  ],
+  "research_brief": "src/blog/_drafts/why-does-my-sleep-score-change-after-traveling/brief.md",
+  "body_markdown": "src/blog/_drafts/why-does-my-sleep-score-change-after-traveling/article.md",
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "sources": [
+    {
+      "source_id": 1,
+      "authors": "Willoughby AR, Vallat R, Ong JL, Chee MWL",
+      "title": "Insights about travel-related sleep disruption from 1.5 million nights of data",
+      "journal": "Sleep",
+      "year": 2025,
+      "citation": "2025;48(7):zsaf077",
+      "url": "https://doi.org/10.1093/sleep/zsaf077",
+      "read_at": "https://academic.oup.com/sleep/article/48/7/zsaf077/8109488",
+      "evidence_type": "large observational study (consumer wearable data)",
+      "sample_size": "64,847 trips, 57,240 users, 1,469,123 sleep periods",
+      "access": "full text",
+      "notes": "Full text read on the publisher page and re-checked against the Europe PMC full-text XML (PMC12246376); figures and supplementary material not read. One author is an Oura employee, one is on Oura's medical advisory board."
+    },
+    {
+      "source_id": 2,
+      "authors": "Riedy SM, Williams SG",
+      "title": "Jet Lag Disorder. CDC Yellow Book: Health Information for International Travel, 2026 edition",
+      "journal": "Centers for Disease Control and Prevention",
+      "year": 2025,
+      "citation": "Page dated April 23, 2025",
+      "url": "https://www.cdc.gov/yellow-book/hcp/travel-air-sea/jet-lag-disorder.html",
+      "read_at": "https://cdc.gov/yellow-book/hcp/travel-air-sea/jet-lag-disorder.html",
+      "evidence_type": "guideline (official clinician guidance)",
+      "sample_size": null,
+      "access": "full text",
+      "notes": "Contains melatonin dose statements that the article does not repeat."
+    },
+    {
+      "source_id": 3,
+      "authors": "American Academy of Sleep Medicine",
+      "title": "Jet Lag",
+      "journal": "Sleep Education",
+      "year": 2020,
+      "citation": "Reviewed August 2020",
+      "url": "https://sleepeducation.org/healthy-sleep/jet-lag/",
+      "read_at": "https://sleepeducation.org/healthy-sleep/jet-lag/",
+      "evidence_type": "guideline (official patient guidance)",
+      "sample_size": null,
+      "access": "full text",
+      "notes": "Fetch tool returned a truncated page; page HTML downloaded and text read directly. Last reviewed 2020."
+    },
+    {
+      "source_id": 4,
+      "authors": "Ding L, Chen B, Dai Y, Li Y",
+      "title": "A meta-analysis of the first-night effect in healthy individuals for the full age spectrum",
+      "journal": "Sleep Medicine",
+      "year": 2022,
+      "citation": "2022;89:159-165",
+      "url": "https://doi.org/10.1016/j.sleep.2021.12.007",
+      "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34998093&resultType=core&format=json",
+      "evidence_type": "meta-analysis",
+      "sample_size": "53 studies, 1,422 subjects",
+      "access": "abstract only",
+      "notes": "Abstract read through the Europe PMC record (PMID 34998093). Laboratory/PSG nights, not travel."
+    },
+    {
+      "source_id": 5,
+      "authors": "Tamaki M, Bang JW, Watanabe T, Sasaki Y",
+      "title": "Night watch in one brain hemisphere during sleep associated with the first-night effect in humans",
+      "journal": "Current Biology",
+      "year": 2016,
+      "citation": "2016;26(9):1190-1194",
+      "url": "https://doi.org/10.1016/j.cub.2016.02.063",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4864126",
+      "evidence_type": "experimental",
+      "sample_size": 35,
+      "access": "full text",
+      "notes": "Author manuscript on PMC. 35 is the total across experiments; per-experiment counts not confirmed."
+    },
+    {
+      "source_id": 6,
+      "authors": "Sprajcer M, Gupta C, Roach G, Sargent C",
+      "title": "Can we put the first night effect to bed? An analysis based on a large sample of healthy adults",
+      "journal": "Chronobiology International",
+      "year": 2022,
+      "citation": "2022;39(12):1567-1573",
+      "url": "https://doi.org/10.1080/07420528.2022.2133611",
+      "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36220800&resultType=core&format=json",
+      "evidence_type": "experimental",
+      "sample_size": 124,
+      "access": "abstract only",
+      "notes": "Abstract read through the Europe PMC record (PMID 36220800)."
+    },
+    {
+      "source_id": 7,
+      "authors": "Jonasdottir SS, Bagrow J, Lehmann S",
+      "title": "Sleep during travel balances individual sleep needs",
+      "journal": "Nature Human Behaviour",
+      "year": 2022,
+      "citation": "2022;6(5):691-699",
+      "url": "https://doi.org/10.1038/s41562-022-01291-0",
+      "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35210591&resultType=core&format=json",
+      "evidence_type": "large observational study (consumer wearable data)",
+      "sample_size": "about 20,000 individuals, 3.17 million nights",
+      "access": "abstract only",
+      "notes": "Publisher page redirected to a login. Abstract read via Europe PMC (PMID 35210591); authors' Behind the Paper post also read at https://communities.springernature.com/posts/need-to-catch-some-zzzz-s-try-taking-a-trip."
+    },
+    {
+      "source_id": 8,
+      "authors": "Oura",
+      "title": "Sleep Contributors",
+      "journal": "Oura Member Care (manufacturer documentation)",
+      "year": 2026,
+      "citation": "Updated December 1, 2026",
+      "url": "https://support.ouraring.com/hc/en-us/articles/360057792293",
+      "read_at": "https://support.ouraring.com/hc/en-us/articles/360057792293",
+      "evidence_type": "manufacturer documentation",
+      "sample_size": null,
+      "access": "full text",
+      "notes": "Used only as an example of a composite score. Page does not mention travel or time zones."
+    },
+    {
+      "source_id": 9,
+      "authors": "Garmin Forums (user post)",
+      "title": "Time zone change seems to not update sleep",
+      "journal": "Garmin Forums",
+      "year": null,
+      "citation": "Undated on page ('over 2 years ago')",
+      "url": "https://forums.garmin.com/apps-software/mobile-apps-web/f/garmin-connect-web/391930/time-zone-change-seems-to-not-update-sleep",
+      "read_at": "https://forums.garmin.com/apps-software/mobile-apps-web/f/garmin-connect-web/391930/time-zone-change-seems-to-not-update-sleep",
+      "evidence_type": "community anecdote",
+      "sample_size": 1,
+      "access": "full text",
+      "notes": "Single user post, locked thread, no replies visible. Anecdote only; not evidence for any scientific claim."
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-CIR-017",
+      "claim": "In ring data from 64,847 trips of at least 1,000 km, sleep duration was back within about 12 minutes of normal roughly two days after travel, while after trips across time zones sleep timing had still not returned to baseline 15 days later",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://doi.org/10.1093/sleep/zsaf077"
+      ],
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Re-checked 2026-12-15 against the paper's own full text (Europe PMC full-text XML for PMC12246376, searched directly, not a tool summary). Confirmed verbatim: '64 847 trips from 57 240 Oura Ring users'; 'at least 1000 km'; 'returned to within ~12 minutes of baseline after ~2 days'; 'sleep timing did not fully return to baseline within the 15-day post-travel period' (stated in the section on eastward and westward travel, timing relative to local time). Qualifier 'after trips across time zones' added because 37,232 of the trips (Table 1) crossed no time zones. The paper also notes duration stayed significantly below baseline on Days 2-9 after long eastward trips, while still 'generally within 12 minutes'."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-CIR-017",
+      "claim": "sleep on the night before a trip across time zones was 30 to 50 minutes shorter than usual, mainly because people woke earlier on the travel day",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://doi.org/10.1093/sleep/zsaf077"
+      ],
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Re-checked 2026-12-15 against the paper's own full text (Europe PMC full-text XML for PMC12246376, searched directly, not a tool summary). Confirmed verbatim: 'Sleep duration on the night before transmeridian travel was 30–50 minutes shorter than baseline because of earlier WT on the day of travel'."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-CIR-017",
+      "claim": "On the travel day itself, average sleep on these trips fell by about 14 to 62 minutes, with the largest loss on long eastward trips",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://doi.org/10.1093/sleep/zsaf077"
+      ],
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Re-checked 2026-12-15 against the paper's own full text (Europe PMC full-text XML for PMC12246376, searched directly, not a tool summary). Confirmed verbatim: 'mean TST reduction [95% CI] Long eastwards: 61.87 minutes, Long westwards: 20.22 minutes, Short eastwards: 17.88 minutes, Short westwards: 13.57 minutes'. Rounded to 14 and 62. 'On these trips' added because the figures are for trips across time zones."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-CIR-017",
+      "claim": "The CDC's travel medicine reference gives an average adjustment rate of about 1.5 hours a day after westward travel and 1 hour a day after eastward travel. Its explanation is that the internal cycle runs slightly longer than 24 hours, so stretching the day is easier than shortening it",
+      "source_id": [
+        2
+      ],
+      "url": [
+        "https://www.cdc.gov/yellow-book/hcp/travel-air-sea/jet-lag-disorder.html"
+      ],
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full page read. Quotes: 'average rate of adaptation of 1.5 hrs/day for westward travel and 1 hr/day for eastward travel'; 'the average period of the intrinsic circadian rhythm is slightly longer than 24 hours'. 'Stretching the day is easier than shortening it' is the writer's paraphrase."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-CIR-017",
+      "claim": "The American Academy of Sleep Medicine (AASM) says jet lag may begin after crossing at least two time zones and estimates about one day of adjustment per zone",
+      "source_id": [
+        3
+      ],
+      "url": [
+        "https://sleepeducation.org/healthy-sleep/jet-lag/"
+      ],
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full page read. 'It may begin after you travel across at least two time zones'; 'It is estimated that it takes one day per time zone for your body clock to fully adjust'. Note the AASM and CDC figures are different rules of thumb."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-CIR-017",
+      "claim": "A meta-analysis of 53 studies covering 1,422 healthy people compared the first and second nights of polysomnography (PSG)... On the first night people took longer to fall asleep, spent more time awake, slept less in total and had less REM sleep. Deeper non-REM sleep did not differ",
+      "source_id": [
+        4
+      ],
+      "url": [
+        "https://doi.org/10.1016/j.sleep.2021.12.007"
+      ],
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY. Abstract reports longer SOL, WASO and REM latency, lower TST, efficiency and REM, more N1; no difference in N2 and slow-wave sleep. 'Deeper non-REM sleep' is the writer's wording for N2 and slow-wave sleep. No effect sizes available from the abstract."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-CIR-017",
+      "claim": "One explanation comes from experiments in 35 young adults: on the first night, the left side of the brain slept less deeply than the right and reacted more strongly to unusual sounds, which the authors describe as a night watch",
+      "source_id": [
+        5
+      ],
+      "url": [
+        "https://doi.org/10.1016/j.cub.2016.02.063"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Re-checked 2026-12-15 on the PMC author manuscript (through the fetch tool with verbatim quotes requested; the raw XML was not available). Quoted: 'A total of 35 young and healthy subjects participated in the study'; 'SWA in the left DMN on day 1 was significantly smaller than SWA in the right DMN on day 1'; 'the DMN works as a night watch in an unfamiliar environment'. Per-experiment counts are not stated in the paper and are not given in the article. 'Slept less deeply' is the writer's plain-language wording for lower slow-wave activity in one brain network during the first sleep cycle."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-CIR-017",
+      "claim": "a study of 124 healthy young adults in a modern laboratory found no first-night difference in total sleep or time awake, only in the mix of sleep stages",
+      "source_id": [
+        6
+      ],
+      "url": [
+        "https://doi.org/10.1080/07420528.2022.2133611"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY. No difference in SOL, TST, WASO, efficiency; more stage 1 and less stages 2 and 3 on night 1."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-CIR-017",
+      "claim": "The 1.5-million-night analysis followed 57,240 Oura Ring users, departing from North America and Europe, for 15 days before and after each trip",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://doi.org/10.1093/sleep/zsaf077"
+      ],
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-CIR-017",
+      "claim": "After trips across time zones, the share of the night spent awake rose and the share of REM sleep fell, in some cases for more than a week",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://doi.org/10.1093/sleep/zsaf077"
+      ],
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Re-checked 2026-12-15 against the paper's own full text (Europe PMC full-text XML for PMC12246376, searched directly, not a tool summary). Confirmed verbatim: 'Following any transmeridian travel, there was an increase in the proportion of WASO and a decrease in the proportion of REM which could last over a week'. Stages are wearable estimates."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-CIR-017",
+      "claim": "Disruption was greater after eastward travel and after crossing more time zones",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://doi.org/10.1093/sleep/zsaf077"
+      ],
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; abstract wording."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-CIR-017",
+      "claim": "This was an observational study with no information on alcohol, caffeine or light exposure, and two of its four authors have ties to the ring's manufacturer",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://doi.org/10.1093/sleep/zsaf077"
+      ],
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Re-checked 2026-12-15 against the paper's own full text (Europe PMC full-text XML for PMC12246376, searched directly, not a tool summary). Confirmed: disclosure statement says MWLC is on the Oura Health Oy Medical Advisory Board and RV is a full-time Oura employee. The paper lists caffeine/alcohol intake and light exposure among data it would be valuable to collect in future, which is the basis for 'no information on'."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-CIR-017",
+      "claim": "In a separate dataset of about 20,000 wearable users and 3.17 million nights, mostly short trips without time zone changes, people who averaged less than about 7.5 hours at home tended to sleep more while traveling, and people who averaged more tended to sleep less",
+      "source_id": [
+        7
+      ],
+      "url": [
+        "https://doi.org/10.1038/s41562-022-01291-0"
+      ],
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY for source 7 (the abstract is the paper's own text): 'Underslept individuals typically sleep more during travel... individuals who average more than 7.5 hours of sleep at home typically sleep less'; '~20,000 individuals and 3.17 million nights'; 'focused mainly on short, non-time-zone-crossing trips'. The 'less than about 7.5 hours' side was confirmed on 2026-12-15 in source 1's full text, which describes this prior result: 'People with less than 7.5 hours of habitual weekday sleep slept more during periods of travel; conversely, those with more than 7.5 hours slept less'."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-CIR-017",
+      "claim": "Oura lists seven contributors to its Sleep Score: total sleep, efficiency, restfulness, REM sleep, deep sleep, latency (time to fall asleep) and timing. It describes optimal timing as a sleep midpoint between midnight and 3 a.m.",
+      "source_id": [
+        8
+      ],
+      "url": [
+        "https://support.ouraring.com/hc/en-us/articles/360057792293"
+      ],
+      "evidence_type": "manufacturer documentation",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full page read (updated December 1, 2026). The following sentence in the article ('If your device scores timing in a similar way, a shifted schedule can lower the score') is the writer's inference, worded as conditional; no source measured scores during travel."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-CIR-017",
+      "claim": "User forums include reports of missing sleep records after a time zone change",
+      "source_id": [
+        9
+      ],
+      "url": [
+        "https://forums.garmin.com/apps-software/mobile-apps-web/f/garmin-connect-web/391930/time-zone-change-seems-to-not-update-sleep"
+      ],
+      "evidence_type": "community anecdote",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "One thread opened (single user, no replies). Anecdote only; article says so."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-CIR-017",
+      "claim": "The AASM notes that sleep loss, stress, caffeine and alcohol can make jet lag worse",
+      "source_id": [
+        3
+      ],
+      "url": [
+        "https://sleepeducation.org/healthy-sleep/jet-lag/"
+      ],
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full page read; the page's list also includes prolonged uncomfortable sitting and air pressure or poor air quality."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-CIR-017",
+      "claim": "For trips shorter than about two days, the CDC reference advises against trying to adapt and suggests keeping sleep, activity and meals on home time",
+      "source_id": [
+        2
+      ],
+      "url": [
+        "https://www.cdc.gov/yellow-book/hcp/travel-air-sea/jet-lag-disorder.html"
+      ],
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full page read. 'For short trips (e.g. less than 2 days), avoid adapting to the new time zone'; 'Keep sleep, activity, eating schedule to your \"home\" time zone'."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-CIR-017",
+      "claim": "the AASM recommends daytime sunlight at the destination, and advises talking to a sleep provider before using melatonin or light therapy, because the wrong timing can increase the mismatch",
+      "source_id": [
+        3
+      ],
+      "url": [
+        "https://sleepeducation.org/healthy-sleep/jet-lag/"
+      ],
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full page read. No dose is given in the article."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-CIR-017",
+      "claim": "The AASM says most people recover from jet lag on their own. It suggests seeing a sleep doctor if you travel often and keep struggling, or if you suspect another sleep disorder",
+      "source_id": [
+        3
+      ],
+      "url": [
+        "https://sleepeducation.org/healthy-sleep/jet-lag/"
+      ],
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full page read. 'You should be able to adjust your sleep schedule and overcome jet lag on your own'; 'most people' is the writer's wording."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-CIR-017",
+      "claim": "while after trips across time zones sleep timing and structure took a week or longer",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://doi.org/10.1093/sleep/zsaf077"
+      ],
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Re-checked 2026-12-15 against the paper's own full text (Europe PMC full-text XML for PMC12246376, searched directly, not a tool summary). FAQ. Timing did not fully return within 15 days; WASO and REM changes 'could last over a week'. Qualifier added."
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-CIR-017",
+      "claim": "laboratory studies show that many people sleep more lightly and wake more on their first night in an unfamiliar place",
+      "source_id": [
+        4
+      ],
+      "url": [
+        "https://doi.org/10.1016/j.sleep.2021.12.007"
+      ],
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "FAQ. ABSTRACT ONLY. 'Many people' is the writer's wording for an average effect; the unfamiliar place in these studies is a sleep laboratory."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-SLP-010",
+    "VILO-WEA-008",
+    "VILO-SLP-018",
+    "VILO-REC-003"
+  ],
+  "internal_links": [
+    {
+      "slug": "how-to-build-a-consistent-sleep-schedule",
+      "url": "/blog/how-to-build-a-consistent-sleep-schedule/",
+      "anchor": "build a consistent sleep schedule",
+      "placement": "body and Keep reading",
+      "relation": "related (light and wake-time habits after returning home)"
+    },
+    {
+      "slug": "how-accurate-are-wearable-sleep-stages",
+      "url": "/blog/how-accurate-are-wearable-sleep-stages/",
+      "anchor": "how accurate wearable sleep stages are",
+      "placement": "body and Keep reading",
+      "relation": "related (limits of stage estimates)"
+    },
+    {
+      "slug": "sleep-regularity-and-health",
+      "url": "/blog/sleep-regularity-and-health/",
+      "anchor": "What Is the Relationship Between Sleep Regularity and Health?",
+      "placement": "Keep reading",
+      "relation": "related (sleep timing and regularity)"
+    },
+    {
+      "slug": "why-is-my-recovery-score-low-after-good-sleep",
+      "url": "/blog/why-is-my-recovery-score-low-after-good-sleep/",
+      "anchor": "Why Is My Recovery Score Low After a Good Night's Sleep?",
+      "placement": "Keep reading",
+      "relation": "related (interpreting composite scores)"
+    }
+  ],
+  "internal_links_note": "All four targets are still RESEARCH_REQUIRED in registry.json. Per AGENT.md section 3, hold or remove any link whose target is not public when this article is published.",
+  "parent_article": null,
+  "sibling_article_ids": [
+    "VILO-CIR-007",
+    "VILO-SLP-010",
+    "VILO-SLP-018"
+  ],
+  "faq": [
+    {
+      "question": "How long does it take for a sleep score to go back to normal after a trip?",
+      "answer": "No study we found measured sleep scores directly. In a large wearable dataset, sleep duration returned to within about 12 minutes of baseline roughly two days after travel, while after trips across time zones sleep timing and structure took a week or longer [1]. Official guidance estimates about one day of body-clock adjustment per time zone crossed [3]."
+    },
+    {
+      "question": "Why is my sleep score low after a trip with no time zone change?",
+      "answer": "Jet lag is not the only factor. An early start can shorten the night before travel [1], and laboratory studies show that many people sleep more lightly and wake more on their first night in an unfamiliar place [4]. Whether this first-night effect is the same size in hotels has not been tested directly."
+    },
+    {
+      "question": "Is sleep worse after flying east or west?",
+      "answer": "East, on average. The CDC travel medicine reference gives an average adjustment rate of about 1 hour a day after eastward travel and 1.5 hours a day after westward travel [2]. In a large wearable dataset, sleep disruption was greater after eastward travel [1]."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "PUBLISHED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "self_assessed": true,
+    "note": "Writer's self-assessment, not an independent review.",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 21,
+        "max": 25,
+        "note": "Every figure traced to a fetched source. The link from first-night lab evidence to hotel nights and from a timing contributor to a lower score are the writer's inferences and are labeled as such in the text."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "One very large observational wearable study (manufacturer-linked authors, disclosed), one meta-analysis, CDC and AASM guidance. Three of seven scientific or official sources read as abstract only. No study measures composite sleep scores."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Cause and expected recovery time appear in the first 100 words; covers trips with and without time zone changes."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Separates three causes and names the first-night effect, which the one competing page read in full did not; other competing pages were seen only as search summaries."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Short answer box, descriptive headings, defined terms, three self-contained FAQs."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; body is near the top of the word range."
+      }
+    },
+    "total": 86,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "evidence_check_notes": "All nine sources opened on 2026-12-15. Six read in full (sources 1, 2, 3, 5, 8, 9; source 1 without figures or reference list), three as abstract only (sources 4, 6, 7). Reddit could not be accessed; one Garmin forum thread is cited as labeled anecdote. Evidence QA pass on 2026-12-15: every figure from source 1 was re-checked against the paper's own full text, and the sample size and key wording from source 5 were re-quoted from the PMC manuscript; qualifiers added for results that apply only to trips across time zones.",
+    "safety_check_notes": "No diagnosis from wearable data; no melatonin dose or medication recommendation (only the AASM advice to consult a sleep provider); official guidance attributed; observational findings described as such; no Vilo feature claims; no statement about how any device handles time zones; persistent problems directed to a sleep doctor.",
+    "word_count": 1097,
+    "word_count_scope": "article body from the opening scenario to the end of the last body section, counted with wc -w (includes heading text and citation markers); excludes title, dek, FAQ and references",
+    "open_issues": [
+      "Sources 4, 6 and 7 read as abstract only; claims from them are qualitative and match the abstracts' wording.",
+      "First-night effect evidence is from sleep laboratories; the article and short answer present it as laboratory evidence and label its application to travel as an inference.",
+      "No study of composite sleep scores during travel was found; the article says so.",
+      "Reddit research could not be done from this environment.",
+      "AASM patient page was last reviewed in 2020; confirm it is still current."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to publish all 20 drafts, given in chat on 2026-12-15)",
+    "approved_at": "2026-12-15",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Published on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-15",
+  "updated_at": "2026-12-15",
+  "published_at": "2026-12-15",
+  "content_hash": "b254bf1bbd1156284c2b7b781c6972210d0241779f32c0accf3345ba616c4205",
+  "content_hash_algorithm": "sha256 of article.md",
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-15",
+      "reason": "Initial publication",
+      "sources_added": [],
+      "sources_removed": [],
+      "reviewer": null,
+      "approval_status": "Owner-approved; scientific review pending"
+    }
+  ]
+}

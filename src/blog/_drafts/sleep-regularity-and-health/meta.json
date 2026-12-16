@@ -1,0 +1,571 @@
+{
+  "article_id": "VILO-SLP-018",
+  "title": "What Is the Relationship Between Sleep Regularity and Health?",
+  "slug": "sleep-regularity-and-health",
+  "meta_title": "Sleep Regularity and Health: What the Evidence Shows",
+  "meta_description": "Irregular sleep timing is linked to higher mortality and cardiometabolic risk in large cohort studies. What sleep regularity is, how it is measured, and the limits.",
+  "category": "sleep",
+  "pillar": "sleep",
+  "cluster": "Sleep Regularity",
+  "format": "evidence-brief",
+  "primary_query": "What Is the Relationship Between Sleep Regularity and Health?",
+  "secondary_queries": [
+    "is sleep regularity more important than sleep duration",
+    "what is the sleep regularity index",
+    "what is a good sleep regularity score",
+    "does irregular sleep increase mortality risk",
+    "sleep consistency and heart health"
+  ],
+  "research_brief": "src/blog/_drafts/sleep-regularity-and-health/brief.md",
+  "body_markdown": "src/blog/_drafts/sleep-regularity-and-health/article.md",
+  "source_ids": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
+  "sources": [
+    {
+      "id": "1",
+      "title": "Sleep regularity is a stronger predictor of mortality risk than sleep duration: a prospective cohort study",
+      "authors": "Windred DP, Burns AC, Lane JM, Saxena R, Rutter MK, Cain SW, Phillips AJK",
+      "year": 2024,
+      "journal": "Sleep",
+      "citation": "2024;47(1):zsad253",
+      "url": "https://doi.org/10.1093/sleep/zsad253",
+      "evidence_type": "cohort",
+      "sample_size": "60,977 (abstract)",
+      "access": "full text (end of page, mostly references, not read)",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10782501/"
+    },
+    {
+      "id": "2",
+      "title": "Sleep regularity and mortality: a prospective analysis in the UK Biobank",
+      "authors": "Cribb L, Sha R, Yiallourou S, Grima NA, Cavuoto M, Baril AA, Pase MP",
+      "year": 2023,
+      "journal": "eLife",
+      "citation": "2023;12:RP88359",
+      "url": "https://doi.org/10.7554/eLife.88359",
+      "evidence_type": "cohort",
+      "sample_size": "88,975",
+      "access": "full text (body read; appendix tables, references and the eLife assessment not read)",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10666928/"
+    },
+    {
+      "id": "3",
+      "title": "Sleep irregularity and risk of cardiovascular events: the Multi-Ethnic Study of Atherosclerosis",
+      "authors": "Huang T, Mariani S, Redline S",
+      "year": 2020,
+      "journal": "Journal of the American College of Cardiology",
+      "citation": "2020;75(9):991-999",
+      "url": "https://doi.org/10.1016/j.jacc.2019.12.054",
+      "evidence_type": "cohort",
+      "sample_size": "1,992 (111 events)",
+      "access": "full text (author manuscript)",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7237955/"
+    },
+    {
+      "id": "4",
+      "title": "Sleep regularity as an important component of sleep hygiene: a systematic review",
+      "authors": "Kalkanis A, Lenkens D, Steiropoulos P, Testelmans D",
+      "year": 2025,
+      "journal": "Sleep Medicine Reviews",
+      "citation": "2025;84:102203",
+      "url": "https://doi.org/10.1016/j.smrv.2025.102203",
+      "evidence_type": "systematic review",
+      "sample_size": "59 studies",
+      "access": "abstract only (PubMed PMID 41259946)"
+    },
+    {
+      "id": "5",
+      "title": "Irregular sleep/wake patterns are associated with poorer academic performance and delayed circadian and sleep/wake timing",
+      "authors": "Phillips AJK, Clerx WM, O'Brien CS, Sano A, Barger LK, Picard RW, Lockley SW, Klerman EB, Czeisler CA",
+      "year": 2017,
+      "journal": "Scientific Reports",
+      "citation": "2017;7:3216",
+      "url": "https://doi.org/10.1038/s41598-017-03171-4",
+      "evidence_type": "cross-sectional",
+      "sample_size": "61 (12 vs 12 for melatonin and light)",
+      "access": "full text (end of page not read)",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5468315/"
+    },
+    {
+      "id": "6",
+      "title": "Measuring sleep regularity: theoretical properties and practical usage of existing metrics",
+      "authors": "Fischer D, Klerman EB, Phillips AJK",
+      "year": 2021,
+      "journal": "Sleep",
+      "citation": "2021;44(10):zsab103",
+      "url": "https://doi.org/10.1093/sleep/zsab103",
+      "evidence_type": "experimental (simulation)",
+      "sample_size": null,
+      "access": "abstract only (PubMed PMID 33864369)"
+    },
+    {
+      "id": "7",
+      "title": "Cross-sectional and prospective associations of actigraphy-assessed sleep regularity with metabolic abnormalities: the Multi-Ethnic Study of Atherosclerosis",
+      "authors": "Huang T, Redline S",
+      "year": 2019,
+      "journal": "Diabetes Care",
+      "citation": "2019;42(8):1422-1429",
+      "url": "https://doi.org/10.2337/dc19-0596",
+      "evidence_type": "cohort",
+      "sample_size": "2,003 cross-sectional; 970 prospective",
+      "access": "abstract only (PubMed PMID 31167888)"
+    },
+    {
+      "id": "8",
+      "title": "The importance of sleep regularity: a consensus statement of the National Sleep Foundation sleep timing and variability panel",
+      "authors": "Sletten TL, Weaver MD, Foster RG, Gozal D, Klerman EB, Rajaratnam SMW, Roenneberg T, Takahashi JS, Turek FW, Vitiello MV, Young MW, Czeisler CA",
+      "year": 2023,
+      "journal": "Sleep Health",
+      "citation": "2023;9(6):801-820",
+      "url": "https://doi.org/10.1016/j.sleh.2023.07.016",
+      "evidence_type": "guideline (consensus statement with literature review)",
+      "sample_size": "63 publications reviewed",
+      "access": "abstract only (PubMed PMID 37684151; publisher pages returned 403)"
+    },
+    {
+      "id": "9",
+      "title": "Sleep regularity and cardiometabolic heath: is variability in sleep patterns a risk factor for excess adiposity and glycemic dysregulation?",
+      "authors": "Zuraikat FM, Makarem N, Redline S, Aggarwal B, Jelic S, St-Onge MP",
+      "year": 2020,
+      "journal": "Current Diabetes Reports",
+      "citation": "2020;20(8):38",
+      "url": "https://doi.org/10.1007/s11892-020-01324-w",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "full text (PMC XML)",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7584347/"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-SLP-018",
+      "claim": "In large studies that tracked adults with wrist sensors, people with the most irregular sleep had higher rates of death and cardiovascular events than people with steadier timing, even after accounting for how long they slept",
+      "source_id": "1, 2, 3",
+      "url": "https://doi.org/10.1093/sleep/zsad253",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full texts read. [1] adding duration to SRI models did not improve fit; [2] results similar with sleep duration added; [3] models adjusted for average sleep duration. 'Wrist sensors' = accelerometry/actigraphy."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-SLP-018",
+      "claim": "A 2025 systematic review rated the links with cardiovascular, metabolic and mental health problems as moderate-certainty evidence",
+      "source_id": "4",
+      "url": "https://doi.org/10.1016/j.smrv.2025.102203",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. Abstract: moderate-certainty evidence for depression and anxiety symptoms, higher BMI, insulin resistance, hypertension, incident cardiovascular events (van Tulder taxonomy). Reviewer should confirm in full text."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-SLP-018",
+      "claim": "In the 61-student study that introduced the Sleep Regularity Index, regular and irregular sleepers got about the same amount of sleep",
+      "source_id": "5",
+      "url": "https://doi.org/10.1038/s41598-017-03171-4",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. 7.16 vs 7.27 h, p = 0.68; r = 0.05 between SRI and duration."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-SLP-018",
+      "claim": "Researchers have no standard way to measure regularity",
+      "source_id": "6",
+      "url": "https://doi.org/10.1093/sleep/zsab103",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; stated in the abstract."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-SLP-018",
+      "claim": "Social jet lag ... picks up weekly shifts but not day-to-day ones",
+      "source_id": "6",
+      "url": "https://doi.org/10.1093/sleep/zsab103",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. The one-line definition of social jet lag is general knowledge and matches the sibling article; the abstract supports the weekly-not-daily point."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-SLP-018",
+      "claim": "Sleep Regularity Index (SRI). The percentage chance that you are in the same state, asleep or awake, at any two moments 24 hours apart. Identical times every day score 100 and random sleep scores 0",
+      "source_id": "5",
+      "url": "https://doi.org/10.1038/s41598-017-03171-4",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; definition matches. The formula can in theory give negative values; observed values fall between 0 and 100."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-SLP-018",
+      "claim": "The SRI tracks change between consecutive days and responds to naps and night awakenings",
+      "source_id": "6",
+      "url": "https://doi.org/10.1093/sleep/zsab103",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. Abstract: CPD and SRI measure day-to-day variability; IS and SRI behaved similarly in response to naps and awakenings; SD and CPD did not capture fragmentation."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-SLP-018",
+      "claim": "Two research teams calculated the SRI from the same UK Biobank wrist-sensor recordings. One reported a median of 81 and the other a median of about 60. Neither paper explains the gap. Our reading is that it comes from how sleep was identified: the first team's method accounted for naps, and the second team's did not detect them",
+      "source_id": "1, 2",
+      "url": "https://doi.org/10.1093/sleep/zsad253",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Re-checked 2026-12-15 (QA pass). [1] full text re-opened: median (IQR) 81.0 (73.8-86.3); sleepreg package accounts for naps. [2] full text: abstract gives median 60 (SD 10), Results text gives 61 in one place, so the article now says 'about 60'; default GGIR algorithm does not detect naps. The explanation of the gap is labeled in the article as our own reading."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-SLP-018",
+      "claim": "about 61,000 UK adults (average age 63) who wore a wrist sensor for one week. Over an average of 6.3 years, 1,859 of them died",
+      "source_id": "1",
+      "url": "https://doi.org/10.1093/sleep/zsad253",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Re-checked in full text (QA pass). Abstract and Discussion give 60,977, Results text 60,997, so the article now says 'about 61,000', as the sibling draft does. Mean age 62.8; mean follow-up 6.30 years; 1,859 deaths confirmed."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-SLP-018",
+      "claim": "Compared with the least regular fifth, the other four fifths had a 20% to 48% lower risk of death from any cause across the statistical models, and 20% to 30% lower after full adjustment for other risk factors. For the most regular fifth, the fully adjusted figure was 30% (hazard ratio 0.70, 95% confidence interval 0.59 to 0.83)",
+      "source_id": "1",
+      "url": "https://doi.org/10.1093/sleep/zsad253",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Re-checked in full text (QA pass), Table 2: minimal-model HRs 0.72, 0.62, 0.54, 0.52; fully adjusted 0.80 [0.69-0.93], 0.75, 0.72, 0.70 [0.59-0.83]. Abstract states 20%-48%. Wording matches sibling draft VILO-SLP-010."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-SLP-018",
+      "claim": "regularity fit the mortality data better than sleep duration did, and adding duration to the regularity model did not significantly improve it",
+      "source_id": "1",
+      "url": "https://doi.org/10.1093/sleep/zsad253",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. AIC comparison; likelihood ratio p = 0.14 (minimal) and 0.20 (full)."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-SLP-018",
+      "claim": "A second team analyzed 88,975 people from the same cohort over a median of 7.1 years, with 3,010 deaths",
+      "source_id": "2",
+      "url": "https://doi.org/10.7554/eLife.88359",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. Median SRI differs between abstract (60) and Results text (61); the article gives it as 'about 60'."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-SLP-018",
+      "claim": "someone at the 5th percentile of regularity had a 53% higher risk of death (hazard ratio 1.53, 1.41 to 1.66), while someone at the 95th percentile had a 10% lower risk (0.90, 0.81 to 1.00). Risk fell steadily up to the median and then flattened",
+      "source_id": "2",
+      "url": "https://doi.org/10.7554/eLife.88359",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. SRI 41 and 75 respectively. Paper: decreased almost linearly toward the median, then began to plateau."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-SLP-018",
+      "claim": "When the model also included body mass index, physical activity and blood pressure, the excess risk at the 5th percentile shrank to 22%",
+      "source_id": "2",
+      "url": "https://doi.org/10.7554/eLife.88359",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. Model 4 HR 1.22 (1.07-1.39); model also added blood pressure medication."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-SLP-018",
+      "claim": "A US study followed 1,992 adults (average age about 69) without cardiovascular disease for a median of 4.9 years ... (hazard ratio 2.14, 1.24 to 3.68). Sleep-onset time gave a similar result (2.11, 1.13 to 3.91, for more than 90 minutes versus 30 minutes or less). There were only 111 events",
+      "source_id": "3",
+      "url": "https://doi.org/10.1016/j.jacc.2019.12.054",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract and full text read; figures match Model 3. Duration SD >120 vs <=60 min."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-SLP-018",
+      "claim": "people with more variable sleep duration or sleep-onset time were more likely to have metabolic syndrome ... The link held after adjustment for average sleep duration, and more variable sleep timing also went with more metabolic abnormalities at a later exam",
+      "source_id": "7",
+      "url": "https://doi.org/10.2337/dc19-0596",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only (PMC XML is abstract-only for this publisher; re-checked in QA pass). Numbers removed from the article because the full text could not be opened and the abstract does not say exactly how the prospective outcome was defined. Abstract: cross-sectional associations for both measures held after adjusting for sleep duration; prospective OR for timing variability 1.36 (1.03-1.80), for duration variability 1.27 (0.97-1.65)."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-SLP-018",
+      "claim": "A 2025 systematic review covered 59 studies. The studies were too varied to pool.",
+      "source_id": "4",
+      "url": "https://doi.org/10.1016/j.smrv.2025.102203",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; the count of 59 included studies and the statement that meta-analysis was not feasible are both in the abstract."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-SLP-018",
+      "claim": "A National Sleep Foundation expert panel that reviewed 63 publications reached consensus that consistent sleep and wake timing is important for health, safety and performance",
+      "source_id": "8",
+      "url": "https://doi.org/10.1016/j.sleh.2023.07.016",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only in this session; 63 publications and the consensus wording are in the abstract, and the sibling draft VILO-SLP-010 records the same figure from the full text."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-SLP-018",
+      "claim": "the 12 most irregular sleepers had a significantly later evening melatonin onset than the 12 most regular, and a weaker contrast between daytime and night-time light",
+      "source_id": "5",
+      "url": "https://doi.org/10.1038/s41598-017-03171-4",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Re-checked in full text (QA pass). DLMO 00:08 +/- 1:54 vs 21:32 +/- 1:48, p < 0.003; the text separately states an 'actual average delay' of 2.2 h, which does not match the difference in group means, so the size of the delay was removed. Light rhythm amplitude 102 vs 179 lux."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-SLP-018",
+      "claim": "A review of the cardiometabolic studies proposes that variable sleep may disturb circadian rhythms and melatonin and may contribute to overeating or poorer diet",
+      "source_id": "9",
+      "url": "https://doi.org/10.1007/s11892-020-01324-w",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. Presented in the article as hypothesis."
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-SLP-018",
+      "claim": "The mortality authors write that it \"may be both a cause and marker of premature mortality risk\"",
+      "source_id": "1",
+      "url": "https://doi.org/10.1093/sleep/zsad253",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Re-checked in full text (QA pass). Exact sentence: 'Sleep regularity may be both a cause and marker of premature mortality risk.'"
+    },
+    {
+      "claim_id": "C22",
+      "article_id": "VILO-SLP-018",
+      "claim": "unmeasured confounding cannot be excluded",
+      "source_id": "2, 3",
+      "url": "https://doi.org/10.7554/eLife.88359",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full texts; stated in both limitations sections."
+    },
+    {
+      "claim_id": "C23",
+      "article_id": "VILO-SLP-018",
+      "claim": "A 2020 review called causality a key gap",
+      "source_id": "9",
+      "url": "https://doi.org/10.1007/s11892-020-01324-w",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'A key gap in the literature is the determination of causality'. The statement that we found no randomized trial is this article's own limited search, not a citation."
+    },
+    {
+      "claim_id": "C24",
+      "article_id": "VILO-SLP-018",
+      "claim": "The cohort studies recorded one week of sleep in middle-aged and older adults, and the UK sample was 97.2% white",
+      "source_id": "1, 2, 3",
+      "url": "https://doi.org/10.1093/sleep/zsad253",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full texts. Mean ages 62.8, 62 and about 69; 7-day recordings in all three."
+    },
+    {
+      "claim_id": "C25",
+      "article_id": "VILO-SLP-018",
+      "claim": "Wrist sensors infer sleep from movement and can misclassify sleep and wake",
+      "source_id": "2, 3",
+      "url": "https://doi.org/10.7554/eLife.88359",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full texts; both limitations sections."
+    },
+    {
+      "claim_id": "C26",
+      "article_id": "VILO-SLP-018",
+      "claim": "catch-up sleep on days off may help when workweek sleep is too short",
+      "source_id": "8",
+      "url": "https://doi.org/10.1016/j.sleh.2023.07.016",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-SLP-010",
+    "VILO-WEA-008",
+    "VILO-CIR-017",
+    "VILO-SLP-009"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-SLP-010",
+      "href": "/blog/how-to-build-a-consistent-sleep-schedule/",
+      "anchor": "how to build a more consistent sleep schedule",
+      "placement": "body and Keep reading",
+      "relation": "sibling (the action lab for this evidence)"
+    },
+    {
+      "article_id": "VILO-WEA-008",
+      "href": "/blog/how-accurate-are-wearable-sleep-stages/",
+      "anchor": "how accurate wearable sleep stages are",
+      "placement": "body and Keep reading",
+      "relation": "related (limits of sensor-based sleep tracking)"
+    },
+    {
+      "article_id": "VILO-CIR-017",
+      "href": "/blog/why-does-my-sleep-score-change-after-traveling/",
+      "anchor": "Why Does My Sleep Score Change After Traveling?",
+      "placement": "Keep reading",
+      "relation": "related (schedule shifts from travel)"
+    },
+    {
+      "article_id": "VILO-SLP-009",
+      "href": "/blog/why-am-i-tired-after-9-hours-of-sleep/",
+      "anchor": "Why Do I Feel Tired After Sleeping Nine Hours?",
+      "placement": "Keep reading",
+      "relation": "sibling (sleep duration)"
+    }
+  ],
+  "parent_article_id": null,
+  "sibling_article_ids": [
+    "VILO-SLP-010",
+    "VILO-SLP-009",
+    "VILO-SLP-002"
+  ],
+  "faq": [
+    {
+      "question": "Is sleep regularity more important than sleep duration?",
+      "answer": "In one UK cohort, regularity predicted death better than duration did, and adding duration did not significantly improve the regularity model. That is one observational study with one week of data. It does not show that duration can be ignored, and other cohort results held after adjusting for average sleep duration."
+    },
+    {
+      "question": "What is a good Sleep Regularity Index score?",
+      "answer": "There is no agreed cutoff. Published medians for the same UK cohort range from about 60 to 81 depending on how the index was calculated, and researchers have not standardized the measure. A consumer device's score may use a different formula again, so track your own trend."
+    },
+    {
+      "question": "Will making my sleep more regular lower my health risks?",
+      "answer": "Nobody knows yet. The evidence is observational, and we found no randomized trial that tested it. A National Sleep Foundation panel still judged consistent timing important for health, and also concluded that catch-up sleep on days off may help when workweek sleep is too short."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "PUBLISHED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessed by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 21,
+        "max": 25,
+        "note": "Flagged figures re-checked against source full text in a QA pass on 2026-12-15; figures that were abstract-only or internally inconsistent in the source were removed or softened. Sources were read through a fetch tool that summarizes page text, and four of nine were abstract only."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "Three large cohort analyses (two from one cohort), one systematic review, one consensus statement, one methods paper, one small mechanistic study, one narrative review. No trials exist to cite."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers the question in the first paragraph and covers definition, measurement, outcomes and limits."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Points out the 81 vs 60 SRI medians, the same-cohort overlap and the plateau above the median, which the competing pages opened did not."
+      },
+      "geo_answer_clarity": {
+        "score": 13,
+        "max": 15,
+        "note": "Short answer block, descriptive headings, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 8,
+        "max": 10,
+        "note": "Dense with numbers in the cohort section; terms defined on first use."
+      }
+    },
+    "total": 85,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "Self-check only. All nine sources opened; five read in full text, four as abstract only (4, 6, 7, 8). No community sources used: Reddit and forum searches were blocked or empty.",
+    "safety_check": "pass",
+    "safety_check_note": "Associations are written as associations; no diagnosis from wearable data; no medication advice; no Vilo product capability claimed; clinician referral included.",
+    "word_count": 1186,
+    "word_count_note": "Body from the short answer to the end of 'What this means in practice'; excludes title, dek, FAQ and references. Range for evidence-brief: 800-1,200.",
+    "known_gaps": [
+      "Four sources read as abstract only (4, 6, 7, 8); the article keeps only study counts from 4 and 8, and no effect sizes from them.",
+      "No community sources could be read.",
+      "No search volume or difficulty data."
+    ],
+    "reviewer_priorities": [
+      "C8: the explanation of the 81 vs about 60 median SRI is labeled as the article's own reading.",
+      "C16: metabolic syndrome finding stated without numbers (abstract only).",
+      "C2: the systematic review's certainty rating comes from its abstract."
+    ],
+    "qa_pass": "2026-12-15: C8, C9, C10, C19, C21 re-opened in full text; C16 softened; see ledger notes."
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to publish all 20 drafts, given in chat on 2026-12-15)",
+    "approved_at": "2026-12-15",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Published on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-15",
+  "updated_at": "2026-12-15",
+  "published_at": "2026-12-15",
+  "content_hash": "c19d24a98240da4eb19c884e0eb1b333548eb579a95cb74160401d7b5a67c12c",
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-15",
+      "reason": "Initial publication",
+      "sources_added": [],
+      "sources_removed": [],
+      "reviewer": null,
+      "approval_status": "Owner-approved; scientific review pending"
+    }
+  ]
+}

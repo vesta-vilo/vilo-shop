@@ -1,0 +1,414 @@
+{
+  "article_id": "VILO-WH-006",
+  "title": "How Does HRV Change During the Menstrual Cycle?",
+  "slug": "how-hrv-changes-during-the-menstrual-cycle",
+  "meta_title": "How HRV Changes During the Menstrual Cycle",
+  "meta_description": "HRV tends to be highest in the first week of the menstrual cycle and lowest just before the next period. What lab studies and wearable data show, and their limits.",
+  "category": "womens-health",
+  "pillar": "womens-health",
+  "cluster": "Cycle Physiology",
+  "format": "evidence-brief",
+  "primary_query": "how does HRV change during the menstrual cycle",
+  "secondary_queries": [
+    "why is my HRV lower before my period",
+    "HRV luteal phase vs follicular phase",
+    "does birth control affect HRV across the cycle",
+    "does HRV drop at ovulation",
+    "resting heart rate menstrual cycle wearable"
+  ],
+  "research_brief": "src/blog/_drafts/how-hrv-changes-during-the-menstrual-cycle/brief.md",
+  "body_markdown": "src/blog/_drafts/how-hrv-changes-during-the-menstrual-cycle/article.md",
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "A Systematic Review and Meta-Analysis of Within-Person Changes in Cardiac Vagal Activity across the Menstrual Cycle: Implications for Female Health and Future Studies",
+      "authors": "Schmalenberger KM, Eisenlohr-Moul TA, Würth L, Schneider E, Thayer JF, Ditzen B, Jarczok MN",
+      "year": 2019,
+      "journal": "Journal of Clinical Medicine",
+      "url": "https://doi.org/10.3390/jcm8111946",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6912442/",
+      "evidence_type": "systematic review and meta-analysis",
+      "sample_size": "37 studies, 1,004 individuals",
+      "access": "full text"
+    },
+    {
+      "id": 2,
+      "title": "A Novel method for quantifying fluctuations in wearable derived daily cardiovascular parameters across the menstrual cycle",
+      "authors": "Jasinski SR, Presby DM, Grosicki GJ, Capodilupo ER, Lee VH",
+      "year": 2024,
+      "journal": "npj Digital Medicine",
+      "url": "https://doi.org/10.1038/s41746-024-01394-0",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11666598/",
+      "evidence_type": "large observational cohort (industry-authored)",
+      "sample_size": "11,590 participants, 45,811 cycles",
+      "access": "full text"
+    },
+    {
+      "id": 3,
+      "title": "Your menstrual cycle",
+      "authors": "Office on Women's Health, U.S. Department of Health and Human Services",
+      "year": null,
+      "journal": null,
+      "url": "https://womenshealth.gov/menstrual-cycle/your-menstrual-cycle",
+      "read_at": "https://womenshealth.gov/menstrual-cycle/your-menstrual-cycle",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "full page"
+    },
+    {
+      "id": 4,
+      "title": "Menstrual Cycle Changes in Vagally-Mediated Heart Rate Variability Are Associated with Progesterone: Evidence from Two Within-Person Studies",
+      "authors": "Schmalenberger KM, Eisenlohr-Moul TA, Jarczok MN, Eckstein M, Schneider E, Brenner IG, Duffy K, Schweizer S, Kiesner J, Thayer JF, Ditzen B",
+      "year": 2020,
+      "journal": "Journal of Clinical Medicine",
+      "url": "https://doi.org/10.3390/jcm9030617",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7141121/",
+      "evidence_type": "two within-person observational studies",
+      "sample_size": "n = 40 and n = 50",
+      "access": "full text"
+    },
+    {
+      "id": 5,
+      "title": "Tracking Sleep, Temperature, Heart Rate, and Daily Symptoms Across the Menstrual Cycle with the Oura Ring in Healthy Women",
+      "authors": "Alzueta E, de Zambotti M, Javitz H, Dulai T, Albinni B, Simon KC, Sattari N, Zhang J, Shuster A, Mednick SC, Baker FC",
+      "year": 2022,
+      "journal": "International Journal of Women's Health",
+      "url": "https://doi.org/10.2147/IJWH.S341917",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9005074/",
+      "evidence_type": "small observational study",
+      "sample_size": "26 women, one cycle each",
+      "access": "full text"
+    },
+    {
+      "id": 6,
+      "title": "Menstrual Cycle Variations in Wearable-Detected Finger Temperature and Heart Rate, But Not in Sleep Metrics, in Young and Midlife Individuals",
+      "authors": "Alzueta E, Gombert-Labedens M, Javitz H, Yüksel D, Perez-Amparan E, Camacho L, Kiss O, de Zambotti M, Baker FC",
+      "year": 2024,
+      "journal": "Journal of Biological Rhythms",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39108015/",
+      "read_at": "https://sri.com/?p=95915",
+      "evidence_type": "observational study",
+      "sample_size": "abstract reports 116 (67 young, 53 midlife; figures do not sum)",
+      "access": "abstract only (PubMed page did not load; abstract read on authors' institution page; DOI not confirmed)"
+    },
+    {
+      "id": 7,
+      "title": "Periovulatory Subphase of the Menstrual Cycle Is Marked by a Significant Decrease in Heart Rate Variability",
+      "authors": "Hamidovic A, Davis J, Wardle M, Naveed A, Soumare F",
+      "year": 2023,
+      "journal": "Biology",
+      "url": "https://doi.org/10.3390/biology12060785",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10295577/",
+      "evidence_type": "small within-person observational study",
+      "sample_size": "28 analyzed (33 enrolled)",
+      "access": "full text"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-WH-006",
+      "claim": "A meta-analysis of 37 studies found HRV lower in the luteal phase (after ovulation) than in the follicular phase (before it) [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.3390/jcm8111946",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; 37 studies / 1,004 individuals matches. Outcome is 'cardiac vagal activity', mostly but not only HRV measures."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-WH-006",
+      "claim": "In a wearable dataset of 45,811 cycles, naturally cycling users' HRV during sleep averaged about 4.65 milliseconds lower in the final week of the cycle than in days 2 to 8, while resting heart rate moved the opposite way [2].",
+      "source_id": 2,
+      "url": "https://doi.org/10.1038/s41746-024-01394-0",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check 2026-12-15: source re-opened. 4.65 ms (±6.90) is the stated mean RMSSDamp for naturally cycling participants, defined as mean of days 2-8 minus mean of final 7 days. Measurement is 'during non-wake periods of the primary sleep episode'. The paper does not say whether the 45,811 cycles include pill users' cycles, so the sentence was reworded to attribute 45,811 to the whole dataset and 4.65 ms to naturally cycling users."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-WH-006",
+      "claim": "a normal cycle lasts between 24 and 38 days [3]",
+      "source_id": 3,
+      "url": "https://womenshealth.gov/menstrual-cycle/your-menstrual-cycle",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full page read; quoted figure matches."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-WH-006",
+      "claim": "Estradiol, the main estrogen, climbs to a peak shortly before ovulation. Progesterone starts rising after ovulation, and both hormones fall away just before the next period [4].",
+      "source_id": 4,
+      "url": "https://doi.org/10.3390/jcm9030617",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; taken from the paper's introduction (background statement, not its own finding)."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-WH-006",
+      "claim": "The pooled effect was d = −0.39 (95% confidence interval −0.67 to −0.11), which the authors describe as a medium-sized effect [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.3390/jcm8111946",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; figure matches. No I2 seen in text."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-WH-006",
+      "claim": "HRV fell from the menstrual phase to the premenstrual phase (5 studies, 200 participants, d = −1.17) and from the mid-to-late follicular phase to the premenstrual phase (8 studies, 280 participants, d = −1.32).",
+      "source_id": 1,
+      "url": "https://doi.org/10.3390/jcm8111946",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; values from results table. Wide CIs (-2.18 to -0.17; -2.35 to -0.29) not stated in article."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-WH-006",
+      "claim": "In both, when a participant's progesterone was higher than her own usual level, her HRV was lower than her own usual level. Estradiol showed no significant relationship with HRV [4].",
+      "source_id": 4,
+      "url": "https://doi.org/10.3390/jcm9030617",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; Study 1 gamma -0.036 p<0.001, Study 2 gamma -0.024 p<0.05; E2 n.s. Observational."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-WH-006",
+      "claim": "In naturally cycling users, RMSSD peaked around cycle day 5 and bottomed out around day 27. Resting heart rate did the reverse, lowest around day 5 and highest around day 26.",
+      "source_id": 2,
+      "url": "https://doi.org/10.1038/s41746-024-01394-0",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; population model values 4.81 / 26.44 (RHR) and ~5 / 27.13 (RMSSD)."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-WH-006",
+      "claim": "resting heart rate averaged 2.73 beats per minute higher and RMSSD 4.65 ms lower. The swing was smaller in older participants [2].",
+      "source_id": 2,
+      "url": "https://doi.org/10.1038/s41746-024-01394-0",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check: 2.73 bpm appears twice in the Results text ('The average RHRamp was 2.73 BPM'; '2.73 bpm (±1.95) for those naturally cycling'). Table 4 prints 2.3 bpm (±1.95), but Table 4's own offsets (-1.36 bpm days 2-5... and +1.37 bpm final 7 days) differ by 2.73, so the table cell is treated as a typo in the source. Figure kept. Age: 'negative association between age and RHRamp' and RMSSDamp confirmed."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-WH-006",
+      "claim": "Resting heart rate moved in the expected direction in 93.6% of participants and RMSSD in 80.6%, which leaves roughly one in five whose HRV was not lower late in the cycle [2].",
+      "source_id": 2,
+      "url": "https://doi.org/10.1038/s41746-024-01394-0",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check: sentence confirmed verbatim ('93.6% of participants demonstrated a positive RHRamp value'; 80.6% for RMSSDamp). The paper gives no explicit denominator; the same sentence reports the naturally cycling mean (2.73), so it most likely refers to naturally cycling participants. Article wording says 'participants' and does not claim a denominator. 'Roughly one in five' is arithmetic (100 - 80.6 = 19.4%)."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-WH-006",
+      "claim": "sleeping heart rate was about 2.4 to 2.5 beats per minute higher in the mid and late luteal phases than during the period.",
+      "source_id": 5,
+      "url": "https://doi.org/10.2147/IJWH.S341917",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; +2.38 and +2.49 bpm vs menses, p = 0.001."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-WH-006",
+      "claim": "The late luteal difference was statistically significant on its own (p = 0.034), but the overall effect of cycle phase on RMSSD was not (p = 0.13) [5].",
+      "source_id": 5,
+      "url": "https://doi.org/10.2147/IJWH.S341917",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check: p-values confirmed verbatim in Results text ('rMSSD was lower (t = -2.16, p=0.034)'; 'overall model for rMSSD was not significant (F (3, 74) = 1.93, p=0.13)'). Table 2 estimates/SE (-5.96/2.76 = -2.16; -5.47/2.79 = -1.96) reproduce the text's t values, so the printed CI upper bound of +0.47 is treated as a sign typo in the source; that CI is not quoted in the article. Table page could not be re-fetched (bot check); check rests on the earlier full-text read."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-WH-006",
+      "claim": "A later study of young and midlife participants reported lower RMSSD in the late luteal phase than during the period in the 18-to-35 group only [6].",
+      "source_id": 6,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39108015/",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY, read on authors' institution page; PubMed and publisher pages would not load on re-check. Finding is stated qualitatively with no figures; the abstract's sample sizes (116 vs 67 + 53) do not sum and are deliberately not quoted."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-WH-006",
+      "claim": "In 28 women measured with a chest monitor on eight morning clinic visits, high-frequency HRV was lowest around ovulation rather than before the period.",
+      "source_id": 7,
+      "url": "https://doi.org/10.3390/biology12060785",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; significant only vs early follicular and early luteal subphases."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-WH-006",
+      "claim": "an average difference of 0.28 beats per minute in resting heart rate and −0.51 ms in RMSSD, compared with 2.73 beats per minute and 4.65 ms in naturally cycling users [2].",
+      "source_id": 2,
+      "url": "https://doi.org/10.1038/s41746-024-01394-0",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; pill type (combined vs progestin-only) not specified in the paper."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-HRV-004",
+    "VILO-WH-016",
+    "VILO-REC-003",
+    "VILO-STR-019"
+  ],
+  "internal_links": [
+    {
+      "slug": "what-is-heart-rate-variability",
+      "article_id": "VILO-HRV-004",
+      "url": "/blog/what-is-heart-rate-variability/",
+      "anchor": "what heart rate variability actually measures"
+    },
+    {
+      "slug": "why-is-my-recovery-score-low-after-good-sleep",
+      "article_id": "VILO-REC-003",
+      "url": "/blog/why-is-my-recovery-score-low-after-good-sleep/",
+      "anchor": "why a recovery score can be low after a good night's sleep"
+    },
+    {
+      "slug": "how-the-menstrual-cycle-affects-sleep",
+      "article_id": "VILO-WH-016",
+      "url": "/blog/how-the-menstrual-cycle-affects-sleep/",
+      "anchor": "how the menstrual cycle affects sleep"
+    },
+    {
+      "slug": "why-is-my-hrv-low-when-i-dont-feel-stressed",
+      "article_id": "VILO-STR-019",
+      "url": "/blog/why-is-my-hrv-low-when-i-dont-feel-stressed/",
+      "anchor": "Why Is My HRV Low When I Don't Feel Stressed? (Keep reading only)"
+    }
+  ],
+  "knowledge_graph": {
+    "parent": "Women's Health pillar / Cycle Physiology cluster",
+    "siblings": [
+      "VILO-WH-016"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Why is my HRV lower before my period?",
+      "answer": "On average, HRV is lowest in the last days before a period. The meta-analysis found its largest drops going into the premenstrual phase [1], and the WHOOP data put the low point around cycle day 27 [2]. Within-person studies link lower HRV to higher progesterone, but they do not prove that progesterone is the cause [4]."
+    },
+    {
+      "question": "Does hormonal birth control change the pattern?",
+      "answer": "In the WHOOP dataset, the 1,661 users on birth control pills showed almost no cycle swing: an average difference of 0.28 beats per minute in resting heart rate and −0.51 ms in RMSSD, compared with 2.73 beats per minute and 4.65 ms in naturally cycling users [2]. That analysis covered pills only, and the meta-analysis excluded contraception users [1], so other methods are less studied."
+    },
+    {
+      "question": "Does HRV drop at ovulation?",
+      "answer": "One study of 28 women found high-frequency HRV lowest around ovulation [7], but the meta-analysis found no significant change there [1], and the large wearable dataset places the low point just before the period [2]. HRV is not a way to detect ovulation."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "PUBLISHED",
+  "evidence_status": "Agent-checked; all claims pending human verification. 6 of 7 sources read in full, 1 abstract only. Reddit not accessible, no community source used.",
+  "quality_report": {
+    "label": "Self-assessment by the drafting agent; not a review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 21,
+        "max": 25,
+        "note": "Figures traced to opened sources; three source-internal inconsistencies flagged for a human."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "One meta-analysis and one large cohort, but the cohort is industry-authored and one source is abstract only."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Direction, timing and size answered in the first 100 words."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Adds effect sizes, non-responders and conflicts of interest that reviewed competitor pages omit; no original data."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Short answer block, descriptive headings, three self-contained FAQs."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; the meta-analysis paragraph is statistic-heavy."
+      }
+    },
+    "total": 86,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "word_count": 1163,
+    "word_count_note": "Body only, excluding title, FAQ and references; counted by whitespace split, includes citation markers. Format range 800-1,200.",
+    "known_gaps": [
+      "Community research not done: reddit.com is blocked for the search and fetch tools.",
+      "Reference 6 read as abstract only on a secondary host; DOI not confirmed.",
+      "Uncited general statements: the phase definitions (follicular/luteal), the RMSSD definition, and the lab-vs-wearable comparability bullet.",
+      "Possibly relevant 2021 and 2026 studies could not be opened and are not cited (see brief.md)."
+    ],
+    "reviewer_priority_claims": [
+      "C9: source Table 4 prints 2.3 bpm where the text says 2.73 bpm; kept 2.73 (text, and consistent with the table's own offsets).",
+      "C10: source gives no explicit denominator for 93.6% / 80.6%; article wording matches the source's 'participants'.",
+      "C13: reference 6 is abstract only; stated qualitatively."
+    ],
+    "evidence_qa_pass": "2026-12-15: flagged claims re-checked against re-opened sources; see ledger notes for C2, C9, C10, C12, C13."
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to publish all 20 drafts, given in chat on 2026-12-15)",
+    "approved_at": "2026-12-15",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Published on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-15",
+  "updated_at": "2026-12-15",
+  "published_at": "2026-12-15",
+  "content_hash": "bcefaa5c05ede41dce079e114af7159fb8ef5172e69994045d57ff9d3bcae286",
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-15",
+      "reason": "Initial publication",
+      "sources_added": [],
+      "sources_removed": [],
+      "reviewer": null,
+      "approval_status": "Owner-approved; scientific review pending"
+    }
+  ]
+}

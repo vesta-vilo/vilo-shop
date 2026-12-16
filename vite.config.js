@@ -49,6 +49,25 @@ export default defineConfig({
   plugins: [
     injectHTML(),
     {
+      // Writes dist/sitemap.xml from the discovered pages on every build.
+      name: "vilo-sitemap",
+      apply: "build",
+      closeBundle() {
+        const origin = "https://vilo.co";
+        const skip = new Set(["blog/article"]); // old duplicate of the founder essay
+        const urls = Object.keys(pages)
+          .filter((key) => !skip.has(key))
+          .map((key) => (key === "index" ? "/" : `/${key}/`))
+          .sort();
+        const xml =
+          '<?xml version="1.0" encoding="UTF-8"?>\n' +
+          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+          urls.map((url) => `  <url><loc>${origin}${url}</loc></url>`).join("\n") +
+          "\n</urlset>\n";
+        fs.writeFileSync(path.resolve(__dirname, "dist", "sitemap.xml"), xml);
+      },
+    },
+    {
       name: "vite-directory-slash-redirect",
       configureServer(server) {
         server.middlewares.use((req, res, next) => {

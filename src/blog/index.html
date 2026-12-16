@@ -4,7 +4,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vilo - Understand yourself, gently.</title>
+  <title>The Vilo Blog — Sleep, Recovery, HRV and Everyday Health</title>
+  <meta name="description" content="Research-backed explanations of sleep, recovery, HRV, stress and wearable data — written to answer real questions clearly and honestly.">
+  <link rel="canonical" href="https://vilo.co/blog/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="The Vilo Blog">
+  <meta property="og:description" content="Research-backed explanations of sleep, recovery, HRV, stress and wearable data.">
+  <meta property="og:url" content="https://vilo.co/blog/">
   <link rel="icon" type="image/png" href="/images/favicon.png">
   <link rel="stylesheet" href="../styles/index.css">
   <load src="/_page-components/tags-and-pixels-head.html" />
@@ -19,45 +25,337 @@
     <load src="/_page-components/header-content.html" />
   </header>
 
-  <main>
-    <section class="heading-section">
-      <div class="container flex justify-center">
-        <div class="heading-section-content-holder">
-          <h1 class="section-title"><br>The Vilo Blog</h1>
-          <p class="section-subhead">Stories, insights, and gentle guidance on understanding yourself better—one rhythm at a time.</p>
+  <main class="blog-index">
+    <section class="blog-hero">
+      <p class="blog-eyebrow">The Vilo Blog</p>
+      <h1 class="blog-hero__title">Understand your body, <span class="secondary-text">gently.</span></h1>
+      <p class="blog-hero__subhead">Clear, research-backed answers about sleep, recovery, stress and what your wearable is really telling you.</p>
+    </section>
+
+    <section class="blog-featured" aria-label="Featured article">
+      <a class="blog-featured__card" href="khoros-bergman-pulse-what-we-wear-next-skin-in-the-age-of-ai/">
+        <div class="blog-featured__media">
+          <img
+            src="/images/home-page/vilo-hero-image-main.webp"
+            fetchpriority="high"
+            decoding="async"
+            alt="Vilo rings floating in water">
         </div>
+        <div class="blog-featured__content">
+          <p class="blog-card-meta">
+            <span class="blog-tag">Our Philosophy</span>
+            <time datetime="2026-01-12">January 12, 2026</time>
+          </p>
+          <h2 class="blog-featured__title">Khorós, Bergman, Pulse: What We Wear Next-Skin in the Age of AI</h2>
+          <p class="blog-featured__excerpt">Sometimes I think people don't turn inward because they're brave. More often, they turn inward because they need to. Like switching on a lamp at night: not to make the world brighter, but to confirm your bearings.</p>
+          <p class="blog-featured__byline">Gee Gu · Founder &amp; CEO, Vilo</p>
+          <span class="blog-read-link">Read the essay <span aria-hidden="true">→</span></span>
+        </div>
+      </a>
+    </section>
+
+    <!--
+      Latest articles. The whole section stays hidden until it holds at least one
+      .blog-post-card. Add new cards at the top of the grid (newest first); the card
+      markup and the data-pillar values are documented in AGENT.md.
+    -->
+    <section class="blog-latest" aria-labelledby="blog-latest-title">
+      <div class="blog-section-head">
+        <h2 class="blog-section-title" id="blog-latest-title">Latest articles</h2>
+        <div class="blog-filter js-blog-filter" role="group" aria-label="Filter articles by topic">
+          <button type="button" class="blog-filter__chip is-active js-blog-filter-chip" data-pillar="all" aria-pressed="true">All</button>
+          <button type="button" class="blog-filter__chip js-blog-filter-chip" data-pillar="sleep" aria-pressed="false">Sleep</button>
+          <button type="button" class="blog-filter__chip js-blog-filter-chip" data-pillar="deep-sleep-rem" aria-pressed="false">Deep Sleep &amp; REM</button>
+          <button type="button" class="blog-filter__chip js-blog-filter-chip" data-pillar="recovery" aria-pressed="false">Recovery</button>
+          <button type="button" class="blog-filter__chip js-blog-filter-chip" data-pillar="hrv" aria-pressed="false">HRV &amp; Heart</button>
+          <button type="button" class="blog-filter__chip js-blog-filter-chip" data-pillar="stress" aria-pressed="false">Stress</button>
+          <button type="button" class="blog-filter__chip js-blog-filter-chip" data-pillar="womens-health" aria-pressed="false">Women's Health</button>
+          <button type="button" class="blog-filter__chip js-blog-filter-chip" data-pillar="circadian" aria-pressed="false">Circadian Rhythm</button>
+          <button type="button" class="blog-filter__chip js-blog-filter-chip" data-pillar="wearables" aria-pressed="false">Wearables</button>
+        </div>
+      </div>
+      <div class="blog-posts-grid js-blog-grid">
+        <!-- BLOG-CARDS:START (newest first) -->
+        <a class="blog-post-card" href="/blog/what-happens-during-deep-sleep/" data-pillar="deep-sleep-rem">
+          <div class="blog-post-content">
+            <p class="blog-card-meta">
+              <span class="blog-tag">Deep Sleep &amp; REM</span>
+              <time datetime="2026-12-15">December 15, 2026</time>
+            </p>
+            <h3 class="blog-post-title">What Actually Happens During Deep Sleep?</h3>
+            <p class="blog-post-excerpt">Deep sleep is stage 3 non-REM sleep: slow brain waves and the lowest heart and breathing rates of the night. Research ties it to memory, growth hormone and blood sugar; the "brain cleaning" claim is still disputed.</p>
+            <span class="blog-read-link">Read article <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+        <a class="blog-post-card" href="/blog/why-do-i-wake-up-at-3am/" data-pillar="sleep">
+          <div class="blog-post-content">
+            <p class="blog-card-meta">
+              <span class="blog-tag">Sleep Optimization</span>
+              <time datetime="2026-12-15">December 15, 2026</time>
+            </p>
+            <h3 class="blog-post-title">Why Do I Wake Up at 3 AM Every Night?</h3>
+            <p class="blog-post-excerpt">Usually because sleep is lighter late in the night and brief wakings between cycles are easier to notice. What matters is how long you stay awake and how you feel the next day.</p>
+            <span class="blog-read-link">Read article <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+        <a class="blog-post-card" href="/blog/why-is-my-recovery-score-low-after-good-sleep/" data-pillar="recovery">
+          <div class="blog-post-content">
+            <p class="blog-card-meta">
+              <span class="blog-tag">Recovery &amp; Readiness</span>
+              <time datetime="2026-12-15">December 15, 2026</time>
+            </p>
+            <h3 class="blog-post-title">Why Is My Recovery Score Low After a Good Night's Sleep?</h3>
+            <p class="blog-post-excerpt">A recovery score leans on overnight HRV and resting heart rate, not just sleep. Alcohol, a long workout, an oncoming illness or stress can lower it after a night that looked fine.</p>
+            <span class="blog-read-link">Read article <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+        <a class="blog-post-card" href="/blog/what-is-heart-rate-variability/" data-pillar="hrv">
+          <div class="blog-post-content">
+            <p class="blog-card-meta">
+              <span class="blog-tag">HRV &amp; Cardiovascular Health</span>
+              <time datetime="2026-12-15">December 15, 2026</time>
+            </p>
+            <h3 class="blog-post-title">What Is Heart Rate Variability, and What Does It Actually Measure?</h3>
+            <p class="blog-post-excerpt">HRV is the millisecond variation in time between heartbeats. It reflects how your nervous system is regulating your heart, and the number depends on the formula, device and time window behind it.</p>
+            <span class="blog-read-link">Read article <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+        <a class="blog-post-card" href="/blog/why-does-my-wearable-show-stress-after-eating/" data-pillar="stress">
+          <div class="blog-post-content">
+            <p class="blog-card-meta">
+              <span class="blog-tag">Stress &amp; Nervous System</span>
+              <time datetime="2026-12-15">December 15, 2026</time>
+            </p>
+            <h3 class="blog-post-title">Why Does My Wearable Show Stress After Eating?</h3>
+            <p class="blog-post-excerpt">Digestion raises your heart rate and can lower heart rate variability for an hour or more. A stress score reads that as stress, because it cannot see your plate.</p>
+            <span class="blog-read-link">Read article <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+        <a class="blog-post-card" href="/blog/how-hrv-changes-during-the-menstrual-cycle/" data-pillar="womens-health">
+          <div class="blog-post-content">
+            <p class="blog-card-meta">
+              <span class="blog-tag">Women's Health</span>
+              <time datetime="2026-12-15">December 15, 2026</time>
+            </p>
+            <h3 class="blog-post-title">How Does HRV Change During the Menstrual Cycle?</h3>
+            <p class="blog-post-excerpt">On average, HRV is highest in the first week of the cycle and lowest in the days before the next period. The shift is a few milliseconds, and about one in five people in the largest dataset did not show it.</p>
+            <span class="blog-read-link">Read article <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+        <a class="blog-post-card" href="/blog/when-to-stop-drinking-coffee-before-bed/" data-pillar="circadian">
+          <div class="blog-post-content">
+            <p class="blog-card-meta">
+              <span class="blog-tag">Circadian Rhythm &amp; Daily Habits</span>
+              <time datetime="2026-12-15">December 15, 2026</time>
+            </p>
+            <h3 class="blog-post-title">When Should You Stop Drinking Coffee Before Bed?</h3>
+            <p class="blog-post-excerpt">For one ordinary cup, about nine hours before bed is a research-based starting point. Larger doses reach much further into the night, so the cutoff depends on how much you drink.</p>
+            <span class="blog-read-link">Read article <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+        <a class="blog-post-card" href="/blog/how-accurate-are-wearable-sleep-stages/" data-pillar="wearables">
+          <div class="blog-post-content">
+            <p class="blog-card-meta">
+              <span class="blog-tag">Wearables &amp; Health Intelligence</span>
+              <time datetime="2026-12-15">December 15, 2026</time>
+            </p>
+            <h3 class="blog-post-title">How Accurate Are Wearable Sleep Stages?</h3>
+            <p class="blog-post-excerpt">In lab tests against polysomnography, wearables catch more than 90% of sleep but identify light, deep and REM sleep only moderately well. Here is what the validation studies show and how to read your own data.</p>
+            <span class="blog-read-link">Read article <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+        <a class="blog-post-card" href="/blog/why-am-i-tired-after-9-hours-of-sleep/" data-pillar="sleep">
+          <div class="blog-post-content">
+            <p class="blog-card-meta">
+              <span class="blog-tag">Sleep Optimization</span>
+              <time datetime="2026-12-15">December 15, 2026</time>
+            </p>
+            <h3 class="blog-post-title">Why Do I Feel Tired After Sleeping Nine Hours?</h3>
+            <p class="blog-post-excerpt">Sleep inertia, fragmented sleep, sleep debt and overcounted hours are the usual reasons. If it keeps happening, it is worth talking to a clinician.</p>
+            <span class="blog-read-link">Read article <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+        <a class="blog-post-card" href="/blog/how-to-build-a-consistent-sleep-schedule/" data-pillar="sleep">
+          <div class="blog-post-content">
+            <p class="blog-card-meta">
+              <span class="blog-tag">Sleep Optimization</span>
+              <time datetime="2026-12-15">December 15, 2026</time>
+            </p>
+            <h3 class="blog-post-title">How Can You Build a More Consistent Sleep Schedule?</h3>
+            <p class="blog-post-excerpt">Fix your wake-up time first, get daylight soon after you get up, keep the evening dim, and cap sleep-ins at one to two hours. Here is the evidence behind each step and what to track.</p>
+            <span class="blog-read-link">Read article <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+        <a class="blog-post-card" href="/blog/why-is-my-deep-sleep-low-after-8-hours/" data-pillar="deep-sleep-rem">
+          <div class="blog-post-content">
+            <p class="blog-card-meta">
+              <span class="blog-tag">Deep Sleep &amp; REM</span>
+              <time datetime="2026-12-15">December 15, 2026</time>
+            </p>
+            <h3 class="blog-post-title">Why Is My Deep Sleep Low Even After Eight Hours?</h3>
+            <p class="blog-post-excerpt">Eight hours of sleep does not come with a fixed amount of deep sleep. Here is what research says about time awake, age, naps, caffeine, alcohol and how far a tracker's estimate can drift.</p>
+            <span class="blog-read-link">Read article <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+        <a class="blog-post-card" href="/blog/why-does-my-hrv-drop-after-a-rest-day/" data-pillar="hrv">
+          <div class="blog-post-content">
+            <p class="blog-card-meta">
+              <span class="blog-tag">HRV &amp; Cardiovascular Health</span>
+              <time datetime="2026-12-15">December 15, 2026</time>
+            </p>
+            <h3 class="blog-post-title">Why Does My HRV Drop After a Rest Day?</h3>
+            <p class="blog-post-excerpt">On average HRV rises slightly after a day off. When it drops, a hard session from two days ago, alcohol, a late night or normal day-to-day variation are the likely reasons.</p>
+            <span class="blog-read-link">Read article <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+        <a class="blog-post-card" href="/blog/how-alcohol-affects-hrv-and-sleep/" data-pillar="hrv">
+          <div class="blog-post-content">
+            <p class="blog-card-meta">
+              <span class="blog-tag">HRV &amp; Cardiovascular Health</span>
+              <time datetime="2026-12-15">December 15, 2026</time>
+            </p>
+            <h3 class="blog-post-title">How Does Alcohol Affect HRV and Sleep?</h3>
+            <p class="blog-post-excerpt">Evening alcohol raises your sleeping heart rate and lowers HRV in step with the dose. It also delays and shortens REM sleep, even when total sleep time looks normal.</p>
+            <span class="blog-read-link">Read article <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+        <a class="blog-post-card" href="/blog/slow-breathing-and-stress/" data-pillar="stress">
+          <div class="blog-post-content">
+            <p class="blog-card-meta">
+              <span class="blog-tag">Stress &amp; Nervous System</span>
+              <time datetime="2026-12-15">December 15, 2026</time>
+            </p>
+            <h3 class="blog-post-title">How Can Slow Breathing Influence Perceived Stress?</h3>
+            <p class="blog-post-excerpt">Five to ten minutes of slow, paced breathing can modestly lower how stressed you feel. In a blinded trial of 400 adults, though, a normal-paced placebo exercise worked just as well.</p>
+            <span class="blog-read-link">Read article <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+        <a class="blog-post-card" href="/blog/does-exercise-timing-affect-sleep/" data-pillar="recovery">
+          <div class="blog-post-content">
+            <p class="blog-card-meta">
+              <span class="blog-tag">Recovery &amp; Readiness</span>
+              <time datetime="2026-12-15">December 15, 2026</time>
+            </p>
+            <h3 class="blog-post-title">Does Exercise Timing Affect Sleep?</h3>
+            <p class="blog-post-excerpt">Evening exercise rarely hurts sleep in lab trials. In a year of wearable data, hard sessions ending within four hours of sleep were linked to later, shorter sleep and a higher overnight heart rate.</p>
+            <span class="blog-read-link">Read article <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+        <a class="blog-post-card" href="/blog/how-the-menstrual-cycle-affects-sleep/" data-pillar="womens-health">
+          <div class="blog-post-content">
+            <p class="blog-card-meta">
+              <span class="blog-tag">Women's Health</span>
+              <time datetime="2026-12-15">December 15, 2026</time>
+            </p>
+            <h3 class="blog-post-title">How Does the Menstrual Cycle Affect Sleep?</h3>
+            <p class="blog-post-excerpt">In healthy women with regular cycles, measured sleep stays about the same across the cycle while temperature and heart rate rise after ovulation. Symptoms, pain and age explain more of the bad nights than phase does.</p>
+            <span class="blog-read-link">Read article <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+        <a class="blog-post-card" href="/blog/why-does-my-sleep-score-change-after-traveling/" data-pillar="circadian">
+          <div class="blog-post-content">
+            <p class="blog-card-meta">
+              <span class="blog-tag">Circadian Rhythm &amp; Daily Habits</span>
+              <time datetime="2026-12-15">December 15, 2026</time>
+            </p>
+            <h3 class="blog-post-title">Why Does My Sleep Score Change After Traveling?</h3>
+            <p class="blog-post-excerpt">A trip shortens the night before, shifts your body clock and puts you in an unfamiliar bedroom. In large wearable datasets, sleep duration recovers in about two days, while sleep timing after time zone changes takes much longer.</p>
+            <span class="blog-read-link">Read article <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+        <a class="blog-post-card" href="/blog/sleep-regularity-and-health/" data-pillar="sleep">
+          <div class="blog-post-content">
+            <p class="blog-card-meta">
+              <span class="blog-tag">Sleep Optimization</span>
+              <time datetime="2026-12-15">December 15, 2026</time>
+            </p>
+            <h3 class="blog-post-title">What Is the Relationship Between Sleep Regularity and Health?</h3>
+            <p class="blog-post-excerpt">In large cohort studies, people with the most irregular sleep timing had higher rates of death and cardiometabolic disease. The evidence is observational, and no trial has shown that a steadier schedule improves health.</p>
+            <span class="blog-read-link">Read article <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+        <a class="blog-post-card" href="/blog/why-is-my-hrv-low-when-i-dont-feel-stressed/" data-pillar="stress">
+          <div class="blog-post-content">
+            <p class="blog-card-meta">
+              <span class="blog-tag">Stress &amp; Nervous System</span>
+              <time datetime="2026-12-15">December 15, 2026</time>
+            </p>
+            <h3 class="blog-post-title">Why Is My HRV Low When I Don't Feel Stressed?</h3>
+            <p class="blog-post-excerpt">HRV tracks how your nervous system is driving your heart, not how you feel. Alcohol, training, short sleep, illness, cycle phase and age all lower it without any emotional strain.</p>
+            <span class="blog-read-link">Read article <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+        <a class="blog-post-card" href="/blog/what-to-track-to-understand-recovery/" data-pillar="recovery">
+          <div class="blog-post-content">
+            <p class="blog-card-meta">
+              <span class="blog-tag">Recovery &amp; Readiness</span>
+              <time datetime="2026-12-15">December 15, 2026</time>
+            </p>
+            <h3 class="blog-post-title">What Can You Track to Understand Recovery?</h3>
+            <p class="blog-post-excerpt">Track how you feel, overnight resting heart rate, HRV, sleep duration and training load, and read them together against your own recent average. No single number measures recovery.</p>
+            <span class="blog-read-link">Read article <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+        <!-- BLOG-CARDS:END -->
       </div>
     </section>
 
-    <section class="blog-posts-section">
-      <div class="container">
-        <div class="blog-posts-grid">
-          <article class="blog-post-card">
-            <div class="blog-post-image">
-              <img
-                src="/images/home-page/vilo-hero-image-main.webp"
-                loading="lazy"
-                decoding="async"
-                alt="Khorós, Bergman, Pulse: What We Wear Next-Skin in the Age of AI">
-            </div>
-            <div class="blog-post-content">
-              <time class="blog-post-date" datetime="2024-01-20">January 12, 2026</time>
-              <h2 class="blog-post-title">Khorós, Bergman, Pulse: What We Wear Next-Skin in the Age of AI</h2>
-              <p class="blog-post-excerpt">Sometimes I think people don't turn inward because they're brave. More often, they turn inward because they aren't—because they need to. Like switching on a lamp at night: not to make the world brighter, but to confirm your bearings.</p>
-              <a href="khoros-bergman-pulse-what-we-wear-next-skin-in-the-age-of-ai/" class="blog-post-link">Read More</a>
-            </div>
-          </article>
-        </div>
+    <section class="blog-topics" aria-labelledby="blog-topics-title">
+      <div class="blog-section-head">
+        <h2 class="blog-section-title" id="blog-topics-title">What we write about</h2>
+        <p class="blog-section-note">Eight areas, one goal: connect the research to everyday life.</p>
       </div>
+      <ul class="blog-topics__grid">
+        <li class="blog-topic blog-topic--cold">
+          <span class="blog-topic__index">01</span>
+          <h3 class="blog-topic__name">Sleep Optimization</h3>
+          <p class="blog-topic__text">Duration, quality, disruption, and the habits and environment that shape a night.</p>
+        </li>
+        <li class="blog-topic blog-topic--rose">
+          <span class="blog-topic__index">02</span>
+          <h3 class="blog-topic__name">Deep Sleep &amp; REM</h3>
+          <p class="blog-topic__text">What each sleep stage does, and why your numbers move from night to night.</p>
+        </li>
+        <li class="blog-topic blog-topic--mint">
+          <span class="blog-topic__index">03</span>
+          <h3 class="blog-topic__name">Recovery &amp; Readiness</h3>
+          <p class="blog-topic__text">How the body rebuilds after effort, and what a readiness score can and can't say.</p>
+        </li>
+        <li class="blog-topic blog-topic--sand">
+          <span class="blog-topic__index">04</span>
+          <h3 class="blog-topic__name">HRV &amp; Cardiovascular Health</h3>
+          <p class="blog-topic__text">Heart rate variability, resting heart rate, and how to read their trends.</p>
+        </li>
+        <li class="blog-topic blog-topic--sand">
+          <span class="blog-topic__index">05</span>
+          <h3 class="blog-topic__name">Stress &amp; Nervous System</h3>
+          <p class="blog-topic__text">How stress shows up in the body, and what helps it settle.</p>
+        </li>
+        <li class="blog-topic blog-topic--mint">
+          <span class="blog-topic__index">06</span>
+          <h3 class="blog-topic__name">Women's Health</h3>
+          <p class="blog-topic__text">Cycle phases, hormones, and how they change sleep, temperature and recovery.</p>
+        </li>
+        <li class="blog-topic blog-topic--rose">
+          <span class="blog-topic__index">07</span>
+          <h3 class="blog-topic__name">Circadian Rhythm &amp; Daily Habits</h3>
+          <p class="blog-topic__text">Light, meal timing, caffeine, travel, and the clock that runs underneath.</p>
+        </li>
+        <li class="blog-topic blog-topic--cold">
+          <span class="blog-topic__index">08</span>
+          <h3 class="blog-topic__name">Wearables &amp; Health Intelligence</h3>
+          <p class="blog-topic__text">How consumer wearables estimate what they report, and where the limits are.</p>
+        </li>
+      </ul>
     </section>
 
-    <section class="heading-section">
-      <div class="container flex justify-center">
-        <div class="heading-section-content-holder">
-          <h2 class="section-title">Stay Connected</h2>
-          <p class="section-subhead">Join our community and be the first to know about new articles, product updates, and wellness insights.</p>
-          <a href="/#contact-us" class="btn-primary" data-fb-event="SubmitApplication" style="margin-top: 2rem;">Subscribe to Updates</a>
+    <section class="blog-subscribe">
+      <div class="blog-subscribe__panel">
+        <div>
+          <h2 class="blog-subscribe__title">New articles, straight to you</h2>
+          <p class="blog-subscribe__text">Be the first to read new research explainers, plus product updates from Vilo.</p>
         </div>
+        <a href="/#contact-us" class="blog-subscribe__btn" data-fb-event="SubmitApplication">Subscribe to updates</a>
       </div>
     </section>
   </main>

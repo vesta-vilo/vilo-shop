@@ -1,0 +1,411 @@
+{
+  "article_id": "VILO-REC-003",
+  "title": "Why Is My Recovery Score Low After a Good Night's Sleep?",
+  "slug": "why-is-my-recovery-score-low-after-good-sleep",
+  "meta_title": "Why Is My Recovery Score Low After Good Sleep?",
+  "meta_description": "Recovery scores lean on overnight HRV and resting heart rate, not just sleep. Here is what can lower them after a good night, and what the score cannot tell you.",
+  "category": "recovery",
+  "pillar": "recovery",
+  "cluster": "Recovery Scores",
+  "format": "real-world-signal",
+  "primary_query": "Why Is My Recovery Score Low After a Good Night's Sleep?",
+  "secondary_queries": [
+    "low recovery score but good sleep score",
+    "readiness score low but sleep score high",
+    "why is my recovery score low when I feel fine",
+    "does alcohol lower recovery score",
+    "does a low recovery score mean I am getting sick"
+  ],
+  "research_brief": "src/blog/_drafts/why-is-my-recovery-score-low-after-good-sleep/brief.md",
+  "body_markdown": "src/blog/_drafts/why-is-my-recovery-score-low-after-good-sleep/article.md",
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Readiness, recovery, and strain: an evaluation of composite health scores in consumer wearables",
+      "authors": "Doherty C, Baldwin M, Lambe R, Burke D, Altini M",
+      "year": 2025,
+      "journal": "Translational Exercise Biomedicine 2(2):128-144",
+      "url": "https://doi.org/10.1515/teb-2025-0001",
+      "evidence_type": "systematic review of manufacturer documentation and literature",
+      "sample": "14 composite health scores from 10 manufacturers",
+      "access": "abstract only (Crossref record, re-read in QA pass; publisher page returned HTTP 405)",
+      "notes": "One author is reported to advise a wearable manufacturer."
+    },
+    {
+      "id": 2,
+      "title": "Your Oura Readiness Score & How To Measure It",
+      "authors": "Oura",
+      "year": 2026,
+      "journal": "Oura Blog (manufacturer documentation)",
+      "url": "https://ouraring.com/blog/readiness-score/",
+      "evidence_type": "manufacturer documentation, not scientific evidence",
+      "sample": null,
+      "access": "full page read",
+      "notes": "Used only to describe what one manufacturer says its score contains."
+    },
+    {
+      "id": 3,
+      "title": "Your fitness watch score isn't a diagnosis. Don't let it dictate your decisions",
+      "authors": "Doherty C",
+      "year": 2025,
+      "journal": "The Conversation, republished by ThePrint",
+      "url": "https://theprint.in/health/your-fitness-watch-score-isnt-a-diagnosis-dont-let-it-dictate-your-decisions/2588461",
+      "evidence_type": "expert commentary by the lead author of source 1",
+      "sample": null,
+      "access": "full page read (republication; original on The Conversation not opened)",
+      "notes": "A reviewer with access to source 1 full text should confirm both points appear in the paper and, if so, cite the paper instead."
+    },
+    {
+      "id": 4,
+      "title": "Nonsensical recovery score - make it make sense",
+      "authors": "WHOOP Community forum users",
+      "year": 2025,
+      "journal": "WHOOP Community (user forum)",
+      "url": "https://www.community.whoop.com/t/nonsensical-recovery-score-make-it-make-sense/9660",
+      "evidence_type": "community anecdote",
+      "sample": null,
+      "access": "thread read",
+      "notes": "Anecdote only. Reddit was not accessible in this session."
+    },
+    {
+      "id": 5,
+      "title": "Acute Effect of Alcohol Intake on Cardiovascular Autonomic Regulation During the First Hours of Sleep in a Large Real-World Sample of Finnish Employees: Observational Study",
+      "authors": "Pietilä J, Helander E, Korhonen I, Myllymäki T, Kujala UM, Lindholm H",
+      "year": 2018,
+      "journal": "JMIR Mental Health 5(1):e23",
+      "url": "https://doi.org/10.2196/mental.9519",
+      "evidence_type": "large observational study (within-subject comparison)",
+      "sample": "4,098 Finnish employees, 12,411 recording days",
+      "access": "full text read (PMC5878366)",
+      "notes": "Self-reported alcohol; several authors employed by the device maker."
+    },
+    {
+      "id": 6,
+      "title": "Effects of exercise intensity and duration on nocturnal heart rate variability and sleep quality",
+      "authors": "Myllymäki T, Rusko H, Syväoja H, Juuti T, Kinnunen ML, Kyröläinen H",
+      "year": 2012,
+      "journal": "European Journal of Applied Physiology 112(3):801-809",
+      "url": "https://doi.org/10.1007/s00421-011-2034-9",
+      "evidence_type": "controlled within-subject experiment",
+      "sample": "14 healthy men",
+      "access": "full text read (PDF copy, QA pass); first pass was abstract only",
+      "notes": "Small male-only sample; evening running sessions at home."
+    },
+    {
+      "id": 7,
+      "title": "Pre-symptomatic detection of COVID-19 from smartwatch data",
+      "authors": "Mishra T, Wang M, Metwally AA, et al.",
+      "year": 2020,
+      "journal": "Nature Biomedical Engineering 4(12):1208-1220",
+      "url": "https://doi.org/10.1038/s41551-020-00640-6",
+      "evidence_type": "retrospective observational cohort analysis",
+      "sample": "32 COVID-19 cases with Fitbit data from a cohort of about 5,300",
+      "access": "full text read (author manuscript, PMC9020268)",
+      "notes": "Small sample; signal not specific to any illness."
+    },
+    {
+      "id": 8,
+      "title": "Stress and Heart Rate Variability: A Meta-Analysis and Review of the Literature",
+      "authors": "Kim HG, Cheon EJ, Bai DS, Lee YH, Koo BH",
+      "year": 2018,
+      "journal": "Psychiatry Investigation 15(3):235-245",
+      "url": "https://doi.org/10.30773/pi.2017.08.17",
+      "evidence_type": "literature review of 37 studies (no pooled analysis despite the title)",
+      "sample": "37 publications",
+      "access": "full text read (PMC5900369)",
+      "notes": "Mostly short daytime recordings; indirect for overnight HRV."
+    },
+    {
+      "id": 9,
+      "title": "Validation of nocturnal resting heart rate and heart rate variability in consumer wearables",
+      "authors": "Dial MB, Hollander ME, Vatne EA, Emerson AM, Edwards NA, Hagen JA",
+      "year": 2025,
+      "journal": "Physiological Reports 13(16):e70527",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "evidence_type": "device validation study against ECG chest strap",
+      "sample": "13 healthy adults, 536 nights, five devices",
+      "access": "full text read (PMC12367097)",
+      "notes": "Reference was a Polar H10 chest strap, not clinical 12-lead ECG. A published letter disputes one device comparison."
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-REC-003",
+      "claim": "A 2025 review of 14 composite scores from 10 wearable brands found heart rate variability in 86% of them and resting heart rate in 79%.",
+      "source_id": 1,
+      "url": "https://doi.org/10.1515/teb-2025-0001",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check 2026-12-15: publisher abstract re-read via Crossref; '14 CHS across 10 major wearable manufacturers' and 'heart rate variability (86 %), resting heart rate (79 %)' match verbatim. Full text could not be opened (publisher returned HTTP 405), so only abstract-level figures are used."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-REC-003",
+      "claim": "No manufacturer disclosed its formula, and the scores differed in how they weighted inputs and how long a window they used. Few manufacturers have published empirical or peer-reviewed support for the accuracy or clinical relevance of the score itself.",
+      "source_id": 1,
+      "url": "https://doi.org/10.1515/teb-2025-0001",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check: abstract wording matches ('None of the manufacturers disclosed their exact algorithmic formulas'; 'few provided empirical validation or peer-reviewed evidence'). Abstract only."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-REC-003",
+      "claim": "Oura lists HRV balance, resting heart rate, body temperature and respiratory rate alongside its sleep contributors, describes HRV balance as how your HRV \"compares with your usual patterns\", and uses the lowest heart rate during sleep as resting heart rate.",
+      "source_id": 2,
+      "url": "https://ouraring.com/blog/readiness-score/",
+      "evidence_type": "guideline",
+      "notes": "Manufacturer documentation, not a clinical guideline. QA re-check: page re-opened; contributor names, the HRV balance wording and 'Your lowest heart rate during sleep' confirmed. The earlier unsourced statement that some brands use a nightly average was removed. Manufacturer pages change.",
+      "verification": "Pending",
+      "reviewer": null
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-REC-003",
+      "claim": "Some devices build the baseline from seven days of data and others from 28. Many scores penalize poor sleep and the HRV change that follows it as separate items.",
+      "source_id": 3,
+      "url": "https://theprint.in/health/your-fitness-watch-score-isnt-a-diagnosis-dont-let-it-dictate-your-decisions/2588461",
+      "evidence_type": "expert commentary",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check: commentary re-opened; 'Some devices use seven days of data, others 28' and 'many health scores penalise you for both factors separately' confirmed. Article wording corrected from 'some scores' to 'many scores'. Attributed in the text to the review's lead author, not to the paper; no figures involved."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-REC-003",
+      "claim": "On WHOOP's community forum, one user described a 100% sleep score next to a 43% recovery on a morning when their HRV was about 10% below baseline.",
+      "source_id": 4,
+      "url": "https://www.community.whoop.com/t/nonsensical-recovery-score-make-it-make-sense/9660",
+      "evidence_type": "community anecdote",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Thread read; this is a reply in the thread, not the original post. Labeled as one user's report in the article."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-REC-003",
+      "claim": "During the first three hours of sleep, RMSSD, which mainly reflects parasympathetic input to the heart, was lower by 2.0, 5.7 and 12.9 ms after low, moderate and high intake, and heart rate was higher by 1.4, 4.0 and 8.7 beats per minute. \"Low\" meant up to 0.25 g of alcohol per kilogram of body weight. Being young or physically active did not protect against the effect.",
+      "source_id": 5,
+      "url": "https://doi.org/10.2196/mental.9519",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check: full text re-opened; all six figures, dose categories, 'mainly reflects the parasympathetic input of cardiac regulation' and 'Regular PA or young age do not protect' confirmed. Figures are from the Results text. 17.5 g for 70 kg is exact arithmetic (0.25 x 70) and is worded as 'works out to'."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-REC-003",
+      "claim": "After 90 minutes of moderate exercise, nocturnal HRV was lower and nocturnal heart rate higher than on a control day. Higher intensity raised nocturnal heart rate without changing HRV. Neither intensity nor duration changed sleep quality, measured by wrist actigraphy and by questionnaire.",
+      "source_id": 6,
+      "url": "https://doi.org/10.1007/s00421-011-2034-9",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check: full text now read (PDF copy). Confirmed: 14 healthy men, evening running sessions; 90-min session was at moderate intensity; nocturnal HRV lower vs control (p<0.01), nocturnal HR higher vs control (p<0.001); intensity raised HR but not HRV; no effect on actigraphic (non-dominant wrist) or questionnaire sleep quality. No numbers beyond n and duration are stated in the article."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-REC-003",
+      "claim": "In 26 of 32 people with COVID-19, heart rate, daily steps or sleep time changed around the illness, and in 22 of the 25 cases with known symptom dates the change appeared at or before the first symptoms. Detection relied mainly on resting heart rate rising above the person's own baseline. The authors attribute some alerts to other illnesses, medication, alcohol, travel and emotional stress, and healthy participants triggered alerts too.",
+      "source_id": 7,
+      "url": "https://doi.org/10.1038/s41551-020-00640-6",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check: full text re-opened; '26 of them (81%)', '22 were detected before (or at) symptom onset', the list of other causes and 'The healthy individuals also had alarms' confirmed. Wording corrected to say detection relied mainly (not only) on resting heart rate."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-REC-003",
+      "claim": "A review of 37 studies found that psychological stress was most often accompanied by lower parasympathetic activity in HRV measures.",
+      "source_id": 8,
+      "url": "https://doi.org/10.30773/pi.2017.08.17",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check: full text re-opened; '37 studies' and 'low parasympathetic activity' confirmed. Narrative review despite the title. The earlier 'short daytime tasks' wording could not be confirmed (timing of recordings is not stated) and was changed to 'short recordings, not overnight ones'; 'inconsistent' matches the authors' wording."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-REC-003",
+      "claim": "Against an ECG chest strap over 536 nights in 13 healthy adults, five consumer devices had average errors of about 6% to 16% for nocturnal HRV; for resting heart rate, the four devices that could be compared were within about 2% to 3%.",
+      "source_id": 9,
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check: full text re-opened; 13 adults, 536 nights (abstract figure), single-lead ECG chest strap; MAPE HRV 5.96 to 16.32% (five devices), RHR 1.67 to 3.00% (four devices, one excluded). The sentence comparing a 10% HRV dip with measurement error was our own inference and has been removed."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-REC-003",
+      "claim": "RMSSD mainly reflects parasympathetic (\"rest and digest\") input to the heart.",
+      "source_id": 5,
+      "url": "https://doi.org/10.2196/mental.9519",
+      "evidence_type": "background definition as stated in a peer-reviewed study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check: previously uncited. Moved next to citation [5], whose text says RMSSD 'mainly reflects the parasympathetic input of cardiac regulation'; source 6 full text says the same."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-REC-020",
+    "VILO-HRV-013",
+    "VILO-HRV-004",
+    "VILO-STR-019",
+    "VILO-HRV-012"
+  ],
+  "internal_links": [
+    {
+      "slug": "how-alcohol-affects-hrv-and-sleep",
+      "url": "/blog/how-alcohol-affects-hrv-and-sleep/",
+      "anchor": "how alcohol affects HRV and sleep",
+      "placement": "body and Keep reading"
+    },
+    {
+      "slug": "why-is-my-hrv-low-when-i-dont-feel-stressed",
+      "url": "/blog/why-is-my-hrv-low-when-i-dont-feel-stressed/",
+      "anchor": "why HRV can be low when you don't feel stressed",
+      "placement": "body and Keep reading"
+    },
+    {
+      "slug": "what-to-track-to-understand-recovery",
+      "url": "/blog/what-to-track-to-understand-recovery/",
+      "anchor": "what you can track to understand recovery",
+      "placement": "body and Keep reading"
+    },
+    {
+      "slug": "what-is-heart-rate-variability",
+      "url": "/blog/what-is-heart-rate-variability/",
+      "anchor": "What Is Heart Rate Variability, and What Does It Actually Measure?",
+      "placement": "Keep reading"
+    }
+  ],
+  "knowledge_graph": {
+    "parent": "Recovery & Readiness pillar",
+    "siblings": [
+      "VILO-REC-020",
+      "VILO-REC-015"
+    ],
+    "note": "All internal link targets are unpublished as of 2026-12-15. Check them at publish time (AGENT.md 3.2)."
+  },
+  "faq": [
+    {
+      "question": "Can I have a high sleep score and a low recovery score on the same day?",
+      "answer": "Yes. A sleep score describes how long and how continuously you slept. A recovery score also weighs overnight heart rate variability and resting heart rate against your own baseline. Those can move in the opposite direction from sleep, for example after alcohol or a long workout."
+    },
+    {
+      "question": "Should I skip my workout when my recovery score is low?",
+      "answer": "A single low score is not a medical instruction, and composite scores have little published validation. Check which input changed, how you feel, and whether the dip lasts more than a day or two. If you have symptoms of illness, rest and speak to a clinician if they persist."
+    },
+    {
+      "question": "Does a low recovery score mean I am getting sick?",
+      "answer": "Not by itself. Resting heart rate has been shown to rise above personal baseline before symptoms in some infections, but the same change appears with alcohol, travel and stress, and in healthy people. A wearable cannot diagnose an infection."
+    },
+    {
+      "question": "Why does one drink affect my score so much?",
+      "answer": "In a study of 4,098 adults, even low alcohol intake (up to 0.25 g per kg of body weight) was associated with lower HRV and a higher heart rate in the first three hours of sleep. Scores that lean on those two signals will reflect it."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "PUBLISHED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "self_assessed": true,
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "After the QA pass every figure was re-checked against its source; one inference and one unsourced generalization were removed; source 1 is still abstract only."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "One large observational study, one review (abstract only), two small studies (both now read in full), one narrative review, one validation study. No study validates a recovery score directly. Stress evidence is indirect."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers the mismatch directly and gives a next step."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Brand-neutral, with study numbers and measurement error that the competing article opened did not give. The cause list itself is familiar."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Answer inside the first 100 words, descriptive headings, four self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language, terms defined on first use; the alcohol paragraph is dense with numbers."
+      }
+    },
+    "total": 86,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_notes": "QA pass 2026-12-15: every numbered citation was re-opened and matches its sentence. Source 1 could be read only as an abstract; only abstract-level figures are used from it. Reddit could not be accessed, so community context comes from a vendor forum only.",
+    "safety_check": "pass",
+    "safety_check_notes": "No diagnosis from wearable data, associations described as associations, no medication advice, clinician referral for persistent changes, disclaimer kept. No Vilo product claims.",
+    "word_count": 1051,
+    "word_count_scope": "article body in article.md, excluding title line, byline, FAQ and references",
+    "priority_review_claims": [
+      "C1",
+      "C4",
+      "C9"
+    ],
+    "qa_pass": {
+      "date": "2026-12-15",
+      "by": "agent (self-check, not a human review)",
+      "changes": [
+        "C7 confirmed in full text",
+        "C10 inference sentence removed",
+        "C11 definition now cited to source 5",
+        "C4 wording corrected to 'many scores'",
+        "C9 softened",
+        "C8 wording corrected",
+        "resting heart rate definition limited to what source 2 states"
+      ]
+    }
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to publish all 20 drafts, given in chat on 2026-12-15)",
+    "approved_at": "2026-12-15",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Published on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-15",
+  "updated_at": "2026-12-15",
+  "published_at": "2026-12-15",
+  "content_hash": "a7db50d1bc7444dee5bd24e62ba71001dc91a553b7a8f9911aa5bbad3d22fcba",
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-15",
+      "reason": "Initial publication",
+      "sources_added": [],
+      "sources_removed": [],
+      "reviewer": null,
+      "approval_status": "Owner-approved; scientific review pending"
+    }
+  ]
+}

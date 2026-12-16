@@ -1,0 +1,548 @@
+{
+  "article_id": "VILO-DSR-001",
+  "title": "What Actually Happens During Deep Sleep?",
+  "slug": "what-happens-during-deep-sleep",
+  "meta_title": "What Actually Happens During Deep Sleep?",
+  "meta_description": "Deep sleep is stage 3 non-REM sleep: slow brain waves, the lowest heart and breathing rates of the night. What research shows it does, and what is still disputed.",
+  "category": "deep-sleep-rem",
+  "pillar": "deep-sleep-rem",
+  "cluster": "Sleep Stages",
+  "format": "evidence-brief",
+  "primary_query": "What actually happens during deep sleep?",
+  "secondary_queries": [
+    "what is slow-wave sleep",
+    "what does deep sleep do for the body",
+    "does deep sleep clean the brain",
+    "when does deep sleep occur during the night",
+    "does deep sleep decrease with age"
+  ],
+  "research_brief": "src/blog/_drafts/what-happens-during-deep-sleep/brief.md",
+  "body_markdown": "src/blog/_drafts/what-happens-during-deep-sleep/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11",
+    "S12",
+    "S13"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "title": "Brain Basics: Understanding Sleep",
+      "authors": "National Institute of Neurological Disorders and Stroke",
+      "year": 2025,
+      "journal": "NINDS, NIH",
+      "url": "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep",
+      "pmid": null,
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "full text"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "title": "How Sleep Works: Sleep Phases and Stages",
+      "authors": "National Heart, Lung, and Blood Institute",
+      "year": 2022,
+      "journal": "NHLBI, NIH",
+      "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+      "pmid": null,
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "full text"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "title": "About sleep's role in memory",
+      "authors": "Rasch B, Born J",
+      "year": 2013,
+      "journal": "Physiological Reviews",
+      "url": "https://doi.org/10.1152/physrev.00032.2012",
+      "pmid": "23589831",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "title": "Auditory closed-loop stimulation of the sleep slow oscillation enhances memory",
+      "authors": "Ngo HV, Martinetz T, Born J, Mölle M",
+      "year": 2013,
+      "journal": "Neuron",
+      "url": "https://doi.org/10.1016/j.neuron.2013.03.006",
+      "pmid": "23583623",
+      "evidence_type": "human experimental study",
+      "sample_size": "not stated in abstract",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "title": "Age-related changes in slow wave sleep and REM sleep and relationship with growth hormone and cortisol levels in healthy men",
+      "authors": "Van Cauter E, Leproult R, Plat L",
+      "year": 2000,
+      "journal": "JAMA",
+      "url": "https://doi.org/10.1001/jama.284.7.861",
+      "pmid": "10938176",
+      "evidence_type": "pooled cross-sectional laboratory data",
+      "sample_size": "149 men",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "title": "Slow-wave sleep and the risk of type 2 diabetes in humans",
+      "authors": "Tasali E, Leproult R, Ehrmann DA, Van Cauter E",
+      "year": 2008,
+      "journal": "Proceedings of the National Academy of Sciences",
+      "url": "https://doi.org/10.1073/pnas.0706446105",
+      "pmid": "18172212",
+      "evidence_type": "human experimental study",
+      "sample_size": "not stated in abstract",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "title": "Sleep drives metabolite clearance from the adult brain",
+      "authors": "Xie L, Kang H, Xu Q, et al.",
+      "year": 2013,
+      "journal": "Science",
+      "url": "https://doi.org/10.1126/science.1241224",
+      "pmid": "24136970",
+      "evidence_type": "animal experimental study (mice)",
+      "sample_size": "77 mice in clearance analysis",
+      "access": "full text"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "title": "Coupled electrophysiological, hemodynamic, and cerebrospinal fluid oscillations in human sleep",
+      "authors": "Fultz NE, Bonmassar G, Setsompop K, et al.",
+      "year": 2019,
+      "journal": "Science",
+      "url": "https://doi.org/10.1126/science.aax5440",
+      "pmid": "31672896",
+      "evidence_type": "human imaging study",
+      "sample_size": "13 participants",
+      "access": "full text"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "title": "Brain clearance is reduced during sleep and anesthesia",
+      "authors": "Miao A, Luo T, Hsieh B, et al.",
+      "year": 2024,
+      "journal": "Nature Neuroscience",
+      "url": "https://doi.org/10.1038/s41593-024-01638-y",
+      "pmid": "38741022",
+      "evidence_type": "animal experimental study (male mice)",
+      "sample_size": "varies by experiment",
+      "access": "full text"
+    },
+    {
+      "source_id": "S10",
+      "ref_number": 10,
+      "title": "Meta-analysis of quantitative sleep parameters from childhood to old age in healthy individuals: developing normative sleep values across the human lifespan",
+      "authors": "Ohayon MM, Carskadon MA, Guilleminault C, Vitiello MV",
+      "year": 2004,
+      "journal": "Sleep",
+      "url": "https://doi.org/10.1093/sleep/27.7.1255",
+      "pmid": "15586779",
+      "evidence_type": "meta-analysis",
+      "sample_size": "65 studies, 3,577 subjects",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S11",
+      "ref_number": 11,
+      "title": "Association between slow-wave sleep loss and incident dementia",
+      "authors": "Himali JJ, Baril AA, Cavuoto MG, et al.",
+      "year": 2023,
+      "journal": "JAMA Neurology",
+      "url": "https://doi.org/10.1001/jamaneurol.2023.3889",
+      "pmid": "37902739",
+      "evidence_type": "prospective cohort",
+      "sample_size": "346 participants",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S12",
+      "ref_number": 12,
+      "title": "Accuracy of three commercial wearable devices for sleep tracking in healthy adults",
+      "authors": "Robbins R, Weaver MD, Sullivan JP, et al.",
+      "year": 2024,
+      "journal": "Sensors",
+      "url": "https://doi.org/10.3390/s24206532",
+      "pmid": "39460013",
+      "evidence_type": "device validation study",
+      "sample_size": "35 adults",
+      "access": "full text"
+    },
+    {
+      "source_id": "S13",
+      "ref_number": 13,
+      "title": "Are wearable sleep-tracking devices reliable alternatives to polysomnography? A systematic review and meta-analysis",
+      "authors": "Agostinho M, Borges M, Pereira T, Borges DF, Soares JI",
+      "year": 2026,
+      "journal": "Behavioral Sleep Medicine",
+      "url": "https://doi.org/10.1080/15402002.2026.2673893",
+      "pmid": "42175611",
+      "evidence_type": "systematic review and meta-analysis",
+      "sample_size": "16 studies",
+      "access": "abstract only"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-DSR-001",
+      "claim": "Brain waves become slow, heartbeat and breathing fall to their lowest levels of the night, muscles relax, and you are hard to wake.",
+      "source_id": "S1",
+      "url": "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full page read; wording matches the NINDS stage 3 description."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-DSR-001",
+      "claim": "Most of it comes in the first half of the night.",
+      "source_id": "S1",
+      "url": "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full page read (NINDS); NHLBI (ref 2) says the same."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-DSR-001",
+      "claim": "A full cycle takes roughly 80 to 100 minutes.",
+      "source_id": "S2",
+      "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "NHLBI page read via summary tool; figure matches."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-DSR-001",
+      "claim": "Recently formed memories are reactivated during slow-wave sleep and reorganized for long-term storage, and the REM sleep that follows may stabilize them.",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1152/physrev.00032.2012",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; paraphrases the abstract. Theoretical account, not a single finding."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-DSR-001",
+      "claim": "Sounds delivered in step with the waves strengthened the slow-wave rhythm and improved the consolidation of declarative memory. Sounds delivered out of step had no effect.",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1016/j.neuron.2013.03.006",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. Sample size and effect size not in abstract and not stated in article; reviewer should add from full text."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-DSR-001",
+      "claim": "The amount of growth hormone a man secreted was associated with how much slow-wave sleep he got, independent of his age (149 healthy men aged 16 to 83).",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1001/jama.284.7.861",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; figures match abstract. Men only; association."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-DSR-001",
+      "claim": "Researchers suppressed slow-wave sleep all night without shortening total sleep. Insulin sensitivity fell markedly, and glucose tolerance got worse. The larger the loss of slow-wave sleep, the larger the drop in insulin sensitivity.",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1073/pnas.0706446105",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check 2026-12-15: full text still not retrievable (PMC browser check, publisher 403). Article states no figures; 'fell markedly' and 'without shortening total sleep' mirror the abstract's wording ('marked decreases', 'without any change in total sleep time'). The unverified word 'short' was removed from the follow-up sentence. Sample size, nights and effect size remain omitted."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-DSR-001",
+      "claim": "The suppression reduced delta power, the EEG frequency range that dominates deep sleep, and left other frequency bands unchanged.",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1073/pnas.0706446105",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; matches abstract wording."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-DSR-001",
+      "claim": "The fluid-filled space between brain cells expanded by about 60% during sleep or anesthesia, and amyloid-beta cleared about twice as fast in sleeping mice as in awake ones.",
+      "source_id": "S7",
+      "url": "https://doi.org/10.1126/science.1241224",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text (PMC author manuscript); figures match. Mice."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-DSR-001",
+      "claim": "During non-REM sleep, slow brain waves were followed by changes in blood flow and then by large waves of cerebrospinal fluid, roughly every 20 seconds, in the 13 people studied. The authors expect such flow to affect waste clearance, but they did not measure waste being removed.",
+      "source_id": "S8",
+      "url": "https://doi.org/10.1126/science.aax5440",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check 2026-12-15: full text now read (PMC author manuscript via NCBI E-utilities). Confirmed n=13 subjects with simultaneous EEG; CSF signal peak at 0.05 Hz, 'large waves of CSF inflow occur approximately every ~20 s'; authors write the CSF flow changes 'are expected to alter waste clearance', i.e. clearance was not measured."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-DSR-001",
+      "claim": "Clearance was markedly reduced, not increased, during sleep and anesthesia (male mice, small fluorescent dye). The authors note that larger molecules may behave differently.",
+      "source_id": "S9",
+      "url": "https://doi.org/10.1038/s41593-024-01638-y",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read on PMC; figure values not rendered. QA re-check 2026-12-15: Author Correction (Nat Neurosci 2024;27:1425) read; it replaces one incorrect source-data column for Fig. 3b and does not change the stated conclusions. Article quotes no figure from this paper."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-DSR-001",
+      "claim": "A meta-analysis of 65 studies covering 3,577 healthy people aged 5 to 102 found that the percentage of slow-wave sleep falls with age in adults.",
+      "source_id": "S10",
+      "url": "https://doi.org/10.1093/sleep/27.7.1255",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; figures match."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-DSR-001",
+      "claim": "Slow-wave sleep averaged 18.9% of sleep at ages 16 to 25 and 3.4% at ages 36 to 50. That is one sample of men.",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1001/jama.284.7.861",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check 2026-12-15: abstract re-read; 18.9% (ages 16-25) and 3.4% (ages 36-50) match exactly, men only, n=149. Full text not retrievable. The writer's inference about 'older scoring methods' was removed from the article."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-DSR-001",
+      "claim": "Some older adults may have no slow-wave sleep at all.",
+      "source_id": "S2",
+      "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "NHLBI page; matches."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-DSR-001",
+      "claim": "In 346 Framingham Heart Study participants aged 60 and older, each percentage decrease in slow-wave sleep per year was associated with a 27% higher risk of dementia over the following 17 years.",
+      "source_id": "S11",
+      "url": "https://doi.org/10.1001/jamaneurol.2023.3889",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; HR 1.27 (95% CI 1.06-1.54), 52 cases. Observational. QA re-check: wording changed from 'percentage-point drop' to the abstract's 'percentage decrease' to avoid an unverified unit interpretation."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-DSR-001",
+      "claim": "Consumer wearables estimate stages from signals such as movement, heart rate and temperature.",
+      "source_id": "S12",
+      "url": "https://doi.org/10.3390/s24206532",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text; the paper describes consumer sensing in general terms."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-DSR-001",
+      "claim": "In 35 healthy adults, the share of true deep sleep each device correctly labeled ranged from about 50% to about 80%. The study was funded by one of the manufacturers tested.",
+      "source_id": "S12",
+      "url": "https://doi.org/10.3390/s24206532",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text; deep-sleep sensitivity 50.5% to 79.5%; funded by Oura Ring Inc."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-DSR-001",
+      "claim": "A 2026 meta-analysis of wearable studies concluded that variable performance still limits these devices for detailed sleep-stage characterization.",
+      "source_id": "S13",
+      "url": "https://doi.org/10.1080/15402002.2026.2673893",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; matches the conclusion."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-DSR-011",
+    "VILO-WEA-008",
+    "VILO-SLP-018",
+    "VILO-HRV-013"
+  ],
+  "parent_article": null,
+  "sibling_article_ids": [
+    "VILO-DSR-011"
+  ],
+  "internal_links": [
+    {
+      "slug": "why-is-my-deep-sleep-low-after-8-hours",
+      "url": "/blog/why-is-my-deep-sleep-low-after-8-hours/",
+      "anchor": "why deep sleep can be low even after eight hours",
+      "placement": "body, keep reading",
+      "target_status": "RESEARCH_REQUIRED"
+    },
+    {
+      "slug": "how-accurate-are-wearable-sleep-stages",
+      "url": "/blog/how-accurate-are-wearable-sleep-stages/",
+      "anchor": "how accurate wearable sleep stages are",
+      "placement": "body, keep reading",
+      "target_status": "RESEARCH_REQUIRED"
+    },
+    {
+      "slug": "sleep-regularity-and-health",
+      "url": "/blog/sleep-regularity-and-health/",
+      "anchor": "What Is the Relationship Between Sleep Regularity and Health?",
+      "placement": "keep reading",
+      "target_status": "RESEARCH_REQUIRED"
+    },
+    {
+      "slug": "how-alcohol-affects-hrv-and-sleep",
+      "url": "/blog/how-alcohol-affects-hrv-and-sleep/",
+      "anchor": "How Does Alcohol Affect HRV and Sleep?",
+      "placement": "keep reading",
+      "target_status": "RESEARCH_REQUIRED"
+    }
+  ],
+  "internal_links_note": "All four targets are unpublished at draft time. Per AGENT.md section 3 step 2, remove or hold each link until its target is public.",
+  "faq": [
+    {
+      "question": "Is deep sleep the same as REM sleep?",
+      "answer": "No. Deep sleep is stage 3 of non-REM sleep, with slow brain waves and the lowest heart and breathing rates of the night. REM sleep has brain activity closer to wakefulness, faster and irregular breathing, and most vivid dreaming."
+    },
+    {
+      "question": "When during the night does deep sleep happen?",
+      "answer": "Mostly in the first half. Deep sleep comes in longer periods early in the night, while REM periods get longer toward morning."
+    },
+    {
+      "question": "Does deep sleep really clean the brain?",
+      "answer": "It is unproven. Mouse studies have reported both faster and slower clearance during sleep, and human imaging shows fluid waves during non-REM sleep without measuring waste removal."
+    },
+    {
+      "question": "Does deep sleep decrease with age?",
+      "answer": "Yes. Across 65 studies of healthy people, the percentage of slow-wave sleep declined with age in adults, and some older adults may have none."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "PUBLISHED",
+  "evidence_status": "pending_human_review",
+  "quality_report": {
+    "self_assessed": true,
+    "scores": {
+      "scientific_accuracy": {
+        "score": 21,
+        "max": 25,
+        "note": "Every claim traced to an opened source; 7 of 13 sources read as abstract only. QA pass removed two writer inferences."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "One meta-analysis, two human experiments, one cohort, two NIH pages; brain-clearance section rests on mouse studies; three sample sizes unverified and omitted."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers the question in the first paragraph and covers brain, body, timing, age and tracker meaning."
+      },
+      "originality": {
+        "score": 11,
+        "max": 15,
+        "note": "Sorts claims by evidence type and reports the 2024 contrary clearance study, which the competing pages read did not."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Direct answer block, descriptive headings, four self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; technical terms defined on first use."
+      }
+    },
+    "total": 84,
+    "minimum_target": 85,
+    "meets_minimum_target": false,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "word_count": 1145,
+    "word_count_scope": "article body from the short answer through the practical points; excludes title, dek, FAQ and references",
+    "known_gaps": [
+      "Reddit could not be accessed, so the community research dimension is incomplete; no Reddit content is used or characterized.",
+      "Full text not read for refs 3, 4, 5, 6, 10, 11, 13; sample and effect sizes for refs 4 and 6 are omitted from the article.",
+      "No numeric EEG definition of N3 and no typical percent-of-night figure, because StatPearls could not be opened.",
+      "All internal link targets are unpublished."
+    ],
+    "reviewer_priority_claims": [
+      "C7: slow-wave suppression and insulin sensitivity. Still abstract only; stated qualitatively with no figures.",
+      "C13: 18.9% and 3.4% match the abstract exactly; full text (scoring method, table) not read."
+    ],
+    "qa_pass": {
+      "date": "2026-12-15",
+      "summary": "Fultz 2019 full text read and claim confirmed with n and timing added; Miao 2024 correction read, no effect on claims; Van Cauter figures confirmed against abstract and scoring-method inference removed; Tasali kept qualitative, 'short' removed; Himali wording aligned with abstract."
+    }
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to publish all 20 drafts, given in chat on 2026-12-15)",
+    "approved_at": "2026-12-15",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Published on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-15",
+  "updated_at": "2026-12-15",
+  "published_at": "2026-12-15",
+  "content_hash": "2cf2bf4e86d06b4a290b54edd4a235e431d314385af02ac23266dcb341c7c798",
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-15",
+      "reason": "Initial publication",
+      "sources_added": [],
+      "sources_removed": [],
+      "reviewer": null,
+      "approval_status": "Owner-approved; scientific review pending"
+    }
+  ]
+}

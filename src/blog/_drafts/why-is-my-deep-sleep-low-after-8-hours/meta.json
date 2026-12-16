@@ -1,0 +1,676 @@
+{
+  "article_id": "VILO-DSR-011",
+  "title": "Why Is My Deep Sleep Low Even After Eight Hours?",
+  "slug": "why-is-my-deep-sleep-low-after-8-hours",
+  "meta_title": "Why Is My Deep Sleep Low Even After Eight Hours?",
+  "meta_description": "Eight hours of sleep does not guarantee a set amount of deep sleep. What research says about time awake, age, naps, caffeine, alcohol and tracker error.",
+  "category": "deep-sleep-rem",
+  "pillar": "deep-sleep-rem",
+  "cluster": "Sleep Stages",
+  "format": "real-world-signal",
+  "primary_query": "Why Is My Deep Sleep Low Even After Eight Hours?",
+  "secondary_queries": [
+    "why am I not getting enough deep sleep",
+    "low deep sleep on sleep tracker",
+    "does sleeping longer increase deep sleep",
+    "how much deep sleep is normal",
+    "does alcohol reduce deep sleep"
+  ],
+  "research_brief": "src/blog/_drafts/why-is-my-deep-sleep-low-after-8-hours/brief.md",
+  "body_markdown": "src/blog/_drafts/why-is-my-deep-sleep-low-after-8-hours/article.md",
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "sources": [
+    {
+      "source_id": 1,
+      "authors": "National Institute of Neurological Disorders and Stroke",
+      "title": "Brain Basics: Understanding Sleep",
+      "journal": "NINDS, National Institutes of Health",
+      "year": 2025,
+      "citation": "Last reviewed February 25, 2025",
+      "url": "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep",
+      "read_at": "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep",
+      "evidence_type": "guideline (official public education)",
+      "sample_size": null,
+      "access": "full text",
+      "notes": "Educational summary; no primary data."
+    },
+    {
+      "source_id": 2,
+      "authors": "Dijk DJ",
+      "title": "Regulation and functional correlates of slow wave sleep",
+      "journal": "Journal of Clinical Sleep Medicine",
+      "year": 2009,
+      "citation": "2009;5(2 Suppl):S6-S15",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2824213/",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2824213/",
+      "evidence_type": "narrative review of experimental studies",
+      "sample_size": "review; one cited study n=103",
+      "access": "full text",
+      "notes": "Journal supplement; author discloses pharmaceutical research support and consulting. PMID 19998869."
+    },
+    {
+      "source_id": 3,
+      "authors": "Ohayon MM, Carskadon MA, Guilleminault C, Vitiello MV",
+      "title": "Meta-analysis of quantitative sleep parameters from childhood to old age in healthy individuals: developing normative sleep values across the human lifespan",
+      "journal": "Sleep",
+      "year": 2004,
+      "citation": "2004;27(7):1255-1273",
+      "url": "https://doi.org/10.1093/sleep/27.7.1255",
+      "read_at": "https://www.med.upenn.edu/cbti/assets/user-content/documents/carskadonmeta-analysisresleepnorms.pdf",
+      "evidence_type": "meta-analysis",
+      "sample_size": "65 studies, 3,577 subjects",
+      "access": "full text (partial)",
+      "notes": "Abstract read via NCBI E-utilities (PMID 15586779). Full-text PDF text-extracted by script twice (2026-12-15 and QA pass); adult results passage read verbatim; figures not legible."
+    },
+    {
+      "source_id": 4,
+      "authors": "Boulos MI, Jairam T, Kendzerska T, Im J, Mekhael A, Murray BJ",
+      "title": "Normal polysomnography parameters in healthy adults: a systematic review and meta-analysis",
+      "journal": "The Lancet Respiratory Medicine",
+      "year": 2019,
+      "citation": "2019;7(6):533-543",
+      "url": "https://doi.org/10.1016/S2213-2600(19)30057-8",
+      "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=31006560&rettype=abstract&retmode=text",
+      "evidence_type": "systematic review and meta-analysis",
+      "sample_size": "169 studies, 5,273 participants",
+      "access": "abstract only",
+      "notes": "Normative N3 tables not accessible."
+    },
+    {
+      "source_id": 5,
+      "authors": "Robbins R, Weaver MD, Sullivan JP, Quan SF, Gilmore K, Shaw S, Benz A, Qadri S, Barger LK, Czeisler CA, Duffy JF",
+      "title": "Accuracy of Three Commercial Wearable Devices for Sleep Tracking in Healthy Adults",
+      "journal": "Sensors (Basel)",
+      "year": 2024,
+      "citation": "2024;24(20):6532",
+      "url": "https://doi.org/10.3390/s24206532",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11511193/",
+      "evidence_type": "experimental (device validation vs PSG)",
+      "sample_size": 35,
+      "access": "full text",
+      "notes": "QA pass: Tables 2 and 4, funding and conflict statements read directly from the PMC page text. Funded by Oura Ring Inc.; first author on Oura medical advisory board."
+    },
+    {
+      "source_id": 6,
+      "authors": "Schyvens AM, Peters B, Van Oost NC, Aerts JM, Masci F, Neven A, Dirix H, Wets G, Ross V, Verbraecken J",
+      "title": "A performance validation of six commercial wrist-worn wearable sleep-tracking devices for sleep stage scoring compared to polysomnography",
+      "journal": "SLEEP Advances",
+      "year": 2025,
+      "citation": "2025;6(2):zpaf021",
+      "url": "https://doi.org/10.1093/sleepadvances/zpaf021",
+      "read_at": "https://academic.oup.com/sleepadvances/article/6/2/zpaf021/8090472",
+      "evidence_type": "experimental (device validation vs PSG)",
+      "sample_size": 62,
+      "access": "full text (partial)",
+      "notes": "First 100,000 of about 165,000 characters read through a page summary tool, twice; second pass asked for verbatim table values. Direct fetch returns 403. Funding statement not seen."
+    },
+    {
+      "source_id": 7,
+      "authors": "Gardiner C, Weakley J, Burke LM, Roach GD, Sargent C, Maniar N, Townshend A, Halson SL",
+      "title": "The effect of caffeine on subsequent sleep: A systematic review and meta-analysis",
+      "journal": "Sleep Medicine Reviews",
+      "year": 2023,
+      "citation": "2023;69:101764",
+      "url": "https://doi.org/10.1016/j.smrv.2023.101764",
+      "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=36870101&rettype=abstract&retmode=text",
+      "evidence_type": "systematic review and meta-analysis",
+      "sample_size": "24 studies",
+      "access": "abstract only",
+      "notes": "No confidence intervals in the abstract."
+    },
+    {
+      "source_id": 8,
+      "authors": "Ebrahim IO, Shapiro CM, Williams AJ, Fenwick PB",
+      "title": "Alcohol and sleep I: effects on normal sleep",
+      "journal": "Alcoholism: Clinical and Experimental Research",
+      "year": 2013,
+      "citation": "2013;37(4):539-549",
+      "url": "https://doi.org/10.1111/acer.12006",
+      "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=23347102&rettype=abstract&retmode=text",
+      "evidence_type": "qualitative systematic review",
+      "sample_size": null,
+      "access": "abstract only",
+      "notes": "No pooled estimates."
+    },
+    {
+      "source_id": 9,
+      "authors": "Gardiner C, Weakley J, Burke LM, Roach GD, Sargent C, Maniar N, Huynh M, Miller DJ, Townshend A, Halson SL",
+      "title": "The effect of alcohol on subsequent sleep in healthy adults: A systematic review and meta-analysis",
+      "journal": "Sleep Medicine Reviews",
+      "year": 2025,
+      "citation": "2025;80:102030",
+      "url": "https://doi.org/10.1016/j.smrv.2024.102030",
+      "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=39631226&rettype=abstract&retmode=text",
+      "evidence_type": "systematic review and meta-analysis",
+      "sample_size": "27 studies",
+      "access": "abstract only",
+      "notes": "Abstract gives no pooled effect on N3 duration. Open-access PDF downloaded in the QA pass but its text could not be extracted, so the article stays within the abstract."
+    },
+    {
+      "source_id": 10,
+      "authors": "National Heart, Lung, and Blood Institute",
+      "title": "Sleep Apnea: Symptoms",
+      "journal": "NHLBI, National Institutes of Health",
+      "year": 2025,
+      "citation": "Last updated January 9, 2025",
+      "url": "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms",
+      "read_at": "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms",
+      "evidence_type": "guideline (official guidance)",
+      "sample_size": null,
+      "access": "full text",
+      "notes": "Symptom list only."
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-DSR-011",
+      "claim": "Deep sleep comes in longer periods during the first half of the night",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep"
+      ],
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed. Source wording used: 'occurs in longer periods during the first half of the night'. Page text read directly."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-DSR-011",
+      "claim": "the slow brain waves that define it are driven mainly by how long you were awake beforehand",
+      "source_id": [
+        2
+      ],
+      "url": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2824213/"
+      ],
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed against full text: SWA 'is primarily determined by time awake, almost independently of the circadian phase'. QA pass removed the earlier unsupported clause 'not on how long you stay asleep'."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-DSR-011",
+      "claim": "one large meta-analysis found the share of deep sleep falling with age [3], while a newer one did not [4]",
+      "source_id": [
+        3,
+        4
+      ],
+      "url": [
+        "https://doi.org/10.1093/sleep/27.7.1255",
+        "https://doi.org/10.1016/S2213-2600(19)30057-8"
+      ],
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed. [3] abstract and results passage; [4] abstract only (N3 change not significant). Presented as conflicting."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-DSR-011",
+      "claim": "device averages have sat as much as 43 minutes below or 44 minutes above the lab measurement",
+      "source_id": [
+        5,
+        6
+      ],
+      "url": [
+        "https://doi.org/10.3390/s24206532",
+        "https://doi.org/10.1093/sleepadvances/zpaf021"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed. [5] Table 4 read directly: 51 vs 94 min (Apple Watch Series 8). [6] Table 10 via summary tool, verbatim request: +44.44 min (Garmin Vivosmart 4), four-stage devices only."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-DSR-011",
+      "claim": "The drive to sleep builds with every hour you are awake and makes the sleep that follows deeper",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep"
+      ],
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed. Source: sleep drive 'gets stronger every hour you are awake and causes you to sleep longer and more deeply after a period without sleep'."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-DSR-011",
+      "claim": "it is determined primarily by time awake, and that its peak is lower in each successive non-REM period of the night",
+      "source_id": [
+        2
+      ],
+      "url": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2824213/"
+      ],
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed verbatim: 'both the rise rate and the maximum level of SWA decline across consecutive NREM episodes'."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-DSR-011",
+      "claim": "Our reading of these two sources is that the last hours of an eight-hour night add little deep sleep. That is an inference.",
+      "source_id": [
+        1,
+        2
+      ],
+      "url": [
+        "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2824213/"
+      ],
+      "evidence_type": "writer's inference",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "LABELLED AS INFERENCE IN THE TEXT (QA pass). No source was found that measures deep sleep by hour in seven- versus eight-hour sleepers; the Dijk review text was searched for such a statement and has none. Section heading softened to 'may not mean'."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-DSR-011",
+      "claim": "in adults the percentage of slow-wave sleep decreased \"at a rate of about 2% per decade of age\"",
+      "source_id": [
+        3
+      ],
+      "url": [
+        "https://doi.org/10.1093/sleep/27.7.1255"
+      ],
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed; now a direct quotation, so the unit is the source's own. Full sentence: 'percentage of SWS (n = 1544) linearly decreased at a rate of about 2% per decade of age'. Older scoring rules."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-DSR-011",
+      "claim": "reported a change of -0.1% per decade in the deep sleep percentage, which was not statistically significant. In the same analysis, total sleep time fell by 10.1 minutes and time awake during the night rose by 9.7 minutes per decade",
+      "source_id": [
+        4
+      ],
+      "url": [
+        "https://doi.org/10.1016/S2213-2600(19)30057-8"
+      ],
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY; figures are the abstract's: N3 -0.1% (95% CI -0.1 to 0.0), TST -10.1 min, WASO +9.7 min per decade. 'Time awake during the night' = wake after sleep onset."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-DSR-011",
+      "claim": "Naps, especially in the late afternoon or early evening, reduced slow-wave sleep at the start of the following night in lab studies",
+      "source_id": [
+        2
+      ],
+      "url": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2824213/"
+      ],
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed verbatim in full text. Primary study (Werth 1996) read as abstract: healthy young men, evening nap."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-DSR-011",
+      "claim": "A meta-analysis of 24 studies reported that caffeine reduced deep sleep by 11.4 minutes and total sleep time by 45 minutes",
+      "source_id": [
+        7
+      ],
+      "url": [
+        "https://doi.org/10.1016/j.smrv.2023.101764"
+      ],
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY; figures as stated in the abstract (deep sleep = N3 and N4, -11.4 min; TST -45 min)."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-DSR-011",
+      "claim": "most studies found more slow-wave sleep in the first half of the night after alcohol, along with more sleep disruption in the second half",
+      "source_id": [
+        8
+      ],
+      "url": [
+        "https://doi.org/10.1111/acer.12006"
+      ],
+      "evidence_type": "qualitative systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY, kept to its wording: 'The majority of studies ... confirm an increase in slow wave sleep (SWS) in the first half of the night'; 'an increase in sleep disruption in the second half of sleep'. The text states that only abstracts were read."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-DSR-011",
+      "claim": "A 2025 meta-analysis of 27 studies reports a delay in the onset of REM sleep and a reduction in its duration, starting at a low dose of approximately two standard drinks",
+      "source_id": [
+        9
+      ],
+      "url": [
+        "https://doi.org/10.1016/j.smrv.2024.102030"
+      ],
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY, kept to its wording (low dose <=0.50 g/kg 'or approximately two standard drinks'). Earlier wording 'clearest effect' removed."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-DSR-011",
+      "claim": "Neither abstract reports a reduction in deep sleep.",
+      "source_id": [
+        8,
+        9
+      ],
+      "url": [
+        "https://doi.org/10.1111/acer.12006",
+        "https://doi.org/10.1016/j.smrv.2024.102030"
+      ],
+      "evidence_type": "statement about the abstracts",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Factual statement about the two abstracts read. The earlier synthesis ('lab data do not show that it simply removes deep sleep') was removed in the QA pass."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-DSR-011",
+      "claim": "slow-wave sleep was negatively correlated with the number of awakenings, and the correlation persisted when age was taken into account",
+      "source_id": [
+        2
+      ],
+      "url": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2824213/"
+      ],
+      "evidence_type": "review (reporting a cross-sectional study)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed verbatim in full text, including group sizes 41, 31, 31 and age bands. The writer's summed total of 103 was removed. Primary study not read."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-DSR-011",
+      "claim": "Most hypnotics, including benzodiazepines and zolpidem-type drugs, reduce slow-wave sleep",
+      "source_id": [
+        2
+      ],
+      "url": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2824213/"
+      ],
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed verbatim ('in particular the benzodiazepines and the Z-drugs such as zolpidem and zopiclone, reduce SWS and SWA'). 2009 review."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-DSR-011",
+      "claim": "PSG scored about 95 minutes of deep sleep on average. One device matched that average, one read 15 minutes lower and one read 43 minutes lower. The devices labeled 50.5%, 61.7% and 79.5% of lab-scored deep sleep as deep, and most of the rest as light sleep",
+      "source_id": [
+        5
+      ],
+      "url": [
+        "https://doi.org/10.3390/s24206532"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed from Tables 2 and 4 read directly. Deep sleep: device 95/79/51 vs PSG 95/94/94 min. PSG-deep epochs labeled light: 19.9%, 34.8%, 48.3%."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-DSR-011",
+      "claim": "One of the manufacturers tested funded the study.",
+      "source_id": [
+        5
+      ],
+      "url": [
+        "https://doi.org/10.3390/s24206532"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed: 'This research was funded by Oura Ring Inc.'"
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-DSR-011",
+      "claim": "the five wrist devices that report four stages had average deep sleep errors from 25 minutes under to 44 minutes over the lab figure",
+      "source_id": [
+        6
+      ],
+      "url": [
+        "https://doi.org/10.1093/sleepadvances/zpaf021"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed via second summary-tool pass with verbatim values: -3.89, -2.19, +31.49, +44.44, -25.20 min; the sixth device (+73.20) merges N3 and REM and is excluded. Abstract: 62 adults. Matches the sibling accuracy article."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-DSR-011",
+      "claim": "The authors of the second study suggest the better-performing devices could track prolonged, significant changes in sleep stages",
+      "source_id": [
+        6
+      ],
+      "url": [
+        "https://doi.org/10.1093/sleepadvances/zpaf021"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed quote: 'could be effectively used to track prolonged and significant changes in sleep architecture'. A suggestion, not a tested result."
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-DSR-011",
+      "claim": "Frequent loud snoring, breathing that starts and stops, gasping during sleep, or daytime sleepiness are listed symptoms of sleep apnea and are reasons to see a clinician",
+      "source_id": [
+        10
+      ],
+      "url": [
+        "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms"
+      ],
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed against page text. 'Reasons to see a clinician' is the article's advice."
+    },
+    {
+      "claim_id": "C22",
+      "article_id": "VILO-DSR-011",
+      "claim": "polysomnography scored about 95 minutes on average in an eight-hour sleep period, with a standard deviation of about 35 minutes",
+      "source_id": [
+        5
+      ],
+      "url": [
+        "https://doi.org/10.3390/s24206532"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed, Table 4: PSG deep 95 (35), 94 (36), 94 (38); devices recorded an 8 h sleep episode."
+    },
+    {
+      "claim_id": "C23",
+      "article_id": "VILO-DSR-011",
+      "claim": "Probably not by much, though we found no study that tested this directly.",
+      "source_id": [
+        1,
+        2
+      ],
+      "url": [
+        "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2824213/"
+      ],
+      "evidence_type": "writer's inference",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "FAQ. Labelled as untested in the text; the cited sentences that follow are confirmed (see C1, C2)."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-DSR-001",
+    "VILO-WEA-008",
+    "VILO-SLP-009",
+    "VILO-CIR-007",
+    "VILO-HRV-013"
+  ],
+  "internal_links": [
+    {
+      "slug": "what-happens-during-deep-sleep",
+      "url": "/blog/what-happens-during-deep-sleep/",
+      "anchor": "what happens during deep sleep",
+      "placement": "body and Keep reading",
+      "relation": "parent/sibling (what the stage does)"
+    },
+    {
+      "slug": "how-accurate-are-wearable-sleep-stages",
+      "url": "/blog/how-accurate-are-wearable-sleep-stages/",
+      "anchor": "how accurate wearable sleep stages are",
+      "placement": "body and Keep reading",
+      "relation": "sibling (measurement accuracy)"
+    },
+    {
+      "slug": "why-am-i-tired-after-9-hours-of-sleep",
+      "url": "/blog/why-am-i-tired-after-9-hours-of-sleep/",
+      "anchor": "why you can feel tired after nine hours",
+      "placement": "body and Keep reading",
+      "relation": "related (long sleep, poor daytime function)"
+    },
+    {
+      "slug": "when-to-stop-drinking-coffee-before-bed",
+      "url": "/blog/when-to-stop-drinking-coffee-before-bed/",
+      "anchor": "when to stop drinking coffee before bed",
+      "placement": "body and Keep reading",
+      "relation": "related (caffeine timing)"
+    },
+    {
+      "slug": "how-alcohol-affects-hrv-and-sleep",
+      "url": "/blog/how-alcohol-affects-hrv-and-sleep/",
+      "anchor": "how alcohol affects HRV and sleep",
+      "placement": "body",
+      "relation": "related (alcohol and sleep)"
+    }
+  ],
+  "internal_links_note": "No link target is public yet (all are RESEARCH_REQUIRED in registry.json; how-alcohol-affects-hrv-and-sleep has no draft folder). Per AGENT.md section 3, hold or remove any link whose target is not public when this article is published.",
+  "parent_article": "VILO-DSR-001",
+  "sibling_article_ids": [
+    "VILO-DSR-001",
+    "VILO-WEA-008"
+  ],
+  "faq": [
+    {
+      "question": "How much deep sleep is normal for an adult?",
+      "answer": "There is no single target. In one lab study of 35 healthy adults aged 20 to 50, polysomnography scored about 95 minutes on average in an eight-hour sleep period, with a standard deviation of about 35 minutes, so healthy people differed widely [5]. Two meta-analyses disagree on whether the share of deep sleep falls with age in adults: one found a decline [3], the other no significant change [4]."
+    },
+    {
+      "question": "Does sleeping longer increase deep sleep?",
+      "answer": "Probably not by much, though we found no study that tested this directly. Deep sleep comes in longer periods in the first half of the night, and REM periods get longer later on [1]. The slow brain waves of deep sleep are driven mainly by time awake beforehand [2]."
+    },
+    {
+      "question": "Does alcohol reduce deep sleep?",
+      "answer": "The two abstracts we read do not report that. A 2013 review of studies in healthy volunteers reports that most studies found more slow-wave sleep in the first half of the night and more sleep disruption in the second half [8]. A 2025 meta-analysis reports delayed and reduced REM sleep from approximately two standard drinks [9]. We did not read either paper in full."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "PUBLISHED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "self_assessed": true,
+    "note": "Writer's self-assessment, not an independent review.",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "After the QA pass every figure was re-checked against its source; the one inference is labelled as such in the text, and the alcohol passage is limited to what two abstracts state."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "Unchanged: four sources are abstract only (4, 7, 8, 9) and the mechanism rests on a 2009 narrative review."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Scenario and direct answer inside the first 100 words; explanations map to what a tracker user can check."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "The alcohol correction is now weaker; the sleep-pressure explanation and error-in-minutes remain."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Short answer box, descriptive headings, terms defined, three self-contained FAQs."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; the explanations list is dense with numbers."
+      }
+    },
+    "total": 87,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "evidence_check_notes": "All ten sources opened on 2026-12-15 and re-opened in a QA pass the same day. Six read in full text (source 3: results passage from an extracted PDF; source 6: first 100,000 characters via a summary tool), four as abstracts only (4, 7, 8, 9). Source 5 tables read directly. Reddit could not be accessed; two other public forum threads are used only as anecdote (listed in brief.md, not in the reference list).",
+    "safety_check_notes": "No diagnosis from wearable data; a low reading is described as not evidence of a problem; associations are labeled; medication bullet tells readers not to stop prescribed medicine; apnea symptoms directed to a clinician; no claim about any Vilo product; no device brand named.",
+    "word_count": 1064,
+    "word_count_scope": "article body from the opening scenario to the end of the last body section; excludes title, dek, FAQ and references",
+    "open_issues": [
+      "Sources 4, 7, 8 and 9 read as abstracts only; the text says so for the two alcohol papers.",
+      "The last-hours statement is an inference and is labelled as one in the article.",
+      "Ohayon (decline) and Boulos (no significant change) conflict on age; presented as conflicting, not resolved.",
+      "Schyvens values came through a summarizing fetch tool (two passes, verbatim request); the publisher blocks direct fetch.",
+      "Dijk 2009 is a narrative review in a journal supplement with industry disclosures.",
+      "Reddit research could not be done from this environment."
+    ],
+    "qa_pass": "2026-12-15: flagged claims re-checked; citations renumbered (Boulos is now 4, Robbins 5, Schyvens 6)."
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to publish all 20 drafts, given in chat on 2026-12-15)",
+    "approved_at": "2026-12-15",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Published on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-15",
+  "updated_at": "2026-12-15",
+  "published_at": "2026-12-15",
+  "content_hash": "1188a192ad38a02e1835081c2c87d20fc0f215f94c4dac47a27a5a4b57f412f0",
+  "content_hash_algorithm": "sha256 of article.md",
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-15",
+      "reason": "Initial publication",
+      "sources_added": [],
+      "sources_removed": [],
+      "reviewer": null,
+      "approval_status": "Owner-approved; scientific review pending"
+    }
+  ]
+}

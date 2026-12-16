@@ -1,0 +1,560 @@
+{
+  "article_id": "VILO-STR-019",
+  "title": "Why Is My HRV Low When I Don't Feel Stressed?",
+  "slug": "why-is-my-hrv-low-when-i-dont-feel-stressed",
+  "meta_title": "Why Is My HRV Low When I Don't Feel Stressed?",
+  "meta_description": "HRV tracks how your nervous system drives your heart, not how you feel. Alcohol, training, short sleep, illness, cycle phase and age all lower it.",
+  "category": "stress",
+  "pillar": "stress",
+  "cluster": "Stress Signals",
+  "format": "real-world-signal",
+  "primary_query": "Why is my HRV low when I don't feel stressed?",
+  "secondary_queries": [
+    "low HRV but not stressed",
+    "why does my ring say I'm stressed when I feel fine",
+    "what lowers HRV besides stress",
+    "does HRV measure stress",
+    "is low HRV bad if I feel fine",
+    "physiological stress vs psychological stress wearable"
+  ],
+  "research_brief": "src/blog/_drafts/why-is-my-hrv-low-when-i-dont-feel-stressed/brief.md",
+  "body_markdown": "src/blog/_drafts/why-is-my-hrv-low-when-i-dont-feel-stressed/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "authors": "Shaffer F, Ginsberg JP",
+      "title": "An Overview of Heart Rate Variability Metrics and Norms",
+      "journal": "Frontiers in Public Health",
+      "year": 2017,
+      "url": "https://doi.org/10.3389/fpubh.2017.00258",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "full text (PMC5624990; first 100,000 characters via fetch tool)"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "authors": "Martinez GJ, Grover T, Mattingly SM, Mark G, D'Mello S, Aledavood T, Akbar F, Robles-Granda P, Striegel A",
+      "title": "Alignment Between Heart Rate Variability From Fitness Trackers and Perceived Stress: Perspectives From a Large-Scale In Situ Longitudinal Study of Information Workers",
+      "journal": "JMIR Human Factors",
+      "year": 2022,
+      "url": "https://doi.org/10.2196/33754",
+      "evidence_type": "observational longitudinal field study",
+      "sample_size": "657 information workers; 14,695 EMAs",
+      "access": "full text (fetch-tool extraction, then key figures re-checked in the raw Europe PMC full-text XML)"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "authors": "Hughes L",
+      "title": "Which Day of the Week Are Oura Members Most Stressed?",
+      "journal": "Oura Blog",
+      "year": 2024,
+      "url": "https://ouraring.com/blog/oura-member-data-reveals-surprising-weekly-stress-patterns/",
+      "evidence_type": "vendor blog",
+      "sample_size": null,
+      "access": "full page"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "authors": "Kim HG, Cheon EJ, Bai DS, Lee YH, Koo BH",
+      "title": "Stress and Heart Rate Variability: A Meta-Analysis and Review of the Literature",
+      "journal": "Psychiatry Investigation",
+      "year": 2018,
+      "url": "https://doi.org/10.30773/pi.2017.08.17",
+      "evidence_type": "literature review (no pooled estimates)",
+      "sample_size": "37 studies",
+      "access": "full text (PMC5900369 via fetch tool)"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "authors": "Siepe BS, Tutunji R, Rieble CL, Proppert RKK, Fried EI",
+      "title": "Associations between ecological momentary assessment and passive sensor data in a large student sample",
+      "journal": "Journal of Psychopathology and Clinical Science",
+      "year": 2025,
+      "url": "https://doi.org/10.1037/abn0001013",
+      "evidence_type": "observational cohort",
+      "sample_size": "781 students",
+      "access": "abstract"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "authors": "Pietilä J, Helander E, Korhonen I, Myllymäki T, Kujala UM, Lindholm H",
+      "title": "Acute Effect of Alcohol Intake on Cardiovascular Autonomic Regulation During the First Hours of Sleep in a Large Real-World Sample of Finnish Employees: Observational Study",
+      "journal": "JMIR Mental Health",
+      "year": 2018,
+      "url": "https://doi.org/10.2196/mental.9519",
+      "evidence_type": "observational, within-subject",
+      "sample_size": "4,098 employees",
+      "access": "abstract"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "authors": "Myllymäki T, Rusko H, Syväoja H, Juuti T, Kinnunen ML, Kyröläinen H",
+      "title": "Effects of exercise intensity and duration on nocturnal heart rate variability and sleep quality",
+      "journal": "European Journal of Applied Physiology",
+      "year": 2012,
+      "url": "https://doi.org/10.1007/s00421-011-2034-9",
+      "evidence_type": "experimental (within-subject)",
+      "sample_size": "14 healthy men",
+      "access": "abstract"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "authors": "Zhang S, Niu X, Ma J, Wei X, Zhang J, Du W",
+      "title": "Effects of sleep deprivation on heart rate variability: a systematic review and meta-analysis",
+      "journal": "Frontiers in Neurology",
+      "year": 2025,
+      "url": "https://doi.org/10.3389/fneur.2025.1556784",
+      "evidence_type": "systematic review and meta-analysis of RCTs",
+      "sample_size": "11 RCTs, 549 participants (4 trials for RMSSD)",
+      "access": "full text (fetch-tool extraction, then key figures re-checked in the raw Europe PMC full-text XML)"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "authors": "Hirten RP, Danieletto M, Tomalin L, et al.",
+      "title": "Use of Physiological Data From a Wearable Device to Identify SARS-CoV-2 Infection and Symptoms and Predict COVID-19 Diagnosis: Observational Study",
+      "journal": "Journal of Medical Internet Research",
+      "year": 2021,
+      "url": "https://doi.org/10.2196/26107",
+      "evidence_type": "prospective observational",
+      "sample_size": "297 health care workers; 13 diagnosed",
+      "access": "full text (fetch-tool extraction, then key figures re-checked in the raw Europe PMC full-text XML)"
+    },
+    {
+      "source_id": "S10",
+      "ref_number": 10,
+      "authors": "Williams DP, Koenig J, Carnevali L, Sgoifo A, Jarczok MN, Sternberg EM, Thayer JF",
+      "title": "Heart rate variability and inflammation: A meta-analysis of human studies",
+      "journal": "Brain, Behavior, and Immunity",
+      "year": 2019,
+      "url": "https://doi.org/10.1016/j.bbi.2019.03.009",
+      "evidence_type": "meta-analysis",
+      "sample_size": "51 studies",
+      "access": "abstract"
+    },
+    {
+      "source_id": "S11",
+      "ref_number": 11,
+      "authors": "Castro-Sepulveda M, Cerda-Kohler H, Pérez-Luco C, Monsalves M, Andrade DC, Zbinden-Foncea H, Báez-San Martín E, Ramírez-Campillo R",
+      "title": "Hydration status after exercise affect resting metabolic rate and heart rate variability",
+      "journal": "Nutrición Hospitalaria",
+      "year": 2015,
+      "url": "https://doi.org/10.3305/nh.2015.31.3.8523",
+      "evidence_type": "small parallel-group experiment",
+      "sample_size": "14 college athletes (7 per group)",
+      "access": "abstract"
+    },
+    {
+      "source_id": "S12",
+      "ref_number": 12,
+      "authors": "Schmalenberger KM, Eisenlohr-Moul TA, Würth L, Schneider E, Thayer JF, Ditzen B, Jarczok MN",
+      "title": "A Systematic Review and Meta-Analysis of Within-Person Changes in Cardiac Vagal Activity across the Menstrual Cycle: Implications for Female Health and Future Studies",
+      "journal": "Journal of Clinical Medicine",
+      "year": 2019,
+      "url": "https://doi.org/10.3390/jcm8111946",
+      "evidence_type": "systematic review and meta-analysis",
+      "sample_size": "37 studies, 1,004 individuals",
+      "access": "abstract"
+    },
+    {
+      "source_id": "S13",
+      "ref_number": 13,
+      "authors": "Natarajan A, Pantelopoulos A, Emir-Farinas H, Natarajan P",
+      "title": "Heart rate variability with photoplethysmography in 8 million individuals: a cross-sectional study",
+      "journal": "The Lancet Digital Health",
+      "year": 2020,
+      "url": "https://doi.org/10.1016/S2589-7500(20)30246-6",
+      "evidence_type": "cross-sectional",
+      "sample_size": "8,203,261 Fitbit users",
+      "access": "abstract"
+    },
+    {
+      "source_id": "S14",
+      "ref_number": 14,
+      "authors": "Cleveland Clinic",
+      "title": "Heart Rate Variability (HRV)",
+      "journal": "Cleveland Clinic Health Library",
+      "year": null,
+      "url": "https://my.clevelandclinic.org/health/symptoms/21773-heart-rate-variability-hrv",
+      "evidence_type": "medical reference page",
+      "sample_size": null,
+      "access": "full page"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-STR-019",
+      "claim": "It measures how much the timing between your heartbeats varies, and RMSSD, a widely used HRV formula, mainly reflects the parasympathetic (\"rest and digest\") branch of your nervous system.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3389/fpubh.2017.00258",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; definition near-verbatim; review calls RMSSD 'the primary time-domain measure used to estimate the vagally mediated changes'. QA pass: the earlier uncited phrase 'the formula many wearables use' was removed."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-STR-019",
+      "claim": "When 657 information workers wore a fitness tracker for eight weeks, HRV explained about 1% of the variation in how stressed they said they felt.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.2196/33754",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: re-checked against the PubMed abstract and the raw Europe PMC full text. '657 participants', '8 weeks', 'average of 1% (SD 0.5%; marginal R2)', 'information workers' all verbatim. HRV windows ran from 5 minutes to 24 hours around daytime surveys on a wrist band (Garmin vivosmart 3); this is not an overnight ring average."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-STR-019",
+      "claim": "Oura, for example, describes stressed time as periods when the body shows signs such as lower-than-usual HRV and a quicker resting pulse, and says workouts, alcohol and heavy meals produce those signs too.",
+      "source_id": "S3",
+      "url": "https://ouraring.com/blog/oura-member-data-reveals-surprising-weekly-stress-patterns/",
+      "evidence_type": "vendor blog",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page read; matches. Vendor statement about its own feature."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-STR-019",
+      "claim": "A review of 37 studies found that when people were put under psychological stress, the most common HRV change was a drop in parasympathetic activity. The same review called the results inconsistent and noted that breathing, posture, age, alcohol and medication also change HRV.",
+      "source_id": "S4",
+      "url": "https://doi.org/10.30773/pi.2017.08.17",
+      "evidence_type": "literature review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read via fetch tool; 'most frequently reported factor ... low parasympathetic activity'; 'inconsistent'; confounder list matches. Paper is titled a meta-analysis but reports no pooled estimate, so the article says 'review'."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-STR-019",
+      "claim": "In that study, participants wore a Garmin band and answered 14,695 short surveys. HRV explained an average of 1% of the variance in reported stress, and 2.2% in the best case. The authors concluded that wearable HRV \"should not be considered a proxy for perceived stress\".",
+      "source_id": "S2",
+      "url": "https://doi.org/10.2196/33754",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: numbers and quote verbatim in the abstract; 'Garmin vivosmart 3 fitness band' confirmed in raw full text. 2.2% is the 8 AM to 6 PM window in the main study."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-STR-019",
+      "claim": "In a three-month study of students wearing a Garmin tracker, the device's stress measure and self-reported stress \"did not overlap for most individuals\".",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1037/abn0001013",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; 781 students, 3 months, Garmin vivosmart 4; quote verbatim from the abstract."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-STR-019",
+      "claim": "In 4,098 Finnish employees, each compared with their own alcohol-free nights, drinking was followed by lower parasympathetic activity during the first three hours of sleep. The effect grew with the dose and was present even at low intake (up to 0.25 g of alcohol per kg of body weight).",
+      "source_id": "S6",
+      "url": "https://doi.org/10.2196/mental.9519",
+      "evidence_type": "observational, within-subject",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; 'dose-dependently ... decreased parasympathetic regulation', low intake <=0.25 g/kg, all P<.001. Self-reported intake; industry-employed co-authors."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-STR-019",
+      "claim": "Fourteen healthy men ran at 6 p.m. on separate days. After 90 minutes of moderate running, HRV that night was lower than on a rest day. Their sleep quality did not change.",
+      "source_id": "S7",
+      "url": "https://doi.org/10.1007/s00421-011-2034-9",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; matches (nocturnal HRV lower after 90-min exercise day vs control, p<0.01; no effect on actigraphic or subjective sleep quality). 'Rest day' = the study's control day."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-STR-019",
+      "claim": "A meta-analysis of sleep-deprivation trials found lower RMSSD after sleep loss, but the evidence is weak: four small trials reported that measure, the pooled effect was small, and its confidence interval reached zero. The trials removed between a few hours and 72 hours of sleep, so they say little about one ordinary short night.",
+      "source_id": "S8",
+      "url": "https://doi.org/10.3389/fneur.2025.1556784",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: raw full text re-checked. RMSSD SMD -0.24, 95% CI -0.47 to -0.00, four studies (forest plot); authors call the effect 'relatively modest'; one included trial used 72 h total deprivation. Numbers removed from the article and the finding stated qualitatively with its uncertainty. Bibliographic detail confirmed from the PubMed record: Front Neurol. 2025;16:1556784."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-STR-019",
+      "claim": "Among 297 health care workers wearing an Apple Watch, the day-to-night swing in HRV (the amplitude of its 24-hour pattern, measured as SDNN) was smaller in the seven days before and after a COVID-19 diagnosis than in uninfected periods. Average HRV did not differ significantly, and only 13 participants were diagnosed.",
+      "source_id": "S9",
+      "url": "https://doi.org/10.2196/26107",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: raw full text re-checked. 297 enrolled; 13/297 positive PCR; circadian SDNN amplitude 0.29 ms (7 days before) and 1.22 ms (7 days after) vs 5.31 ms uninfected, both P=.01; MESOR (average level) not significantly different (P=.13 and .17). 'Flattened' replaced with a literal description; heading changed to 'An infection, possibly'. The paper's CI for the 0.29 ms estimate is wide; values are not quoted in the article. Self-reported diagnosis."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-STR-019",
+      "claim": "More broadly, a meta-analysis of 51 studies found that lower HRV generally goes with higher markers of inflammation. That is an association, not proof that one causes the other.",
+      "source_id": "S10",
+      "url": "https://doi.org/10.1016/j.bbi.2019.03.009",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; 'generally showed negative associations'. Effect sizes not seen. Mostly chronic or baseline inflammation markers, not acute infection."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-STR-019",
+      "claim": "In 14 college athletes who lost about 3.4% of body mass through exercise, those who did not rehydrate had lower HRV four hours later, and those who did rehydrate did not.",
+      "source_id": "S11",
+      "url": "https://doi.org/10.3305/nh.2015.31.3.8523",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; 7 per group; 'only dehydration group showed a significant reduction in heart rate variability'. HRV metric not named in the abstract. Weak evidence, stated as such in the article."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-STR-019",
+      "claim": "A meta-analysis of 37 studies found vagally mediated HRV lower in the luteal phase (after ovulation) than in the follicular phase.",
+      "source_id": "S12",
+      "url": "https://doi.org/10.3390/jcm8111946",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; 'significant CVA decrease from the follicular to luteal phase' (37 studies, 1,004 individuals). Consistent with sibling draft VILO-WH-006."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-STR-019",
+      "claim": "In a one-day snapshot of 8.2 million Fitbit users, HRV was lower at older ages. One parasympathetic measure (high-frequency power, 6 to 7 a.m.) was about 82% lower in men and 81% lower in women at age 60 than at 20.",
+      "source_id": "S13",
+      "url": "https://doi.org/10.1016/S2589-7500(20)30246-6",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only, re-read: 8,203,261 users, data from one day; HF power at 0600-0700 h 'decreased by a factor of 82.0%' (men) and 80.9% (women) from age 20 to 60. Wording now marks it as cross-sectional. Fitbit-funded."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-STR-019",
+      "claim": "Cleveland Clinic notes that low HRV can be a sign of health problems, including heart conditions, and lists anxiety and depression among the things that affect it. It also says an EKG is more accurate than a smartwatch and that a healthcare provider is the best source for understanding your number.",
+      "source_id": "S14",
+      "url": "https://my.clevelandclinic.org/health/symptoms/21773-heart-rate-variability-hrv",
+      "evidence_type": "medical reference",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page read twice; quotes match. The page gives no time threshold for seeking care. QA pass: the article's 'several weeks' advice is now labelled in the text as Vilo's own rule of thumb, not a clinical guideline."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-STR-019",
+      "claim": "In 8.2 million Fitbit users, HRV varied strongly with age and time of day (FAQ).",
+      "source_id": "S13",
+      "url": "https://doi.org/10.1016/S2589-7500(20)30246-6",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; 'HRV metrics decrease with age' and 'strong diurnal variation'."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-HRV-004",
+    "VILO-STR-005",
+    "VILO-REC-003",
+    "VILO-HRV-013",
+    "VILO-WH-006"
+  ],
+  "parent_article_id": null,
+  "sibling_article_ids": [
+    "VILO-STR-005",
+    "VILO-STR-014"
+  ],
+  "internal_links": [
+    {
+      "slug": "how-alcohol-affects-hrv-and-sleep",
+      "url": "/blog/how-alcohol-affects-hrv-and-sleep/",
+      "anchor": "how alcohol affects HRV and sleep",
+      "placement": "body and Keep reading",
+      "target_status": "RESEARCH_REQUIRED"
+    },
+    {
+      "slug": "how-hrv-changes-during-the-menstrual-cycle",
+      "url": "/blog/how-hrv-changes-during-the-menstrual-cycle/",
+      "anchor": "how HRV changes during the menstrual cycle",
+      "placement": "body",
+      "target_status": "RESEARCH_REQUIRED"
+    },
+    {
+      "slug": "why-does-my-wearable-show-stress-after-eating",
+      "url": "/blog/why-does-my-wearable-show-stress-after-eating/",
+      "anchor": "why a wearable shows stress after eating",
+      "placement": "body and Keep reading",
+      "target_status": "RESEARCH_REQUIRED"
+    },
+    {
+      "slug": "what-is-heart-rate-variability",
+      "url": "/blog/what-is-heart-rate-variability/",
+      "anchor": "what heart rate variability actually measures",
+      "placement": "body and Keep reading",
+      "target_status": "RESEARCH_REQUIRED"
+    },
+    {
+      "slug": "why-is-my-recovery-score-low-after-good-sleep",
+      "url": "/blog/why-is-my-recovery-score-low-after-good-sleep/",
+      "anchor": "Why Is My Recovery Score Low After a Good Night's Sleep?",
+      "placement": "Keep reading",
+      "target_status": "RESEARCH_REQUIRED"
+    }
+  ],
+  "internal_links_note": "All targets are registry entries that are not yet public (several have drafts). Per AGENT.md section 3, remove or hold these links at publish time until the targets are live.",
+  "faq": [
+    {
+      "question": "Can my body be stressed when I feel calm?",
+      "answer": "In the wearable's sense, yes. Its \"stress\" is a physical pattern (lower HRV, faster pulse) that exercise, alcohol, a heavy meal or an illness can produce without any worry. Whether you are under emotional strain you have not noticed is a different question, and HRV cannot answer it: in field studies it explained about 1% of the variation in felt stress."
+    },
+    {
+      "question": "Is a consistently low HRV a health problem?",
+      "answer": "Not by itself. HRV falls with age and differs widely between people, so a low number can be normal for you. Low HRV is linked with some health conditions in groups of people, but a wearable reading is not a diagnosis. If yours stays well below your own usual range for several weeks with no explanation (our rule of thumb, not a clinical threshold), or you have symptoms, talk to a clinician."
+    },
+    {
+      "question": "Should I compare my HRV with other people's?",
+      "answer": "No. In 8.2 million Fitbit users, HRV varied strongly with age and time of day, and the formula and recording length change the value. Your own trend on one device is the useful comparison."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "PUBLISHED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "self_assessed": true,
+    "note": "Writer's self-assessment, not a review. A human must verify the ledger.",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 21,
+        "max": 25,
+        "note": "Claims kept to what abstracts and full texts state. After the QA pass the flagged items were re-checked in raw full text: the Hirten paraphrase was replaced with a literal description, the sleep finding is stated qualitatively with its uncertainty, and the clinician timing is labelled as a rule of thumb."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "Two large field studies and three meta-analyses carry the main points; hydration and training rest on n=14 studies; seven of fourteen sources read as abstract only."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers the exact mismatch question, then the follow-ups seen in forums (is the device wrong, is my number too low, should I worry)."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Quantifies the HRV versus felt-stress gap with field studies not cited in the competing pages seen, and declines the unsupported 'hidden stress' claim; the cause list itself is familiar."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Answer begins within the first 60 words; descriptive headings; three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 8,
+        "max": 10,
+        "note": "Plain language and short paragraphs; the causes section is dense with study details."
+      }
+    },
+    "total": 86,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "Every cited source was opened (full text or abstract, as recorded) and every cited sentence matched against it. Pass is provisional: seven sources were abstract only, and full texts were read through a fetch tool that returns a model-generated extraction of the first 100,000 characters.",
+    "safety_check": "pass",
+    "safety_check_note": "No diagnosis from wearable data; persistent low HRV framed as a reason to ask a clinician, not a finding; symptoms routed to a clinician regardless of HRV; associations labelled as associations; no medication advice; no Vilo product claims.",
+    "word_count": {
+      "body": 1098,
+      "counting": "article.md from the dek to the end of 'What to check before you worry', including dek and citation markers; excludes title, FAQ and references",
+      "format_range": "700-1100"
+    },
+    "known_limitations": [
+      "Reddit could not be fetched; community context comes from one WHOOP community thread and one Suunto forum thread, neither cited in the article.",
+      "Siepe 2025, Pietilä 2018, Myllymäki 2012, Williams 2019, Castro-Sepulveda 2015, Schmalenberger 2019 and Natarajan 2020 were read as abstracts only.",
+      "Medication and caffeine effects were not researched and are not covered.",
+      "The Polar competitor article could not be opened (404), so the content-gap judgement rests on the other results seen.",
+      "The two field studies of HRV versus felt stress used wrist-tracker data around daytime surveys, not overnight ring HRV.",
+      "The sleep evidence is experimental sleep deprivation in four small trials with a borderline pooled effect; the article says so.",
+      "No research-based threshold exists for how long a low wearable HRV should persist before seeing a clinician; the article labels its 'several weeks' advice as a rule of thumb."
+    ],
+    "qa_pass": {
+      "date": "2026-12-15",
+      "note": "Flagged claims re-opened. Martinez, Hirten and Zhang figures confirmed in raw full-text XML; Zhang volume confirmed in the PubMed record; wording corrected or softened where the earlier text was a paraphrase or overstated certainty."
+    }
+  },
+  "created_at": "2026-12-15",
+  "updated_at": "2026-12-15",
+  "published_at": "2026-12-15",
+  "content_hash": "b26b3da2113bc6762897d627d05baf1d55ff6d93338a136b0c33d77d6f3cdfe0",
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-15",
+      "reason": "Initial draft",
+      "sources_added": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14"
+      ],
+      "sources_removed": [],
+      "reviewer": null,
+      "approval_status": "DRAFT_READY"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-15",
+      "reason": "Initial publication",
+      "sources_added": [],
+      "sources_removed": [],
+      "reviewer": null,
+      "approval_status": "Owner-approved; scientific review pending"
+    }
+  ],
+  "approval": {
+    "approved_by": "Site owner (instruction to publish all 20 drafts, given in chat on 2026-12-15)",
+    "approved_at": "2026-12-15",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Published on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  }
+}

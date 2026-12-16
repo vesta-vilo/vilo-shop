@@ -1,0 +1,503 @@
+{
+  "article_id": "VILO-REC-015",
+  "title": "Does Exercise Timing Affect Sleep?",
+  "slug": "does-exercise-timing-affect-sleep",
+  "meta_title": "Does Exercise Timing Affect Sleep? What Studies Show",
+  "meta_description": "Evening exercise rarely hurts sleep in lab trials. In wearable data, hard sessions ending within four hours of sleep were linked to later, shorter sleep.",
+  "category": "recovery",
+  "pillar": "recovery",
+  "cluster": "Training and Sleep",
+  "format": "evidence-brief",
+  "primary_query": "Does exercise timing affect sleep?",
+  "secondary_queries": [
+    "is it bad to work out before bed",
+    "how long before bed should you stop exercising",
+    "does evening exercise affect sleep",
+    "morning vs evening exercise for sleep",
+    "high heart rate at night after evening workout"
+  ],
+  "research_brief": "src/blog/_drafts/does-exercise-timing-affect-sleep/brief.md",
+  "body_markdown": "src/blog/_drafts/does-exercise-timing-affect-sleep/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "title": "Effects of Evening Exercise on Sleep in Healthy Participants: A Systematic Review and Meta-Analysis",
+      "authors": "Stutz J, Eiholzer R, Spengler CM",
+      "year": 2019,
+      "journal": "Sports Medicine",
+      "url": "https://doi.org/10.1007/s40279-018-1015-0",
+      "pmid": "30374942",
+      "evidence_type": "systematic review and meta-analysis",
+      "sample_size": "23 studies, 275 participants",
+      "access": "full text"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "title": "Dose-response relationship between evening exercise and sleep",
+      "authors": "Leota J, Presby DM, Le F, Czeisler MÉ, Mascaro L, Capodilupo ER, Wiley JF, Drummond SPA, Rajaratnam SMW, Facer-Childs ER",
+      "year": 2025,
+      "journal": "Nature Communications",
+      "url": "https://doi.org/10.1038/s41467-025-58271-x",
+      "pmid": "40234380",
+      "evidence_type": "retrospective observational cohort (wearable data)",
+      "sample_size": "14,689 adults; 4,084,354 person-nights",
+      "access": "full text"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "title": "The effects of evening high-intensity exercise on sleep in healthy adults: A systematic review and meta-analysis",
+      "authors": "Frimpong E, Mograss M, Zvionow T, Dang-Vu TT",
+      "year": 2021,
+      "journal": "Sleep Medicine Reviews",
+      "url": "https://doi.org/10.1016/j.smrv.2021.101535",
+      "pmid": "34416428",
+      "evidence_type": "systematic review and meta-analysis",
+      "sample_size": "15 studies, 194 participants",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "title": "Different Intensities of Evening Exercise on Sleep in Healthy Adults: A Systematic Review and Network Meta-Analysis",
+      "authors": "Yue T, Liu X, Gao Q, Wang Y",
+      "year": 2022,
+      "journal": "Nature and Science of Sleep",
+      "url": "https://doi.org/10.2147/NSS.S388863",
+      "pmid": "36540196",
+      "evidence_type": "systematic review and network meta-analysis",
+      "sample_size": "28 studies, 325 participants",
+      "access": "full text"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "title": "Effects of morning versus evening exercise on sleep: a systematic review of comparative studies with a meta-analysis of randomized controlled trials",
+      "authors": "Souabni M, Del Sordo GC, Saurel M, Peyrel P, Giacomoni M, Souabni MJ, Davenne D, Gabriel BM, St-Onge MP, Saidi O",
+      "year": 2026,
+      "journal": "Sleep Medicine Reviews",
+      "url": "https://doi.org/10.1016/j.smrv.2026.102358",
+      "pmid": "42632303",
+      "evidence_type": "systematic review with meta-analysis of RCTs",
+      "sample_size": "25 studies; 16 RCTs pooled",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "title": "Human circadian phase-response curves for exercise",
+      "authors": "Youngstedt SD, Elliott JA, Kripke DF",
+      "year": 2019,
+      "journal": "The Journal of Physiology",
+      "url": "https://doi.org/10.1113/JP276943",
+      "pmid": "30784068",
+      "evidence_type": "human laboratory experimental study",
+      "sample_size": "99 adults",
+      "access": "full text (abstract and methods read)"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "title": "The effects of physical activity on sleep: a meta-analytic review",
+      "authors": "Kredlow MA, Capozzoli MC, Hearon BA, Calkins AW, Otto MW",
+      "year": 2015,
+      "journal": "Journal of Behavioral Medicine",
+      "url": "https://doi.org/10.1007/s10865-015-9617-6",
+      "pmid": "25596964",
+      "evidence_type": "meta-analysis",
+      "sample_size": "66 studies",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "title": "Sleep Deprivation and Deficiency: Healthy Sleep Habits",
+      "authors": "National Heart, Lung, and Blood Institute",
+      "year": 2022,
+      "journal": "NHLBI, NIH",
+      "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits",
+      "pmid": null,
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "full text"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-REC-015",
+      "claim": "In sleep-lab trials, healthy adults who exercised in the evening slept about as well as on rest days, with slightly more deep sleep.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1007/s40279-018-1015-0",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: full text now read (ETH Research Collection open-access copy). Conclusion: evening exercise does not negatively affect sleep, 'rather the opposite (but the effects are small)'; SWS +1.3 pp."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-REC-015",
+      "claim": "In a year of wearable data from 14,689 active adults, workouts that ended well before bedtime, four hours or more by the authors' summary, were not linked to changes in sleep.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1038/s41467-025-58271-x",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: re-read full text and Tables 1-2. The four-hour statement is the authors' own summary (abstract and conclusion) and is attributed to them. Tables show maximal vs light strain at -4 h still differs (summed contrasts: about 18 min later onset, about 9 min shorter sleep), and at -6 h the summed contrasts are under 1 min; the article therefore describes a gradual transition and gives no figure for the -4 h point."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-REC-015",
+      "claim": "Harder sessions that ended closer to bedtime were linked to falling asleep later, sleeping less, a higher overnight heart rate and lower heart rate variability.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1038/s41467-025-58271-x",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text; matches abstract and results. Observational association."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-REC-015",
+      "claim": "A 2019 meta-analysis combined 23 trials with 275 healthy adults. Slow-wave sleep rose by 1.3 percentage points, stage 1 fell by 0.9 points, and the first period of REM sleep arrived 7.7 minutes later. The authors call these effects small and note that they were not robust when single studies were removed.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1007/s40279-018-1015-0",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: confirmed in full text. 275 participants (section 3.2.1); +7.70 min REM latency, +1.3 pp SWS, -0.9 pp stage 1; discussion states effects are small and 'not robust' in one-study-removed analyses."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-REC-015",
+      "claim": "The authors noted one possible exception: vigorous exercise ending an hour or less before bedtime. In the one trial they describe showing it, a 30-minute hard run that ended an hour before bed added 14 minutes to the time taken to fall asleep, and sleep efficiency fell by 3.1 percentage points. Their own statistical analysis did not confirm the pattern, and they present it as a hypothesis for future studies.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1007/s40279-018-1015-0",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: corrected. Press-release sourcing removed (old ref 3 deleted). Full text discussion: Oda and Shirakawa found vigorous exercise ending 1 h before bed (running 30 min at 80% heart-rate reserve) increased SOL +14.0 min, TST -14.6 min, SE -3.1 pp; moderate exercise ending 1 h or 0.5 h before bed had no effect; 'not supported by multiple linear regression'; 'moderator analyses did not show any significant association'; framed as a hypothesis for future studies. The paper's conclusion says 'results from a few studies' but details only this one trial with an impairment, hence 'the one trial they describe'."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-REC-015",
+      "claim": "A 2021 meta-analysis of 15 trials with 194 participants found that hard evening exercise ending 30 minutes to four hours before bed slightly reduced REM sleep and changed nothing else. Sessions two to four hours before bed did not disrupt sleep.",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1016/j.smrv.2021.101535",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: softened. Full text is paywalled and could not be opened, so the unit of the abstract's 'REM sleep -2.34%' could not be confirmed; the number was removed and the finding is stated qualitatively. 15 studies, 194 participants, 0.5-4 h window and the 2-4 h conclusion are verbatim from the abstract."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-REC-015",
+      "claim": "A 2022 network meta-analysis of 28 trials found no significant differences between intensities, apart from the same small drop in REM sleep after hard sessions.",
+      "source_id": "S4",
+      "url": "https://doi.org/10.2147/NSS.S388863",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text on PMC; REM MD -1.95% (95% CrI -3.58 to -0.35) for high intensity vs no exercise; no number is quoted in the article."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-REC-015",
+      "claim": "A 2026 review of 25 studies, with 16 randomized trials pooled, found no clear overall advantage of morning exercise for most sleep outcomes. Evening exercise was associated with more time awake during the night, a result the authors treat with caution because small studies may have skewed it. The differences were more apparent at higher intensities.",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1016/j.smrv.2026.102358",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only (paywalled; no open copy found). Counts (25 studies, 18 RCTs, 16 pooled) and conclusions are taken verbatim from the abstract; no effect size is quoted in the article."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-REC-015",
+      "claim": "In 2025, researchers at Monash University analyzed one year of data from 14,689 WHOOP wristband users, about 4 million nights.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1038/s41467-025-58271-x",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text; 4,084,354 person-nights, Sep 2021 to Aug 2022. Lead and senior authors are at Monash; two co-authors are WHOOP employees."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-REC-015",
+      "claim": "Light sessions two hours before sleep: close to a rest day. People fell asleep about 4 minutes later and slept about 8 minutes less.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1038/s41467-025-58271-x",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: corrected. The earlier wording ('light or moderate ... similar to rest days') followed the paper's discussion text but sat awkwardly with its tables. Now taken directly from the Light - None contrasts at -2 h: sleep onset +3.99 min (Table 1), sleep duration -8.35 min (Table 2). Moderate sessions are no longer included in the statement."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-REC-015",
+      "claim": "Compared with a light session ending two hours before the usual sleep time, a maximal session at that time was associated with falling asleep 36 minutes later, sleeping 22 minutes less, an overnight heart rate 3.9 beats per minute higher and an HRV 14% lower.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1038/s41467-025-58271-x",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: confirmed against text and tables. Text: 36.0 min; 5.4% (22.2 min); 6.8% (3.9 beats/min); 14.1% (8.3 units RMSSD). Summed Table contrasts at -2 h agree: 11.15+10.22+14.63 = 36.0; 6.68+5.66+9.93 = 22.3; 1.32+1.14+1.43 = 3.89; 2.63+2.60+3.07 = 8.3. Model estimates relative to habitual sleep onset."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-REC-015",
+      "claim": "\"Light\" here means something like a 30-minute brisk walk or slow jog. \"Maximal\" means a half marathon or a full hockey match, and it made up 2.4% of the logged sessions.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1038/s41467-025-58271-x",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text Table 6 examples; the paper's examples are illustrative, one of many ways to reach each strain level."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-REC-015",
+      "claim": "The harder the session, the longer the body takes to get back there.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1038/s41467-025-58271-x",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text introduction and discussion (autonomic recovery proportional to exercise strain); background statement citing earlier work, not a finding of this study."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-REC-015",
+      "claim": "The users were already active and 74% were men. The device could not record when people tried to fall asleep. Two of the ten authors work for WHOOP.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1038/s41467-025-58271-x",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 73.83% men; limitations paragraph; competing interests statement. 'Later sleep may partly mean a later bedtime' is the writer's inference from the stated limitation."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-REC-015",
+      "claim": "The lab trials mostly tested young, healthy men who sleep well, over a single night.",
+      "source_id": "S4",
+      "url": "https://doi.org/10.2147/NSS.S388863",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 23 of 28 studies men only; mean age 25; good sleepers; acute sessions. QA pass: Stutz full text agrees (17 of 23 studies male only; average age 28.9; good sleepers)."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-REC-015",
+      "claim": "99 adults did one hour of moderate treadmill exercise at the same clock time for three days. Exercise at 7 a.m. or between 1 and 4 p.m. shifted the daily melatonin rhythm earlier. Exercise between 7 and 10 p.m. shifted it later.",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1113/JP276943",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract and methods read on PMC. '99 adults' is the sum of the two groups stated in the abstract (51 older + 48 young). Marker is urinary aMT6s; ultrashort sleep-wake schedule in dim light."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-REC-015",
+      "claim": "Late games often come with late meals, caffeine, alcohol and bright light, which the study could not separate from the exercise.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1038/s41467-025-58271-x",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text discussion names dietary intake, caffeine, alcohol and bright light as possible contributors; the limitations paragraph names bright light as an uncontrolled confound."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-REC-015",
+      "claim": "In the wearable data the association faded between four and six hours before sleep. An easy session ending two hours before bed went with only a few minutes' difference from a rest day in the same data.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1038/s41467-025-58271-x",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: corrected to match Tables 1-2 (see C2 and C10). 'Between four and six hours' is the writer's reading of the tables (differences between strain levels present at -4 h, absent at -6 h), consistent with the authors' text that sleep duration 'progressively reduced' from 6 h before sleep onset."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-REC-015",
+      "claim": "A meta-analysis of 66 studies found moderate benefits for sleep quality and smaller ones for falling asleep and total sleep time.",
+      "source_id": "S7",
+      "url": "https://doi.org/10.1007/s10865-015-9617-6",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only (paywalled). '66 studies' and the effect-size labels (small for total sleep time, small-to-medium for sleep onset latency, moderate for sleep quality) are verbatim from the abstract; no numbers beyond the study count are quoted."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-REC-015",
+      "claim": "NIH guidance suggests using the hour before bed for quiet time and avoiding intense exercise in it.",
+      "source_id": "S8",
+      "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full page read; wording: 'Use the hour before bed for quiet time. Avoid intense exercise and bright artificial light...'"
+    }
+  ],
+  "related_article_ids": [
+    "VILO-REC-003",
+    "VILO-REC-020",
+    "VILO-DSR-001",
+    "VILO-HRV-012"
+  ],
+  "parent_article": null,
+  "sibling_article_ids": [
+    "VILO-REC-003",
+    "VILO-REC-020"
+  ],
+  "internal_links": [
+    {
+      "slug": "why-is-my-recovery-score-low-after-good-sleep",
+      "url": "/blog/why-is-my-recovery-score-low-after-good-sleep/",
+      "anchor": "a low recovery score after a good night's sleep",
+      "placement": "body, keep reading",
+      "target_status": "RESEARCH_REQUIRED"
+    },
+    {
+      "slug": "what-happens-during-deep-sleep",
+      "url": "/blog/what-happens-during-deep-sleep/",
+      "anchor": "what happens during deep sleep",
+      "placement": "body, keep reading",
+      "target_status": "RESEARCH_REQUIRED"
+    },
+    {
+      "slug": "what-to-track-to-understand-recovery",
+      "url": "/blog/what-to-track-to-understand-recovery/",
+      "anchor": "what to track to understand recovery",
+      "placement": "body, keep reading",
+      "target_status": "RESEARCH_REQUIRED"
+    },
+    {
+      "slug": "why-does-my-hrv-drop-after-a-rest-day",
+      "url": "/blog/why-does-my-hrv-drop-after-a-rest-day/",
+      "anchor": "Why Does My HRV Drop After a Rest Day?",
+      "placement": "keep reading",
+      "target_status": "RESEARCH_REQUIRED"
+    }
+  ],
+  "internal_links_note": "All four targets are unpublished at draft time (registry status). Per AGENT.md section 3 step 2, remove or hold each link until its target is public.",
+  "faq": [
+    {
+      "question": "Is it bad to work out before bed?",
+      "answer": "Usually not. Across 23 lab trials, evening exercise did not worsen sleep in healthy adults. The exception is hard or long exercise close to bedtime, which in a large wearable study was associated with later, shorter sleep and a higher overnight heart rate."
+    },
+    {
+      "question": "How long before bed should I stop exercising?",
+      "answer": "There is no proven cutoff. In data from 14,689 active adults, the authors found no association with sleep for exercise ending four or more hours before sleep, and light sessions ending two hours before differed from rest days by only a few minutes. NIH guidance advises against intense exercise in the last hour."
+    },
+    {
+      "question": "Is morning exercise better for sleep than evening exercise?",
+      "answer": "Not clearly. A 2026 review of 25 comparative studies found no overall advantage of morning exercise for most sleep outcomes, although evening exercise was associated with more time awake at night, mainly at higher intensities."
+    },
+    {
+      "question": "Why is my heart rate high at night after an evening workout?",
+      "answer": "Hard exercise keeps the sympathetic nervous system active for hours. In wearable data, harder and later sessions were associated with a higher overnight heart rate and lower HRV, up to 3.9 beats per minute higher for a maximal versus a light session ending two hours before sleep. This is a normal response to training load, not a diagnosis."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "PUBLISHED",
+  "evidence_status": "pending_human_review",
+  "quality_report": {
+    "self_assessed": true,
+    "scores": {
+      "scientific_accuracy": {
+        "score": 23,
+        "max": 25,
+        "note": "After the QA pass every figure in the article is confirmed against full text or is a count quoted verbatim from an abstract; the one unconfirmable number was removed."
+      },
+      "evidence_quality": {
+        "score": 17,
+        "max": 20,
+        "note": "Four meta-analyses (two read in full), one 14,689-person cohort read in full with tables, one circadian experiment, one NIH page. The four-hour statement rests on a single observational study with WHOOP-affiliated authors and is attributed to them."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers the question in the first paragraph and covers how late, how hard, morning vs evening and next-morning wearable signals."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Reconciles lab meta-analyses with the 2025 cohort and gives effect sizes and conflicts; the two competing pages opened did neither."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Direct answer block, descriptive headings, four self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; technical terms defined on first use."
+      }
+    },
+    "total": 89,
+    "minimum_target": 85,
+    "meets_minimum_target": true,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "word_count": 1188,
+    "word_count_scope": "article body from the short answer through the practical section; excludes title, dek, FAQ and references",
+    "known_gaps": [
+      "Reddit could not be accessed and the WHOOP forum search returned nothing relevant, so the community research dimension is incomplete; no community content is used.",
+      "Full text not available for refs 3, 5 and 7 (paywalled); only study counts and qualitative conclusions from their abstracts are used.",
+      "Chronotype and insomnia populations are not covered for lack of a source read closely enough to cite.",
+      "All internal link targets are unpublished."
+    ],
+    "reviewer_priority_claims": [
+      "C2/C18: the four-hour statement is the authors' summary; the paper's tables show a gradual transition between four and six hours. Check that the article's wording is a fair reading.",
+      "C5: the vigorous-exercise-within-one-hour exception (now from the paper's full text: one trial, not confirmed by the pooled analysis).",
+      "C6: Frimpong 2021 REM finding is stated qualitatively because the full text could not be opened."
+    ],
+    "qa_pass": {
+      "date": "2026-12-15",
+      "by": "drafting agent (self-check, not human review)",
+      "summary": "Re-opened Leota 2025 tables and Stutz 2019 full text. Removed the press-release reference and renumbered refs 4-9 to 3-8. Removed one unconfirmed number (Frimpong REM), corrected two wearable-data statements to table values, softened the four-hour statement."
+    }
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to publish all 20 drafts, given in chat on 2026-12-15)",
+    "approved_at": "2026-12-15",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Published on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-15",
+  "updated_at": "2026-12-15",
+  "published_at": "2026-12-15",
+  "content_hash": "fdff4bb261b5e308034eb29f550ac6436e7119b2e22988a14a571f8a2a241fa3",
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-15",
+      "reason": "Initial publication",
+      "sources_added": [],
+      "sources_removed": [],
+      "reviewer": null,
+      "approval_status": "Owner-approved; scientific review pending"
+    }
+  ]
+}

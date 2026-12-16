@@ -1,0 +1,610 @@
+{
+  "article_id": "VILO-WEA-008",
+  "title": "How Accurate Are Wearable Sleep Stages?",
+  "slug": "how-accurate-are-wearable-sleep-stages",
+  "meta_title": "How Accurate Are Wearable Sleep Stages?",
+  "meta_description": "Wearables detect over 90% of sleep but identify light, deep and REM stages only moderately well. What lab validation studies against polysomnography show.",
+  "category": "wearables",
+  "pillar": "wearables",
+  "cluster": "Sleep Tracking Accuracy",
+  "format": "evidence-brief",
+  "primary_query": "How Accurate Are Wearable Sleep Stages?",
+  "secondary_queries": [
+    "are sleep trackers accurate for deep sleep",
+    "how accurate is REM sleep tracking on a smart ring or watch",
+    "wearable sleep tracker vs polysomnography",
+    "can a sleep tracker tell sleep stages",
+    "why does my tracker show so little deep sleep"
+  ],
+  "research_brief": "src/blog/_drafts/how-accurate-are-wearable-sleep-stages/brief.md",
+  "body_markdown": "src/blog/_drafts/how-accurate-are-wearable-sleep-stages/article.md",
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "sources": [
+    {
+      "source_id": 1,
+      "authors": "Robbins R, Weaver MD, Sullivan JP, Quan SF, Gilmore K, Shaw S, Benz A, Qadri S, Barger LK, Czeisler CA, Duffy JF",
+      "title": "Accuracy of Three Commercial Wearable Devices for Sleep Tracking in Healthy Adults",
+      "journal": "Sensors (Basel)",
+      "year": 2024,
+      "citation": "2024;24(20):6532",
+      "url": "https://doi.org/10.3390/s24206532",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11511193/",
+      "evidence_type": "experimental (device validation vs PSG)",
+      "sample_size": 35,
+      "access": "full text",
+      "notes": "Funded by Oura Ring Inc.; first author on Oura medical advisory board. Supplementary tables not read."
+    },
+    {
+      "source_id": 2,
+      "authors": "Schyvens AM, Peters B, Van Oost NC, Aerts JM, Masci F, Neven A, Dirix H, Wets G, Ross V, Verbraecken J",
+      "title": "A performance validation of six commercial wrist-worn wearable sleep-tracking devices for sleep stage scoring compared to polysomnography",
+      "journal": "SLEEP Advances",
+      "year": 2025,
+      "citation": "2025;6(2):zpaf021",
+      "url": "https://doi.org/10.1093/sleepadvances/zpaf021",
+      "read_at": "https://academic.oup.com/sleepadvances/article/6/2/zpaf021/8090472",
+      "evidence_type": "experimental (device validation vs PSG)",
+      "sample_size": 62,
+      "access": "full text",
+      "notes": "Public funding (VLAIO); no conflicts declared. Page text shows two minor internal inconsistencies in figures not used in the article."
+    },
+    {
+      "source_id": 3,
+      "authors": "Chinoy ED, Cuellar JA, Huwa KE, Jameson JT, Watson CH, Bessman SC, Hirsch DA, Cooper AD, Drummond SPA, Markwald RR",
+      "title": "Performance of seven consumer sleep-tracking devices compared with polysomnography",
+      "journal": "Sleep",
+      "year": 2021,
+      "citation": "2021;44(5):zsaa291",
+      "url": "https://doi.org/10.1093/sleep/zsaa291",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8120339",
+      "evidence_type": "experimental (device validation vs PSG)",
+      "sample_size": 34,
+      "access": "full text",
+      "notes": "Article body read; fetch truncated inside the reference list; supplementary tables not read. Funded by Office of Naval Research."
+    },
+    {
+      "source_id": 4,
+      "authors": "Birrer V, Elgendi M, Lambercy O, Menon C",
+      "title": "Evaluating reliability in wearable devices for sleep staging",
+      "journal": "npj Digital Medicine",
+      "year": 2024,
+      "citation": "2024;7:74",
+      "url": "https://doi.org/10.1038/s41746-024-01016-9",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10948771",
+      "evidence_type": "scoping review",
+      "sample_size": "35 articles, 62 wearable setups",
+      "access": "full text",
+      "notes": "Includes research-grade wearables, not only consumer products. Reference list truncated in fetch."
+    },
+    {
+      "source_id": 5,
+      "authors": "Lee YJ, Lee JY, Cho JH, Choi JH",
+      "title": "Interrater reliability of sleep stage scoring: a meta-analysis",
+      "journal": "Journal of Clinical Sleep Medicine",
+      "year": 2022,
+      "citation": "2022;18(1):193-202",
+      "url": "https://doi.org/10.5664/jcsm.9538",
+      "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34310277&resultType=core&format=json",
+      "evidence_type": "meta-analysis",
+      "sample_size": "11 studies",
+      "access": "abstract only",
+      "notes": "Publisher page returned 404 and PubMed blocked the fetch; abstract read through the Europe PMC record (PMID 34310277, PMCID PMC8807917)."
+    },
+    {
+      "source_id": 6,
+      "authors": "Lee T, Cho Y, Cha KS, Jung J, Cho J, Kim H, Kim D, Hong J, Lee D, Keum M, Kushida CA, Yoon IY, Kim JW",
+      "title": "Accuracy of 11 Wearable, Nearable, and Airable Consumer Sleep Trackers: Prospective Multicenter Validation Study",
+      "journal": "JMIR mHealth and uHealth",
+      "year": 2023,
+      "citation": "2023;11:e50983",
+      "url": "https://doi.org/10.2196/50983",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10654909/",
+      "evidence_type": "experimental (prospective multicenter device validation vs PSG)",
+      "sample_size": 75,
+      "access": "full text",
+      "notes": "Several authors hold stock or options in Asleep, maker of a non-wearable app tested in the study. Figures and appendices not read."
+    },
+    {
+      "source_id": 7,
+      "authors": "Khosla S, Deak MC, Gault D, Goldstein CA, Hwang D, Kwon Y, O'Hearn D, Schutte-Rodin S, Yurcheshen M, Rosen IM, Kirsch DB, Chervin RD, Carden KA, Ramar K, Aurora RN, Kristo DA, Malhotra RK, Martin JL, Olson EJ, Rosen CL, Rowley JA; American Academy of Sleep Medicine Board of Directors",
+      "title": "Consumer Sleep Technology: An American Academy of Sleep Medicine Position Statement",
+      "journal": "Journal of Clinical Sleep Medicine",
+      "year": 2018,
+      "citation": "2018;14(5):877-880",
+      "url": "https://doi.org/10.5664/jcsm.7128",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5940440",
+      "evidence_type": "guideline (position statement)",
+      "sample_size": null,
+      "access": "full text",
+      "notes": "Published 2018; reviewer should confirm no newer AASM statement supersedes it."
+    },
+    {
+      "source_id": 8,
+      "authors": "Baron KG, Abbott S, Jao N, Manalo N, Mullen R",
+      "title": "Orthosomnia: Are Some Patients Taking the Quantified Self Too Far?",
+      "journal": "Journal of Clinical Sleep Medicine",
+      "year": 2017,
+      "citation": "2017;13(2):351-354",
+      "url": "https://doi.org/10.5664/jcsm.6472",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5263088",
+      "evidence_type": "case series",
+      "sample_size": 3,
+      "access": "full text",
+      "notes": "Three cases; not a formal diagnosis."
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-WEA-008",
+      "claim": "current wearables label more than 90% of sleep correctly as sleep",
+      "source_id": [
+        1,
+        2
+      ],
+      "url": [
+        "https://doi.org/10.3390/s24206532",
+        "https://doi.org/10.1093/sleepadvances/zpaf021"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. Sensitivity 95-97% [1], 91.68-96.27% [2]."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-WEA-008",
+      "claim": "they typically identify roughly half to four-fifths of the time spent in a given stage, and they miss roughly half or more of the time spent awake in bed",
+      "source_id": [
+        1,
+        2,
+        3
+      ],
+      "url": [
+        "https://doi.org/10.3390/s24206532",
+        "https://doi.org/10.1093/sleepadvances/zpaf021",
+        "https://doi.org/10.1093/sleep/zsaa291"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check 2026-12-15: wording softened from a numeric range to 'roughly half to four-fifths' because one device-stage value in [2] (33.1%) falls outside it. Underlying figures as read in full text: stage sensitivity 50.5-86.1% [1]; 47-83% in [2] apart from that outlier; 0.49-0.76 [3]. Wake specificity 29.39-52.15% [2], 0.18-0.54 [3]."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-WEA-008",
+      "claim": "Across three PSG studies, devices correctly identified 92% to 99% of sleep epochs",
+      "source_id": [
+        1,
+        2,
+        3
+      ],
+      "url": [
+        "https://doi.org/10.3390/s24206532",
+        "https://doi.org/10.1093/sleepadvances/zpaf021",
+        "https://doi.org/10.1093/sleep/zsaa291"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. 95-97% [1]; 91.68-96.27% [2]; 0.93-0.99 [3]."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-WEA-008",
+      "claim": "In a 2025 study of six wrist devices in 62 adults, only 29% to 52% of wake epochs were recognized as wake",
+      "source_id": [
+        2
+      ],
+      "url": [
+        "https://doi.org/10.1093/sleepadvances/zpaf021"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. Specificity 29.39-52.15% (abstract and Table 7)."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-WEA-008",
+      "claim": "A 2021 study of seven devices in 34 healthy young adults found 18% to 54%",
+      "source_id": [
+        3
+      ],
+      "url": [
+        "https://doi.org/10.1093/sleep/zsaa291"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. Specificity 0.18-0.54; four wearables and three non-wearables."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-WEA-008",
+      "claim": "In the 2025 study, the six devices undercounted it by about 12 to 40 minutes a night on average",
+      "source_id": [
+        2
+      ],
+      "url": [
+        "https://doi.org/10.1093/sleepadvances/zpaf021"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check: source re-opened; Table 8 wake bias -11.76 to -39.57 min, all p<0.05. Confirmed."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-WEA-008",
+      "claim": "In 35 adults aged 20 to 50 without sleep disorders, an Oura Ring Gen3, Fitbit Sense 2 and Apple Watch Series 8 reached kappa values of 0.55 to 0.65 for four-stage classification. Sensitivity (the share of a stage's epochs the device found) ranged from 50.5% to 86.1% depending on the device and stage. Average deep sleep error ranged from zero to a 43-minute underestimate. Oura funded this study and one author sits on its medical advisory board",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://doi.org/10.3390/s24206532"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check: source re-opened. Four-stage kappa 0.65/0.55/0.60 confirmed (two-stage kappa is reported separately). Deep sleep: abstract states Fitbit underestimated by 15 min and Apple by 43 min (both p<0.001); Bland-Altman text gives 0 min (Oura) to 43 min (Apple). Confirmed as stated by the paper, not derived."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-WEA-008",
+      "claim": "In 62 adults, 35 of whom had some degree of sleep apnea, kappa ranged from 0.21 to 0.53, which the authors call fair to moderate agreement. Among the devices reporting four stages, average deep sleep error ran from a 25-minute underestimate to a 44-minute overestimate",
+      "source_id": [
+        2
+      ],
+      "url": [
+        "https://doi.org/10.1093/sleepadvances/zpaf021"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check: source re-opened. Kappa range 0.21-0.53 and 'fair to moderate' are verbatim from the abstract. Table 10 deep sleep bias: -25.20 (p=0.001) to +44.44 min (p=0.043) among four-state devices; confirmed. The paper does not state explicitly whether kappa is two-state or four-state, so the article reports the range without calling it four-stage and no longer uses this kappa in any cross-study comparison. Apnea count (35) is the sum of the severity groups listed in Limitations."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-WEA-008",
+      "claim": "In 75 Korean adults with sleep complaints (average apnea-hypopnea index 18), five wearables scored a macro F1 of 0.49 to 0.58 and kappa of 0.30 to 0.42.",
+      "source_id": [
+        6
+      ],
+      "url": [
+        "https://doi.org/10.2196/50983"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. Macro F1 0.4910-0.5814; kappa 0.2976-0.4185; mean AHI 18.18."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-WEA-008",
+      "claim": "In the paper's per-stage scores, wake and deep sleep were the two lowest categories for each of the five",
+      "source_id": [
+        6
+      ],
+      "url": [
+        "https://doi.org/10.2196/50983"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Read directly from the per-stage F1 values for the five wearables (full text); labelled in the article as a reading of the paper's scores. Not a statement made by the authors."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-WEA-008",
+      "claim": "most devices misclassified roughly 30% to 50% of deep and REM epochs, usually as light sleep",
+      "source_id": [
+        3
+      ],
+      "url": [
+        "https://doi.org/10.1093/sleep/zsaa291"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. Paraphrase of the authors' summary; conclusion wording 'inconsistent' is from the abstract."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-WEA-008",
+      "claim": "average accuracy was 87.2% for sleep-versus-wake and 65.2% for four-stage classification, though only nine device setups reported the latter",
+      "source_id": [
+        4
+      ],
+      "url": [
+        "https://doi.org/10.1038/s41746-024-01016-9"
+      ],
+      "evidence_type": "scoping review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. 53 devices for sleep/wake, 9 for four-stage. Review includes non-consumer wearables."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-WEA-008",
+      "claim": "every shared model scored lower in the Korean sample with sleep complaints than in the healthy adults; for the Apple Watch Series 8 the figures were 0.30 and 0.60",
+      "source_id": [
+        1,
+        6
+      ],
+      "url": [
+        "https://doi.org/10.3390/s24206532",
+        "https://doi.org/10.2196/50983"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check: corrected. The 0.53 figure from [2] was removed from this comparison because [2] does not state whether its kappa is four-state. Both remaining sources explicitly report four-stage kappa: [1] 0.65/0.55/0.60 (Oura Ring Gen3, Fitbit Sense 2, Apple Watch Series 8); [6] Table 2 ('classification of 4 sleep stages') 0.3492/0.4185/0.2976 for the same three models. The article labels the comparison as Vilo's own and as a pattern, not a measured effect."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-WEA-008",
+      "claim": "agreement with PSG tended to fall as sleep apnea severity rose, although its authors caution that the subgroups were too small for firm conclusions",
+      "source_id": [
+        2
+      ],
+      "url": [
+        "https://doi.org/10.1093/sleepadvances/zpaf021"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read (Limitations section)."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-WEA-008",
+      "claim": "The authors of the three-device study note that testing only a scheduled eight-hour sleep episode overstates agreement, because it captures little quiet wakefulness",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://doi.org/10.3390/s24206532"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read (Limitations)."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-WEA-008",
+      "claim": "Only about one in five studies in the scoping review disclosed the algorithm used",
+      "source_id": [
+        4
+      ],
+      "url": [
+        "https://doi.org/10.1038/s41746-024-01016-9"
+      ],
+      "evidence_type": "scoping review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. Review gives 17% of PPG devices in a figure and 20% of articles in the discussion."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-WEA-008",
+      "claim": "Optical sensors can behave differently across skin tones, yet two studies note they did not collect that information",
+      "source_id": [
+        2,
+        3
+      ],
+      "url": [
+        "https://doi.org/10.1093/sleepadvances/zpaf021",
+        "https://doi.org/10.1093/sleep/zsaa291"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. Both state this as a limitation; neither tested it."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-WEA-008",
+      "claim": "A meta-analysis of 11 studies found that human scorers reading the same PSG agree substantially overall, but only moderately on N2 and N3 and only fairly on N1",
+      "source_id": [
+        5
+      ],
+      "url": [
+        "https://doi.org/10.5664/jcsm.9538"
+      ],
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check: full text still not retrievable (PMC and publisher pages blocked the fetch; Europe PMC full-text endpoint errored). ABSTRACT ONLY. All kappa figures were therefore removed from the article; the remaining qualitative wording (substantial overall, moderate N2/N3, fair N1; 11 studies) follows the abstract's own description. 'Two human scorers' was dropped."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-WEA-008",
+      "claim": "Only one ring model appears in the studies reviewed here, and its four-stage agreement with polysomnography was kappa 0.65 in healthy adults but 0.35 in a sample of adults with sleep complaints",
+      "source_id": [
+        1,
+        6
+      ],
+      "url": [
+        "https://doi.org/10.3390/s24206532",
+        "https://doi.org/10.2196/50983"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check: both figures confirmed as four-stage kappa (0.65 in [1]; 0.3492 in [6] Table 2). Cross-study comparison is the writer's; the article says the gap cannot be attributed to the ring."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-WEA-008",
+      "claim": "The American Academy of Sleep Medicine's 2018 position statement says that consumer sleep technology cannot be used to diagnose or treat sleep disorders, though it can support a conversation with a clinician",
+      "source_id": [
+        7
+      ],
+      "url": [
+        "https://doi.org/10.5664/jcsm.7128"
+      ],
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. Now dated in the article as the 2018 statement, so no claim is made about currency."
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-WEA-008",
+      "claim": "A case series of three patients described people so focused on perfecting their tracker data that their beliefs about their sleep were hard to shift in treatment; the authors named the pattern orthosomnia",
+      "source_id": [
+        8
+      ],
+      "url": [
+        "https://doi.org/10.5664/jcsm.6472"
+      ],
+      "evidence_type": "case series",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. Three cases; anecdotal clinical evidence."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-DSR-001",
+    "VILO-DSR-011",
+    "VILO-REC-003",
+    "VILO-SLP-018"
+  ],
+  "internal_links": [
+    {
+      "slug": "what-happens-during-deep-sleep",
+      "url": "/blog/what-happens-during-deep-sleep/",
+      "anchor": "what happens during deep sleep",
+      "placement": "body and Keep reading",
+      "relation": "sibling (what the stages are)"
+    },
+    {
+      "slug": "why-is-my-deep-sleep-low-after-8-hours",
+      "url": "/blog/why-is-my-deep-sleep-low-after-8-hours/",
+      "anchor": "why your deep sleep looks low after eight hours",
+      "placement": "body and Keep reading",
+      "relation": "sibling (interpreting a low stage reading)"
+    },
+    {
+      "slug": "why-is-my-recovery-score-low-after-good-sleep",
+      "url": "/blog/why-is-my-recovery-score-low-after-good-sleep/",
+      "anchor": "Why Is My Recovery Score Low After a Good Night's Sleep?",
+      "placement": "Keep reading",
+      "relation": "related (scores built on sleep estimates)"
+    },
+    {
+      "slug": "sleep-regularity-and-health",
+      "url": "/blog/sleep-regularity-and-health/",
+      "anchor": "What Is the Relationship Between Sleep Regularity and Health?",
+      "placement": "Keep reading",
+      "relation": "related (timing metrics wearables measure more reliably)"
+    }
+  ],
+  "internal_links_note": "All four targets are still RESEARCH_REQUIRED in registry.json. Per AGENT.md section 3, hold or remove any link whose target is not public when this article is published.",
+  "parent_article": null,
+  "sibling_article_ids": [
+    "VILO-DSR-001",
+    "VILO-DSR-011"
+  ],
+  "faq": [
+    {
+      "question": "Which sleep stage do wearables get wrong most often?",
+      "answer": "Wake during the night is missed most: in two studies, devices recognized only 18% to 54% of wake epochs [2][3]. Among the sleep stages, the 2021 study found deep and REM epochs were most often mislabeled as light sleep [3], and the size and direction of stage errors differ by device [2]."
+    },
+    {
+      "question": "Can a wearable diagnose sleep apnea or insomnia from my sleep stages?",
+      "answer": "No. The American Academy of Sleep Medicine's 2018 position statement says consumer sleep technology cannot be used to diagnose or treat sleep disorders [7]. Tracker data can be a useful starting point for a conversation with a clinician, who can order validated testing if needed."
+    },
+    {
+      "question": "Is a smart ring more accurate than a watch for sleep stages?",
+      "answer": "The published evidence does not settle it. Only one ring model appears in the studies reviewed here, and its four-stage agreement with polysomnography was kappa 0.65 in healthy adults but 0.35 in a sample of adults with sleep complaints [1][6]. The two studies differ in participants and methods, so that gap cannot be attributed to the ring itself, and it says nothing about other rings."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "PUBLISHED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "self_assessed": true,
+    "note": "Writer's self-assessment, not an independent review.",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 21,
+        "max": 25,
+        "note": "Every figure traced to a fetched source and re-checked in an evidence QA pass on 2026-12-15. One cross-study comparison remains and is labelled in the text as Vilo's own."
+      },
+      "evidence_quality": {
+        "score": 17,
+        "max": 20,
+        "note": "Four PSG validation studies, a scoping review, a meta-analysis and an AASM statement. One source is abstract only and is now cited qualitatively, with no figures; samples are small; one key study is manufacturer-funded (disclosed in text)."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers the accuracy question with numbers in the first 100 words."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Cross-population comparison and scorer-agreement context were not seen in visible coverage; competing pages were not read in full."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Short answer box, descriptive headings, defined terms, three self-contained FAQs."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; the study list is number-dense."
+      }
+    },
+    "total": 87,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "evidence_check_notes": "All eight sources opened on 2026-12-15; seven read in full text (two with truncated reference lists or unread supplements), one abstract only (source 5). No Reddit or other community source could be accessed, so none is used. Evidence QA pass 2026-12-15: sources 1, 2 and 6 re-opened and flagged figures confirmed; figures from the abstract-only source removed; the kappa from source 2 removed from the cross-study comparison.",
+    "safety_check_notes": "No diagnosis from wearable data; AASM position cited; symptoms directed to a clinician; no medication advice; no claim about Vilo's ring; named devices appear only with figures the cited studies report.",
+    "word_count": 1163,
+    "word_count_scope": "article body from the short answer to the end of the last body section; excludes title, dek, FAQ and references",
+    "open_issues": [
+      "Source 5 could only be read as an abstract; it is cited qualitatively with no figures.",
+      "Community (Reddit) research could not be done from this environment; none is used.",
+      "The cross-study comparison of sources 1 and 6 is the writer's and is labelled as such in the article."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to publish all 20 drafts, given in chat on 2026-12-15)",
+    "approved_at": "2026-12-15",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Published on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-15",
+  "updated_at": "2026-12-15",
+  "published_at": "2026-12-15",
+  "content_hash": "88fea433082efb3b9c4c2dea95dccad66c6e12670b51795041259e6bcb1096a0",
+  "content_hash_algorithm": "sha256 of article.md",
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-15",
+      "reason": "Initial publication",
+      "sources_added": [],
+      "sources_removed": [],
+      "reviewer": null,
+      "approval_status": "Owner-approved; scientific review pending"
+    }
+  ]
+}

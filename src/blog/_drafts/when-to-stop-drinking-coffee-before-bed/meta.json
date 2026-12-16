@@ -1,0 +1,435 @@
+{
+  "article_id": "VILO-CIR-007",
+  "title": "When Should You Stop Drinking Coffee Before Bed?",
+  "slug": "when-to-stop-drinking-coffee-before-bed",
+  "meta_title": "When to Stop Drinking Coffee Before Bed",
+  "meta_description": "For one cup of coffee, about nine hours before bed is a research-based starting cutoff. Larger doses need longer. What the studies show and how to test it.",
+  "category": "circadian",
+  "pillar": "circadian",
+  "cluster": "Caffeine and Timing",
+  "format": "action-lab",
+  "primary_query": "When should you stop drinking coffee before bed?",
+  "secondary_queries": [
+    "how many hours before bed should you stop caffeine",
+    "what time should I stop drinking coffee",
+    "caffeine cutoff time for sleep",
+    "is 2 pm too late for coffee",
+    "does afternoon coffee affect deep sleep",
+    "does decaf coffee affect sleep"
+  ],
+  "research_brief": "src/blog/_drafts/when-to-stop-drinking-coffee-before-bed/brief.md",
+  "body_markdown": "src/blog/_drafts/when-to-stop-drinking-coffee-before-bed/article.md",
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "sources": [
+    {
+      "source_id": 1,
+      "title": "The effect of caffeine on subsequent sleep: A systematic review and meta-analysis",
+      "authors": "Gardiner C, Weakley J, Burke LM, Roach GD, Sargent C, Maniar N, Townshend A, Halson SL",
+      "year": 2023,
+      "journal": "Sleep Medicine Reviews 69:101764",
+      "url": "https://doi.org/10.1016/j.smrv.2023.101764",
+      "evidence_type": "systematic review and meta-analysis",
+      "sample": "24 controlled studies in healthy adults",
+      "access": "full text (open-access repository PDF, Leeds Beckett eprint 9625); supplementary tables not read"
+    },
+    {
+      "source_id": 2,
+      "title": "Dose and timing effects of caffeine on subsequent sleep: a randomized clinical crossover trial",
+      "authors": "Gardiner CL, Weakley J, Burke LM, Fernandez F, Johnston RD, Leota J, Russell S, Munteanu G, Townshend A, Halson SL",
+      "year": 2025,
+      "journal": "Sleep 48(4):zsae230 (online 8 Oct 2024)",
+      "url": "https://doi.org/10.1093/sleep/zsae230",
+      "evidence_type": "RCT (double-blind, placebo-controlled crossover)",
+      "sample": "23 men, mean age 25.3",
+      "access": "full text via Europe PMC XML (PMC11985402), abstract through limitations; references and supplements not read"
+    },
+    {
+      "source_id": 3,
+      "title": "Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed",
+      "authors": "Drake C, Roehrs T, Shambroom J, Roth T",
+      "year": 2013,
+      "journal": "Journal of Clinical Sleep Medicine 9(11):1195-1200",
+      "url": "https://doi.org/10.5664/jcsm.3170",
+      "evidence_type": "RCT (double-blind, placebo-controlled, at home)",
+      "sample": "not stated in abstract",
+      "access": "abstract only (Europe PMC record for PMID 24235903); full text could not be retrieved"
+    },
+    {
+      "source_id": 4,
+      "title": "Adenosine, caffeine, and sleep-wake regulation: state of the science and perspectives",
+      "authors": "Reichert CF, Deboer T, Landolt HP",
+      "year": 2022,
+      "journal": "Journal of Sleep Research 31(4):e13597",
+      "url": "https://doi.org/10.1111/jsr.13597",
+      "evidence_type": "narrative review",
+      "sample": null,
+      "access": "full text partially read via Europe PMC XML (PMC9541543, first 100,000 characters)"
+    },
+    {
+      "source_id": 5,
+      "title": "Pharmacokinetics of Caffeine: A Systematic Analysis of Reported Data for Application in Metabolic Phenotyping and Liver Function Testing",
+      "authors": "Grzegorzewski J, Bartsch F, Köller A, König M",
+      "year": 2022,
+      "journal": "Frontiers in Pharmacology 12:752826",
+      "url": "https://doi.org/10.3389/fphar.2021.752826",
+      "evidence_type": "systematic review (pharmacokinetic data)",
+      "sample": "141 publications",
+      "access": "full text partially read (publisher page, first 100,000 characters)"
+    },
+    {
+      "source_id": 6,
+      "title": "Spilling the Beans: How Much Caffeine Is Too Much?",
+      "authors": "U.S. Food and Drug Administration",
+      "year": 2024,
+      "journal": "FDA Consumer Update (content current as of 2024-08-28)",
+      "url": "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much",
+      "evidence_type": "guideline",
+      "sample": null,
+      "access": "full page read"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-CIR-007",
+      "claim": "That number comes from a 2023 meta-analysis of 24 controlled studies, which estimated 8.8 hours for a 107 mg cup.",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.smrv.2023.101764",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; matches abstract and section 3.3.9. 10 p.m. bedtime example in paper gives 1:12 p.m."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-CIR-007",
+      "claim": "In a 2024 trial, 100 mg taken four hours before bed did not measurably change sleep, while a single 400 mg dose still reduced deep sleep when taken 12 hours before bed.",
+      "source_id": 2,
+      "url": "https://doi.org/10.1093/sleep/zsae230",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-15: source re-opened. Results text: 100 mg no significant objective or subjective effects (p > .050); 400 mg at 12 h N3 -20.6 min (p = .001). Confirmed. 23 young men; one night per condition."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-CIR-007",
+      "claim": "400 mg of caffeine taken at bedtime, three hours before, or six hours before all disturbed sleep compared with placebo. The authors recommended avoiding substantial caffeine for a minimum of six hours before bed.",
+      "source_id": 3,
+      "url": "https://doi.org/10.5664/jcsm.3170",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: full text still not retrievable (PMC bot check, JCSM 404, Europe PMC timeout). Abstract re-opened: 400 mg; 0, 3, 6 h; all significant vs placebo (p < 0.05); 'minimum of 6 hours' recommendation. Every figure in this sentence appears in the abstract; no other number from this study is used. ABSTRACT ONLY."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-CIR-007",
+      "claim": "Caffeine shortened total sleep by 45 minutes, lowered sleep efficiency by 7%, added 9 minutes to the time taken to fall asleep, and cut deep sleep by about 11 minutes.",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.smrv.2023.101764",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. Deep sleep = N3+N4 combined, -11.4 min. Pooled across varied doses and timings."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-CIR-007",
+      "claim": "A cup of black tea (47 mg): no cutoff identified. A cup of coffee (107 mg): 8.8 hours before bed. A serving of pre-workout supplement (217.5 mg): 13.2 hours before bed.",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.smrv.2023.101764",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. Meta-regression on final dose and timing; cutoff = first timepoint at which the 95% CI did not cross the null."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-CIR-007",
+      "claim": "The 100 mg dose produced no significant change at any time. The 400 mg dose cut total sleep by about 51 minutes when taken four hours before bed, and reduced deep sleep at all three times, including by about 21 minutes when taken 12 hours before.",
+      "source_id": 2,
+      "url": "https://doi.org/10.1093/sleep/zsae230",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: re-opened. TST -50.6 min at 4 h (p < .001); N3 -29.7 (4 h, p < .001), -15.3 (8 h, p = .016), -20.6 min (12 h, p = .001). TST at 8 h (-28.7, p = .076) and 12 h (-30.0, p = .060) not significant and not claimed. Confirmed."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-CIR-007",
+      "claim": "Caffeine blocks the receptors for adenosine, a signalling molecule that the brain uses to regulate sleep and wakefulness.",
+      "source_id": 4,
+      "url": "https://doi.org/10.1111/jsr.13597",
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Partial full text read; review describes caffeine as an adenosine A1/A2A receptor antagonist. Narrative review."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-CIR-007",
+      "claim": "The half-life of caffeine varies widely between healthy adults.",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.smrv.2023.101764",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: softened, numbers removed. The source gives 'two to 10 h' in its introduction and 'up to eight h' in its discussion (both citing its ref 18), so no range is stated in the article."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-CIR-007",
+      "claim": "A systematic analysis of 141 pharmacokinetic publications found that smoking speeds caffeine clearance and oral contraceptives slow it.",
+      "source_id": 5,
+      "url": "https://doi.org/10.3389/fphar.2021.752826",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Partial full text read; direction of effects stated in text, effect sizes are in figures that were not read."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-CIR-007",
+      "claim": "The FDA lists 113 to 247 mg for 12 fluid ounces of regular brewed coffee, and 41 to 246 mg for 12 ounces of energy drink. At the top of that range, a 12-ounce coffee holds more than twice the 107 mg cup used in the meta-analysis.",
+      "source_id": 6,
+      "url": "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full page read. Second sentence is arithmetic: 247 / 107 = 2.3."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-CIR-007",
+      "claim": "About 200 mg or more in one go: keep it to the morning. The model's estimate for a 217.5 mg serving was 13.2 hours before bed.",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.smrv.2023.101764",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: corrected. The 13.2 h figure is now attributed to the 217.5 mg model estimate instead of being generalized to '200 mg or more'. 'Keep it to the morning' is editorial advice."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-CIR-007",
+      "claim": "Close to 400 mg at once: expect an effect on that night's sleep even 12 hours before bed, the longest gap the trial tested.",
+      "source_id": 2,
+      "url": "https://doi.org/10.1093/sleep/zsae230",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: corrected from 'even if you take it first thing' (an inference) to the tested 12 h interval. N3 -20.6 min and longer time to persistent sleep at 12 h."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-CIR-007",
+      "claim": "The FDA lists 71 mg for 12 ounces of black tea and 2 to 15 mg for 8 ounces of decaf coffee.",
+      "source_id": 6,
+      "url": "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full page read."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-CIR-007",
+      "claim": "Participants rated their sleep quality as worse only when 400 mg was taken four hours before bed, even though deep sleep was reduced at 8 and 12 hours as well.",
+      "source_id": 2,
+      "url": "https://doi.org/10.1093/sleep/zsae230",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: re-opened. Perceived quality reduced at 4 h (0.8 units, p = .006); discussion: reductions 'not observed with consumption 8 or 12 hours prior to bedtime'. Confirmed. Perceived total sleep time was also lower at 8 h."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-CIR-007",
+      "claim": "The 8.8 and 13.2 hour figures come from a statistical model across studies, and mark where the reduction in total sleep stopped being statistically significant.",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.smrv.2023.101764",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; limitations section states cutoffs are based on statistical significance."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-CIR-007",
+      "claim": "The studies mostly enrolled healthy adults with low to moderate caffeine habits; the 2024 trial included only young men and measured sleep stages on one night per condition.",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.smrv.2023.101764",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Both papers' limitations sections read (sources 1 and 2)."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-CIR-007",
+      "claim": "Whether regular drinkers build tolerance to the sleep effects is not established in humans.",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.smrv.2023.101764",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Source 1 discussion and source 4 ('still controversial and not clearly established')."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-CIR-007",
+      "claim": "If you are pregnant or breastfeeding, the FDA recommends talking to your health care provider about caffeine.",
+      "source_id": 6,
+      "url": "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full page read."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-CIR-007",
+      "claim": "By that model an evening decaf would not be expected to shorten sleep. This is an inference: the studies cited here did not test decaf directly.",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.smrv.2023.101764",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Labelled inference in the FAQ: decaf (2 to 15 mg, FDA) is below the 47 mg tea dose with no modelled cutoff."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-SLP-010",
+    "VILO-HRV-013",
+    "VILO-DSR-011",
+    "VILO-WEA-008"
+  ],
+  "parent_article": null,
+  "sibling_article_ids": [
+    "VILO-CIR-017"
+  ],
+  "internal_links": [
+    {
+      "slug": "how-to-build-a-consistent-sleep-schedule",
+      "url": "/blog/how-to-build-a-consistent-sleep-schedule/",
+      "anchor": "consistent sleep schedule",
+      "placement": "body and Keep reading"
+    },
+    {
+      "slug": "how-accurate-are-wearable-sleep-stages",
+      "url": "/blog/how-accurate-are-wearable-sleep-stages/",
+      "anchor": "how accurate wearable sleep stages are",
+      "placement": "body and Keep reading"
+    },
+    {
+      "slug": "how-alcohol-affects-hrv-and-sleep",
+      "url": "/blog/how-alcohol-affects-hrv-and-sleep/",
+      "anchor": "evening alcohol",
+      "placement": "body and Keep reading"
+    },
+    {
+      "slug": "why-is-my-deep-sleep-low-after-8-hours",
+      "url": "/blog/why-is-my-deep-sleep-low-after-8-hours/",
+      "anchor": "Why Is My Deep Sleep Low Even After Eight Hours?",
+      "placement": "Keep reading"
+    }
+  ],
+  "internal_links_note": "All four targets are still RESEARCH_REQUIRED in registry.json. Hold or remove links to any that are not public at publish time (AGENT.md section 3, step 2).",
+  "faq": [
+    {
+      "question": "Is a 2 p.m. cutoff early enough?",
+      "answer": "For one small cup and a bedtime of 10 to 11 p.m., 2 p.m. is eight to nine hours out, close to the 8.8-hour estimate from the 2023 meta-analysis. It is not early enough for large doses: the same analysis put a 217.5 mg serving at 13.2 hours before bed."
+    },
+    {
+      "question": "Does decaf coffee affect sleep?",
+      "answer": "Decaf is not caffeine-free. The FDA lists 2 to 15 mg per 8-ounce cup. That is well below the 47 mg cup of tea for which the 2023 meta-analysis found no cutoff time, so by that model an evening decaf would not be expected to shorten sleep. This is an inference: the studies cited here did not test decaf directly."
+    },
+    {
+      "question": "I fall asleep easily after an evening coffee. Is it still affecting my sleep?",
+      "answer": "It might be, and you may not be able to tell. In a 2024 trial, 400 mg of caffeine taken 8 or 12 hours before bed reduced deep sleep without a significant drop in how participants rated their sleep quality. That trial did not find measurable effects from 100 mg, so a small evening cup may be fine for you. The way to find out is to compare two weeks with it and two weeks without."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "PUBLISHED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "label": "Self-assessment by the drafting agent; not a review.",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Figures from sources 1 and 2 re-checked against full text in a QA pass. Source 3 is abstract only, and only abstract-stated figures are used. Half-life range removed."
+      },
+      "evidence_quality": {
+        "score": 17,
+        "max": 20,
+        "note": "One meta-analysis and one RCT carry the article; both from the same research group, and the RCT is 23 young men."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Gives a time in the first paragraph and a method to personalize it."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Dose-first framing and the model-vs-trial disagreement were uncommon in pages seen; the topic itself is heavily covered."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Direct answer in first 100 words, descriptive headings, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language, terms defined on first use; numbers-dense in the second section."
+      }
+    },
+    "total": 88,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "Every cited source was opened and each citation supports its sentence as far as the agent could verify. Caveats: source 3 abstract only; sources 4 and 5 partially read; no Reddit access.",
+    "safety_check": "pass",
+    "safety_check_note": "No diagnosis from wearable data, no medication advice, limitations and clinician referral included, no product claims.",
+    "word_count": 931,
+    "word_count_note": "Article body from the short answer through the limitations section, excluding headings, citation markers, FAQ and references. Format range 600 to 1,000.",
+    "known_gaps": [
+      "Community research on Reddit could not be done (domain blocked for the tools).",
+      "Drake 2013 full text not retrieved.",
+      "AASM guidance page could not be read and is not cited."
+    ],
+    "qa_pass": "2026-12-15: flagged claims re-checked; half-life range removed, two dosing steps corrected to tested or modelled values, decaf statement labelled as inference."
+  },
+  "created_at": "2026-12-15",
+  "updated_at": "2026-12-15",
+  "published_at": "2026-12-15",
+  "content_hash": "d06dcc02cd183967f552ad227397fb7e5a0a3f7da29a9e1905a61851a1d99a0d",
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-15",
+      "reason": "Initial publication",
+      "sources_added": [],
+      "sources_removed": [],
+      "reviewer": null,
+      "approval_status": "Owner-approved; scientific review pending"
+    }
+  ],
+  "approval": {
+    "approved_by": "Site owner (instruction to publish all 20 drafts, given in chat on 2026-12-15)",
+    "approved_at": "2026-12-15",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Published on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  }
+}

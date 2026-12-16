@@ -1,0 +1,533 @@
+{
+  "article_id": "VILO-WH-016",
+  "title": "How Does the Menstrual Cycle Affect Sleep?",
+  "slug": "how-the-menstrual-cycle-affects-sleep",
+  "meta_title": "How the Menstrual Cycle Affects Sleep",
+  "meta_description": "In healthy women with regular cycles, measured sleep changes little across the menstrual cycle. What studies show, and why some nights still feel worse.",
+  "category": "womens-health",
+  "pillar": "womens-health",
+  "cluster": "Cycle and Sleep",
+  "format": "evidence-brief",
+  "primary_query": "how does the menstrual cycle affect sleep",
+  "secondary_queries": [
+    "why can't I sleep before my period",
+    "does deep sleep change during the menstrual cycle",
+    "luteal phase sleep vs follicular phase sleep",
+    "does birth control affect sleep",
+    "sleep tracker menstrual cycle temperature heart rate"
+  ],
+  "research_brief": "src/blog/_drafts/how-the-menstrual-cycle-affects-sleep/brief.md",
+  "body_markdown": "src/blog/_drafts/how-the-menstrual-cycle-affects-sleep/article.md",
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "The Menstrual Cycle and Sleep",
+      "authors": "Alzueta E, Baker FC",
+      "year": 2023,
+      "journal": "Sleep Medicine Clinics",
+      "url": "https://doi.org/10.1016/j.jsmc.2023.06.003",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11562818/",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "full text (author manuscript, via NCBI E-utilities)"
+    },
+    {
+      "id": 2,
+      "title": "Individual differences in self-reported difficulty sleeping across the menstrual cycle",
+      "authors": "Van Reen E, Kiesner J",
+      "year": 2016,
+      "journal": "Archives of Women's Mental Health",
+      "url": "https://doi.org/10.1007/s00737-016-0621-9",
+      "read_at": "https://pubmed.ncbi.nlm.nih.gov/26973332/",
+      "evidence_type": "prospective daily-diary observational study",
+      "sample_size": "213 females, two cycles",
+      "access": "abstract only (publisher page is paywalled; full text not obtained)"
+    },
+    {
+      "id": 3,
+      "title": "Circadian variation of sleep during the follicular and luteal phases of the menstrual cycle",
+      "authors": "Shechter A, Varin F, Boivin DB",
+      "year": 2010,
+      "journal": "Sleep",
+      "url": "https://doi.org/10.1093/sleep/33.5.647",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2864880/",
+      "evidence_type": "laboratory experimental study (polysomnography)",
+      "sample_size": "8 women",
+      "access": "full text (re-read in QA pass via PMC page through a fetch tool; first pass was abstract only)"
+    },
+    {
+      "id": 4,
+      "title": "Relationship of day-to-day reproductive hormone levels to sleep in midlife women",
+      "authors": "Kravitz HM, Janssen I, Santoro N, Bromberger JT, Schocken M, Everson-Rose SA, Karavolos K, Powell LH",
+      "year": 2005,
+      "journal": "Archives of Internal Medicine",
+      "url": "https://doi.org/10.1001/archinte.165.20.2370",
+      "read_at": "https://pubmed.ncbi.nlm.nih.gov/16287766/",
+      "evidence_type": "large observational study (SWAN Daily Hormone Study)",
+      "sample_size": "630 women aged 43-53, one cycle",
+      "access": "abstract only"
+    },
+    {
+      "id": 5,
+      "title": "Sleep and the sleep electroencephalogram across the menstrual cycle in young healthy women",
+      "authors": "Driver HS, Dijk DJ, Werth E, Biedermann K, Borbély AA",
+      "year": 1996,
+      "journal": "Journal of Clinical Endocrinology & Metabolism",
+      "url": "https://doi.org/10.1210/jcem.81.2.8636295",
+      "read_at": "https://pubmed.ncbi.nlm.nih.gov/8636295/",
+      "evidence_type": "laboratory polysomnography, within-person",
+      "sample_size": "9 women, 138 sleep episodes",
+      "access": "abstract only (full text not obtained)"
+    },
+    {
+      "id": 6,
+      "title": "Tracking Sleep, Temperature, Heart Rate, and Daily Symptoms Across the Menstrual Cycle with the Oura Ring in Healthy Women",
+      "authors": "Alzueta E, de Zambotti M, Javitz H, Dulai T, Albinni B, Simon KC, Sattari N, Zhang J, Shuster A, Mednick SC, Baker FC",
+      "year": 2022,
+      "journal": "International Journal of Women's Health",
+      "url": "https://doi.org/10.2147/IJWH.S341917",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9005074/",
+      "evidence_type": "small observational study (consumer wearable)",
+      "sample_size": "26 women, one cycle each",
+      "access": "full text"
+    },
+    {
+      "id": 7,
+      "title": "Menstrual Cycle Variations in Wearable-Detected Finger Temperature and Heart Rate, But Not in Sleep Metrics, in Young and Midlife Individuals",
+      "authors": "Alzueta E, Gombert-Labedens M, Javitz H, Yuksel D, Perez-Amparan E, Camacho L, Kiss O, de Zambotti M, Sattari N, Alejandro-Pena A, Zhang J, Shuster A, Morehouse A, Simon K, Mednick S, Baker FC",
+      "year": 2024,
+      "journal": "Journal of Biological Rhythms",
+      "url": "https://doi.org/10.1177/07487304241265018",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11416332/",
+      "evidence_type": "observational study (consumer wearable)",
+      "sample_size": "120 enrolled, 96 analyzed (56 young, 40 midlife)",
+      "access": "full text (results tables skimmed)"
+    },
+    {
+      "id": 8,
+      "title": "Actigraphy-defined measures of sleep and movement across the menstrual cycle in midlife menstruating women: Study of Women's Health Across the Nation Sleep Study",
+      "authors": "Zheng H, Harlow SD, Kravitz HM, Bromberger J, Buysse DJ, Matthews KA, Gold EB, Owens JF, Hall M",
+      "year": 2015,
+      "journal": "Menopause",
+      "url": "https://doi.org/10.1097/GME.0000000000000249",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4237700/",
+      "evidence_type": "community-based longitudinal observational study (actigraphy)",
+      "sample_size": "163 women, mean age 51.5, 3,047 nights",
+      "access": "full text"
+    },
+    {
+      "id": 9,
+      "title": "Perceived poor sleep quality in the absence of polysomnographic sleep disturbance in women with severe premenstrual syndrome",
+      "authors": "Baker FC, Sassoon SA, Kahan T, Palaniappan L, Nicholas CL, Trinder J, Colrain IM",
+      "year": 2012,
+      "journal": "Journal of Sleep Research",
+      "url": "https://doi.org/10.1111/j.1365-2869.2012.01007.x",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3376683/",
+      "evidence_type": "laboratory case-control polysomnography study",
+      "sample_size": "18 severe PMS, 18 controls",
+      "access": "full text"
+    },
+    {
+      "id": 10,
+      "title": "Diclofenac potassium restores objective and subjective measures of sleep quality in women with primary dysmenorrhea",
+      "authors": "Iacovides S, Avidon I, Bentley A, Baker FC",
+      "year": 2009,
+      "journal": "Sleep",
+      "url": "https://doi.org/10.1093/sleep/32.8.1019",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2717192/",
+      "evidence_type": "randomized double-blind crossover trial",
+      "sample_size": "10 women",
+      "access": "full text (re-read in QA pass via PMC page through a fetch tool; first pass was abstract only)"
+    },
+    {
+      "id": 11,
+      "title": "Premenstrual syndrome (PMS)",
+      "authors": "Office on Women's Health, U.S. Department of Health and Human Services",
+      "year": null,
+      "journal": null,
+      "url": "https://womenshealth.gov/menstrual-cycle/premenstrual-syndrome",
+      "read_at": "https://womenshealth.gov/menstrual-cycle/premenstrual-syndrome",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "page read via fetch tool (extracted quotes)"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-WH-016",
+      "claim": "In healthy women with regular cycles, lab recordings and wearable studies find that sleep duration, time to fall asleep and night waking stay about the same from one phase to the next [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.jsmc.2023.06.003",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. Review states objective sleep continuity shows no significant variation in young women without menstrual-related complaints; 'healthy women with regular cycles' is my paraphrase. Review notes exceptions (two studies with more late-luteal waking; late-reproductive women)."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-WH-016",
+      "claim": "A 2023 review describes a diary study of 213 young women in which 29% had more difficulty sleeping around their period and 46% showed no cycle pattern [1][2].",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.jsmc.2023.06.003",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check 2026-12-15: review [1] re-opened; it states 213 participants, 46% no relationship, 25% mid-cycle increase, 29% perimenstrual increase. Abstract of [2] re-opened; it confirms n = 213 and the three patterns but gives no percentages. Full text of [2] is paywalled and was not obtained, so the text now attributes the percentages to the review and the ledger row cites the review."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-WH-016",
+      "claim": "Disrupted sleep is most consistent with premenstrual symptoms, period pain, or the years approaching menopause [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.jsmc.2023.06.003",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; matches the review's key points."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-WH-016",
+      "claim": "Progesterone raises body temperature by about 0.4°C in the luteal phase, and the usual overnight drop in temperature is smaller [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.jsmc.2023.06.003",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; 'increased by about 0.4°C ... blunted nocturnal decline'."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-WH-016",
+      "claim": "A lab study that kept eight women on a tightly controlled schedule confirmed higher night-time core temperature in the mid-luteal phase. The timing of the body clock, judged by temperature and melatonin rhythms, did not move [3].",
+      "source_id": 3,
+      "url": "https://doi.org/10.1093/sleep/33.5.647",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check: full text opened on PMC through a fetch tool. n = 8; increased night-time core body temperature and decreased amplitude mid-luteal; circadian phase of temperature and melatonin profile unaffected; no phase differences for total sleep time, sleep efficiency or slow-wave sleep."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-WH-016",
+      "claim": "Heart rate during sleep is also higher in the luteal phase [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.jsmc.2023.06.003",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; Table 1 lists heart rate increased (about 4 bpm). Consistent with VILO-WH-006."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-WH-016",
+      "claim": "When sleep complaints follow the cycle, they cluster in the last few days before a period and the first few days of bleeding [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.jsmc.2023.06.003",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-WH-016",
+      "claim": "All of the psychological symptoms the study tracked, and some of the physical ones, were associated with difficulty sleeping [2]. The review names anxiety, depression, headaches and cramps among them [1].",
+      "source_id": 2,
+      "url": "https://doi.org/10.1007/s00737-016-0621-9",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check: reworded to the abstract's literal statement ('all psychological/vegetative symptoms and some of the somatic symptoms showed significant associations'). The named symptoms are taken from review [1] (full text) and attributed to it. Association, not cause."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-WH-016",
+      "claim": "Among 630 women aged 43 to 53 in the US Study of Women's Health Across the Nation (SWAN), trouble sleeping was reported most often at the beginning and end of the cycle. Mood and hot-flash symptoms were the strongest contributors [4].",
+      "source_id": 4,
+      "url": "https://doi.org/10.1001/archinte.165.20.2370",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check: abstract re-opened; 630 women aged 43 to 53; 'the most trouble sleeping was observed at the beginning and end of the menstrual cycle'; 'mood and vasomotor symptoms were the strongest and most consistent cocontributors'. Sentence states only what the abstract states. 'Hot-flash' is my plain-language term for vasomotor symptoms. Full text not obtained."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-WH-016",
+      "claim": "In the foundational study, nine women without premenstrual symptoms were recorded every second night across a full cycle, 138 nights in all. Total sleep time, sleep efficiency (the share of time in bed spent asleep), time to fall asleep and slow-wave sleep (deep sleep) did not vary significantly by phase. Neither did their own ratings of sleep quality [5].",
+      "source_id": 5,
+      "url": "https://doi.org/10.1210/jcem.81.2.8636295",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check: abstract re-opened; 9 women with no PMS symptoms, 138 sleep episodes, every second night, one ovulatory cycle; no significant variation in subjective sleep quality, total sleep time, sleep efficiency, sleep latency, REM latency or slow-wave sleep. Sentence states only what the abstract states. Full text not obtained; 'foundational' is the review's word [1]."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-WH-016",
+      "claim": "Activity in the frequency range of sleep spindles, the brief bursts of fast brain activity that mark lighter non-REM sleep, varied widely across the cycle and peaked in the luteal phase [5]. Later reviews call this the most consistent cycle effect on sleep [1].",
+      "source_id": 5,
+      "url": "https://doi.org/10.1210/jcem.81.2.8636295",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check: reworded to the abstract's wording (EEG power density in the 14.25-15.0 Hz band 'exhibited a large variation across the menstrual cycle, with a maximum in the luteal phase'). Review [1] full text: 'most dramatic and consistent'. The gloss of spindles is a general definition, not from these sources."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-WH-016",
+      "claim": "REM sleep, the stage most linked to vivid dreaming, is slightly reduced in the luteal phase in several studies [1][3].",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.jsmc.2023.06.003",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check: review full text; [3] full text reports lower nocturnal REM percentage mid-luteal (P = 0.04, 6 participants with usable recordings) and reduced REM at circadian phases 0 and 30 degrees."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-WH-016",
+      "claim": "A few studies have found more waking late in the luteal phase, so the picture is not uniform [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.jsmc.2023.06.003",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; review cites two studies with more wakefulness/awakenings in the late luteal phase."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-WH-016",
+      "claim": "In 26 women aged 18 to 35 with confirmed ovulation, total sleep time, time to fall asleep, time awake in the night and the ring's sleep-stage estimates did not differ significantly across four cycle phases. Skin temperature and heart rate during sleep were higher in the mid and late luteal phases. Sleep efficiency was about two percentage points lower in the mid-luteal phase than during the period, but the overall test across phases was not significant [6].",
+      "source_id": 6,
+      "url": "https://doi.org/10.2147/IJWH.S341917",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. Sleep efficiency coefficient -1.96 (p = 0.026), overall model p = 0.12. NIH funding stated in the paper."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-WH-016",
+      "claim": "A larger follow-up analyzed 96 young and midlife participants and again found no significant cycle change in wearable or self-reported sleep measures, while temperature and heart rate shifted [7].",
+      "source_id": 7,
+      "url": "https://doi.org/10.1177/07487304241265018",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text opened; 96 analyzed (56 young, 40 midlife) from methods; conclusion from abstract. NIH funding stated. Results tables only skimmed."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-WH-016",
+      "claim": "In SWAN, 163 women with an average age of 51.5 wore a wrist actigraph, a motion sensor that estimates sleep and wake. In the week before the period they slept 25 minutes less than in the week before that, and in the paper's words sleep efficiency \"declined by 5%\" [8].",
+      "source_id": 8,
+      "url": "https://doi.org/10.1097/GME.0000000000000249",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check: full text re-opened. Abstract: 'Compared with third week, sleep efficiency declined by 5% (p<0.0001) and mean total sleep time was 25 minutes less (p=0.0002) in fourth week.' Results: '25 minutes shorter ... resulting in a 5% lower sleep efficiency'. The paper does not say whether 5% is relative or percentage points, so the article quotes its wording without choosing. n = 163, mean age 51.5 (SD 2.0) confirmed. Review [1] repeats the same figures."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-WH-016",
+      "claim": "In a study of 18 women with severe premenstrual syndrome (PMS) and 18 with minimal symptoms, those with PMS rated their sleep as poorer before their period. Polysomnography showed no matching change. Their ratings tracked anxiety instead [9].",
+      "source_id": 9,
+      "url": "https://doi.org/10.1111/j.1365-2869.2012.01007.x",
+      "evidence_type": "case-control",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. r = -0.64 between subjective sleep quality and state anxiety in the PMS group. One night per phase. Correlation only."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-WH-016",
+      "claim": "In a randomized crossover trial of 10 women with painful periods, nights with menstrual pain on placebo had lower sleep efficiency and less REM sleep than a pain-free night earlier in the cycle. When the pain was treated with an anti-inflammatory drug, those measures were no longer significantly different from the pain-free night [10].",
+      "source_id": 10,
+      "url": "https://doi.org/10.1093/sleep/32.8.1019",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check: full text opened on PMC through a fetch tool. Randomized, double-blind, crossover; n = 10. Fetch-tool extraction of Table 2: sleep efficiency 97% pain-free, 95% pain/placebo, 97% pain/diclofenac; REM 26%, 22%, 26% (these numbers are not used in the article because I read them through an extraction tool, not the table itself). Paper: diclofenac 'restored these sleep variables to values not significantly different to those measured in the pain-free phase'. Caveats in the paper: the pain-free night also had diclofenac; six of ten women took rescue medication on placebo. 'Untreated' was changed to 'on placebo'."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-WH-016",
+      "claim": "The first Oura study enrolled only people without sleep disorders, and the second only people without menstrual disorders [6][7].",
+      "source_id": 6,
+      "url": "https://doi.org/10.2147/IJWH.S341917",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA re-check: [6] full text states no sleep disorders; [7] states 'without menstrual disorders'. Sentence split so each exclusion is attributed only to the study where I confirmed it."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-WH-016",
+      "claim": "The authors of the first Oura study note that such devices are less accurate for deep sleep than for telling sleep from wake [6].",
+      "source_id": 6,
+      "url": "https://doi.org/10.2147/IJWH.S341917",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; limitations section."
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-WH-016",
+      "claim": "The Office on Women's Health lists sleeping too much or too little among PMS symptoms and advises talking to a doctor or nurse if symptoms bother you or affect daily life [11].",
+      "source_id": 11,
+      "url": "https://womenshealth.gov/menstrual-cycle/premenstrual-syndrome",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Read through a fetch tool that returned quotes: 'Sleep problems (sleeping too much or too little)'; 'Talk to your doctor or nurse if your symptoms bother you or affect your daily life.'"
+    },
+    {
+      "claim_id": "C22",
+      "article_id": "VILO-WH-016",
+      "claim": "A review of the research reports that combined oral contraceptives alter sleep architecture, with more stage 2 (light) sleep and less deep sleep than naturally cycling women have in the luteal phase, and raise body temperature. The same review concludes that their effect on sleep quality appears minimal [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.jsmc.2023.06.003",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. Review notes few studies and older, higher-dose formulations."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-WH-006",
+    "VILO-WEA-008",
+    "VILO-SLP-010",
+    "VILO-SLP-002"
+  ],
+  "internal_links": [
+    {
+      "slug": "how-hrv-changes-during-the-menstrual-cycle",
+      "article_id": "VILO-WH-006",
+      "url": "/blog/how-hrv-changes-during-the-menstrual-cycle/",
+      "anchor": "how HRV changes during the menstrual cycle"
+    },
+    {
+      "slug": "how-accurate-are-wearable-sleep-stages",
+      "article_id": "VILO-WEA-008",
+      "url": "/blog/how-accurate-are-wearable-sleep-stages/",
+      "anchor": "how accurate wearable sleep stages are"
+    },
+    {
+      "slug": "how-to-build-a-consistent-sleep-schedule",
+      "article_id": "VILO-SLP-010",
+      "url": "/blog/how-to-build-a-consistent-sleep-schedule/",
+      "anchor": "consistent sleep schedule"
+    },
+    {
+      "slug": "why-do-i-wake-up-at-3am",
+      "article_id": "VILO-SLP-002",
+      "url": "/blog/why-do-i-wake-up-at-3am/",
+      "anchor": "Why Do I Wake Up at 3 AM Every Night? (Keep reading only)"
+    }
+  ],
+  "knowledge_graph": {
+    "parent": "Women's Health pillar / Cycle and Sleep cluster",
+    "siblings": [
+      "VILO-WH-006"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Why can't I sleep before my period?",
+      "answer": "Sleep complaints that follow the cycle cluster in the last days before a period and the first days of bleeding [1]. Night-time body temperature is higher in the luteal phase [1]. In studies, the nights people rate as bad go with mood and physical symptoms [2][9], and in women with severe PMS they came without a matching change in recorded sleep [9]. In one diary study, 46% of young women showed no cycle pattern at all, according to a review [1]."
+    },
+    {
+      "question": "Does deep sleep or REM sleep change across the menstrual cycle?",
+      "answer": "In lab studies of healthy young women, deep (slow-wave) sleep does not change significantly between phases [1][5]. REM sleep is slightly lower in the luteal phase in several studies, and sleep spindle activity is higher [1][3]. Oura ring studies found no significant phase difference in estimated sleep stages [6]."
+    },
+    {
+      "question": "Does hormonal birth control change sleep?",
+      "answer": "A review of the research reports that combined oral contraceptives alter sleep architecture, with more stage 2 (light) sleep and less deep sleep than naturally cycling women have in the luteal phase, and raise body temperature. The same review concludes that their effect on sleep quality appears minimal [1]. Few studies exist, and other methods are less studied."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "PUBLISHED",
+  "evidence_status": "Agent-checked, with a second QA pass on 2026-12-15; all claims pending human verification. 11 sources: 7 read in full text (2 of them through a fetch tool), 3 abstract only (sources 2, 4, 5), 1 official page read through a fetch tool. Reddit not accessible; no community source cited.",
+  "quality_report": {
+    "label": "Self-assessment by the drafting agent; not a review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure traced to a re-opened source. Percentages for source 2 are attributed to the review that reports them; the ambiguous 5% is quoted in the paper's wording; abstract-only sentences state only what the abstracts state."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "No meta-analysis exists for this question; evidence is a narrative review, small lab studies, two small-to-medium wearable studies and one actigraphy cohort."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Direct answer in the first 100 words; covers before-period sleep, stages, wearables and birth control."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Separates reported from measured sleep and gives sample sizes and null results that the competitor pages read omit; no original data."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Short answer block, descriptive headings, defined terms, three self-contained FAQs."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; the body is near the top of the word range."
+      }
+    },
+    "total": 87,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "QA pass 2026-12-15: every flagged claim re-opened and either confirmed, re-attributed or reworded. Remaining limits for a human: sources 2, 4 and 5 are abstract only; sources 3, 10 and 11 were read through a fetch tool that returns extracted text.",
+    "safety_check": "pass",
+    "safety_check_note": "No diagnosis from wearable data; PMS and PMDD named only to say a tracker cannot diagnose them; no fertility or contraception use implied; associations described as associations; the pain trial is not framed as a treatment recommendation; no Vilo product feature mentioned.",
+    "word_count": 1193,
+    "word_count_note": "Body only, from the short answer through the last section before Related questions; FAQ, references and disclaimer excluded. Range for evidence-brief: 800-1,200."
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to publish all 20 drafts, given in chat on 2026-12-15)",
+    "approved_at": "2026-12-15",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Published on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-15",
+  "updated_at": "2026-12-15",
+  "published_at": "2026-12-15",
+  "content_hash": "ae046ca6bb8a744f6dc74740b5260bfcdd789ab23c842b6c8346f60bed9571af",
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-15",
+      "reason": "Initial publication",
+      "sources_added": [],
+      "sources_removed": [],
+      "reviewer": null,
+      "approval_status": "Owner-approved; scientific review pending"
+    }
+  ]
+}

@@ -1,0 +1,412 @@
+{
+  "article_id": "VILO-HRV-004",
+  "title": "What Is Heart Rate Variability, and What Does It Actually Measure?",
+  "slug": "what-is-heart-rate-variability",
+  "meta_title": "What Is Heart Rate Variability (HRV) and What Does It Measure?",
+  "meta_description": "Heart rate variability is the millisecond variation between heartbeats. What it reflects, how RMSSD and SDNN differ, and what a wearable reading can tell you.",
+  "category": "hrv",
+  "pillar": "hrv",
+  "cluster": "HRV Basics",
+  "format": "evidence-brief",
+  "primary_query": "What Is Heart Rate Variability, and What Does It Actually Measure?",
+  "secondary_queries": [
+    "what does HRV measure",
+    "HRV meaning",
+    "RMSSD vs SDNN",
+    "what is a normal HRV",
+    "does HRV measure stress",
+    "why is my HRV different on two devices",
+    "how accurate is wearable HRV"
+  ],
+  "research_brief": "src/blog/_drafts/what-is-heart-rate-variability/brief.md",
+  "body_markdown": "src/blog/_drafts/what-is-heart-rate-variability/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "title": "An Overview of Heart Rate Variability Metrics and Norms",
+      "authors": "Shaffer F, Ginsberg JP",
+      "year": 2017,
+      "journal": "Frontiers in Public Health",
+      "citation": "2017;5:258",
+      "doi": "10.3389/fpubh.2017.00258",
+      "url": "https://doi.org/10.3389/fpubh.2017.00258",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5624990/",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "full text (body read; tail of reference list not read)"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "title": "The LF/HF ratio does not accurately measure cardiac sympatho-vagal balance",
+      "authors": "Billman GE",
+      "year": 2013,
+      "journal": "Frontiers in Physiology",
+      "citation": "2013;4:26",
+      "doi": "10.3389/fphys.2013.00026",
+      "url": "https://doi.org/10.3389/fphys.2013.00026",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3576706/",
+      "evidence_type": "editorial / expert opinion",
+      "sample_size": null,
+      "access": "full text"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "title": "Heart rate variability with photoplethysmography in 8 million individuals: a cross-sectional study",
+      "authors": "Natarajan A, Pantelopoulos A, Emir-Farinas H, Natarajan P",
+      "year": 2020,
+      "journal": "The Lancet Digital Health",
+      "citation": "2020;2(12):e650-e657",
+      "doi": "10.1016/S2589-7500(20)30246-6",
+      "url": "https://doi.org/10.1016/S2589-7500(20)30246-6",
+      "read_at": "Europe PMC record for PMID 33328029",
+      "evidence_type": "cross-sectional",
+      "sample_size": "about 8 million (8,203,261 per abstract)",
+      "access": "abstract only for the published paper (publisher page HTTP 403); full text of the 2019 bioRxiv preprint (doi 10.1101/772285) read for qualitative confirmation"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "title": "Heart rate variability and first cardiovascular event in populations without known cardiovascular disease: meta-analysis and dose-response meta-regression",
+      "authors": "Hillebrand S, Gast KB, de Mutsert R, Swenne CA, Jukema JW, Middeldorp S, Rosendaal FR, Dekkers OM",
+      "year": 2013,
+      "journal": "Europace",
+      "citation": "2013;15(5):742-749",
+      "doi": "10.1093/europace/eus341",
+      "url": "https://doi.org/10.1093/europace/eus341",
+      "read_at": "https://academic.oup.com/europace/article/15/5/742/673395",
+      "evidence_type": "meta-analysis of prospective cohort studies",
+      "sample_size": 21988,
+      "access": "full text (read at https://academic.oup.com/europace/article/15/5/742/673395 during QA pass)"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "title": "Accuracy Assessment of Oura Ring Nocturnal Heart Rate and Heart Rate Variability in Comparison With Electrocardiography in Time and Frequency Domains: Comprehensive Analysis",
+      "authors": "Cao R, Azimi I, Sarhaddi F, Niela-Vilen H, Axelin A, Liljeberg P, Rahmani AM",
+      "year": 2022,
+      "journal": "Journal of Medical Internet Research",
+      "citation": "2022;24(1):e27487",
+      "doi": "10.2196/27487",
+      "url": "https://doi.org/10.2196/27487",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8808342/",
+      "evidence_type": "experimental (device validation)",
+      "sample_size": 35,
+      "access": "full text"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "title": "Validation of nocturnal resting heart rate and heart rate variability in consumer wearables",
+      "authors": "Dial MB, Hollander ME, Vatne EA, Emerson AM, Edwards NA, Hagen JA",
+      "year": 2025,
+      "journal": "Physiological Reports",
+      "citation": "2025;13(16):e70527",
+      "doi": "10.14814/phy2.70527",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12367097/",
+      "evidence_type": "experimental (device validation)",
+      "sample_size": 13,
+      "access": "full text"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-HRV-004",
+      "claim": "Heart rate variability (HRV) is the fluctuation in the time between one heartbeat and the next, usually reported in milliseconds.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3389/fpubh.2017.00258",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. Source wording: 'the fluctuation in the time intervals between adjacent heartbeats'; SDNN and RMSSD stated in ms. The 0.95/1.08/1.01 s gaps in the next sentence are an illustration written for this article, not data."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-HRV-004",
+      "claim": "RMSSD, the metric tested in the wearable studies below, mainly reflects the parasympathetic (\"rest and digest\") branch.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3389/fpubh.2017.00258",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-15: the unsourced 'most wearables' wording was removed. Full text of S1 read: RMSSD is 'the primary time-domain measure used to estimate the vagally mediated changes'. S5 and S6 (both full text) evaluate RMSSD."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-HRV-004",
+      "claim": "Parasympathetic nerves change heart rate in under a second, while sympathetic effects take more than five seconds.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3389/fpubh.2017.00258",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; source: 'Parasympathetic nerves exert their effects more rapidly (<1 s) than sympathetic nerves (>5 s)'."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-HRV-004",
+      "claim": "Two reflexes produce much of the short-term variation: respiratory sinus arrhythmia and the baroreflex.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3389/fpubh.2017.00258",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. S1 lists RSA, the baroreceptor reflex and vascular tone as regulatory mechanisms behind short-term HRV and defines RSA as respiration-driven speeding and slowing via the vagus nerve. The plain-language description of the baroreflex (arterial pressure sensors) is standard physiology worded by the writer, not quoted from S1."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-HRV-004",
+      "claim": "Metric table: RMSSD reflects vagally mediated changes; both branches contribute to SDNN; HF power (0.15-0.40 Hz) reflects parasympathetic activity; LF power (0.04-0.15 Hz) at rest reflects baroreflex activity rather than sympathetic drive.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3389/fpubh.2017.00258",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; each cell matches a statement in S1. 'The range of normal breathing' for HF is the writer's gloss on S1's respiratory band (9-24 breaths per minute)."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-HRV-004",
+      "claim": "The review separates 24-hour, short-term (about 5 minutes) and ultra-short-term (under 5 minutes) recordings and warns that their values are not interchangeable.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3389/fpubh.2017.00258",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; stated in the abstract and body."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-HRV-004",
+      "claim": "Billman argued that LF power is a mix of sympathetic, parasympathetic and other influences, that directly recorded sympathetic nerve activity does not track LF power, and that the ratio \"cannot accurately quantify\" the balance between the two branches.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.3389/fphys.2013.00026",
+      "evidence_type": "editorial / expert opinion",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. Opinion piece, not a trial; the article says so. Reviewer should confirm the quoted three words against the original sentence and judge whether the opposing view needs a citation."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-HRV-004",
+      "claim": "Shaffer and Ginsberg likewise call the ratio controversial.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3389/fpubh.2017.00258",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-HRV-004",
+      "claim": "A cross-sectional study of about 8 million Fitbit users found that HRV metrics decreased with age, with the measures linked to parasympathetic activity declining faster than the others. HRV also showed strong variation by time of day. SDRR, an SDNN-type measure of overall variability, differed between men and women, while RMSSD did not.",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1016/S2589-7500(20)30246-6",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-15: published full text still not accessible (HTTP 403), so the abstract-only percentages (82.0%/80.9% HF power decline) and the exact sample count were removed and the finding is stated qualitatively. The qualitative statements match the published abstract (Europe PMC) and the full text of the 2019 bioRxiv preprint of the same study (doi 10.1101/772285), which was opened: RMSSD and HF decline faster than SDRR and LF; SDRR higher in men, little sex difference in RMSSD; metrics peak early in the day. 'About 8 million' matches the title."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-HRV-004",
+      "claim": "A meta-analysis of eight prospective cohort studies (21,988 adults without known cardiovascular disease) found that people in the lowest SDNN group had a 35% higher risk of a first cardiovascular event than those in the highest group (relative risk 1.35, 95% CI 1.10-1.67).",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1093/europace/eus341",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-15: full text opened at academic.oup.com/europace/article/15/5/742/673395 and figures confirmed: eight prospective cohort studies, 21,988 participants, adult population-based cohorts, pooled RR lowest vs highest SDNN 1.35 (95% CI 1.10, 1.67), I2 = 60.2%. Recording durations ranged from 10 s to 24 h (Table 1), now stated in the limitations. 'Observational' corrected to 'prospective cohort'."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-HRV-004",
+      "claim": "Some medical conditions can themselves increase measured variability, so the review cautions that \"higher HRV is not always better.\"",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3389/fpubh.2017.00258",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; source: 'Higher HRV is not always better since pathological conditions can produce HRV'."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-HRV-004",
+      "claim": "In 35 healthy adults monitored for one night, an Oura ring's nightly RMSSD correlated closely with ECG (r = 0.96) but read lower on average, by about 16 ms, and LF and LF/HF had high error rates.",
+      "source_id": "S5",
+      "url": "https://doi.org/10.2196/27487",
+      "evidence_type": "experimental (device validation)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-15: full text re-opened. Table 3 (average per night): RMSSD r = 0.96210, mean bias -15.88 ms; Table 2 (5-minute): r = 0.91502, bias -14.97 ms. Text states the ring 'underestimated' RMSSD, so tables and text agree on direction and size. 35 participants analyzed, 1 day of wear. Abstract conclusion: LF and LF:HF 'had high error rates in both tests'. Mean ECG RMSSD is not reported, so no percentage is given in the article."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-HRV-004",
+      "claim": "A 2025 study of 13 healthy adults over 536 nights compared five wearables with a chest-strap ECG and found that agreement for nightly RMSSD varied by device, from a concordance of 0.99 down to 0.82, with average errors between roughly 6% and 16%.",
+      "source_id": "S6",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "evidence_type": "experimental (device validation)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. CCC 0.99 (Oura Gen 4) to 0.82 (Polar Grit X Pro); MAPE 5.96% to 16.32%. Reference was a Polar H10 chest strap processed in Kubios. Device brands deliberately not named in the article."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-HRV-004",
+      "claim": "Clinical cut-offs you may see quoted, such as an SDNN below 50 ms, come from 24-hour ECG recordings in patients and should not be read across to a nightly wearable value.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3389/fpubh.2017.00258",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. S1 gives the 50/100 ms SDNN classification for patients on 24 h recordings and states that 24 h and shorter-recording values are not interchangeable. QA pass 2026-12-15: wording softened from 'do not apply' to 'should not be read across', which follows directly from those two statements."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-HRV-012",
+    "VILO-HRV-013",
+    "VILO-STR-019",
+    "VILO-WH-006"
+  ],
+  "internal_links": [
+    {
+      "slug": "why-does-my-hrv-drop-after-a-rest-day",
+      "url": "/blog/why-does-my-hrv-drop-after-a-rest-day/",
+      "anchor": "Why Does My HRV Drop After a Rest Day?",
+      "placement": "keep-reading",
+      "relation": "sibling (hrv)"
+    },
+    {
+      "slug": "how-alcohol-affects-hrv-and-sleep",
+      "url": "/blog/how-alcohol-affects-hrv-and-sleep/",
+      "anchor": "how alcohol affects HRV and sleep",
+      "placement": "body and keep-reading",
+      "relation": "sibling (hrv)"
+    },
+    {
+      "slug": "why-is-my-hrv-low-when-i-dont-feel-stressed",
+      "url": "/blog/why-is-my-hrv-low-when-i-dont-feel-stressed/",
+      "anchor": "why HRV can be low when you don't feel stressed",
+      "placement": "body and keep-reading",
+      "relation": "related (stress)"
+    },
+    {
+      "slug": "how-hrv-changes-during-the-menstrual-cycle",
+      "url": "/blog/how-hrv-changes-during-the-menstrual-cycle/",
+      "anchor": "how HRV changes during the menstrual cycle",
+      "placement": "body and keep-reading",
+      "relation": "related (womens-health)"
+    }
+  ],
+  "internal_links_note": "All four targets are RESEARCH_REQUIRED in registry.json on 2026-12-15. Hold or remove any link whose target is not public at publish time (AGENT.md section 3, step 2).",
+  "knowledge_graph": {
+    "parent": null,
+    "role": "Foundational article of the hrv pillar",
+    "siblings": [
+      "VILO-HRV-012",
+      "VILO-HRV-013"
+    ]
+  },
+  "faq": [
+    {
+      "question": "What is a normal HRV?",
+      "answer": "There is no single normal value. HRV depends on age, time of day, the metric (RMSSD or SDNN) and the recording length. Clinical cut-offs you may see quoted, such as an SDNN below 50 ms, come from 24-hour ECG recordings in patients and should not be read across to a nightly wearable value."
+    },
+    {
+      "question": "Does HRV measure stress?",
+      "answer": "Not directly. HRV reflects how the autonomic nervous system is regulating the heart, and stress is only one of many things that change it. The common claim that HRV shows a sympathetic-versus-parasympathetic \"balance\" is disputed in the research literature."
+    },
+    {
+      "question": "Why is my HRV different on two devices?",
+      "answer": "Devices can use different formulas, measure over different windows and process the pulse signal differently, and values from different recording lengths are not interchangeable. In a 2025 comparison, wearables tested against the same ECG reference differed in how closely their nightly RMSSD matched it."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "PUBLISHED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessment by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 21,
+        "max": 25,
+        "note": "After the QA pass, every figure in the article was re-checked against a full text; the one abstract-only source is cited for qualitative findings only."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "One meta-analysis (full text) and one very large cross-sectional study (published abstract plus preprint full text); the mechanism section rests on a single narrative review; the LF/HF critique is an editorial; validation studies are small."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Defines HRV and says what it measures in the first paragraph; covers the follow-up questions seen in results."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Adds metric names, recording windows, the LF/HF critique and ECG validation figures that the two competing explainers read did not include; no original data."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Direct answer block, descriptive headings, defined terms, table, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; the metric table and study figures are dense for a general reader."
+      }
+    },
+    "total": 86,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "Self-assessed. Every cited source was opened and each citation checked against the text read. QA pass 2026-12-15 resolved the previously flagged claims (C2, C9, C10, C12, C14). Remaining item for a human: published full text of S3.",
+    "safety_check": "pass",
+    "safety_check_note": "Self-assessed. No diagnosis from wearable data, association not presented as causation, no medication advice, wearable estimates distinguished from ECG, symptoms directed to a clinician, no Vilo product claims.",
+    "word_count": 1169,
+    "word_count_note": "Body from dek to end of practical section, counted with wc -w on article.md; includes table cell text and Markdown table markers (about 30 tokens). FAQ and references excluded.",
+    "known_gaps": [
+      "Reddit (r/ouraring, r/whoop, r/sleep, r/Biohackers) could not be opened with the available tools; community context comes from one Slowtwitch forum thread.",
+      "The 1996 Task Force standards document could not be opened and is not cited.",
+      "No search volume or difficulty data was available; none is stated."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to publish all 20 drafts, given in chat on 2026-12-15)",
+    "approved_at": "2026-12-15",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Published on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-15",
+  "updated_at": "2026-12-15",
+  "published_at": "2026-12-15",
+  "content_hash": "c54c2bdc86d962bdff45aa84441db5f16c4e27ec91049746f9ceb2ed35072420",
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-15",
+      "reason": "Initial publication",
+      "sources_added": [],
+      "sources_removed": [],
+      "reviewer": null,
+      "approval_status": "Owner-approved; scientific review pending"
+    }
+  ]
+}

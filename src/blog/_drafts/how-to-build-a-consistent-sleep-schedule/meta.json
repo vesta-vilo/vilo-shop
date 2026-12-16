@@ -1,0 +1,450 @@
+{
+  "article_id": "VILO-SLP-010",
+  "title": "How Can You Build a More Consistent Sleep Schedule?",
+  "slug": "how-to-build-a-consistent-sleep-schedule",
+  "meta_title": "How to Build a Consistent Sleep Schedule",
+  "meta_description": "Fix your wake-up time first, then use morning light, a dim evening and a one-to-two-hour cap on sleep-ins. What the research supports, and what to track.",
+  "category": "sleep",
+  "pillar": "sleep",
+  "cluster": "Sleep Habits",
+  "format": "action-lab",
+  "primary_query": "How Can You Build a More Consistent Sleep Schedule?",
+  "secondary_queries": [
+    "how to fix your sleep schedule",
+    "is it bad to sleep in on weekends",
+    "should you wake up at the same time every day",
+    "fixed bedtime or fixed wake time",
+    "how long does it take to adjust to a new sleep schedule"
+  ],
+  "research_brief": "src/blog/_drafts/how-to-build-a-consistent-sleep-schedule/brief.md",
+  "body_markdown": "src/blog/_drafts/how-to-build-a-consistent-sleep-schedule/article.md",
+  "source_ids": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
+  "sources": [
+    {
+      "id": "1",
+      "title": "Healthy Sleep Habits",
+      "authors": "American Academy of Sleep Medicine (reviewed by Shelley Hershner, MD and Imran Shaikh, MD)",
+      "year": 2020,
+      "publisher": "Sleep Education by the AASM",
+      "url": "https://sleepeducation.org/healthy-sleep/healthy-sleep-habits/",
+      "evidence_type": "guideline",
+      "access": "full text"
+    },
+    {
+      "id": "2",
+      "title": "About Sleep",
+      "authors": "Centers for Disease Control and Prevention",
+      "year": 2024,
+      "publisher": "CDC",
+      "url": "https://www.cdc.gov/sleep/about/index.html",
+      "evidence_type": "guideline",
+      "access": "full text"
+    },
+    {
+      "id": "3",
+      "title": "The importance of sleep regularity: a consensus statement of the National Sleep Foundation sleep timing and variability panel",
+      "authors": "Sletten TL, Weaver MD, Foster RG, Gozal D, Klerman EB, Rajaratnam SMW, Roenneberg T, Takahashi JS, Turek FW, Vitiello MV, Young MW, Czeisler CA",
+      "year": 2023,
+      "journal": "Sleep Health",
+      "citation": "2023;9(6):801-820",
+      "url": "https://doi.org/10.1016/j.sleh.2023.07.016",
+      "evidence_type": "consensus statement with systematic review",
+      "sample_size": "63 publications reviewed; 11 voting panel members",
+      "access": "full text, read from a non-publisher PDF copy of the published article (publisher page returned 403)"
+    },
+    {
+      "id": "4",
+      "title": "A phase response curve to single bright light pulses in human subjects",
+      "authors": "Khalsa SBS, Jewett ME, Cajochen C, Czeisler CA",
+      "year": 2003,
+      "journal": "The Journal of Physiology",
+      "citation": "2003;549(3):945-952",
+      "url": "https://doi.org/10.1113/jphysiol.2003.040477",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2342968/",
+      "evidence_type": "experimental",
+      "sample_size": "21 with usable data (43 randomized)",
+      "access": "full text"
+    },
+    {
+      "id": "5",
+      "title": "Exposure to room light before bedtime suppresses melatonin onset and shortens melatonin duration in humans",
+      "authors": "Gooley JJ, Chamberlain K, Smith KA, Khalsa SBS, Rajaratnam SMW, Van Reen E, Zeitzer JM, Czeisler CA, Lockley SW",
+      "year": 2011,
+      "journal": "The Journal of Clinical Endocrinology & Metabolism",
+      "citation": "2011;96(3):E463-E472",
+      "url": "https://doi.org/10.1210/jc.2010-2098",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3047226/",
+      "evidence_type": "experimental",
+      "sample_size": "116 total; 104 in the room-light versus dim-light comparison",
+      "access": "full text"
+    },
+    {
+      "id": "6",
+      "title": "Entrainment of the human circadian clock to the natural light-dark cycle",
+      "authors": "Wright KP Jr, McHill AW, Birks BR, Griffin BR, Rusterholz T, Chinoy ED",
+      "year": 2013,
+      "journal": "Current Biology",
+      "citation": "2013;23(16):1554-1558",
+      "url": "https://doi.org/10.1016/j.cub.2013.06.039",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4020279/",
+      "evidence_type": "experimental",
+      "sample_size": "8",
+      "access": "full text (author manuscript)"
+    },
+    {
+      "id": "7",
+      "title": "Ad libitum weekend recovery sleep fails to prevent metabolic dysregulation during a repeating pattern of insufficient sleep and weekend recovery sleep",
+      "authors": "Depner CM, Melanson EL, Eckel RH, Snell-Bergeon JK, Perreault L, Bergman BC, Higgins JA, Guerin MK, Stothard ER, Morton SJ, Wright KP Jr",
+      "year": 2019,
+      "journal": "Current Biology",
+      "citation": "2019;29(6):957-967.e4",
+      "url": "https://doi.org/10.1016/j.cub.2019.01.069",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798825/",
+      "evidence_type": "RCT",
+      "sample_size": "36 (weekend recovery group n = 14)",
+      "access": "full text (author manuscript; main text read, final part of the page with supplementary methods and references not read)"
+    },
+    {
+      "id": "8",
+      "title": "Sleep regularity is a stronger predictor of mortality risk than sleep duration: a prospective cohort study",
+      "authors": "Windred DP, Burns AC, Lane JM, Saxena R, Rutter MK, Cain SW, Phillips AJK",
+      "year": 2024,
+      "journal": "Sleep",
+      "citation": "2024;47(1):zsad253",
+      "url": "https://doi.org/10.1093/sleep/zsad253",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10782501/",
+      "evidence_type": "cohort",
+      "sample_size": "60,977 (abstract)",
+      "access": "full text (end of reference list not read)"
+    },
+    {
+      "id": "9",
+      "title": "How to Reset Your Sleep Routine",
+      "authors": "Suni E; medically reviewed by Cotliar D",
+      "year": 2025,
+      "publisher": "Sleep Foundation",
+      "url": "https://sleepfoundation.org/sleep-hygiene/how-to-reset-your-sleep-routine",
+      "evidence_type": "consumer health education (not peer reviewed)",
+      "access": "full text"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-SLP-010",
+      "claim": "Set a bedtime early enough for at least seven hours of sleep",
+      "source_id": "1, 2",
+      "url": "https://www.cdc.gov/sleep/about/index.html",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full pages read. CDC: adults 18-60 need 7 or more hours. AASM: bedtime early enough for at least 7-8 hours."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-SLP-010",
+      "claim": "If you run short on sleep during the workweek, sleeping in by one to two hours on days off is a reasonable ceiling",
+      "source_id": "3",
+      "url": "https://doi.org/10.1016/j.sleh.2023.07.016",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read from a non-publisher PDF copy. Paper: 'extending sleep on non-work days for up to 1-2 h and/or obtaining naps when feasible'; conclusion says 1-2 hours 'may be beneficial'. 'Reasonable ceiling' is our wording for 'up to'. Expert consensus, not trial evidence."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-SLP-010",
+      "claim": "In a laboratory study of 21 healthy adults, a single 6.7-hour pulse of very bright light given before the nightly low point in core body temperature pushed the body clock later, and the same light given after that point pulled it earlier. Individual shifts reached 3.6 hours later and 2.0 hours earlier",
+      "source_id": "4",
+      "url": "https://doi.org/10.1113/jphysiol.2003.040477",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Re-opened in QA pass 2026-12-15: source text confirms 21 subjects with usable data, 6.7 h exposure, about 10,000 lx, shifts up to -3.60 h and +2.01 h, delays when light was centred before the core body temperature minimum and advances after. Confirmed; unchanged."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-SLP-010",
+      "claim": "In 104 healthy young adults, spending the hours before bed in normal room light (under 200 lux) instead of dim light (under 3 lux) moved the evening rise of melatonin from about two hours before bedtime to 23 minutes before it. It also shortened the nightly melatonin period by about 90 minutes",
+      "source_id": "5",
+      "url": "https://doi.org/10.1210/jc.2010-2098",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Re-opened in QA pass: onset (23 min vs 1 h 57 min) and duration (1 h 32 min; abstract says about 90 min) both come from Study 1, n = 104; room light <200 lux vs dim <3 lux in the 8 h before bedtime. Confirmed; unchanged. Conditions were not counterbalanced."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-SLP-010",
+      "claim": "Eight adults spent a week camping with only sunlight and campfires. Their melatonin rhythm moved about two hours earlier and their sleep times about 1.2 hours earlier, with no change in sleep duration",
+      "source_id": "6",
+      "url": "https://doi.org/10.1016/j.cub.2013.06.039",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Re-opened in QA pass: n = 8; markers about 2 h earlier; sleep start and wake times changed by about 1.2 h; sleep duration 6.7 vs 6.8 h (p = 0.268). Confirmed; unchanged. No control group, midsummer only."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-SLP-010",
+      "claim": "A National Sleep Foundation expert panel noted that waking well after sunrise cuts the morning light that advances the clock, which may leave it running later and make the next early alarm harder",
+      "source_id": "3",
+      "url": "https://doi.org/10.1016/j.sleh.2023.07.016",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. Paper says this 'may result in a later circadian phase and consequent difficulty awakening' on subsequent work or school days. Stated by the panel as a consideration, not as a tested finding."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-SLP-010",
+      "claim": "In a laboratory study, 14 adults limited to five hours in bed on work nights woke almost four hours later than usual on Saturday. Their melatonin onset was already about 1.2 hours later than baseline after the short-sleep workweek, and about 1.7 hours later on the following Monday",
+      "source_id": "7",
+      "url": "https://doi.org/10.1016/j.cub.2019.01.069",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Re-opened in QA pass (PMC author manuscript): WR group n = 14; 5 h/night sleep opportunity on workweek nights; self-selected wake times about 3.9 h (Saturday) and 3.5 h (Sunday) later than baseline; melatonin onset delayed about 1.2 h and 1.7 h on study days 5 and 11 versus baseline; study day 11 is labeled Monday of workweek 2. Confirmed; unchanged. The article does not claim the sleep-in caused the delay."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-SLP-010",
+      "claim": "In about 61,000 UK adults who wore a wrist sensor for a week, those with more regular sleep had a 20% to 48% lower risk of death over roughly six years than the least regular fifth (20% to 30% after full adjustment for other risk factors)",
+      "source_id": "8",
+      "url": "https://doi.org/10.1093/sleep/zsad253",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Re-opened in QA pass: abstract n = 60,977 and '20%-48% lower risk of all-cause mortality'; mean follow-up 6.30 years. Table 2: minimally adjusted HRs 0.72, 0.62, 0.54, 0.52; fully adjusted HRs 0.80, 0.75, 0.72, 0.70 for the top four quintiles vs the bottom. Corrected wording: the fully adjusted range (20% to 30%, read directly from HRs 0.80 to 0.70) is now stated beside the abstract's range. Observational."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-SLP-010",
+      "claim": "Use it every day, including weekends and vacations",
+      "source_id": "1",
+      "url": "https://sleepeducation.org/healthy-sleep/healthy-sleep-habits/",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full page read. AASM: 'Get up at the same time every day, even on weekends or during vacations.' Patient-education guidance without study citations."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-SLP-010",
+      "claim": "The National Sleep Foundation panel found too little evidence to name a single number for how much variation is too much",
+      "source_id": "3",
+      "url": "https://doi.org/10.1016/j.sleh.2023.07.016",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. Paper: 'insufficient evidence to quantify via a single fixed number how much variability in sleep timing is associated with increased risk.'"
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-SLP-010",
+      "claim": "In the camping study, days outdoors delivered more than four times the participants' usual light",
+      "source_id": "6",
+      "url": "https://doi.org/10.1016/j.cub.2013.06.039",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Re-opened in QA pass: 979 vs 4,487 lux average during waking hours; paper says 'more than fourfold'. Confirmed; unchanged. 'Go outside soon after you get up' is an inference from light physiology, not a tested step."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-SLP-010",
+      "claim": "Lower the lights and turn off screens at least 30 minutes before bed",
+      "source_id": "1",
+      "url": "https://sleepeducation.org/healthy-sleep/healthy-sleep-habits/",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full page read. AASM: limit exposure to bright light in the evenings; turn off electronic devices at least 30 minutes before bedtime."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-SLP-010",
+      "claim": "The Sleep Foundation suggests shifting in 15- or 30-minute steps over several days",
+      "source_id": "9",
+      "url": "https://sleepfoundation.org/sleep-hygiene/how-to-reset-your-sleep-routine",
+      "evidence_type": "consumer health education",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Corrected in QA pass: 'sleep educators commonly' and 'every few days' rested on one source and a paraphrase. Now attributed to the single source in its own terms. Not peer reviewed; the article labels it practical advice, not a trial result."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-SLP-010",
+      "claim": "Researchers often use the Sleep Regularity Index, a 0 to 100 score for how often you are in the same state, asleep or awake, at times 24 hours apart. The median in the UK study was 81",
+      "source_id": "8",
+      "url": "https://doi.org/10.1093/sleep/zsad253",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Re-opened in QA pass: SRI is the average concordance in sleep-wake state of all epoch pairs separated by 24 hours; 100 perfectly regular, 0 random; median 81.0 (IQR 73.8-86.3). Confirmed; unchanged."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-SLP-010",
+      "claim": "The panel noted that most studies relied on observational designs and self-reported sleep, which limits conclusions about cause",
+      "source_id": "3",
+      "url": "https://doi.org/10.1016/j.sleh.2023.07.016",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read, limitations section. Also the source for 'studies do not agree on one way to measure regularity', the social jet lag definition, and shift work being outside the review."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-SLP-010",
+      "claim": "In a limited search, we found no randomized trial in healthy adults comparing ways of regularizing sleep",
+      "source_id": "none",
+      "url": null,
+      "evidence_type": "editorial statement about our own search",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Softened in QA pass: now labeled in the article as the result of a limited search (one web search on 2026-12-15, not systematic). The short answer was changed from 'No trial has shown' to 'We found no trial showing'. The search surfaced a trial in adults with serious mental illness and two trial registrations, none opened."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-SLP-018",
+    "VILO-CIR-007",
+    "VILO-CIR-017",
+    "VILO-WEA-008"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-SLP-018",
+      "href": "/blog/sleep-regularity-and-health/",
+      "anchor": "how sleep regularity relates to health",
+      "placement": "body and Keep reading",
+      "relation": "sibling (evidence for the habit this article teaches)"
+    },
+    {
+      "article_id": "VILO-CIR-007",
+      "href": "/blog/when-to-stop-drinking-coffee-before-bed/",
+      "anchor": "when to stop drinking coffee before bed",
+      "placement": "body and Keep reading",
+      "relation": "related action lab"
+    },
+    {
+      "article_id": "VILO-CIR-017",
+      "href": "/blog/why-does-my-sleep-score-change-after-traveling/",
+      "anchor": "Why Does My Sleep Score Change After Traveling?",
+      "placement": "Keep reading",
+      "relation": "related (schedule shifts from travel)"
+    },
+    {
+      "article_id": "VILO-WEA-008",
+      "href": "/blog/how-accurate-are-wearable-sleep-stages/",
+      "anchor": "how accurate wearable sleep tracking is",
+      "placement": "suggested only, not used in the draft",
+      "relation": "related (limits of wearable estimates)"
+    }
+  ],
+  "parent_article_id": null,
+  "sibling_article_ids": [
+    "VILO-SLP-018",
+    "VILO-SLP-002",
+    "VILO-SLP-009"
+  ],
+  "faq": [
+    {
+      "question": "Is it bad to sleep in on weekends?",
+      "answer": "Not if you are short on sleep and keep it modest. The National Sleep Foundation panel concluded that one to two hours of catch-up sleep on days off may be beneficial when workweek sleep is too short. Much longer sleep-ins delay morning light and can shift your body clock later."
+    },
+    {
+      "question": "Which matters more, a fixed bedtime or a fixed wake-up time?",
+      "answer": "Clinical guidance puts the wake-up time first: the American Academy of Sleep Medicine advises getting up at the same time every day, including weekends. We did not find a trial that compared the two directly. The reasoning is that wake time sets when your morning light begins."
+    },
+    {
+      "question": "How long does it take to adjust to a new sleep schedule?",
+      "answer": "There is no well-tested answer. It depends on how far you are moving and on your light exposure. In one small study, a week of natural light moved the body clock about two hours earlier, but the authors did not measure how many days were needed."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "PUBLISHED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessed by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 21,
+        "max": 25,
+        "note": "Figures re-checked against source text in a QA pass on 2026-12-15; the mortality range now carries the fully adjusted figures, and the 'no trial found' statement is labeled as a limited search. Sources were read through a fetch tool that summarizes page text."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "One consensus statement, one cohort, one randomized lab study, three lab or field light studies, two official guidance pages. No intervention trial of the method itself. One step rests on consumer health education."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Direct how-to answer, numbered steps, tracking plan."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Core advice matches existing pages. Added value: sourced sleep-in ceiling, explicit evidence grading, tracking plan."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Answer in the first 100 words; descriptive headings; three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; technical terms defined on first use. The rationale section is dense with numbers."
+      }
+    },
+    "total": 86,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "Every cited source was opened and each citation supports its sentence as read. Two access caveats: source 3 was read from a non-publisher PDF copy, and sources 2, 4, 5, 6, 7, 8 and 9 were read through a fetch tool that summarizes page text rather than showing it verbatim.",
+    "safety_check": "pass",
+    "safety_check_note": "No diagnosis from wearable data, no medication advice, association labeled as association, wearable values described as estimates, clinician referral included, no Vilo product claims.",
+    "word_count": 969,
+    "word_count_note": "Body from the short answer through 'Limits of this advice'; excludes title, dek, FAQ, references and disclaimer.",
+    "known_gaps": [
+      "Reddit could not be accessed; community context comes from one Ask MetaFilter thread and is not cited in the article.",
+      "No search volume or difficulty data was available.",
+      "Internal links point to registry articles that are not yet published; hold or remove them at publish time if still drafts."
+    ],
+    "qa_pass": "2026-12-15: re-opened sources 4, 5, 6, 7 and 8. Confirmed C3, C4, C5, C7, C11, C14. Corrected C8 and C13. Softened C16. Source 3 could not be re-read on the publisher site (403); quotes were taken from a PDF copy carrying the journal pagination and DOI."
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to publish all 20 drafts, given in chat on 2026-12-15)",
+    "approved_at": "2026-12-15",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Published on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-15",
+  "updated_at": "2026-12-15",
+  "published_at": "2026-12-15",
+  "content_hash": "b767714e698aeb55e380c34ea1b9d97eedc76d686748bbbdb952ea4dca6d353e",
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-15",
+      "reason": "Initial publication",
+      "sources_added": [],
+      "sources_removed": [],
+      "reviewer": null,
+      "approval_status": "Owner-approved; scientific review pending"
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What Is Heart Rate Variability (HRV) and What Does It Measure? | Vilo</title>
+  <meta name="description" content="Heart rate variability is the millisecond variation between heartbeats. What it reflects, how RMSSD and SDNN differ, and what a wearable reading can tell you.">
+  <link rel="canonical" href="https://vilo.co/blog/what-is-heart-rate-variability/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="What Is Heart Rate Variability, and What Does It Actually Measure?">
+  <meta property="og:description" content="Heart rate variability is the millisecond variation between heartbeats. What it reflects, how RMSSD and SDNN differ, and what a wearable reading can tell you.">
+  <meta property="og:url" content="https://vilo.co/blog/what-is-heart-rate-variability/">
+  <meta property="article:published_time" content="2026-12-15T00:00:00-08:00">
+  <meta property="article:modified_time" content="2026-12-15T00:00:00-08:00">
+  <link rel="icon" type="image/png" href="/images/favicon.png">
+  <link rel="stylesheet" href="/styles/index.css">
+  <load src="/_page-components/tags-and-pixels-head.html" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "What Is Heart Rate Variability, and What Does It Actually Measure?",
+    "description": "Heart rate variability is the millisecond variation between heartbeats. What it reflects, how RMSSD and SDNN differ, and what a wearable reading can tell you.",
+    "datePublished": "2026-12-15T00:00:00-08:00",
+    "dateModified": "2026-12-15T00:00:00-08:00",
+    "mainEntityOfPage": "https://vilo.co/blog/what-is-heart-rate-variability/",
+    "articleSection": "HRV & Cardiovascular Health",
+    "author": { "@type": "Organization", "name": "Vilo", "url": "https://vilo.co/" },
+    "publisher": { "@type": "Organization", "name": "Vilo", "url": "https://vilo.co/" }
+  }
+  </script>
+</head>
+
+<body>
+  <load src="/_page-components/tags-and-pixels-body.html" />
+  <load src="/_page-components/mobile-menu.html" />
+  <header>
+    <load src="/_page-components/desktop-menu.html" />
+    <load src="/_page-components/header-content.html" />
+  </header>
+
+  <main class="article-main">
+    <article class="article-content article-content--guide">
+      <div class="article-header-content">
+        <div class="article-meta">
+          <a href="/blog/" class="article-back-link">← Back to Blog</a>
+        </div>
+        <p class="article-kicker">
+          <span class="blog-tag">HRV &amp; Cardiovascular Health</span>
+          <span class="blog-tag blog-tag--format">Evidence Brief</span>
+        </p>
+        <h1 class="article-title">What Is Heart Rate Variability, and What Does It Actually Measure?</h1>
+        <p class="article-dek">HRV is a millisecond-level timing measurement, and what it means depends on the formula, the device and the time window behind the number.</p>
+        <p class="article-byline">
+          <span>By the Vilo Editorial Team</span>
+          <span>Published <time datetime="2026-12-15">December 15, 2026</time></span>
+          <span>Updated <time datetime="2026-12-15">December 15, 2026</time></span>
+        </p>
+      </div>
+
+      <div class="article-body">
+        <div class="article-answer">
+          <span class="article-answer__label">Short answer</span>
+          <p>Heart rate variability (HRV) is the fluctuation in the time between one heartbeat and the next, usually reported in milliseconds.<sup class="article-cite"><a href="#ref-1">[1]</a></sup> A heart beating 60 times a minute does not beat exactly once per second: consecutive gaps might be 0.95, 1.08 and 1.01 seconds. HRV summarizes how much those gaps vary. It is an indirect readout of how your autonomic nervous system is adjusting your heart rhythm, and RMSSD, the metric tested in the wearable studies below, mainly reflects the parasympathetic ("rest and digest") branch. It is not a direct measure of stress, fitness or heart health.</p>
+        </div>
+
+        <h2 id="where-variation-comes-from">Where the beat-to-beat variation comes from</h2>
+        <p>Your heart rhythm is adjusted continuously by the autonomic nervous system, the part of the nervous system that runs without conscious control. It has two branches. The sympathetic branch speeds the heart up. The parasympathetic branch, acting through the vagus nerve, slows it down.</p>
+        <p>The two branches work on different clocks. In their review of HRV metrics, Shaffer and Ginsberg note that parasympathetic nerves change heart rate in under a second, while sympathetic effects take more than five seconds.<sup class="article-cite"><a href="#ref-1">[1]</a></sup> Fast, beat-to-beat changes are therefore mostly parasympathetic.</p>
+        <p>Two reflexes produce much of the short-term variation:<sup class="article-cite"><a href="#ref-1">[1]</a></sup></p>
+        <ul>
+          <li><strong>Respiratory sinus arrhythmia:</strong> the heart speeds up slightly as you breathe in and slows as you breathe out, driven by the vagus nerve.</li>
+          <li><strong>The baroreflex:</strong> a feedback loop in which pressure sensors in the arteries prompt the heart to speed up or slow down to keep blood pressure steady.</li>
+        </ul>
+        <p>This is why the same review states that "a healthy heart is not a metronome."<sup class="article-cite"><a href="#ref-1">[1]</a></sup> Some irregularity is the visible trace of these control systems working.</p>
+
+        <h2 id="hrv-metrics">One name, several different numbers</h2>
+        <p>"HRV" is a family of calculations, not a single measurement. The ones you are most likely to meet:<sup class="article-cite"><a href="#ref-1">[1]</a></sup></p>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Metric</th>
+              <th scope="col">What is calculated</th>
+              <th scope="col">What it mainly reflects</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">RMSSD</th>
+              <td>Root mean square of the differences between successive beat intervals (ms)</td>
+              <td>Fast, vagally mediated (parasympathetic) changes</td>
+            </tr>
+            <tr>
+              <th scope="row">SDNN</th>
+              <td>Standard deviation of all normal beat intervals in the recording (ms)</td>
+              <td>Overall variability; both branches contribute</td>
+            </tr>
+            <tr>
+              <th scope="row">HF power</th>
+              <td>Variation in the 0.15–0.40 Hz band, the range of normal breathing</td>
+              <td>Parasympathetic activity</td>
+            </tr>
+            <tr>
+              <th scope="row">LF power</th>
+              <td>Variation in the 0.04–0.15 Hz band</td>
+              <td>At rest, baroreflex activity rather than sympathetic drive</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>Recording length changes the result as much as the formula does. The review separates 24-hour, short-term (about 5 minutes) and ultra-short-term (under 5 minutes) recordings and warns that their values are not interchangeable.<sup class="article-cite"><a href="#ref-1">[1]</a></sup> A 24-hour SDNN from a clinical monitor and an overnight RMSSD from a ring are both "HRV in milliseconds," but they are different quantities.</p>
+
+        <h2 id="what-research-shows">What research says HRV can and cannot tell you</h2>
+        <p><strong>It is not a stress-versus-relaxation gauge.</strong> A popular explanation says HRV shows the "balance" between the sympathetic and parasympathetic branches, often expressed as the LF/HF ratio. That idea has not held up well. In a 2013 editorial reviewing the physiological evidence, Billman argued that LF power is a mix of sympathetic, parasympathetic and other influences, that directly recorded sympathetic nerve activity does not track LF power, and that the ratio "cannot accurately quantify" the balance between the two branches.<sup class="article-cite"><a href="#ref-2">[2]</a></sup> Shaffer and Ginsberg likewise call the ratio controversial.<sup class="article-cite"><a href="#ref-1">[1]</a></sup> This is an expert critique rather than a trial result, but it is widely cited and worth knowing when an app describes a "balance" score.</p>
+        <p><strong>It falls with age and changes across the day.</strong> A cross-sectional study of about 8 million Fitbit users found that HRV metrics decreased with age, with the measures linked to parasympathetic activity declining faster than the others. HRV also showed strong variation by time of day. SDRR, an SDNN-type measure of overall variability, differed between men and women, while RMSSD did not.<sup class="article-cite"><a href="#ref-3">[3]</a></sup> Because the study compared different people at one point in time, it describes population patterns, not how one person's HRV will change.</p>
+        <p><strong>Low HRV is associated with cardiovascular risk in groups.</strong> A meta-analysis of eight prospective cohort studies (21,988 adults without known cardiovascular disease) found that people in the lowest SDNN group had a 35% higher risk of a first cardiovascular event than those in the highest group (relative risk 1.35, 95% CI 1.10–1.67).<sup class="article-cite"><a href="#ref-4">[4]</a></sup> This is an association in populations. It does not show that low HRV causes heart disease, that raising HRV lowers risk, or that one person's reading predicts their future.</p>
+        <p><strong>Higher is not automatically better.</strong> Some medical conditions can themselves increase measured variability, so the review cautions that "higher HRV is not always better."<sup class="article-cite"><a href="#ref-1">[1]</a></sup></p>
+
+        <h2 id="wearable-accuracy">How well a ring or watch captures it</h2>
+        <p>Clinical HRV comes from an electrocardiogram (ECG), which records the heart's electrical signal. Rings and watches use photoplethysmography (PPG): a light sensor that detects the pulse of blood under the skin and estimates beat timing from it.</p>
+        <p>Validation studies suggest that overnight averages are the most trustworthy output. In 35 healthy adults monitored for one night, an Oura ring's nightly RMSSD correlated closely with ECG (r = 0.96) but read lower on average, by about 16 ms, and LF and LF/HF had high error rates.<sup class="article-cite"><a href="#ref-5">[5]</a></sup> A 2025 study of 13 healthy adults over 536 nights compared five wearables with a chest-strap ECG and found that agreement for nightly RMSSD varied by device, from a concordance of 0.99 down to 0.82, with average errors between roughly 6% and 16%.<sup class="article-cite"><a href="#ref-6">[6]</a></sup></p>
+
+        <div class="article-note">
+          <span class="article-note__label">Limits of this evidence</span>
+          <ul>
+            <li>The wearable validation studies are small, include only healthy adults and test specific device generations; the authors of the 2025 study note that algorithms change and need revalidation.<sup class="article-cite"><a href="#ref-6">[6]</a></sup></li>
+            <li>The risk evidence is observational and based on SDNN from recordings that ranged from 10 seconds to 24 hours across studies, not on the nightly RMSSD that wearable validation studies test.<sup class="article-cite"><a href="#ref-4">[4]</a></sup></li>
+            <li>The large Fitbit dataset is cross-sectional and limited to people who own that device.<sup class="article-cite"><a href="#ref-3">[3]</a></sup></li>
+            <li>The critique of LF/HF is an editorial, and the debate it belongs to is not fully settled.<sup class="article-cite"><a href="#ref-2">[2]</a></sup></li>
+          </ul>
+        </div>
+
+        <h2 id="reading-your-own-number">What this means for reading your own number</h2>
+        <ul>
+          <li><strong>Compare yourself with yourself.</strong> Age, time of day, metric and device all shift the number,<sup class="article-cite"><a href="#ref-1">[1]</a></sup><sup class="article-cite"><a href="#ref-3">[3]</a></sup> so someone else's HRV is not a useful benchmark.</li>
+          <li><strong>Look at trends across days,</strong> not single readings, and stay on one device.</li>
+          <li><strong>Treat it as context, not a verdict.</strong> A change in HRV says your autonomic regulation shifted. It does not say why. Related articles cover common patterns, such as <a href="/blog/how-alcohol-affects-hrv-and-sleep/">how alcohol affects HRV and sleep</a>, <a href="/blog/why-is-my-hrv-low-when-i-dont-feel-stressed/">why HRV can be low when you don't feel stressed</a> and <a href="/blog/how-hrv-changes-during-the-menstrual-cycle/">how HRV changes during the menstrual cycle</a>.</li>
+          <li><strong>Do not use it to rule a heart problem in or out.</strong> Palpitations, fainting, chest pain or breathlessness are reasons to see a clinician whatever your HRV shows.</li>
+        </ul>
+
+        <h2 id="faq">Related questions</h2>
+        <div class="article-faq">
+          <details>
+            <summary>What is a normal HRV?</summary>
+            <p>There is no single normal value. HRV depends on age, time of day, the metric (RMSSD or SDNN) and the recording length.<sup class="article-cite"><a href="#ref-1">[1]</a></sup><sup class="article-cite"><a href="#ref-3">[3]</a></sup> Clinical cut-offs you may see quoted, such as an SDNN below 50 ms, come from 24-hour ECG recordings in patients and should not be read across to a nightly wearable value.<sup class="article-cite"><a href="#ref-1">[1]</a></sup></p>
+          </details>
+          <details>
+            <summary>Does HRV measure stress?</summary>
+            <p>Not directly. HRV reflects how the autonomic nervous system is regulating the heart, and stress is only one of many things that change it. The common claim that HRV shows a sympathetic-versus-parasympathetic "balance" is disputed in the research literature.<sup class="article-cite"><a href="#ref-2">[2]</a></sup></p>
+          </details>
+          <details>
+            <summary>Why is my HRV different on two devices?</summary>
+            <p>Devices can use different formulas, measure over different windows and process the pulse signal differently, and values from different recording lengths are not interchangeable.<sup class="article-cite"><a href="#ref-1">[1]</a></sup> In a 2025 comparison, wearables tested against the same ECG reference differed in how closely their nightly RMSSD matched it.<sup class="article-cite"><a href="#ref-6">[6]</a></sup></p>
+          </details>
+        </div>
+
+        <h2 id="references">References</h2>
+        <div class="article-references">
+          <ol>
+            <li id="ref-1">Shaffer F, Ginsberg JP. An Overview of Heart Rate Variability Metrics and Norms. <em>Frontiers in Public Health</em>. 2017;5:258. <a href="https://doi.org/10.3389/fpubh.2017.00258" rel="noopener" target="_blank">https://doi.org/10.3389/fpubh.2017.00258</a></li>
+            <li id="ref-2">Billman GE. The LF/HF ratio does not accurately measure cardiac sympatho-vagal balance. <em>Frontiers in Physiology</em>. 2013;4:26. <a href="https://doi.org/10.3389/fphys.2013.00026" rel="noopener" target="_blank">https://doi.org/10.3389/fphys.2013.00026</a></li>
+            <li id="ref-3">Natarajan A, Pantelopoulos A, Emir-Farinas H, Natarajan P. Heart rate variability with photoplethysmography in 8 million individuals: a cross-sectional study. <em>The Lancet Digital Health</em>. 2020;2(12):e650–e657. <a href="https://doi.org/10.1016/S2589-7500(20)30246-6" rel="noopener" target="_blank">https://doi.org/10.1016/S2589-7500(20)30246-6</a></li>
+            <li id="ref-4">Hillebrand S, Gast KB, de Mutsert R, Swenne CA, Jukema JW, Middeldorp S, Rosendaal FR, Dekkers OM. Heart rate variability and first cardiovascular event in populations without known cardiovascular disease: meta-analysis and dose-response meta-regression. <em>Europace</em>. 2013;15(5):742–749. <a href="https://doi.org/10.1093/europace/eus341" rel="noopener" target="_blank">https://doi.org/10.1093/europace/eus341</a></li>
+            <li id="ref-5">Cao R, Azimi I, Sarhaddi F, Niela-Vilen H, Axelin A, Liljeberg P, Rahmani AM. Accuracy Assessment of Oura Ring Nocturnal Heart Rate and Heart Rate Variability in Comparison With Electrocardiography in Time and Frequency Domains: Comprehensive Analysis. <em>Journal of Medical Internet Research</em>. 2022;24(1):e27487. <a href="https://doi.org/10.2196/27487" rel="noopener" target="_blank">https://doi.org/10.2196/27487</a></li>
+            <li id="ref-6">Dial MB, Hollander ME, Vatne EA, Emerson AM, Edwards NA, Hagen JA. Validation of nocturnal resting heart rate and heart rate variability in consumer wearables. <em>Physiological Reports</em>. 2025;13(16):e70527. <a href="https://doi.org/10.14814/phy2.70527" rel="noopener" target="_blank">https://doi.org/10.14814/phy2.70527</a></li>
+          </ol>
+        </div>
+
+        <p class="article-disclaimer">This article is for general education and is not medical advice. Consumer wearables estimate signals such as sleep stages and HRV; they do not diagnose medical conditions. Talk to a qualified clinician about symptoms, and before changing any prescribed treatment.</p>
+      </div>
+
+      <nav class="article-related" aria-labelledby="related-title">
+        <h2 class="article-related__title" id="related-title">Keep reading</h2>
+        <ul class="article-related__list">
+          <li><a href="/blog/why-does-my-hrv-drop-after-a-rest-day/"><small>HRV &amp; Cardiovascular Health</small>Why Does My HRV Drop After a Rest Day?</a></li>
+          <li><a href="/blog/how-alcohol-affects-hrv-and-sleep/"><small>HRV &amp; Cardiovascular Health</small>How Does Alcohol Affect HRV and Sleep?</a></li>
+          <li><a href="/blog/why-is-my-hrv-low-when-i-dont-feel-stressed/"><small>Stress &amp; Nervous System</small>Why Is My HRV Low When I Don't Feel Stressed?</a></li>
+          <li><a href="/blog/how-hrv-changes-during-the-menstrual-cycle/"><small>Women's Health</small>How Does HRV Change During the Menstrual Cycle?</a></li>
+        </ul>
+      </nav>
+    </article>
+  </main>
+  <load src="/_page-components/footer.html" />
+  <load src="/_page-components/email-subscribe-dialog.html" />
+  <script type="module" src="/scripts/index.js"></script>
+</body>
+
+</html>

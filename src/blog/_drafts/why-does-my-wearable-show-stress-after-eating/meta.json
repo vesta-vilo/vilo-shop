@@ -1,0 +1,506 @@
+{
+  "article_id": "VILO-STR-005",
+  "title": "Why Does My Wearable Show Stress After Eating?",
+  "slug": "why-does-my-wearable-show-stress-after-eating",
+  "meta_title": "Why Does My Wearable Show Stress After Eating?",
+  "meta_description": "Digestion raises heart rate and can lower HRV for an hour or more, and wearable stress scores read that as stress. What studies show and what to watch.",
+  "category": "stress",
+  "pillar": "stress",
+  "cluster": "Stress Signals",
+  "format": "real-world-signal",
+  "primary_query": "Why does my wearable show stress after eating?",
+  "secondary_queries": [
+    "why does my Garmin show high stress after eating",
+    "stress level spikes after meals smartwatch",
+    "does eating lower HRV",
+    "heart rate goes up after eating normal",
+    "Oura daytime stress after a big meal",
+    "does a stress spike after eating mean food intolerance"
+  ],
+  "research_brief": "src/blog/_drafts/why-does-my-wearable-show-stress-after-eating/brief.md",
+  "body_markdown": "src/blog/_drafts/why-does-my-wearable-show-stress-after-eating/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "authors": "Waaler BA, Eriksen M, Toska K",
+      "title": "The effect of meal size on postprandial increase in cardiac output",
+      "journal": "Acta Physiologica Scandinavica",
+      "year": 1991,
+      "url": "https://doi.org/10.1111/j.1748-1716.1991.tb09125.x",
+      "evidence_type": "experimental (within-subject crossover)",
+      "sample_size": "4 healthy adults",
+      "access": "abstract"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "authors": "Sidery MB, Macdonald IA",
+      "title": "The effect of meal size on the cardiovascular responses to food ingestion",
+      "journal": "British Journal of Nutrition",
+      "year": 1994,
+      "url": "https://doi.org/10.1079/BJN19940190",
+      "evidence_type": "experimental (within-subject)",
+      "sample_size": "8 healthy women",
+      "access": "abstract"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "authors": "Lu CL, Zou X, Orr WC, Chen JD",
+      "title": "Postprandial changes of sympathovagal balance measured by heart rate variability",
+      "journal": "Digestive Diseases and Sciences",
+      "year": 1999,
+      "url": "https://doi.org/10.1023/A:1026698800742",
+      "evidence_type": "experimental (within-subject)",
+      "sample_size": "9 healthy volunteers",
+      "access": "abstract"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "authors": "Garmin",
+      "title": "Heart Rate Variability and Stress Level (Venu Sq 2 Owner's Manual)",
+      "journal": "Garmin product documentation",
+      "year": null,
+      "url": "https://www8.garmin.com/manuals/webhelp/GUID-C3225F6F-DF15-4404-9E20-05C4FDCD1207/EN-US/GUID-9282196F-D969-404D-B678-F48A13D8D0CB.html",
+      "evidence_type": "vendor documentation",
+      "sample_size": null,
+      "access": "full page"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "authors": "Hughes L",
+      "title": "Which Day of the Week Are Oura Members Most Stressed?",
+      "journal": "Oura Blog",
+      "year": 2024,
+      "url": "https://ouraring.com/blog/oura-member-data-reveals-surprising-weekly-stress-patterns/",
+      "evidence_type": "vendor blog",
+      "sample_size": null,
+      "access": "full page"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "authors": "Vaz M, Turner A, Kingwell B, Chin J, Koff E, Cox H, Jennings G, Esler M",
+      "title": "Postprandial sympatho-adrenal activity: its relation to metabolic and cardiovascular events and to changes in meal frequency",
+      "journal": "Clinical Science",
+      "year": 1995,
+      "url": "https://doi.org/10.1042/cs0890349",
+      "evidence_type": "experimental",
+      "sample_size": "not stated in abstract",
+      "access": "abstract"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "authors": "Shaffer F, Ginsberg JP",
+      "title": "An Overview of Heart Rate Variability Metrics and Norms",
+      "journal": "Frontiers in Public Health",
+      "year": 2017,
+      "url": "https://doi.org/10.3389/fpubh.2017.00258",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "full text (PMC5624990; article body read, tail of reference list not read)"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "authors": "Sauder KA, Johnston ER, Skulas-Ray AC, Campbell TS, West SG",
+      "title": "Effect of meal content on heart rate variability and cardiovascular reactivity to mental stress",
+      "journal": "Psychophysiology",
+      "year": 2012,
+      "url": "https://doi.org/10.1111/j.1469-8986.2011.01335.x",
+      "evidence_type": "randomized crossover study",
+      "sample_size": "20 healthy adults (18 with hemodynamic/HRV data)",
+      "access": "full text (PMC3403707; raw XML read directly for tables, methods and discussion)"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "authors": "Ambarish V, Barde P, Vyas A, Deepak KK",
+      "title": "Comparison between pre-prandial and post-prandial heart rate variability (HRV)",
+      "journal": "Indian Journal of Physiology and Pharmacology",
+      "year": 2005,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16579397/",
+      "evidence_type": "experimental (within-subject)",
+      "sample_size": "15 healthy adults",
+      "access": "abstract"
+    },
+    {
+      "source_id": "S10",
+      "ref_number": 10,
+      "authors": "Siepe BS, Tutunji R, Rieble CL, Proppert RKK, Fried EI",
+      "title": "Associations between ecological momentary assessment and passive sensor data in a large student sample",
+      "journal": "Journal of Psychopathology and Clinical Science",
+      "year": 2025,
+      "url": "https://doi.org/10.1037/abn0001013",
+      "evidence_type": "observational cohort",
+      "sample_size": "781 students",
+      "access": "abstract"
+    },
+    {
+      "source_id": "S11",
+      "ref_number": 11,
+      "authors": "Thompson AD, Shea MJ",
+      "title": "Postprandial Hypotension",
+      "journal": "Merck Manual Consumer Version",
+      "year": 2024,
+      "url": "https://www.merckmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/postprandial-hypotension",
+      "evidence_type": "medical reference",
+      "sample_size": null,
+      "access": "full page"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-STR-005",
+      "claim": "In a 1991 study that tracked four healthy adults for two hours after standardized meals, cardiac output rose after every meal and peaked 30 to 60 minutes after the meal ended. Both heart rate and the amount pumped per beat went up.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1111/j.1748-1716.1991.tb09125.x",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract read via NCBI E-utilities; sample, timing and HR/stroke volume wording match. n = 4."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-STR-005",
+      "claim": "A meal two and a half times larger produced a bigger and longer rise: after the small meal, cardiac output was back near baseline at two hours, while after the large meal it was still clearly elevated.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1111/j.1748-1716.1991.tb09125.x",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract read; matches ('nearly or fully back' vs 'still markedly elevated'). n = 4."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-STR-005",
+      "claim": "A 1994 study of eight healthy women: heart rate and cardiac output rose after high-carbohydrate meals of 1, 2 and 3 megajoules (by our conversion, roughly 240, 480 and 720 kcal), blood flow in the main artery feeding the small intestine increased, and blood pressure stayed steady. The largest meal produced the largest cumulative increase in cardiac output.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1079/BJN19940190",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-15: abstract re-read via NCBI E-utilities; n = 8 women, 1/2/3 MJ, HR and CO rose, BP unchanged, SMA flow rose, integrated CO greatest after 3 MJ all match. kcal figures are not in the source; they are arithmetic (1 MJ = 239 kcal: 239, 478, 717) and are now labelled in the text as our conversion. Full text not read (scanned PDF)."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-STR-005",
+      "claim": "A 1995 study using tracer methods measured higher release of noradrenaline in the two hours after a 3.15 megajoule mixed meal (by our conversion, about 750 kcal). Adrenaline secretion did not change.",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1042/cs0890349",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: abstract re-read; noradrenaline spillover increased, adrenaline secretion unaltered, 120 min. Sample size is not in the abstract and is not stated in the article. kcal is arithmetic (3.15 MJ = 753 kcal), labelled in the text as our conversion. The abstract's finding that the 0.1 Hz HRV component was unaltered is now stated in the article (C15)."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-STR-005",
+      "claim": "HRV is the fluctuation in the time between one heartbeat and the next.",
+      "source_id": "S7",
+      "url": "https://doi.org/10.3389/fpubh.2017.00258",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read on PMC; near-verbatim definition."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-STR-005",
+      "claim": "In nine healthy volunteers, the high-frequency part of HRV fell after a 500 kcal test meal, and a ratio often used as a marker of nervous system balance stayed elevated for the full 60 minutes recorded.",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1023/A:1026698800742",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract read; n = 9, 500 kcal, HF lower and LF/HF higher in both 30 min periods. 'Reflects the vagus nerve's influence' follows the abstract's description of HF."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-STR-005",
+      "claim": "In a crossover study of 20 healthy young adults (heart data from 18), measured two hours after meals of 826 to 855 kcal, resting heart rate was still higher (67.1 versus 62.7 beats per minute before eating), cardiac output was 18% higher, and high-frequency HRV was modestly lower. The type and amount of fat in the meal made no difference.",
+      "source_id": "S8",
+      "url": "https://doi.org/10.1111/j.1469-8986.2011.01335.x",
+      "evidence_type": "randomized crossover",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: confirmed against the raw PMC XML (efetch db=pmc, PMC3403707), not a model extraction. Table 2 (n=18, pooled across the three meals): heart rate 62.7 +/- 1.2 fasting vs 67.1 +/- 1.3 post-meal (p<.001); cardiac output 6.1 vs 7.2 l/min; HF HRV 62.3 vs 57.5 nu (p<.05, d=-0.28). Table 1: 855, 826, 840 kcal. Abstract: cardiac output +18%. Text: measurements began two hours after the meal; HRV/hemodynamic data from 18 participants; no 'no meal' control. Corrected in article: kcal range now exact (was 'about 830 to 855'), n=18 stated, 'type of fat' changed to 'type and amount of fat'. Note for reviewer: one Discussion sentence says cardiac output 'was reduced by 1.1 l/min', which contradicts the paper's own Table 2 and abstract (increase); the article follows the table and abstract."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-STR-005",
+      "claim": "A study of 15 healthy adults that took five-minute recordings 15 minutes, one hour and two hours after lunch found no significant change in the HRV measures it reported.",
+      "source_id": "S9",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16579397/",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: abstract re-read; n = 15, 5-min recordings before lunch and at 15 min, 1 h, 2 h; no significant change in the listed time- and frequency-domain measures. Wording narrowed from 'any HRV measure' to 'the HRV measures it reported'."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-STR-005",
+      "claim": "The 'balance' ratio used in the first one is disputed as a measure of sympathetic activity.",
+      "source_id": "S7",
+      "url": "https://doi.org/10.3389/fpubh.2017.00258",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; review calls LF/HF controversial and says LF power is not a pure index of sympathetic drive."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-STR-005",
+      "claim": "Garmin's manual says its watches analyze HRV while you are inactive to determine stress, and lists nutrition among the things that affect the score.",
+      "source_id": "S4",
+      "url": "https://www8.garmin.com/manuals/webhelp/GUID-C3225F6F-DF15-4404-9E20-05C4FDCD1207/EN-US/GUID-9282196F-D969-404D-B678-F48A13D8D0CB.html",
+      "evidence_type": "vendor documentation",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Manual page read in full; both statements are near-verbatim. One device manual (Venu Sq 2); other Garmin manuals carry the same section title."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-STR-005",
+      "claim": "Oura describes stressed time as periods when the body shows signs such as lower-than-usual HRV and a faster resting heart rate, and names 'a big meal' among causes people may not think of as stressful.",
+      "source_id": "S5",
+      "url": "https://ouraring.com/blog/oura-member-data-reveals-surprising-weekly-stress-patterns/",
+      "evidence_type": "vendor blog",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Blog page read; wording matches. Vendor statement about its own feature, not independent evidence."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-STR-005",
+      "claim": "In a study of 781 students who wore a Garmin tracker for three months and answered repeated surveys, the wearable's stress measure and self-reported stress did not overlap for most individuals.",
+      "source_id": "S10",
+      "url": "https://doi.org/10.1037/abn0001013",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract read; matches ('measures of stress did not overlap for most individuals'). Students, one device (vivosmart 4)."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-STR-005",
+      "claim": "Postprandial hypotension, an excessive drop in blood pressure after eating, affects up to one-third of older adults and is more likely with high blood pressure, diabetes or Parkinson disease; symptoms include dizziness, light-headedness and faintness.",
+      "source_id": "S11",
+      "url": "https://www.merckmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/postprandial-hypotension",
+      "evidence_type": "medical reference",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Merck Manual consumer page read; figures and wording match. Consumer reference, not a guideline."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-STR-005",
+      "claim": "Heart rate was still about four beats per minute above the pre-meal level two hours after meals of 826 to 855 kcal (FAQ).",
+      "source_id": "S8",
+      "url": "https://doi.org/10.1111/j.1469-8986.2011.01335.x",
+      "evidence_type": "randomized crossover",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass: 67.1 minus 62.7 = 4.4 bpm, from Table 2 in the raw PMC XML; kcal range now exact."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-STR-005",
+      "claim": "The 1995 tracer study also saw no change in the one HRV component it analyzed.",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1042/cs0890349",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Added in QA pass. Abstract: 'the 0.1 Hz component of heart rate variability ... remained unaltered'. Abstract only."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-STR-019",
+    "VILO-HRV-004",
+    "VILO-HRV-013",
+    "VILO-STR-014"
+  ],
+  "parent_article_id": null,
+  "sibling_article_ids": [
+    "VILO-STR-019",
+    "VILO-STR-014"
+  ],
+  "internal_links": [
+    {
+      "slug": "why-is-my-hrv-low-when-i-dont-feel-stressed",
+      "url": "/blog/why-is-my-hrv-low-when-i-dont-feel-stressed/",
+      "anchor": "why HRV can be low when you don't feel stressed",
+      "placement": "body and Keep reading",
+      "target_status": "RESEARCH_REQUIRED"
+    },
+    {
+      "slug": "what-is-heart-rate-variability",
+      "url": "/blog/what-is-heart-rate-variability/",
+      "anchor": "what heart rate variability actually measures",
+      "placement": "body and Keep reading",
+      "target_status": "RESEARCH_REQUIRED"
+    },
+    {
+      "slug": "how-alcohol-affects-hrv-and-sleep",
+      "url": "/blog/how-alcohol-affects-hrv-and-sleep/",
+      "anchor": "Alcohol has its own effect on HRV",
+      "placement": "body and Keep reading",
+      "target_status": "RESEARCH_REQUIRED"
+    },
+    {
+      "slug": "slow-breathing-and-stress",
+      "url": "/blog/slow-breathing-and-stress/",
+      "anchor": "How Can Slow Breathing Influence Perceived Stress?",
+      "placement": "Keep reading",
+      "target_status": "RESEARCH_REQUIRED"
+    }
+  ],
+  "internal_links_note": "All four targets are registry entries that are not yet public. Per AGENT.md section 3, remove or hold these links at publish time until the targets are live. The in-body sentence about alcohol also assumes VILO-HRV-013 will support 'alcohol affects HRV'; recheck when that article is approved.",
+  "faq": [
+    {
+      "question": "Is it normal for heart rate to go up after eating?",
+      "answer": "Yes. Lab studies in healthy adults consistently show heart rate and cardiac output rising after a meal, peaking roughly 30 to 60 minutes after eating and lasting longer after larger meals. A racing or irregular heartbeat, or symptoms such as dizziness or chest pain, is different and worth raising with a clinician."
+    },
+    {
+      "question": "How long does a post-meal stress reading last?",
+      "answer": "It varies with the meal and the person. In one study, cardiac output was back near baseline two hours after a small meal but still elevated two hours after a meal two and a half times larger. Another found heart rate still about four beats per minute above the pre-meal level two hours after meals of 826 to 855 kcal."
+    },
+    {
+      "question": "Does a stress spike after a certain food mean I'm intolerant to it?",
+      "answer": "Not on its own. Normal digestion produces the same faster heart rate and lower HRV, and we found no research validating wearable stress scores for detecting food intolerance. If a food reliably gives you symptoms, talk to a clinician before cutting out food groups."
+    },
+    {
+      "question": "Should I eat smaller meals to keep my stress score down?",
+      "answer": "There is no evidence that a normal post-meal response is harmful in healthy people, so the score alone is not a reason to change how you eat. Smaller meals do produce a smaller, shorter cardiovascular response in lab studies, which is useful to know if you are trying to interpret your data."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "PUBLISHED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "self_assessed": true,
+    "note": "Writer's self-assessment, not a review. A human must verify the ledger.",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 21,
+        "max": 25,
+        "note": "Claims kept to what abstracts/full texts state; mixed HRV evidence disclosed. Six of eight studies read as abstract only."
+      },
+      "evidence_quality": {
+        "score": 14,
+        "max": 20,
+        "note": "Direct human studies but small (n = 4 to 20) and mostly 1991 to 2012; no systematic review; no wearable-specific meal study."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers the exact question and the common follow-ups seen in community threads (normal? how long? intolerance?)."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Brings primary physiology studies and the conflicting HRV result to a question mostly answered by forum replies in the results seen."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Direct answer within the first 100 words; descriptive headings; four self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language, terms defined on first use; some study-detail sentences are dense."
+      }
+    },
+    "total": 85,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "Every cited source was opened and every cited sentence matched against it. QA pass 2026-12-15: Sauder 2012 figures confirmed from raw PMC XML; unit conversions labelled as conversions; Vaz 1995 unchanged-HRV result added. Six sources remain abstract only; all claims drawn from them are limited to what the abstracts state.",
+    "safety_check": "pass",
+    "safety_check_note": "No diagnosis from wearable data; food-intolerance reading explicitly not supported; symptoms routed to a clinician; no medication advice; no Vilo product claims.",
+    "word_count": {
+      "body": 1090,
+      "counting": "article.md from the dek to the end of 'What to watch in your own data', including dek and citation markers; excludes title, FAQ and references",
+      "format_range": "700-1100"
+    },
+    "known_limitations": [
+      "Reddit could not be fetched; community context comes from a Garmin forum thread plus search snippets of Fitbit and WHOOP community posts.",
+      "Sidery 1994, Waaler 1991, Lu 1999, Vaz 1995, Ambarish 2005 and Siepe 2025 were read as abstracts only.",
+      "One competing article (ntro.it.com) could not be opened, so the content-gap judgement rests on the other results seen.",
+      "kcal equivalents for megajoule meal sizes are arithmetic conversions and are labelled as such in the text."
+    ],
+    "qa_pass": {
+      "date": "2026-12-15",
+      "by": "agent (self-check, not a human review)",
+      "changes": [
+        "Sauder 2012: figures confirmed from raw XML; kcal range and n corrected; fat wording corrected",
+        "MJ to kcal conversions labelled as our conversion",
+        "Vaz 1995 unchanged HRV component added to the mixed-evidence paragraph",
+        "Ambarish 2005 wording narrowed"
+      ]
+    }
+  },
+  "created_at": "2026-12-15",
+  "updated_at": "2026-12-15",
+  "published_at": "2026-12-15",
+  "content_hash": "6810545a0f654b1a28277111e1d4f589ba79423986533055231807ca1965ea11",
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-15",
+      "reason": "Initial draft, revised in evidence QA pass the same day",
+      "sources_added": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
+      ],
+      "sources_removed": [],
+      "reviewer": null,
+      "approval_status": "DRAFT_READY"
+    },
+    {
+      "version": 1,
+      "date": "2026-12-15",
+      "reason": "Initial publication",
+      "sources_added": [],
+      "sources_removed": [],
+      "reviewer": null,
+      "approval_status": "Owner-approved; scientific review pending"
+    }
+  ],
+  "approval": {
+    "approved_by": "Site owner (instruction to publish all 20 drafts, given in chat on 2026-12-15)",
+    "approved_at": "2026-12-15",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Published on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  }
+}

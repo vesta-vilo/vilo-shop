@@ -1,0 +1,563 @@
+{
+  "article_id": "VILO-HRV-013",
+  "title": "How Does Alcohol Affect HRV and Sleep?",
+  "slug": "how-alcohol-affects-hrv-and-sleep",
+  "meta_title": "How Does Alcohol Affect HRV and Sleep? What Studies Show",
+  "meta_description": "Evening alcohol raises sleeping heart rate, lowers HRV in step with the dose and shortens REM sleep. What lab and wearable studies found, and their limits.",
+  "category": "hrv",
+  "pillar": "hrv",
+  "cluster": "Lifestyle and HRV",
+  "format": "evidence-brief",
+  "primary_query": "How Does Alcohol Affect HRV and Sleep?",
+  "secondary_queries": [
+    "does alcohol lower HRV",
+    "does one drink affect HRV",
+    "alcohol resting heart rate during sleep",
+    "does alcohol reduce REM sleep",
+    "does alcohol help you sleep",
+    "how long does HRV take to recover after drinking",
+    "alcohol and sleep apnea"
+  ],
+  "research_brief": "src/blog/_drafts/how-alcohol-affects-hrv-and-sleep/brief.md",
+  "body_markdown": "src/blog/_drafts/how-alcohol-affects-hrv-and-sleep/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "title": "Impact of evening alcohol consumption on nocturnal autonomic and cardiovascular function in adult men and women: a dose–response laboratory investigation",
+      "authors": "de Zambotti M, Forouzanfar M, Javitz H, Goldstone A, Claudatos S, Alschuler V, Baker FC, Colrain IM",
+      "year": 2021,
+      "journal": "Sleep",
+      "citation": "2021;44(1):zsaa135",
+      "doi": "10.1093/sleep/zsaa135",
+      "url": "https://doi.org/10.1093/sleep/zsaa135",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7819834",
+      "evidence_type": "experimental (placebo-controlled laboratory crossover)",
+      "sample_size": 26,
+      "access": "full text (last ~1,500 characters of the page not read)"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "title": "The effect of alcohol on subsequent sleep in healthy adults: A systematic review and meta-analysis",
+      "authors": "Gardiner C, Weakley J, Burke LM, Roach GD, Sargent C, Maniar N, Huynh M, Miller DJ, Townshend A, Halson SL",
+      "year": 2025,
+      "journal": "Sleep Medicine Reviews",
+      "citation": "2025;80:102030",
+      "doi": "10.1016/j.smrv.2024.102030",
+      "url": "https://doi.org/10.1016/j.smrv.2024.102030",
+      "read_at": "Open-access PDF, https://researchmgt.monash.edu/ws/portalfiles/portal/709777959/709777657-oa.pdf",
+      "evidence_type": "systematic review and meta-analysis",
+      "sample_size": null,
+      "access": "full text (supplementary tables not read)"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "title": "Evening binge alcohol disrupts cardiovagal tone and baroreflex function during polysomnographic sleep",
+      "authors": "Greenlund IM, Bigalke JA, Tikkanen AL, Durocher JJ, Smoot CA, Carter JR",
+      "year": 2021,
+      "journal": "Sleep",
+      "citation": "2021;44(11):zsab130",
+      "doi": "10.1093/sleep/zsab130",
+      "url": "https://doi.org/10.1093/sleep/zsab130",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8598197",
+      "evidence_type": "RCT (randomized crossover)",
+      "sample_size": 16,
+      "access": "full text"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "title": "Acute Effect of Alcohol Intake on Cardiovascular Autonomic Regulation During the First Hours of Sleep in a Large Real-World Sample of Finnish Employees: Observational Study",
+      "authors": "Pietilä J, Helander E, Korhonen I, Myllymäki T, Kujala UM, Lindholm H",
+      "year": 2018,
+      "journal": "JMIR Mental Health",
+      "citation": "2018;5(1):e23",
+      "doi": "10.2196/mental.9519",
+      "url": "https://doi.org/10.2196/mental.9519",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5878366",
+      "evidence_type": "observational (within-person)",
+      "sample_size": 4098,
+      "access": "full text"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "title": "Real-world effects of alcohol on heart rate, sleep, and physical activity by age and sex",
+      "authors": "Grosicki GJ, Robinson AT, Joyner MJ, Carter JR, von Hippel W, Presby DM, Fielding F, Bigalke JA, Kim J, Chapman C, Holmes KE",
+      "year": 2026,
+      "journal": "PLOS Digital Health",
+      "citation": "2026;5(3):e0001284",
+      "doi": "10.1371/journal.pdig.0001284",
+      "url": "https://doi.org/10.1371/journal.pdig.0001284",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12970902/",
+      "evidence_type": "cohort (retrospective, within-person)",
+      "sample_size": 20968,
+      "access": "full text main body (final ~12,800 characters and supplementary tables not read)"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "title": "What Is a Standard Drink?",
+      "authors": "National Institute on Alcohol Abuse and Alcoholism",
+      "year": null,
+      "journal": null,
+      "citation": null,
+      "doi": null,
+      "url": "https://www.niaaa.nih.gov/alcohols-effects-health/what-standard-drink",
+      "read_at": "https://www.niaaa.nih.gov/alcohols-effects-health/what-standard-drink",
+      "evidence_type": "guideline (official guidance)",
+      "sample_size": null,
+      "access": "full page"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "title": "Dietary Guidelines for Americans, 2025–2030",
+      "authors": "U.S. Department of Agriculture and U.S. Department of Health and Human Services",
+      "year": 2026,
+      "journal": null,
+      "citation": null,
+      "doi": null,
+      "url": "https://www.realfood.gov/documents/DGA.pdf",
+      "read_at": "https://www.realfood.gov/documents/DGA.pdf",
+      "evidence_type": "guideline (official guidance)",
+      "sample_size": null,
+      "access": "full text (10-page PDF)"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "title": "About Moderate Alcohol Use",
+      "authors": "Centers for Disease Control and Prevention",
+      "year": 2025,
+      "journal": null,
+      "citation": "Updated January 14, 2025",
+      "doi": null,
+      "url": "https://www.cdc.gov/alcohol/about-alcohol-use/moderate-alcohol-use.html",
+      "read_at": "https://www.cdc.gov/alcohol/about-alcohol-use/moderate-alcohol-use.html",
+      "evidence_type": "guideline (official guidance)",
+      "sample_size": null,
+      "access": "full page"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "title": "Alcohol and the risk of sleep apnoea: a systematic review and meta-analysis",
+      "authors": "Simou E, Britton J, Leonardi-Bee J",
+      "year": 2018,
+      "journal": "Sleep Medicine",
+      "citation": "2018;42:38-46",
+      "doi": "10.1016/j.sleep.2017.12.005",
+      "url": "https://doi.org/10.1016/j.sleep.2017.12.005",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5840512/",
+      "evidence_type": "systematic review and meta-analysis (observational studies)",
+      "sample_size": null,
+      "access": "full text"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-HRV-013",
+      "claim": "In a placebo-controlled sleep-lab study, they appeared after one drink for women and two for men.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1093/sleep/zsaa135",
+      "evidence_type": "experimental (placebo-controlled laboratory crossover)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. Low dose = 1 standard drink (women) / 2 (men); HR increased and SDNN/RMSSD decreased vs placebo on the low-dose night. Doses were sex-specific, so 'one drink' applies to women only."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-HRV-013",
+      "claim": "A 2025 meta-analysis of 27 controlled studies found that REM sleep started later and was shorter, while the effect on total sleep time was uncertain.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1016/j.smrv.2024.102030",
+      "evidence_type": "systematic review and meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. REM latency +18.0 min; REM duration -11.3 min; total sleep time -10.1 min, 95% CI -24.6 to 4.4, wide prediction interval. Two of the 27 studies were controlled but not crossover."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-HRV-013",
+      "claim": "When alcohol is drunk within about three hours of bedtime, as in most trials, blood alcohol peaks around sleep onset and is cleared across the night.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1016/j.smrv.2024.102030",
+      "evidence_type": "systematic review and meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read (introduction). Background statement in the review, citing earlier work; not a pooled result."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-HRV-013",
+      "claim": "Alcohol reduced RMSSD, shortened the pre-ejection period and suppressed baroreflex sensitivity.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1093/sleep/zsaa135",
+      "evidence_type": "experimental (placebo-controlled laboratory crossover)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. The gloss of pre-ejection period as a marker of cardiac sympathetic drive follows the paper; sympathetic activity was inferred, not measured directly."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-HRV-013",
+      "claim": "A separate randomized crossover trial of binge-level drinking found lower vagal HRV measures in stage N2 (light), slow-wave (deep) and REM sleep. Baroreflex function was weaker in N2 and REM sleep; in slow-wave sleep only one of its two measures changed significantly.",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1093/sleep/zsab130",
+      "evidence_type": "RCT (randomized crossover)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Re-opened full text in QA pass (2026-12-15). RMSSD, pNN50 and HF significantly lower in N2, SWS and REM (all p <= 0.013). Baroreflex sensitivity: N2 up-up p = 0.035, down-down p < 0.001; REM p = 0.009 and 0.006 (n = 14); SWS down-down p = 0.022 but up-up p = 0.112 (not significant). Text narrowed to match. Directional hypotheses used one-tailed tests."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-HRV-013",
+      "claim": "Heart rate during sleep was roughly 4% faster on the low-dose night and 14% faster on the high-dose night, and RMSSD fell on both.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1093/sleep/zsaa135",
+      "evidence_type": "experimental (placebo-controlled laboratory crossover)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; percentages are the authors' estimates in the discussion. 26 enrolled, 19 completed all three nights. The sentence about sleep stages now says only that they changed slightly."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-HRV-013",
+      "claim": "After the low dose, heart rate was back to placebo levels by the morning hours. After the high dose it stayed elevated throughout the six hours analyzed.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1093/sleep/zsaa135",
+      "evidence_type": "experimental (placebo-controlled laboratory crossover)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; source: 'HR returned to the placebo level in the morning hours, in the low-alcohol dose, but remained elevated throughout the night in the high-alcohol condition'. Analysis covered the first 6 h of sleep."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-HRV-013",
+      "claim": "During stage N2 sleep, RMSSD averaged 52 ms after alcohol against 82 ms after the control drink. Total sleep time fell from 439 to 410 minutes, and morning heart rate rose from 57 to 63 beats per minute.",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1093/sleep/zsab130",
+      "evidence_type": "RCT (randomized crossover)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; figures match (82 ± 11 vs 52 ± 10 ms; 439 ± 6 vs 410 ± 10 min; 57 ± 2 vs 63 ± 3 bpm). n = 16 with usable data, age 25 ± 1."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-HRV-013",
+      "claim": "RMSSD lower by 2.0, 5.7 and 12.9 ms and heart rate higher by 1.4, 4.0 and 8.7 bpm after low, moderate and high intake (4,098 Finnish employees, first three hours of sleep).",
+      "source_id": "S4",
+      "url": "https://doi.org/10.2196/mental.9519",
+      "evidence_type": "observational (within-person)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; figures match. Same figures appear in sibling draft VILO-REC-003."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-HRV-013",
+      "claim": "'Low' meant up to 0.25 g/kg, which averaged 1.1 drinks of 12 g each, and neither young age nor regular physical activity protected against the effect.",
+      "source_id": "S4",
+      "url": "https://doi.org/10.2196/mental.9519",
+      "evidence_type": "observational (within-person)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. Effects were in fact larger in younger participants."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-HRV-013",
+      "claim": "Nights one drink above a person's own average, compared with nights one drink below it (a two-drink gap, not one drink versus none): resting heart rate 2.8 bpm higher in women and 2.4 in men; RMSSD 3.8 ms and 3.3 ms lower (20,968 WHOOP users, about 5.1 million person-days, self-logged drinks; funded by WHOOP).",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1371/journal.pdig.0001284",
+      "evidence_type": "cohort (retrospective, within-person)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Re-opened in QA pass. Abstract wording: 'consuming one drink more than personal average, compared with one less'; RHR +2.8 bpm (99.9% CI 2.7, 2.9) women, +2.4 (2.3, 2.4) men; HRV -3.8 ms (-4.1, -3.5) and -3.3 ms (-3.5, -3.1); 5,109,185 person-days from 20,968 participants; 'The study was funded by WHOOP, Inc.' Confirmed; comparison and funding now stated in the table. 'Drink' is not defined in the paper."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-HRV-013",
+      "claim": "The first REM period began 18 minutes later on average, and REM sleep was 11 minutes shorter. Each additional 1 g/kg of alcohol was linked to about 40 fewer minutes of REM. The reduction became statistically detectable at about 0.5 g/kg, which the review puts at roughly two to three standard drinks of 10 g for a 62 kg adult.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1016/j.smrv.2024.102030",
+      "evidence_type": "systematic review and meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read: +18.0 min; -11.3 min; -40.4 min per g/kg (k = 10, n = 64); threshold ~0.50 g/kg. The review's own drink equivalents are 'approximately two' (abstract, discussion) and 'approximately three' (Fig. 3 legend; 0.5 x 62 kg = 31 g), based on 10 g drinks and 62 kg; the article reports this as 'two to three'."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-HRV-013",
+      "claim": "By our own approximate conversion, that is about two and a half US standard drinks of 14 g for a 70 kg (154 lb) person.",
+      "source_id": "S6",
+      "url": "https://www.niaaa.nih.gov/alcohols-effects-health/what-standard-drink",
+      "evidence_type": "guideline (official guidance) + writer calculation",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Writer's arithmetic, labelled in the text as approximate and ours: 0.5 g/kg x 70 kg = 35 g; 35 / 14 g (NIAAA standard drink, page read) = 2.5. Not a figure from the review."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-HRV-013",
+      "claim": "Sleep onset was reliably shorter only at about 0.85 g/kg, about five drinks on the review's scale and, by our approximate conversion, about four US standard drinks.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1016/j.smrv.2024.102030",
+      "evidence_type": "systematic review and meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read: threshold ~0.85 g/kg, 'approximately five standard drinks' (abstract and Fig. 3 legend, 10 g drinks, 62 kg). US figure is the writer's arithmetic, labelled as ours: 0.85 x 70 = 59.5 g; / 14 = 4.25."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-HRV-013",
+      "claim": "Total sleep time, sleep efficiency and time awake were unclear. Pooled differences were not significant, and results varied widely between studies.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1016/j.smrv.2024.102030",
+      "evidence_type": "systematic review and meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; authors cite wide 95% prediction intervals."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-HRV-013",
+      "claim": "Two studies that split the night found more deep sleep in the first three hours, then less deep and REM sleep later.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1016/j.smrv.2024.102030",
+      "evidence_type": "systematic review and meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read (discussion 4.1.7, refs 34 and 37 of the review). Narrative finding, not pooled."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-HRV-013",
+      "claim": "The authors conclude that any benefit of alcohol as a sleep aid is likely outweighed by the disruption to REM sleep.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1016/j.smrv.2024.102030",
+      "evidence_type": "systematic review and meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read (4.1.11)."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-HRV-013",
+      "claim": "The meta-analysis rated 21 of its 27 studies as having a risk of bias. Almost all trials gave alcohol within three hours of bedtime.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1016/j.smrv.2024.102030",
+      "evidence_type": "systematic review and meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read (4.2 Limitations)."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-HRV-013",
+      "claim": "Two authors of the Finnish study worked for the device maker.",
+      "source_id": "S4",
+      "url": "https://doi.org/10.2196/mental.9519",
+      "evidence_type": "observational (within-person)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Conflict-of-interest statement read in S4 (two authors employed by Firstbeat Technologies). WHOOP funding of S5 is now stated in the table row (see the S5 row)."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-HRV-013",
+      "claim": "A last drink 60 minutes earlier than a woman's usual time, compared with 60 minutes later, was associated with a resting heart rate 0.87 bpm lower and HRV 1.5 ms higher; the authors report similar effects in men.",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1371/journal.pdig.0001284",
+      "evidence_type": "cohort (retrospective, within-person)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Re-opened in QA pass. Results wording: 'drinking 60 min earlier than usual (vs. 60 min later) was associated with a -0.87 bpm reduction (99.9% CI: -0.94, -0.80) in RHR' and 'a 1.5 ms increase (99.9% CI: 1.3, 1.7) in HRV' (females); 'Effects were similar in males' (male numbers only in a supplementary table, not read, so none are given)."
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-HRV-013",
+      "claim": "The 2025-2030 Dietary Guidelines for Americans say to \"consume less alcohol for better overall health\" and list people who should not drink at all, including pregnant women and people taking medications that interact with alcohol.",
+      "source_id": "S7",
+      "url": "https://www.realfood.gov/documents/DGA.pdf",
+      "evidence_type": "guideline (official guidance)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "PDF text read; exact wording 'Consume less alcohol for better overall health.' This edition gives no numeric daily limit."
+    },
+    {
+      "claim_id": "C22",
+      "article_id": "VILO-HRV-013",
+      "claim": "The CDC states that even moderate drinking may carry health risks compared with not drinking.",
+      "source_id": "S8",
+      "url": "https://www.cdc.gov/alcohol/about-alcohol-use/moderate-alcohol-use.html",
+      "evidence_type": "guideline (official guidance)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page read (updated January 14, 2025); it still references the 2020-2025 Guidelines. Reviewer should check the page has not been revised."
+    },
+    {
+      "claim_id": "C23",
+      "article_id": "VILO-HRV-013",
+      "claim": "In a meta-analysis of 21 studies, higher alcohol consumption was associated with a 25% higher risk of sleep apnea (relative risk 1.25, 95% CI 1.13-1.38). Most of the studies were cross-sectional, and the authors say the result does not confirm or refute causation.",
+      "source_id": "S9",
+      "url": "https://doi.org/10.1016/j.sleep.2017.12.005",
+      "evidence_type": "systematic review and meta-analysis (observational studies)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. Exposure was mostly any vs no alcohol or highest vs lowest group; I2 = 82%; publication bias detected. FAQ only."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-HRV-004",
+    "VILO-REC-003",
+    "VILO-WEA-008",
+    "VILO-SLP-002"
+  ],
+  "internal_links": [
+    {
+      "slug": "what-is-heart-rate-variability",
+      "url": "/blog/what-is-heart-rate-variability/",
+      "anchor": "what heart rate variability measures",
+      "placement": "body and keep-reading",
+      "relation": "parent / foundational (hrv)"
+    },
+    {
+      "slug": "why-is-my-recovery-score-low-after-good-sleep",
+      "url": "/blog/why-is-my-recovery-score-low-after-good-sleep/",
+      "anchor": "low recovery score after a good night's sleep",
+      "placement": "body and keep-reading",
+      "relation": "related (recovery)"
+    },
+    {
+      "slug": "how-accurate-are-wearable-sleep-stages",
+      "url": "/blog/how-accurate-are-wearable-sleep-stages/",
+      "anchor": "how accurate wearable sleep stages are",
+      "placement": "body and keep-reading",
+      "relation": "related (wearables)"
+    },
+    {
+      "slug": "why-do-i-wake-up-at-3am",
+      "url": "/blog/why-do-i-wake-up-at-3am/",
+      "anchor": "Why Do I Wake Up at 3 AM Every Night?",
+      "placement": "keep-reading",
+      "relation": "related (sleep)"
+    }
+  ],
+  "internal_links_note": "All four targets are RESEARCH_REQUIRED in registry.json on 2026-12-15 (drafts exist for all four). Hold or remove any link whose target is not public at publish time (AGENT.md section 3, step 2).",
+  "knowledge_graph": {
+    "parent": "VILO-HRV-004",
+    "siblings": [
+      "VILO-HRV-012",
+      "VILO-STR-019"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Does one drink lower HRV?",
+      "answer": "It can. In a placebo-controlled lab study, one standard drink for women and two for men raised heart rate during sleep by about 4% and reduced RMSSD. In 4,098 Finnish employees, intake averaging about one 12 g drink was linked to RMSSD 2.0 ms lower in the first three hours of sleep. Individual responses vary."
+    },
+    {
+      "question": "Does alcohol help you sleep?",
+      "answer": "Only in a narrow sense. A meta-analysis of 27 controlled studies found faster sleep onset only at high doses, about 0.85 g of alcohol per kg of body weight, and REM sleep was delayed and shortened from lower doses. The authors conclude that the REM disruption likely outweighs any help with falling asleep."
+    },
+    {
+      "question": "How long does it take HRV to recover after drinking?",
+      "answer": "The controlled evidence covers only the night itself. After a low dose, heart rate returned to placebo levels by the morning hours; after a high dose it stayed elevated through the six hours analyzed. None of the studies cited here tracked HRV on later nights, so they neither support nor rule out multi-day effects."
+    },
+    {
+      "question": "Is alcohol linked to sleep apnea?",
+      "answer": "In a meta-analysis of 21 studies, higher alcohol consumption was associated with a 25% higher risk of sleep apnea (relative risk 1.25, 95% CI 1.13–1.38). Most of the studies were cross-sectional, and the authors say the result does not confirm or refute causation. Loud snoring, gasping or pauses in breathing are reasons to see a clinician."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "PUBLISHED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessment by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Figures were checked against the sources read, and the three flagged claims were re-opened in a QA pass: the baroreflex statement was narrowed, the Grosicki comparison and funding are stated as in the paper, and drink conversions are labelled as approximate and ours next to the review's own equivalents."
+      },
+      "evidence_quality": {
+        "score": 17,
+        "max": 20,
+        "note": "One meta-analysis and two controlled trials, all full text, plus two large observational studies. The trials are small, 21 of 27 meta-analysis studies carry bias risk, and both wearable studies have device-maker involvement."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers both halves of the query (HRV and sleep) in the first paragraph and covers dose, timing and recovery follow-ups."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Separates trial, meta-analysis and self-reported wearable evidence, converts doses to US standard drinks and states which sleep outcomes are uncertain; no original data."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Direct answer block, descriptive headings, defined terms, one table, four self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 8,
+        "max": 10,
+        "note": "Plain language, but dense with numbers and g/kg doses; body is at the top of the word range."
+      }
+    },
+    "total": 87,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "Self-assessed. All nine sources were opened and each citation checked against the text read. No abstract-only sources. Supplementary tables of S2 and S5 and the end matter of S1 and S5 were not read. Human verification is still required; every ledger row is Pending.",
+    "safety_check": "pass",
+    "safety_check_note": "Self-assessed. No diagnosis from wearable data; observational findings are described as associations; no amount of alcohol is described as safe or healthy; official guidance is quoted from the 2025-2030 Dietary Guidelines and CDC; readers are pointed to a clinician; no medication advice; no Vilo product claims.",
+    "word_count": 1189,
+    "word_count_note": "Article body from the short answer through the last practical section, including the table; excludes title, byline, dek, FAQ, references and disclaimer. Range for evidence-brief is 800-1,200.",
+    "known_gaps": [
+      "Reddit could not be accessed; community context comes from one WHOOP Community thread and is not cited in the article.",
+      "WHOOP's own blog returned HTTP 403 and was not read.",
+      "Multi-day HRV recovery after drinking is not covered by any study read."
+    ],
+    "qa_pass": "2026-12-15: Greenlund and Grosicki re-opened; three flagged claims corrected or clarified; one directional sentence (sleep duration and next-day activity in the WHOOP dataset) removed for length. Self-assessed; rows remain Pending."
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to publish all 20 drafts, given in chat on 2026-12-15)",
+    "approved_at": "2026-12-15",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Published on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-15",
+  "updated_at": "2026-12-15",
+  "published_at": "2026-12-15",
+  "content_hash": "31142ccd08eb00d998e1f556cbcd7cf18939e21e1c5d4711aa7cb60d10b8be97",
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-15",
+      "reason": "Initial publication",
+      "sources_added": [],
+      "sources_removed": [],
+      "reviewer": null,
+      "approval_status": "Owner-approved; scientific review pending"
+    }
+  ]
+}
