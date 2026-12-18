@@ -1,0 +1,496 @@
+{
+  "article_id": "VILO-WH-034",
+  "title": "How Does Perimenopause Affect Sleep?",
+  "slug": "how-perimenopause-affects-sleep",
+  "meta_title": "How Perimenopause Affects Sleep",
+  "meta_description": "Perimenopause mostly disrupts sleep through night waking. What studies show about hot flashes, hormones, mood and sleep apnea, and when to see a clinician.",
+  "category": "womens-health",
+  "pillar": "womens-health",
+  "cluster": "Menopause Transition",
+  "format": "evidence-brief",
+  "primary_query": "how does perimenopause affect sleep",
+  "secondary_queries": [
+    "why do I keep waking up at night in perimenopause",
+    "perimenopause insomnia",
+    "do hot flashes wake you up",
+    "does perimenopause reduce deep sleep",
+    "can a sleep tracker detect perimenopause"
+  ],
+  "research_brief": "src/blog/_drafts/how-perimenopause-affects-sleep/brief.md",
+  "body_markdown": "src/blog/_drafts/how-perimenopause-affects-sleep/article.md",
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Sleep problems during the menopausal transition: prevalence, impact, and management challenges",
+      "authors": "Baker FC, de Zambotti M, Colrain IM, Bei B",
+      "year": 2018,
+      "journal": "Nature and Science of Sleep",
+      "url": "https://doi.org/10.2147/NSS.S125807",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5810528/",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "full text (PMC XML via NCBI E-utilities)"
+    },
+    {
+      "id": 2,
+      "title": "Sleep disturbance during the menopausal transition in a multi-ethnic community sample of women",
+      "authors": "Kravitz HM, Zhao X, Bromberger JT, Gold EB, Hall MH, Matthews KA, Sowers MR",
+      "year": 2008,
+      "journal": "Sleep",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2491500/",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2491500/",
+      "evidence_type": "longitudinal cohort (SWAN)",
+      "sample_size": "3,045 women aged 42-52 at baseline, 7 annual follow-ups",
+      "access": "abstract only (the PMC XML record returned front matter and abstract, no body); DOI not present in the record, so the reference links to the PMC page"
+    },
+    {
+      "id": 3,
+      "title": "Menopause symptoms and relief",
+      "authors": "Office on Women's Health, U.S. Department of Health and Human Services",
+      "year": null,
+      "journal": null,
+      "url": "https://womenshealth.gov/menopause/menopause-symptoms-and-relief",
+      "read_at": "https://womenshealth.gov/menopause/menopause-symptoms-and-relief",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "page text read directly (HTML downloaded and stripped)"
+    },
+    {
+      "id": 4,
+      "title": "Sleep during the perimenopause: a SWAN story",
+      "authors": "Kravitz HM, Joffe H",
+      "year": 2011,
+      "journal": "Obstetrics and Gynecology Clinics of North America",
+      "url": "https://doi.org/10.1016/j.ogc.2011.06.002",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3185248/",
+      "evidence_type": "narrative review of SWAN findings",
+      "sample_size": null,
+      "access": "full text (author manuscript, PMC XML via NCBI E-utilities)"
+    },
+    {
+      "id": 5,
+      "title": "Magnitude of the impact of hot flashes on sleep in perimenopausal women",
+      "authors": "de Zambotti M, Colrain IM, Javitz HS, Baker FC",
+      "year": 2014,
+      "journal": "Fertility and Sterility",
+      "url": "https://doi.org/10.1016/j.fertnstert.2014.08.016",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4252627/",
+      "evidence_type": "cross-sectional laboratory polysomnography study",
+      "sample_size": "34 women, 1 to 5 nights each, 222 hot flashes",
+      "access": "full text (author manuscript, PMC XML via NCBI E-utilities)"
+    },
+    {
+      "id": 6,
+      "title": "Sleep Problems and Menopause: What Can I Do?",
+      "authors": "National Institute on Aging, National Institutes of Health",
+      "year": 2021,
+      "journal": null,
+      "url": "https://www.nia.nih.gov/health/menopause/sleep-problems-and-menopause-what-can-i-do",
+      "read_at": "https://www.nia.nih.gov/health/menopause/sleep-problems-and-menopause-what-can-i-do",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "page text read directly (HTML downloaded and stripped); content reviewed September 30, 2021"
+    },
+    {
+      "id": 7,
+      "title": "Telephone-based cognitive behavioral therapy for insomnia in perimenopausal and postmenopausal women with vasomotor symptoms: a MsFLASH randomized clinical trial",
+      "authors": "McCurry SM, Guthrie KA, Morin CM, Woods NF, Landis CA, Ensrud KE, Larson JC, Joffe H, Cohen LS, Hunt JR, Newton KM, Otte JL, Reed SD, Sternfeld B, Tinker LF, LaCroix AZ",
+      "year": 2016,
+      "journal": "JAMA Internal Medicine",
+      "url": "https://doi.org/10.1001/jamainternmed.2016.1795",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4935624/",
+      "evidence_type": "randomized controlled trial",
+      "sample_size": "106 women (53 per arm)",
+      "access": "full text (author manuscript, PMC XML). The manuscript carries a slightly different working title; the reference uses the published title, which matched a PMC title search for this record"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-WH-034",
+      "claim": "As women move through perimenopause, the years leading up to the final menstrual period, more of them report trouble sleeping, and waking several times a night is the most common problem [1][2].",
+      "source_id": 1,
+      "url": "https://doi.org/10.2147/NSS.S125807",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Review full text: SWAN longitudinal analysis 'showed that sleep difficulties due to frequent awakenings ... increased as women transitioned menopause and was the most common problem'. Abstract of [2] confirms rising odds of difficulty falling and staying asleep; 'most common' rests on [1] and [4]."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-WH-034",
+      "claim": "Sleep-lab recordings show smaller changes than women describe, so the disruption does not always appear in sleep-stage data [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.2147/NSS.S125807",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Review: 'PSG studies have not consistently shown evidence of sleep disturbances linked directly with menopausal stages'; 'few consistent effects of menopausal stage per se on sleep architecture'. 'Smaller than women describe' is my summary."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-WH-034",
+      "claim": "Trouble sleeping in these years is worth raising with a health care provider [3].",
+      "source_id": 3,
+      "url": "https://womenshealth.gov/menopause/menopause-symptoms-and-relief",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'Tell your health care provider about trouble sleeping.'"
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-WH-034",
+      "claim": "According to a 2018 review, it begins four to six years before periods stop, at a median age of 47, and the median age at the final period is 51.4 [1]. Perimenopause is the common name for the transition plus the first year after the final period [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.2147/NSS.S125807",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Review text checked: 'begins 4-6 years before cessation of menses'; 'median age of onset of the menopausal transition is 47 years, and the median age at final menstrual period is 51.4 years'; perimenopause = 'the menopausal transition and first-year postmenopause'."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-WH-034",
+      "claim": "Follicle-stimulating hormone (FSH) rises and becomes variable, and estradiol, the main form of estrogen, declines unevenly [1]. Early in the transition about 80% of cycles still include ovulation, so ordinary cycle effects sit on top of the longer-term shift [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.2147/NSS.S125807",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Review: FSH 'elevated but variable'; changes 'nonlinear over time'; 'The majority (80%) of cycles are still ovulatory'. 'Declines unevenly' paraphrases nonlinear change plus later 'decline in E2'; a reviewer may want this tighter."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-WH-034",
+      "claim": "The same review puts self-reported sleep difficulty at 40% to 56% among women in the transition and after menopause, compared with 31% among women in the late reproductive years [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.2147/NSS.S125807",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Review text: 'prevalence rates of self-report sleep difficulties ranging between 40% and 56%, compared to premenopausal women in the late-reproductive stage, who have rates of 31%'. The review cites Kravitz 2003 for this; primary not opened, so attributed to the review."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-WH-034",
+      "claim": "Long-term data come from the Study of Women's Health Across the Nation (SWAN), which asked 3,045 US women, aged 42 to 52 at the start, about their sleep at baseline and seven yearly visits [2].",
+      "source_id": 2,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2491500/",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 3,045 women aged 42-52, pre- or early perimenopausal at baseline; baseline and 7 annual assessments."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-WH-034",
+      "claim": "At baseline, 30.8% had at least one type of sleep difficulty on three or more nights a week, and waking during the night was by far the most common type [4].",
+      "source_id": 4,
+      "url": "https://doi.org/10.1016/j.ogc.2011.06.002",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: '30.8% of the 3,045 women ... had at least one type of sleep difficulty on 3 or more nights per week in previous 2 weeks. Waking during the night was by far the most prevalent type'."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-WH-034",
+      "claim": "The odds of trouble falling asleep and trouble staying asleep rose as women moved through the transition [2]. Falling estradiol and rising FSH were both associated with trouble staying asleep [2].",
+      "source_id": 2,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2491500/",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: adjusted ORs for difficulty falling asleep and staying asleep increased through the transition; decreasing E2 associated with trouble falling and staying asleep; increasing FSH with trouble staying asleep. Association only."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-WH-034",
+      "claim": "The SWAN authors report that the link between the transition and difficulty sleeping held independent of age [4].",
+      "source_id": 4,
+      "url": "https://doi.org/10.1016/j.ogc.2011.06.002",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'SWAN data show that the menopausal transition is related to self-reported difficulty sleeping, independent of age'."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-WH-034",
+      "claim": "The Penn Ovarian Aging Study found no relationship between menopausal stage and sleep quality in its sample overall, and how a woman slept before the transition was the strongest predictor of poor sleep around her final period [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.2147/NSS.S125807",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Review text checked; primary studies not opened."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-WH-034",
+      "claim": "A hot flash is a sensation of heat, often with sweating, that lasts 3 to 10 minutes. Night sweats are hot flashes during sleep. Up to 80% of women report hot flashes around menopause [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.2147/NSS.S125807",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Review: 'lasting between 3 and 10 min'; 'reported by up to 80% of women'. Night-sweat wording also matches [3]."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-WH-034",
+      "claim": "In SWAN, women who had hot flashes on 6 to 14 days in a two-week period were almost three times as likely to report frequent night waking as women with none [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.2147/NSS.S125807",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Review: 'moderate-to-severe HFs (6-14 days in a 2-week period) are almost three times more likely to report problems of frequent nocturnal awakenings compared to women without HFs'. Primary not opened."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-WH-034",
+      "claim": "Researchers recorded 34 perimenopausal women (average age 50.4) ... The women averaged 3.5 hot flashes a night. Of the 222 hot flashes recorded, 69.4% came with an awakening. Wake time tied to hot flashes averaged 16.6 minutes a night, or 27.2% of all time awake after falling asleep, with a range from 0% to 89% across nights [5].",
+      "source_id": 5,
+      "url": "https://doi.org/10.1016/j.fertnstert.2014.08.016",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text checked against abstract and results: n=34, 50.4±2.7 y; 3.5 objective hot flashes per night; 'An awakening was triggered during hot flash onset in 69.4% of the 222 hot flashes'; 16.6 min; 27.2% of WASO, range between nights 0 to 89%. Women were included only if they had at least one recorded hot flash."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-WH-034",
+      "claim": "The authors of the review suggest that a hot flash and an awakening may share a trigger in the brain [1], and the National Institute on Aging notes research suggesting that waking may itself set off hot flashes [6].",
+      "source_id": 1,
+      "url": "https://doi.org/10.2147/NSS.S125807",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Review: 'these events may be driven by a common mechanism within the CNS'. NIA: 'research now suggests that waking from sleep itself may trigger hot flashes, rather than the other way around'. Both are hypotheses and are worded as such."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-WH-034",
+      "claim": "SWAN found no differences in standard lab sleep measures by menopausal status. The Wisconsin Sleep Cohort, with 589 midlife women, found more slow-wave (deep) sleep in perimenopausal and postmenopausal women than in premenopausal women [1]. A study that recorded 60 women again six years after a premenopausal baseline found shorter sleep and more waking, and linked the change to advancing age and not to rising FSH [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.2147/NSS.S125807",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Review text checked for all three; primaries not opened. The review adds that SWAN found more beta EEG activity in late peri/postmenopause, which the article omits for length."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-WH-034",
+      "claim": "In a lab study of women who developed insomnia during the transition, sleep was shorter and more broken than in women without insomnia, and almost half slept less than six hours [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.2147/NSS.S125807",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Review: poorer sleep efficiency, more WASO, shorter TST, 'almost 50% of them having <6 hours of TST'. Primary not opened."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-WH-034",
+      "claim": "Poor self-reported sleep is consistently associated with symptoms of depression and anxiety in midlife women. The relationship runs both ways, and the mechanism is not well understood [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.2147/NSS.S125807",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Review: 'bidirectional relationship'; 'Mechanisms for the sleep-mood association are not well understood'."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-WH-034",
+      "claim": "SWAN found moderate or severe sleep-disordered breathing in 20% of midlife women, against 4% reported for younger premenopausal women [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.2147/NSS.S125807",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Review: '20% prevalence of moderate/severe SDB (>15 apnea + hypopnea events/hour) in midlife women, substantially higher than reports for younger, premenopausal women (4%)'. The two figures come from different studies; the sentence says 'reported for'."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-WH-034",
+      "claim": "Motion-based devices tend to underestimate sleep when it is fragmented and overestimate it in people lying awake but still [4].",
+      "source_id": 4,
+      "url": "https://doi.org/10.1016/j.ogc.2011.06.002",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, about wrist actigraphy: 'tendency to both underestimate sleep when it is significantly fragmented ... and overestimate sleep in individuals who lie quietly immobile in bed while awake'. Applies to research actigraphs; the article does not claim it for any named consumer device."
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-WH-034",
+      "claim": "The National Institute on Aging suggests a regular sleep schedule, a bedroom at a comfortable temperature, and no caffeine late in the day. It adds that even small amounts of alcohol make it harder to stay asleep [6].",
+      "source_id": 6,
+      "url": "https://www.nia.nih.gov/health/menopause/sleep-problems-and-menopause-what-can-i-do",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text checked: 'Follow a regular sleep schedule'; 'Keep your bedroom at a comfortable temperature'; 'Stay away from caffeine ... late in the day'; 'alcohol won't help you sleep. Even small amounts make it harder to stay asleep.'"
+    },
+    {
+      "claim_id": "C22",
+      "article_id": "VILO-WH-034",
+      "claim": "In a randomized trial of 106 perimenopausal and postmenopausal women with insomnia symptoms and daily hot flashes, six phone sessions of CBT-I lowered insomnia severity scores by 9.9 points over eight weeks, against 4.7 points with menopause education. Hot flash frequency did not differ between groups. About two thirds of participants were postmenopausal, and most were white and college educated, which limits how far the result generalizes [7].",
+      "source_id": 7,
+      "url": "https://doi.org/10.1001/jamainternmed.2016.1795",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 106 women aged 40-65, ISI >12 and 2 or more daily hot flashes; six telephone sessions over 8 weeks; ISI decreased 9.9 vs 4.7 points (P<0.001); no group difference in daily hot flash frequency; Table 2: postmenopausal 64.2% in each arm, white 92.5%/90.6%, college graduate 77.4%; authors list generalizability as a limitation. NIA [6] says CBT-I 'has been shown to help improve sleep in women with menopausal symptoms'."
+    },
+    {
+      "claim_id": "C23",
+      "article_id": "VILO-WH-034",
+      "claim": "The Office on Women's Health states that FDA-approved treatments for moderate to severe hot flashes include hormone therapy and nonhormone medicines, each with benefits and risks, and advises telling your provider about trouble sleeping [3].",
+      "source_id": 3,
+      "url": "https://womenshealth.gov/menopause/menopause-symptoms-and-relief",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'FDA-approved treatments for moderate to severe hot flashes include hormone therapy and nonhormone medicines. Each has benefits and risks. Talk with your provider about which option is right for you.' Quoted as official guidance only; the article gives no medication advice."
+    },
+    {
+      "claim_id": "C24",
+      "article_id": "VILO-WH-034",
+      "claim": "Because sleep apnea becomes more common in these years, the review authors say women suspected of having it should be formally evaluated [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.2147/NSS.S125807",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Review: 'women suspected of having the disorder should be formally evaluated and treated'."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-WH-016",
+    "VILO-WEA-008",
+    "VILO-SLP-010",
+    "VILO-SLP-002"
+  ],
+  "internal_links": [
+    {
+      "slug": "how-the-menstrual-cycle-affects-sleep",
+      "article_id": "VILO-WH-016",
+      "url": "/blog/how-the-menstrual-cycle-affects-sleep/",
+      "anchor": "how the menstrual cycle affects sleep"
+    },
+    {
+      "slug": "how-accurate-are-wearable-sleep-stages",
+      "article_id": "VILO-WEA-008",
+      "url": "/blog/how-accurate-are-wearable-sleep-stages/",
+      "anchor": "how accurate wearable sleep stages are"
+    },
+    {
+      "slug": "how-to-build-a-consistent-sleep-schedule",
+      "article_id": "VILO-SLP-010",
+      "url": "/blog/how-to-build-a-consistent-sleep-schedule/",
+      "anchor": "building a consistent sleep schedule"
+    },
+    {
+      "slug": "why-do-i-wake-up-at-3am",
+      "article_id": "VILO-SLP-002",
+      "url": "/blog/why-do-i-wake-up-at-3am/",
+      "anchor": "Why Do I Wake Up at 3 AM Every Night? (Keep reading only)"
+    }
+  ],
+  "knowledge_graph": {
+    "parent": "Women's Health pillar / Menopause Transition cluster",
+    "siblings": [
+      "VILO-WH-016",
+      "VILO-WH-006"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Why do I keep waking up in the night during perimenopause?",
+      "answer": "Waking several times a night is the sleep problem that rises most during the menopausal transition [1]. Hot flashes are one cause: in a lab study of 34 perimenopausal women, 69.4% of recorded hot flashes came with an awakening, and they accounted for 27.2% of time awake in the night on average [5]. Mood, stress and sleep apnea also contribute [1]."
+    },
+    {
+      "question": "Does perimenopause reduce deep sleep?",
+      "answer": "Lab studies have not shown a consistent change in sleep stages by menopausal stage. SWAN found no difference in standard sleep-lab measures, and the Wisconsin Sleep Cohort found more slow-wave (deep) sleep in perimenopausal and postmenopausal women than in premenopausal women [1]."
+    },
+    {
+      "question": "Can a sleep tracker tell me I am in perimenopause?",
+      "answer": "No. Menopausal stage is defined by bleeding patterns and hormone levels, not by sleep [1]. A tracker can show that night waking has become more frequent, which is worth telling a health care provider [3], but it cannot identify the cause."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "Agent-checked on 2026-12-17; all claims pending human verification. 7 sources: 4 journal articles read in full text, 1 abstract only (source 2), 2 official pages read directly. Many figures are reported by review [1] from primary studies that were not opened, and are attributed to the review in the text. Reddit not accessible; no community source cited.",
+  "quality_report": {
+    "label": "Self-assessment by the drafting agent; not a review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure re-checked against the source text. Figures taken from review [1] are attributed to it or to the named cohort as the review reports it."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "One narrative review carries much of the article; plus a large cohort (abstract only), a SWAN review, one small lab study, one RCT and two official pages. The meta-analysis the review cites was not opened and is not used."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Direct answer in the first 100 words; covers night waking, hot flashes, lab findings, what helps and when to see a clinician."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Separates reported from lab-measured sleep and quantifies how much night waking hot flashes explain; no original data."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Short answer block, descriptive headings, defined terms, three self-contained FAQs."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; body sits at the top of the word range."
+      }
+    },
+    "total": 87,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "QA pass 2026-12-17: each number, unit and sample size was matched by text search against the stored source text (PMC XML or page HTML), not a tool summary. Limits for a human: source 2 is abstract only; several cohort figures (SWAN hot-flash odds, sleep apnea 20% vs 4%, Wisconsin n=589, Penn study, 60-woman follow-up, insomnia lab study) are second-hand from review [1].",
+    "safety_check": "pass",
+    "safety_check_note": "No diagnosis from wearable data; states a tracker cannot identify perimenopause, insomnia or sleep apnea; nothing on contraception or fertility; hormone therapy and other medicines appear only as a quotation of Office on Women's Health guidance with a pointer to a clinician; associations and hypotheses worded as such; no Vilo product feature and no named consumer device mentioned.",
+    "word_count": 1199,
+    "word_count_note": "Body only, from the short answer through the last section before Related questions, excluding heading markers, citation markers and link URLs (1,212 counting every whitespace-separated token). Range for evidence-brief: 800-1,200."
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-01-06",
+  "content_hash": "ed2c2ae6595bcfb94561548b9ca0df8c24af659c316cc012bf31a0aadba708bf",
+  "versions": [],
+  "cover_image": "/images/blog/how-perimenopause-affects-sleep.jpg"
+}

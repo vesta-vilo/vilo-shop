@@ -1,0 +1,440 @@
+{
+  "article_id": "VILO-HRV-032",
+  "title": "RMSSD vs SDNN: Which HRV Number Is Your Wearable Showing?",
+  "slug": "rmssd-vs-sdnn",
+  "meta_title": "RMSSD vs SDNN: Which HRV Metric Does Your Wearable Show?",
+  "meta_description": "RMSSD and SDNN are two different HRV formulas. See which one Apple Watch, Fitbit, Oura, Garmin and WHOOP report, and why the two numbers cannot be compared.",
+  "category": "hrv",
+  "pillar": "hrv",
+  "cluster": "HRV Basics",
+  "format": "evidence-brief",
+  "primary_query": "RMSSD vs SDNN: Which HRV Number Is Your Wearable Showing?",
+  "secondary_queries": [
+    "RMSSD vs SDNN",
+    "does Apple Watch use SDNN or RMSSD",
+    "which HRV metric does Oura use",
+    "convert SDNN to RMSSD",
+    "why is my Apple Watch HRV different from my Oura HRV",
+    "is RMSSD or SDNN better",
+    "what is SDNN in HRV"
+  ],
+  "research_brief": "src/blog/_drafts/rmssd-vs-sdnn/brief.md",
+  "body_markdown": "src/blog/_drafts/rmssd-vs-sdnn/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "title": "An Overview of Heart Rate Variability Metrics and Norms",
+      "authors": "Shaffer F, Ginsberg JP",
+      "year": 2017,
+      "journal": "Frontiers in Public Health",
+      "citation": "2017;5:258",
+      "doi": "10.3389/fpubh.2017.00258",
+      "url": "https://doi.org/10.3389/fpubh.2017.00258",
+      "read_at": "PMC5624990 via NCBI E-utilities",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "full text"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "title": "heartRateVariabilitySDNN (HealthKit, HKQuantityTypeIdentifier)",
+      "authors": "Apple Inc.",
+      "year": 2026,
+      "journal": "Apple Developer Documentation",
+      "citation": "accessed 2026-12-17",
+      "doi": null,
+      "url": "https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier/heartratevariabilitysdnn",
+      "read_at": "Apple's documentation JSON for the same page (developer.apple.com/tutorials/data/documentation/healthkit/hkquantitytypeidentifier/heartratevariabilitysdnn.json), because the HTML page renders with JavaScript",
+      "evidence_type": "manufacturer documentation, not peer reviewed",
+      "sample_size": null,
+      "access": "full page text"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "title": "Track your heart rate with your Pixel Watch or Fitbit device",
+      "authors": "Google (Fitbit Help)",
+      "year": 2026,
+      "journal": "Fitbit Help",
+      "citation": "accessed 2026-12-17",
+      "doi": null,
+      "url": "https://support.google.com/fitbit/answer/14237938",
+      "read_at": "https://support.google.com/fitbit/answer/14237938",
+      "evidence_type": "manufacturer content, not peer reviewed",
+      "sample_size": null,
+      "access": "page read through WebFetch (a summarizing fetcher); quoted sentences returned verbatim twice"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "title": "Validation of nocturnal resting heart rate and heart rate variability in consumer wearables",
+      "authors": "Dial MB, Hollander ME, Vatne EA, Emerson AM, Edwards NA, Hagen JA",
+      "year": 2025,
+      "journal": "Physiological Reports",
+      "citation": "2025;13(16):e70527",
+      "doi": "10.14814/phy2.70527",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "read_at": "PMC12367097 via NCBI E-utilities",
+      "evidence_type": "experimental (device validation)",
+      "sample_size": 13,
+      "access": "full text"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "title": "Validity of (Ultra-)Short Recordings for Heart Rate Variability Measurements",
+      "authors": "Munoz ML, van Roon A, Riese H, Thio C, Oostenbroek E, Westrik I, de Geus EJC, Gansevoort R, Lefrandt J, Nolte IM, Snieder H",
+      "year": 2015,
+      "journal": "PLoS ONE",
+      "citation": "2015;10(9):e0138921",
+      "doi": "10.1371/journal.pone.0138921",
+      "url": "https://doi.org/10.1371/journal.pone.0138921",
+      "read_at": "PMC4586373 via NCBI E-utilities",
+      "evidence_type": "cross-sectional (method agreement study)",
+      "sample_size": 3387,
+      "access": "full text"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "title": "Heart rate variability and first cardiovascular event in populations without known cardiovascular disease: meta-analysis and dose-response meta-regression",
+      "authors": "Hillebrand S, Gast KB, de Mutsert R, Swenne CA, Jukema JW, Middeldorp S, Rosendaal FR, Dekkers OM",
+      "year": 2013,
+      "journal": "Europace",
+      "citation": "2013;15(5):742-749",
+      "doi": "10.1093/europace/eus341",
+      "url": "https://doi.org/10.1093/europace/eus341",
+      "read_at": "PubMed abstract, PMID 23370966, via NCBI E-utilities",
+      "evidence_type": "meta-analysis",
+      "sample_size": 21988,
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "title": "Accuracy Assessment of Oura Ring Nocturnal Heart Rate and Heart Rate Variability in Comparison With Electrocardiography in Time and Frequency Domains: Comprehensive Analysis",
+      "authors": "Cao R, Azimi I, Sarhaddi F, Niela-Vilen H, Axelin A, Liljeberg P, Rahmani AM",
+      "year": 2022,
+      "journal": "Journal of Medical Internet Research",
+      "citation": "2022;24(1):e27487",
+      "doi": "10.2196/27487",
+      "url": "https://doi.org/10.2196/27487",
+      "read_at": "PMC8808342 via NCBI E-utilities",
+      "evidence_type": "experimental (device validation)",
+      "sample_size": 35,
+      "access": "full text"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-HRV-032",
+      "claim": "RMSSD measures how much each beat-to-beat interval differs from the next, and mainly reflects fast, parasympathetic (\"rest and digest\") control of the heart. SDNN is the standard deviation of all the intervals in a recording, so it captures every source of variation and depends heavily on how long the recording is.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3389/fpubh.2017.00258",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Time-Domain Measurements section. Source: RMSSD \"is the primary time-domain measure used to estimate the vagally mediated changes\"; \"Both SNS and PNS activity contribute to SDNN\"; \"Recording period length strongly influences time-domain values\". \"Captures every source of variation\" is the writer's paraphrase of a standard deviation over the whole recording."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-HRV-032",
+      "claim": "Apple's HealthKit stores HRV as SDNN. Apple's documentation says HealthKit \"uses SDNN heart rate variability\" and that samples are recorded automatically on Apple Watch.",
+      "source_id": "S2",
+      "url": "https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier/heartratevariabilitysdnn",
+      "evidence_type": "manufacturer documentation, not peer reviewed",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Documentation text read directly from Apple's JSON for the page: \"While there are multiple ways of computing HRV, HealthKit uses SDNN heart rate variability, which uses the standard deviation of the inter-beat (RR) intervals between normal heartbeats (typically measured in milliseconds). The system automatically records samples on Apple Watch.\" The page does not state the length of each sample; the article states none. This describes HealthKit's data type; the article's table labels the row \"Apple Watch (HealthKit)\"."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-HRV-032",
+      "claim": "Fitbit says it uses RMSSD. Fitbit: RMSSD, from the longest sleep period in the past 24 hours. Fitbit counts only sleep periods longer than three hours.",
+      "source_id": "S3",
+      "url": "https://support.google.com/fitbit/answer/14237938",
+      "evidence_type": "manufacturer content, not peer reviewed",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Read through WebFetch, which summarizes; the quoted sentences came back identically on two separate fetches: \"Fitbit uses the common formula called Root mean square of successive differences (RMSSD)\"; \"your latest HRV measurement is from the longest sleep period over the past 24 hours\"; \"Only sleep periods greater than 3 hours are considered.\" A direct curl of the page returned no body text (JavaScript-rendered), so a human should open the page to confirm the wording."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-HRV-032",
+      "claim": "A 2025 validation study reports that the Garmin, Oura, Polar and WHOOP models it tested all report RMSSD (Garmin Fenix 6, Oura Gen 3 and Gen 4, Polar Grit X Pro, WHOOP 4.0; measured during sleep).",
+      "source_id": "S4",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "evidence_type": "experimental (device validation)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Methods 2.2.2-2.2.3: device list, and \"All devices report HRV as RMSSD.\" The study is about nocturnal values. The statement is the study authors' description of the devices, based on manufacturer material they cite; it is not a manufacturer statement opened by us. Garmin, Oura and WHOOP pages either did not render or returned HTTP 403."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-HRV-032",
+      "claim": "Some average the whole sleep period, one uses the first four hours after sleep onset, and one weights its value toward the last period of slow-wave (deep) sleep.",
+      "source_id": "S4",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "evidence_type": "experimental (device validation)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Methods 2.2.3: Garmin Fenix 6 averages 5-min windows over the detected sleep period; Oura averages 5-min samples for the entire night; Polar Grit X Pro \"only uses a 4-h window after sleep onset\"; WHOOP 4.0 uses a \"dynamic average during sleep... weighted towards your last slow wave sleep stage each night\". Brands are not named in this sentence of the article."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-HRV-032",
+      "claim": "RMSSD takes the difference between each interval and the next, squares those differences, averages them and takes the square root. SDNN asks how widely all the intervals in the recording are spread around their average.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3389/fpubh.2017.00258",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. RMSSD procedure matches the source description; SDNN defined as \"the standard deviation of the IBI of normal sinus beats\"."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-HRV-032",
+      "claim": "RMSSD mostly indexes fast oscillations in heart rate and is \"largely unaffected by trends\" across a longer recording. The review calls it the primary time-domain measure of vagally mediated change.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3389/fpubh.2017.00258",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. Exact source wording: NN50, pNN50 and RMSSD \"primarily index HF HR oscillations, are largely unaffected by trends in an extended time series\". Quotation is four consecutive words."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-HRV-032",
+      "claim": "SDNN reflects both the sympathetic and parasympathetic branches. In short resting recordings the main source is still parasympathetic, breathing-linked variation, while in 24-hour recordings slower rhythms contribute substantially.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3389/fpubh.2017.00258",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: \"In short-term resting recordings, the primary source of the variation is parasympathetically-mediated RSA\"; \"In 24 h recordings, LF band power makes a significant contribution to SDNN\"; SDNN \"highly correlated with ULF, VLF and LF band power\"."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-HRV-032",
+      "claim": "Munoz and colleagues took four- to five-minute resting recordings from 3,387 adults in a general-population cohort, then recalculated both metrics from shorter slices. Mean SDNN 25.5 / 29.1 / 34.0 / 35.8 ms and mean RMSSD 27.8 / 28.2 / 29.2 / 29.5 ms at 10 s / 30 s / 120 s / full recording.",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1371/journal.pone.0138921",
+      "evidence_type": "cross-sectional (method agreement study)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Table 3 read from the PMC XML: SDNN 25.48, 29.14, 33.96, 35.81; RMSSD 27.78, 28.22, 29.15, 29.48 (10 s row is \"10s recording 1\"; the other two 10 s recordings are 26.18/25.95 and 28.57/28.16). Recording length 239-302 s, mean 294 s. Authors call the sample a general population; PREVEND was set up to study albuminuria, and 39% were hypertensive."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-HRV-032",
+      "claim": "Mean SDNN rose by about 10 ms as the window lengthened. Mean RMSSD moved by less than 2 ms. On every agreement measure the authors used, RMSSD from a short slice matched the full recording better than SDNN did. A single 10-second recording gives a valid RMSSD, while SDNN needs 30 seconds or several averaged 10-second recordings.",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1371/journal.pone.0138921",
+      "evidence_type": "cross-sectional (method agreement study)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Differences computed by the writer from Table 3: 35.81 - 25.48 = 10.33; 29.48 - 27.78 = 1.70. Abstract: \"For all recording lengths and agreement measures, RMSSD outperformed SDNN\"; \"Even a single 10s (standard ECG) recording yields a valid RMSSD measurement... For SDNN we would recommend either 30s or multiple 10s ECGs.\""
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-HRV-032",
+      "claim": "SDNN is not always the bigger number: in the 10-second slices, RMSSD was slightly higher on average.",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1371/journal.pone.0138921",
+      "evidence_type": "cross-sectional (method agreement study)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Table 3: all three 10 s recordings and their average show mean RMSSD above mean SDNN (e.g. 27.78 vs 25.48). Group means, not a statement about every individual."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-HRV-032",
+      "claim": "Shorter recordings produce smaller values and 24-hour, short-term (about five minutes) and ultra-short-term values are not interchangeable.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3389/fpubh.2017.00258",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: \"Shorter epochs are associated with smaller values and poorly estimate 24 h values\"; \"24 h, short-term, and ultra-short-term values are not interchangeable\"."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-HRV-032",
+      "claim": "The review calls 24-hour SDNN the \"gold standard\" for medical stratification of cardiac risk, and the often-quoted categories (below 50 ms unhealthy, above 100 ms healthy) come from 24-hour monitoring of heart attack survivors. 24-hour SDNN predicts future heart attack risk where five-minute SDNN does not.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3389/fpubh.2017.00258",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: \"The SDNN is the \\\"gold standard\\\" for medical stratification of cardiac risk when recorded over a 24 h period\"; \"Based on 24 h monitoring, patients with SDNN values below 50 ms are classified as unhealthy, 50-100 ms have compromised health, and above 100 ms are healthy\"; \"where 24 h SDNN values predict future heart attack risk, 5 min SDNN values do not\". The underlying primary study (Kleiger 1987) was not opened; attributed to the review."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-HRV-032",
+      "claim": "In people without known cardiovascular disease, a meta-analysis of eight studies (21,988 participants) found that those with the lowest SDNN had a higher risk of a first cardiovascular event than those with the highest (relative risk 1.35, 95% CI 1.10 to 1.67).",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1093/europace/eus341",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: \"Eight studies with a total number of 21 988 participants\"; pooled RR lowest vs highest SDNN 1.35 (95% CI 1.10, 1.67). Same figures as VILO-HRV-004. Recording lengths of the included studies not visible in the abstract."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-HRV-032",
+      "claim": "In 35 healthy adults monitored overnight against an ECG, an Oura ring measured RMSSD accurately both in five-minute segments and as a nightly average. SDNN calculated from the ring's beat intervals was acceptable only as a nightly average.",
+      "source_id": "S7",
+      "url": "https://doi.org/10.2196/27487",
+      "evidence_type": "experimental (device validation)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. Abstract conclusions: \"could accurately measure nocturnal HR and RMSSD in both the 5-minute and average-per-night tests. It provided acceptable nocturnal AVNN, pNN50, HF, and SDNN accuracy in the average-per-night test but not in the 5-minute test.\" Methods: SDNN computed by the authors from the ring's IBI signal in 5-minute windows; RMSSD is the ring's own reported value."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-HRV-032",
+      "claim": "The window comparison used finger-pressure recordings in adults lying still in a quiet room, with a mean age of 53.",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1371/journal.pone.0138921",
+      "evidence_type": "cross-sectional (method agreement study)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Methods: Portapres beat-to-beat pressure recordings on the middle finger, supine, quiet room; Results: mean age 53. Note the paper title says ECG-length recordings but the signal was finger pressure."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-HRV-004",
+    "VILO-HRV-024",
+    "VILO-WEA-028"
+  ],
+  "internal_links": [
+    {
+      "slug": "what-is-heart-rate-variability",
+      "url": "/blog/what-is-heart-rate-variability/",
+      "anchor": "what heart rate variability measures",
+      "placement": "body and keep-reading",
+      "relation": "parent (hrv, foundational); PUBLISHED"
+    },
+    {
+      "slug": "what-is-a-good-hrv-by-age",
+      "url": "/blog/what-is-a-good-hrv-by-age/",
+      "anchor": "HRV-by-age table",
+      "placement": "body and keep-reading",
+      "relation": "sibling (hrv); SCHEDULED 2026-12-22"
+    },
+    {
+      "slug": "how-wearables-measure-heart-rate",
+      "url": "/blog/how-wearables-measure-heart-rate/",
+      "anchor": "how wearables measure heart rate",
+      "placement": "body and keep-reading",
+      "relation": "related (wearables); SCHEDULED 2026-12-28"
+    }
+  ],
+  "internal_links_note": "All three targets are PUBLISHED or scheduled before 2027-01-03 in registry.json as read on 2026-12-17. Later articles that would fit once live: how-accurate-is-wearable-hrv (2027-01-26), why-do-two-wearables-show-different-data (2027-02-25), best-time-to-measure-hrv (2027-04-02).",
+  "knowledge_graph": {
+    "parent": "VILO-HRV-004",
+    "siblings": [
+      "VILO-HRV-024",
+      "VILO-HRV-038",
+      "VILO-WEA-047",
+      "VILO-WEA-067",
+      "VILO-HRV-091"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Is RMSSD or SDNN better?",
+      "answer": "Neither is better in general. RMSSD is the more specific marker of fast, parasympathetic activity and holds up better in short recordings. SDNN captures overall variability and is the metric used in 24-hour clinical risk research. Which is more useful depends on the recording length and the question."
+    },
+    {
+      "question": "Can I convert Apple Watch SDNN to RMSSD?",
+      "answer": "We found no validated conversion. The two formulas respond differently to recording length: in one study of 3,387 adults, mean SDNN rose about 10 ms between 10-second and five-minute windows while mean RMSSD rose less than 2 ms. Compare each number only with its own history."
+    },
+    {
+      "question": "Why is my HRV different on my watch and my ring?",
+      "answer": "The devices may use different formulas, and even devices that share a formula can measure over different parts of the night. Sensor placement and signal processing differ too. A gap between two devices is not, by itself, a sign that either is wrong or that anything is wrong with you."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "scheduled_for": "2027-01-03",
+  "quality_report": {
+    "assessment_type": "self-assessment by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure re-checked against source text or tables; device attributions limited to what each source states."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "One review, one large agreement study and two validation studies read in full; one meta-analysis as abstract only; two device attributions rest on manufacturer pages; the 1996 Task Force standards could not be opened."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Defines both metrics and names which devices report which in the first 100 words."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "The same-recording window table (SDNN grows with window, RMSSD barely moves) was not in the competing pages seen in search summaries; no original data."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Direct answer block, two tables, descriptive headings, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 8,
+        "max": 10,
+        "note": "Plain language with terms defined; the formula paragraph is unavoidably technical."
+      }
+    },
+    "total": 87,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "Self-assessed. All seven sources opened: five as full text (four from PMC XML, one Apple documentation JSON), one manufacturer help page through a summarizing fetcher, one as abstract only. Figures checked against the papers' own tables and text.",
+    "safety_check": "pass",
+    "safety_check_note": "Self-assessed. No diagnosis from wearable data; clinical SDNN categories explicitly not applied to wearable readings; association not presented as causal; no medication or supplement advice; symptoms directed to a clinician; no Vilo product claims (product not mentioned); named competitor devices described only as cited sources report.",
+    "word_count": 1198,
+    "word_count_note": "Title through the end of the practical section, counted by whitespace split on article.md; includes the dek and Markdown table markers. FAQ and references excluded.",
+    "qa_pass": "2026-12-17: corrected during QA: Fitbit reference title replaced with the page's real title; \"different sleep windows for each brand\" replaced with what the study actually describes (two brands average the whole night); \"one device generation\" changed to \"a single ring model\" because the generation was not confirmed; Apple Watch sample length left out because Apple's page does not state it.",
+    "known_gaps": [
+      "Reddit could not be opened (blocked); no community quotation is used in the article.",
+      "The 1996 ESC/NASPE Task Force standards returned HTTP 403 at ahajournals.org, academic.oup.com and escardio.org; definitions are cited to Shaffer and Ginsberg 2017.",
+      "Garmin, Oura and WHOOP pages did not render or were blocked; their metric is cited to Dial et al. 2025, which covers specific models only.",
+      "Hillebrand 2013 read as abstract only.",
+      "No peer-reviewed validation of the Apple Watch automatic SDNN value is cited. Hernando et al. 2018 (Sensors) was opened but tests RR intervals during guided sessions, so it was left out.",
+      "No search volume data was available; none is stated."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "content_hash": "0e4f07939f7f314c7c327d5feaa4507e6f2da08aaadd59003222a7a3988b4885",
+  "versions": [],
+  "cover_image": "/images/blog/rmssd-vs-sdnn.jpg"
+}

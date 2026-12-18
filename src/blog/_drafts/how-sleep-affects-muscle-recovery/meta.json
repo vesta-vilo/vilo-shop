@@ -1,0 +1,518 @@
+{
+  "article_id": "VILO-REC-033",
+  "title": "How Does Sleep Affect Muscle Recovery?",
+  "slug": "how-sleep-affects-muscle-recovery",
+  "meta_title": "How Does Sleep Affect Muscle Recovery?",
+  "meta_description": "Sleep loss lowers muscle protein synthesis and shifts hormones away from repair in lab studies. What the research shows, where it is thin, and what to do.",
+  "category": "recovery",
+  "pillar": "recovery",
+  "cluster": "Training and Sleep",
+  "format": "evidence-brief",
+  "primary_query": "How Does Sleep Affect Muscle Recovery?",
+  "secondary_queries": [
+    "sleep and muscle growth",
+    "does lack of sleep affect muscle growth",
+    "does one bad night of sleep ruin gains",
+    "how many hours of sleep to build muscle",
+    "do muscles repair during deep sleep",
+    "working out with little sleep"
+  ],
+  "research_brief": "src/blog/_drafts/how-sleep-affects-muscle-recovery/brief.md",
+  "body_markdown": "src/blog/_drafts/how-sleep-affects-muscle-recovery/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11",
+    "S12"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "title": "The effect of acute sleep deprivation on skeletal muscle protein synthesis and the hormonal environment",
+      "authors": "Lamon S, Morabito A, Arentson-Lantz E, Knowles O, Vincent GE, Condo D, Alexander SE, Garnham A, Paddon-Jones D, Aisbett B",
+      "year": 2021,
+      "journal": "Physiological Reports",
+      "citation": "2021;9(1):e14660",
+      "doi": "10.14814/phy2.14660",
+      "url": "https://doi.org/10.14814/phy2.14660",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7785053/",
+      "evidence_type": "randomized crossover experiment",
+      "sample_size": "13 adults (7 men, 6 women)",
+      "access": "full text (first 100,000 characters, via fetch tool) plus raw PubMed abstract"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "title": "The effect of sleep restriction, with or without high-intensity interval exercise, on myofibrillar protein synthesis in healthy young men",
+      "authors": "Saner NJ, Lee MJ, Pitchford NW, Kuang J, Roach GD, Garnham A, Stokes T, Phillips SM, Bishop DJ, Bartlett JD",
+      "year": 2020,
+      "journal": "The Journal of Physiology",
+      "citation": "2020;598(8):1523-1536",
+      "doi": "10.1113/JP278828",
+      "url": "https://doi.org/10.1113/JP278828",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7217042/",
+      "evidence_type": "parallel-group experiment",
+      "sample_size": "24 men",
+      "access": "full text (first 100,000 characters, via fetch tool) plus raw PubMed abstract"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "title": "Effects of Sleep Deprivation on Acute Skeletal Muscle Recovery after Exercise",
+      "authors": "Dáttilo M, Antunes HKM, Galbes NMN, Mônico-Neto M, De Sá Souza H, Dos Santos Quaresma MVL, Lee KS, Ugrinowitsch C, Tufik S, De Mello MT",
+      "year": 2020,
+      "journal": "Medicine & Science in Sports & Exercise",
+      "citation": "2020;52(2):507-514",
+      "doi": "10.1249/MSS.0000000000002137",
+      "url": "https://doi.org/10.1249/MSS.0000000000002137",
+      "read_at": "PubMed record PMID 31469710 (NCBI E-utilities)",
+      "evidence_type": "randomized crossover experiment",
+      "sample_size": "10 men",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "title": "Sleep and muscle recovery: endocrinological and molecular basis for a new and promising hypothesis",
+      "authors": "Dattilo M, Antunes HK, Medeiros A, Mônico Neto M, Souza HS, Tufik S, de Mello MT",
+      "year": 2011,
+      "journal": "Medical Hypotheses",
+      "citation": "2011;77(2):220-222",
+      "doi": "10.1016/j.mehy.2011.04.017",
+      "url": "https://doi.org/10.1016/j.mehy.2011.04.017",
+      "read_at": "PubMed record PMID 21550729 (NCBI E-utilities)",
+      "evidence_type": "hypothesis paper",
+      "sample_size": null,
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "title": "Age-related changes in slow wave sleep and REM sleep and relationship with growth hormone and cortisol levels in healthy men",
+      "authors": "Van Cauter E, Leproult R, Plat L",
+      "year": 2000,
+      "journal": "JAMA",
+      "citation": "2000;284(7):861-868",
+      "doi": "10.1001/jama.284.7.861",
+      "url": "https://doi.org/10.1001/jama.284.7.861",
+      "read_at": "PubMed record PMID 10938176 (NCBI E-utilities)",
+      "evidence_type": "pooled observational analysis",
+      "sample_size": "149 men",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "title": "Effect of 1 week of sleep restriction on testosterone levels in young healthy men",
+      "authors": "Leproult R, Van Cauter E",
+      "year": 2011,
+      "journal": "JAMA",
+      "citation": "2011;305(21):2173-2174",
+      "doi": "10.1001/jama.2011.710",
+      "url": "https://doi.org/10.1001/jama.2011.710",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4445839/",
+      "evidence_type": "within-subject laboratory experiment (research letter)",
+      "sample_size": "10 men",
+      "access": "full text via fetch tool (no PubMed abstract exists)"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "title": "Insufficient sleep undermines dietary efforts to reduce adiposity",
+      "authors": "Nedeltcheva AV, Kilkus JM, Imperial J, Schoeller DA, Penev PD",
+      "year": 2010,
+      "journal": "Annals of Internal Medicine",
+      "citation": "2010;153(7):435-441",
+      "doi": "10.7326/0003-4819-153-7-201010050-00006",
+      "url": "https://doi.org/10.7326/0003-4819-153-7-201010050-00006",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2951287/",
+      "evidence_type": "randomized crossover trial",
+      "sample_size": "10 adults (3 women, 7 men)",
+      "access": "full text via fetch tool plus raw PubMed abstract"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "title": "Effects of Acute Sleep Loss on Physical Performance: A Systematic and Meta-Analytical Review",
+      "authors": "Craven J, McCartney D, Desbrow B, Sabapathy S, Bellinger P, Roberts L, Irwin C",
+      "year": 2022,
+      "journal": "Sports Medicine",
+      "citation": "2022;52(11):2669-2690",
+      "doi": "10.1007/s40279-022-01706-y",
+      "url": "https://doi.org/10.1007/s40279-022-01706-y",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9584849/",
+      "evidence_type": "meta-analysis",
+      "sample_size": "69 publications, 227 outcome measures",
+      "access": "full text (first 100,000 of about 190,000 characters, via fetch tool) plus raw PubMed abstract"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "title": "A randomized controlled pilot trial of sleep health education on body composition changes following 10 weeks' resistance exercise",
+      "authors": "Jåbekk P, Jensen RM, Sandell MB, Haugen E, Katralen LM, Bjorvatn B",
+      "year": 2020,
+      "journal": "The Journal of Sports Medicine and Physical Fitness",
+      "citation": "2020;60(5):743-748",
+      "doi": "10.23736/S0022-4707.20.10136-1",
+      "url": "https://doi.org/10.23736/S0022-4707.20.10136-1",
+      "read_at": "PubMed record PMID 32141273 (NCBI E-utilities)",
+      "evidence_type": "RCT (pilot)",
+      "sample_size": "30 recruited, 23 analyzed",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S10",
+      "ref_number": 10,
+      "title": "Sleep and the athlete: narrative review and 2021 expert consensus recommendations",
+      "authors": "Walsh NP, Halson SL, Sargent C, Roach GD, Nédélec M, Gupta L, Leeder J, Fullagar HH, Coutts AJ, Edwards BJ, Pullinger SA, Robertson CM, Burniston JG, Lastella M, Le Meur Y, Hausswirth C, Bender AM, Grandner MA, Samuels CH",
+      "year": 2021,
+      "journal": "British Journal of Sports Medicine",
+      "citation": "2021;55(7):356-368",
+      "doi": "10.1136/bjsports-2020-102025",
+      "url": "https://doi.org/10.1136/bjsports-2020-102025",
+      "read_at": "PubMed record PMID 33144349 (NCBI E-utilities); volume and pages from Crossref",
+      "evidence_type": "guideline (narrative review and expert consensus)",
+      "sample_size": null,
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S11",
+      "ref_number": 11,
+      "title": "Recommended Amount of Sleep for a Healthy Adult: A Joint Consensus Statement of the American Academy of Sleep Medicine and Sleep Research Society",
+      "authors": "Watson NF, Badr MS, Belenky G, Bliwise DL, Buxton OM, Buysse D, Dinges DF, Gangwisch J, Grandner MA, Kushida C, Malhotra RK, Martin JL, Patel SR, Quan SF, Tasali E",
+      "year": 2015,
+      "journal": "Sleep",
+      "citation": "2015;38(6):843-844",
+      "doi": "10.5665/sleep.4716",
+      "url": "https://doi.org/10.5665/sleep.4716",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4434546/",
+      "evidence_type": "guideline (consensus statement)",
+      "sample_size": null,
+      "access": "full text via fetch tool"
+    },
+    {
+      "source_id": "S12",
+      "ref_number": 12,
+      "title": "If I'm not getting 8 hours of sleep a night..",
+      "authors": "Tiger Droppings forum users",
+      "year": 2021,
+      "journal": "Tiger Droppings forum (user thread)",
+      "citation": "November 2021",
+      "doi": null,
+      "url": "https://www.tigerdroppings.com/rant/health-fitness/if-im-not-getting-8-hours-of-sleep-a-night/99329545/",
+      "read_at": "https://www.tigerdroppings.com/rant/health-fitness/if-im-not-getting-8-hours-of-sleep-a-night/99329545/",
+      "evidence_type": "community discussion (anecdote only)",
+      "sample_size": null,
+      "access": "thread read via fetch tool"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-REC-033",
+      "claim": "one night without sleep lowered muscle protein synthesis by 18%",
+      "source_id": "S1",
+      "url": "https://doi.org/10.14814/phy2.14660",
+      "evidence_type": "randomized crossover experiment",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17. Raw abstract: 'Acute sleep deprivation reduced muscle protein synthesis by 18% (CON: 0.072 ± 0.015% vs. DEP: 0.059 ± 0.014%·h-1, p = .040)'. Postprandial, measured 13:00-15:00. Figure matches."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-REC-033",
+      "claim": "Thirteen adults aged 18 to 35 (seven men, six women) each completed a night of normal sleep and a night of total sleep deprivation, in random order",
+      "source_id": "S1",
+      "url": "https://doi.org/10.14814/phy2.14660",
+      "evidence_type": "randomized crossover experiment",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17. Raw abstract: N = 13, seven male, six female, randomized cross-over. Age range 18-35 from full-text Methods via fetch tool."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-REC-033",
+      "claim": "Across that day, cortisol was 21% higher and testosterone 24% lower. Markers of protein breakdown did not differ",
+      "source_id": "S1",
+      "url": "https://doi.org/10.14814/phy2.14660",
+      "evidence_type": "randomized crossover experiment",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17. Raw abstract: cortisol +21% (p = .030), testosterone -24% (p = .029), no difference in degradation markers. Full text: these are areas under the curve (cortisol 10:00-16:00)."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-REC-033",
+      "claim": "all seven men showed lower protein synthesis and testosterone after the sleepless night; the same was not true of all the women, and the authors say the apparent sex difference is not conclusive",
+      "source_id": "S1",
+      "url": "https://doi.org/10.14814/phy2.14660",
+      "evidence_type": "randomized crossover experiment",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17. Fetch-tool quotations from full text: 'All male, but not female, participants experienced a numerical decrease in protein synthesis'; 'all male subjects had their testosterone AUC decreasing in the DEP condition'; 'the potential sex-based differences observed in this study are not conclusive'. Not in abstract; reviewer should confirm wording in sections 3.2, 3.3 and 4.4."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-REC-033",
+      "claim": "Those given four hours in bed for five nights had a lower rate of myofibrillar protein synthesis than those given eight hours: 1.24% versus 1.53% per day. A third group slept four hours and also did three sessions of high-intensity cycling intervals; their rate was 1.61% per day",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1113/JP278828",
+      "evidence_type": "parallel-group experiment",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17. Raw abstract: SR 1.24 ± 0.21, NS 1.53 ± 0.09, SR+EX 1.61 ± 0.14 % per day, P < 0.05; 24 men; 4 h vs 8 h time in bed; three HIIE sessions. Figures match. 'Three groups of eight' and 'cycling' from fetch-tool full-text extract only."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-REC-033",
+      "claim": "48 hours without sleep did not slow strength recovery after muscle-damaging exercise; strength and creatine kinase followed the same course in both conditions; cortisol and interleukin-6 were higher without sleep",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1249/MSS.0000000000002137",
+      "evidence_type": "randomized crossover experiment",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17. Raw abstract: 10 men, 240 eccentric knee-extensor contractions, unilateral; 48 h total sleep deprivation; 'Muscle voluntary contraction and serum creatine kinase increased equally over the study period in both conditions'; only IL-6 increased; cortisol higher; conclusion 'does not delay muscle strength recovery'. Abstract only; soreness not reported in abstract and not claimed."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-REC-033",
+      "claim": "Its authors proposed that sleep debt raises cortisol and lowers testosterone and insulin-like growth factor 1 (IGF-1), which would slow protein building, speed protein breakdown and so hinder recovery from exercise-induced muscle damage",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1016/j.mehy.2011.04.017",
+      "evidence_type": "hypothesis paper",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17. Raw abstract read; statement paraphrases the hypothesis. Labelled in text as a proposal, not a result. Abstract only."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-REC-033",
+      "claim": "In pooled data from 149 healthy men aged 16 to 83, the amount of growth hormone secreted was associated with the amount of slow-wave sleep, independent of age",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1001/jama.284.7.861",
+      "evidence_type": "pooled observational analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17. Raw abstract: 149 healthy men aged 16 to 83; 'Independently of age, the amount of GH secretion was significantly associated with slow wave sleep (P<.001)'. Matches VILO-DSR-001. Abstract only."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-REC-033",
+      "claim": "Ten healthy men with a mean age of 24 spent eight nights with five hours in bed. Their daytime testosterone was 10% to 15% lower than after nights with ten hours in bed",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1001/jama.2011.710",
+      "evidence_type": "within-subject laboratory experiment (research letter)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17. Fetch-tool quotations from full text: 10 men, mean (SD) age 24.3 (4.3); 3 nights of 10-hour bedtimes then 8 nights of 5-hour bedtimes; 'Daytime testosterone levels were decreased by 10% to 15%'; 'small convenience sample'. No PubMed abstract exists, so not cross-checked against raw text; reviewer should confirm."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-REC-033",
+      "claim": "With short sleep they lost more fat-free mass (2.4 kg versus 1.5 kg) and less fat (0.6 kg versus 1.4 kg); total weight loss was about the same",
+      "source_id": "S7",
+      "url": "https://doi.org/10.7326/0003-4819-153-7-201010050-00006",
+      "evidence_type": "randomized crossover trial",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17. Raw abstract: 10 overweight adults, 14 days, 8.5 vs 5.5 h sleep opportunity; fat 1.4 vs 0.6 kg (P = 0.043); fat-free mass 1.5 vs 2.4 kg (P = 0.002). Figures match. Similar total weight loss (about 3 kg) from fetch-tool full-text extract only. The remark that fat-free mass includes water is general background, not from the source."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-REC-033",
+      "claim": "A meta-analysis of 69 publications looked at exercise performance after six hours of sleep or less. Performance was lower on average; tasks done in the morning were largely unaffected; participants were 89% male",
+      "source_id": "S8",
+      "url": "https://doi.org/10.1007/s40279-022-01706-y",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17. Raw abstract: 69 publications; sleep loss defined as ≤ 6 h in 24 h; mean change -7.56% (95% CI -11.9 to -3.13); 89% male; AM tasks 'largely unaffected'. Matches."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-REC-033",
+      "claim": "for strength tasks the mean change was -2.85% (95% confidence interval -4.47 to -1.23)",
+      "source_id": "S8",
+      "url": "https://doi.org/10.1007/s40279-022-01706-y",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17. From fetch-tool extract of the full text (Table 2 / results); not in the abstract. Reviewer should confirm against the table."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-REC-033",
+      "claim": "30 untrained men were recruited for 10 weeks of resistance training twice a week, and 23 were analyzed. Lean mass rose by a similar amount in both groups (1.7 kg versus 1.3 kg, not a significant difference), while fat mass fell only in the sleep-education group",
+      "source_id": "S9",
+      "url": "https://doi.org/10.23736/S0022-4707.20.10136-1",
+      "evidence_type": "RCT (pilot)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17. Raw abstract: 30 recruited, 23 in final analysis; 1.7 ± 1.1 vs 1.3 ± 0.8 kg, P = 0.29; fat mass -1.8 vs +0.8 kg, P = 0.02. Abstract's group sizes (10 and 12) sum to 22, not 23; 'half also received sleep education' is approximate. Abstract only."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-REC-033",
+      "claim": "An expert consensus on athletes' sleep says the effect of partial sleep restriction over one to three nights on performance remains unclear; it recommends an individual approach based on perceived sleep need over a single 7-to-9-hour rule",
+      "source_id": "S10",
+      "url": "https://doi.org/10.1136/bjsports-2020-102025",
+      "evidence_type": "guideline (narrative review and expert consensus)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17. Raw abstract: 'the influence on performance of partial sleep restriction over 1-3 nights ... remains unclear'; 'A one-size-fits-all approach ... (eg, 7-9 hours/night) is unlikely ideal'; 'individualised approach that should consider the athlete's perceived sleep needs'. Abstract only."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-REC-033",
+      "claim": "Official guidance for adults is seven or more hours of sleep per night on a regular basis; more than nine may be appropriate for young adults and people recovering from sleep debt",
+      "source_id": "S11",
+      "url": "https://doi.org/10.5665/sleep.4716",
+      "evidence_type": "guideline (consensus statement)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17. Fetch-tool quotations from full text: 'Adults should sleep 7 or more hours per night on a regular basis to promote optimal health'; more than 9 hours 'may be appropriate for young adults', people recovering from sleep debt and people with illnesses."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-REC-033",
+      "claim": "In a 2021 fitness forum thread, two lifters said they had made good progress on about six to seven hours a night",
+      "source_id": "S12",
+      "url": "https://www.tigerdroppings.com/rant/health-fitness/if-im-not-getting-8-hours-of-sleep-a-night/99329545/",
+      "evidence_type": "community discussion (anecdote only)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17. Thread opened via fetch tool; two replies report this. Anecdote only, labelled as such in the text; supports no scientific claim."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-DSR-001",
+    "VILO-REC-020",
+    "VILO-REC-029",
+    "VILO-REC-015"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-DSR-001",
+      "slug": "what-happens-during-deep-sleep",
+      "url": "/blog/what-happens-during-deep-sleep/",
+      "anchor": "what happens during deep sleep",
+      "placement": "body and keep-reading",
+      "relation": "related (deep-sleep-rem); growth hormone and slow-wave sleep"
+    },
+    {
+      "article_id": "VILO-REC-020",
+      "slug": "what-to-track-to-understand-recovery",
+      "url": "/blog/what-to-track-to-understand-recovery/",
+      "anchor": "what to track to understand recovery",
+      "placement": "body and keep-reading",
+      "relation": "sibling (recovery)"
+    },
+    {
+      "article_id": "VILO-REC-029",
+      "slug": "why-am-i-still-sore-days-after-a-workout",
+      "url": "/blog/why-am-i-still-sore-days-after-a-workout/",
+      "anchor": "why you can still be sore three days after a workout",
+      "placement": "body and keep-reading",
+      "relation": "sibling (recovery); scheduled 2026-12-30"
+    },
+    {
+      "article_id": "VILO-REC-015",
+      "slug": "does-exercise-timing-affect-sleep",
+      "url": "/blog/does-exercise-timing-affect-sleep/",
+      "anchor": "Does Exercise Timing Affect Sleep?",
+      "placement": "keep-reading",
+      "relation": "sibling (recovery, Training and Sleep cluster)"
+    }
+  ],
+  "internal_links_note": "VILO-DSR-001, VILO-REC-015 and VILO-REC-020 are PUBLISHED. VILO-REC-029 is scheduled for 2026-12-30, earlier than this article (2027-01-05), but was still RESEARCH_REQUIRED in registry.json on 2026-12-17; remove that link if it is not released before this article.",
+  "knowledge_graph": {
+    "parent": null,
+    "role": "Evidence base for the recovery pillar's Training and Sleep cluster",
+    "siblings": [
+      "VILO-REC-015",
+      "VILO-REC-020",
+      "VILO-REC-029"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Does one bad night of sleep ruin muscle gains?",
+      "answer": "Probably not. One night without any sleep lowered muscle protein synthesis by 18% the next day in a study of 13 young adults, but that is a single-day measure after total deprivation. No study cited here shows lasting muscle loss from one short night."
+    },
+    {
+      "question": "How many hours of sleep do muscles need to recover?",
+      "answer": "No study has set a number for muscle specifically. General guidance for adults is seven or more hours a night. The experiments that found slower protein building used zero or four hours, so they do not say whether six hours differs from eight."
+    },
+    {
+      "question": "Do muscles repair during deep sleep?",
+      "answer": "Growth hormone secretion is associated with slow-wave (deep) sleep in men, which is why deep sleep is often linked to repair. The studies of sleep loss and muscle protein synthesis cited here restricted total sleep, not deep sleep alone, so they cannot say which stage matters."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "scheduled_for": "2027-01-05",
+  "quality_report": {
+    "assessment_type": "self-assessment by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 21,
+        "max": 25,
+        "note": "Every figure traced to a source record; several rest on fetch-tool quotations of full text, not the raw page (listed in ledger notes)."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "Controlled human experiments and one meta-analysis, but samples of 10 to 24, mostly young men; five of eleven scientific sources read as abstract only."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers the question in the first paragraph and covers the common follow-ups."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Separates measured outcomes, reports the null result on strength recovery and the exercise-rescue finding, which competing summaries omit."
+      },
+      "geo_answer_clarity": {
+        "score": 13,
+        "max": 15,
+        "note": "Short answer with figures, descriptive headings, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; technical terms defined on first use; study-by-study section is dense."
+      }
+    },
+    "total": 85,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "body_word_count": 1165,
+    "notes": "Word count covers the article body, excluding FAQ and references. Europe PMC full-text service was down (HTTP 500) on the research day, so raw full text could not be read; see brief.md access note."
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "content_hash": "b581bef810fd01365415f9faaef1522975ed783050b93d2ae6e3eefddc1da015",
+  "versions": [],
+  "cover_image": "/images/blog/how-sleep-affects-muscle-recovery.jpg"
+}

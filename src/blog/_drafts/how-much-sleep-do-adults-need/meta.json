@@ -1,0 +1,519 @@
+{
+  "article_id": "VILO-SLP-036",
+  "title": "How Much Sleep Do Adults Actually Need?",
+  "slug": "how-much-sleep-do-adults-need",
+  "meta_title": "How Much Sleep Do Adults Need? What the Evidence Says",
+  "meta_description": "Most adults need at least seven hours of sleep a night. Where that number comes from, what cohort and lab studies show, and why individual need varies.",
+  "category": "sleep",
+  "pillar": "sleep",
+  "cluster": "Sleep Duration",
+  "format": "evidence-brief",
+  "primary_query": "How Much Sleep Do Adults Actually Need?",
+  "secondary_queries": [
+    "is 6 hours of sleep enough",
+    "how many hours of sleep do adults need",
+    "do older adults need less sleep",
+    "is 7 hours of sleep enough",
+    "can some people function on less sleep"
+  ],
+  "research_brief": "src/blog/_drafts/how-much-sleep-do-adults-need/brief.md",
+  "body_markdown": "src/blog/_drafts/how-much-sleep-do-adults-need/article.md",
+  "source_ids": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
+  "sources": [
+    {
+      "id": "1",
+      "title": "Recommended amount of sleep for a healthy adult: a joint consensus statement of the American Academy of Sleep Medicine and Sleep Research Society",
+      "authors": "Watson NF, Badr MS, Belenky G, Bliwise DL, Buxton OM, Buysse D, Dinges DF, Gangwisch J, Grandner MA, Kushida C, Malhotra RK, Martin JL, Patel SR, Quan SF, Tasali E",
+      "year": 2015,
+      "journal": "Sleep",
+      "citation": "2015;38(6):843-844",
+      "url": "https://doi.org/10.5665/sleep.4716",
+      "evidence_type": "guideline (consensus statement)",
+      "sample_size": "15-member panel",
+      "access": "full text of the two-page statement (PMC page, read through a fetch tool that returned verbatim quotes); the companion methodology paper (Sleep 2015;38(8):1161-1183) could be read as abstract only and is not cited",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4434546/"
+    },
+    {
+      "id": "2",
+      "title": "National Sleep Foundation's sleep time duration recommendations: methodology and results summary",
+      "authors": "Hirshkowitz M, Whiton K, Albert SM, Alessi C, Bruni O, DonCarlos L, Hazen N, Herman J, Katz ES, Kheirandish-Gozal L, Neubauer DN, O'Donnell AE, Ohayon M, Peever J, Rawding R, Sachdeva RC, Setters B, Vitiello MV, Ware JC, Adams Hillard PJ",
+      "year": 2015,
+      "journal": "Sleep Health",
+      "citation": "2015;1(1):40-43",
+      "url": "https://doi.org/10.1016/j.sleh.2014.12.010",
+      "evidence_type": "guideline (expert panel recommendation)",
+      "sample_size": "18-member panel",
+      "access": "abstract only (PubMed PMID 29073412, raw abstract text via NCBI E-utilities)"
+    },
+    {
+      "id": "3",
+      "title": "Relationship of sleep duration with all-cause mortality and cardiovascular events: a systematic review and dose-response meta-analysis of prospective cohort studies",
+      "authors": "Yin J, Jin X, Shan Z, Li S, Huang H, Li P, Peng X, Peng Z, Yu K, Bao W, Yang W, Chen X, Liu L",
+      "year": 2017,
+      "journal": "Journal of the American Heart Association",
+      "citation": "2017;6(9):e005947",
+      "url": "https://doi.org/10.1161/JAHA.117.005947",
+      "evidence_type": "meta-analysis",
+      "sample_size": "67 articles (141 reports); 3,582,016 participants; 241,107 deaths",
+      "access": "full text (PMC XML via NCBI E-utilities; body read, supplementary tables not read)",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5634263/"
+    },
+    {
+      "id": "4",
+      "title": "Short sleep duration and health outcomes: a systematic review, meta-analysis, and meta-regression",
+      "authors": "Itani O, Jike M, Watanabe N, Kaneita Y",
+      "year": 2017,
+      "journal": "Sleep Medicine",
+      "citation": "2017;32:246-256",
+      "url": "https://doi.org/10.1016/j.sleep.2016.08.006",
+      "evidence_type": "meta-analysis",
+      "sample_size": "153 studies; 5,172,710 participants",
+      "access": "abstract only (PubMed PMID 27743803)"
+    },
+    {
+      "id": "5",
+      "title": "Long sleep duration and health outcomes: a systematic review, meta-analysis and meta-regression",
+      "authors": "Jike M, Itani O, Watanabe N, Buysse DJ, Kaneita Y",
+      "year": 2018,
+      "journal": "Sleep Medicine Reviews",
+      "citation": "2018;39:25-36",
+      "url": "https://doi.org/10.1016/j.smrv.2017.06.011",
+      "evidence_type": "meta-analysis",
+      "sample_size": "137 studies; 5,134,036 participants",
+      "access": "abstract only (PubMed PMID 28890167)"
+    },
+    {
+      "id": "6",
+      "title": "The cumulative cost of additional wakefulness: dose-response effects on neurobehavioral functions and sleep physiology from chronic sleep restriction and total sleep deprivation",
+      "authors": "Van Dongen HPA, Maislin G, Mullington JM, Dinges DF",
+      "year": 2003,
+      "journal": "Sleep",
+      "citation": "2003;26(2):117-126",
+      "url": "https://doi.org/10.1093/sleep/26.2.117",
+      "evidence_type": "RCT (randomized laboratory experiment)",
+      "sample_size": "48 across two experiments",
+      "access": "abstract only (PubMed PMID 12683469; the structured abstract is detailed; a PDF link returned 404). An erratum exists (Sleep 2004;27(4):600) and was not read"
+    },
+    {
+      "id": "7",
+      "title": "A rare mutation of beta1-adrenergic receptor affects sleep/wake behaviors",
+      "authors": "Shi G, Xing L, Wu D, Bhattacharyya BJ, Jones CR, McMahon T, Chong SYC, Chen JA, Coppola G, Geschwind D, Krystal A, Ptacek LJ, Fu YH",
+      "year": 2019,
+      "journal": "Neuron",
+      "citation": "2019;103(6):1044-1055.e7",
+      "url": "https://doi.org/10.1016/j.neuron.2019.07.026",
+      "evidence_type": "experimental (human family genetics plus mouse experiments)",
+      "sample_size": "one family for this variant; more than 50 families overall",
+      "access": "full text (author manuscript, PMC XML via NCBI E-utilities; relevant passages read, mouse methods skimmed)",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6763376/"
+    },
+    {
+      "id": "8",
+      "title": "Self-reported and measured sleep duration: how similar are they?",
+      "authors": "Lauderdale DS, Knutson KL, Yan LL, Liu K, Rathouz PJ",
+      "year": 2008,
+      "journal": "Epidemiology",
+      "citation": "2008;19(6):838-845",
+      "url": "https://doi.org/10.1097/EDE.0b013e318187a7b0",
+      "evidence_type": "cross-sectional",
+      "sample_size": "669",
+      "access": "abstract only (PubMed PMID 18854708)"
+    },
+    {
+      "id": "9",
+      "title": "Short sleep duration and sleep difficulties among adults: United States, 2024. NCHS Data Brief No. 559",
+      "authors": "Ng AE, Black LI, Adjaye-Gbewonyo D",
+      "year": 2026,
+      "journal": "National Center for Health Statistics (CDC)",
+      "citation": "April 2026",
+      "url": "https://www.cdc.gov/nchs/products/databriefs/db559.htm",
+      "evidence_type": "official statistics (national survey, cross-sectional)",
+      "sample_size": "2024 National Health Interview Survey",
+      "access": "web page opened through a fetch tool that summarizes page text; a direct download for a verbatim check was blocked"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-SLP-036",
+      "claim": "The American Academy of Sleep Medicine and the Sleep Research Society recommend \"7 or more hours per night on a regular basis\" for adults aged 18 to 60",
+      "source_id": "1",
+      "url": "https://doi.org/10.5665/sleep.4716",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full statement read. Verbatim: 'Adults should sleep 7 or more hours per night on a regular basis to promote optimal health'; 'in adults aged 18 to 60 years'. Quote checked."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-SLP-036",
+      "claim": "the National Sleep Foundation gives a range of seven to nine hours for adults and seven to eight for older adults",
+      "source_id": "2",
+      "url": "https://doi.org/10.1016/j.sleh.2014.12.010",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only, raw text: '7 to 9 hours for young adults and adults, and 7 to 8 hours of sleep for older adults'. The age boundaries of each group are not in the abstract, so the article does not state them."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-SLP-036",
+      "claim": "both came from expert panels that reviewed the published research and then voted in a structured process called the RAND Appropriateness Method. The Academy and Society panel had 15 sleep specialists. The National Sleep Foundation panel had 18 members",
+      "source_id": "1, 2",
+      "url": "https://doi.org/10.5665/sleep.4716",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "[1] 'A panel of 15 experts in sleep medicine and research used a modified RAND Appropriateness Method'. [2] abstract: '18-member multidisciplinary expert panel ... RAND/UCLA Appropriateness Method'. The article shortens both method names to 'RAND Appropriateness Method'; [1] used a modified version."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-SLP-036",
+      "claim": "regularly sleeping more than nine hours \"may be appropriate\" for young adults, people recovering from sleep debt and people who are ill, and that for everyone else it is uncertain whether doing so is associated with health risk",
+      "source_id": "1",
+      "url": "https://doi.org/10.5665/sleep.4716",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full statement; wording matches. Same sentence as in sibling VILO-SLP-009."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-SLP-036",
+      "claim": "durations outside the range may be appropriate for some people, although deviating far from it is rare",
+      "source_id": "2",
+      "url": "https://doi.org/10.1016/j.sleh.2014.12.010",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: 'Sleep durations outside the recommended range may be appropriate, but deviating far from the normal range is rare.'"
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-SLP-036",
+      "claim": "A 2017 meta-analysis pooled 67 articles on generally healthy people, about 3.6 million participants in total, with follow-up from 2.3 to 34 years",
+      "source_id": "3",
+      "url": "https://doi.org/10.1161/JAHA.117.005947",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text checked against raw XML: 67 articles with 141 reports; 3,582,016 participants across all four outcomes (43 articles with 57 reports covered all-cause mortality; 241,107 deaths); follow-up 2.3 to 34 years; 'generally healthy populations'. The 3.6 million is the total for all outcomes, not mortality alone."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-SLP-036",
+      "claim": "Risk of death from any cause was lowest at about seven hours a day and rose on both sides. Each hour below seven went with a 6% higher risk (relative risk 1.06, 95% confidence interval 1.04 to 1.07), and each hour above seven with a 13% higher risk (1.13, 1.11 to 1.15)",
+      "source_id": "3",
+      "url": "https://doi.org/10.1161/JAHA.117.005947",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract raw text and full text agree: RR 1.06 (1.04-1.07) per 1-hour reduction below 7 h; 1.13 (1.11-1.15) per 1-hour increment above 7 h; lowest risk at about 7 hours per day."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-SLP-036",
+      "claim": "A separate meta-analysis of 153 studies found that people classed as short sleepers had higher rates of death (relative risk 1.12) and of later diabetes (1.37), high blood pressure (1.17), cardiovascular disease (1.16) and obesity (1.38) than people with normal sleep duration",
+      "source_id": "4",
+      "url": "https://doi.org/10.1016/j.sleep.2016.08.006",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only, raw text: 153 studies, 5,172,710 participants; mortality 1.12 (1.08-1.16), diabetes 1.37, hypertension 1.17, CVD 1.16, CHD 1.26, obesity 1.38. The abstract does not give the hour threshold used to define short sleep; reviewer should confirm in full text."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-SLP-036",
+      "claim": "long sleepers also had higher mortality (1.39) across 137 studies",
+      "source_id": "5",
+      "url": "https://doi.org/10.1016/j.smrv.2017.06.011",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: RR 1.39 (1.31-1.47), 137 prospective cohort studies. Same figure as sibling VILO-SLP-009. Itani is first author of [4] and second of [5], hence 'the same research group'."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-SLP-036",
+      "claim": "long sleep goes with depressive symptoms, low income, unemployment and other risk factors for early death",
+      "source_id": "3",
+      "url": "https://doi.org/10.1161/JAHA.117.005947",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text Discussion: 'long duration of sleep was associated with depressive symptoms, low socioeconomic status, unemployment, low household income, low level of education, and other risk factors for mortality and cardiovascular events' (citing another study)."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-SLP-036",
+      "claim": "the long-sleep researchers say it still has to be established whether the relationship is causal",
+      "source_id": "5",
+      "url": "https://doi.org/10.1016/j.smrv.2017.06.011",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 'Future studies should address whether the relationship between long sleep and health outcomes is causal and modifiable.' The following sentence ('Long sleep may be a sign of poor health as much as a source of it') is the article's interpretation."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-SLP-036",
+      "claim": "48 healthy adults aged 21 to 38 took part in laboratory studies that held them to four, six or eight hours in bed a night for 14 days, or kept them awake for three nights",
+      "source_id": "6",
+      "url": "https://doi.org/10.1093/sleep/26.2.117",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only, raw text: n = 48 across both experiments, ages 21-38; randomization to 4, 6 or 8 h time in bed for 14 consecutive days; separate total deprivation experiment of 3 nights. Group sizes are not in the abstract and are not stated."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-SLP-036",
+      "claim": "On four or six hours, performance on every cognitive task got steadily worse across the two weeks ... The authors concluded that six hours or less produced deficits equivalent to up to two nights without any sleep",
+      "source_id": "6",
+      "url": "https://doi.org/10.1093/sleep/26.2.117",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 'significant cumulative, dose-dependent deficits in cognitive performance on all tasks'; 'chronic restriction of sleep to 6 h or less per night produced cognitive performance deficits equivalent to up to 2 nights of total sleep deprivation'. 'Up to' covers the 4 h arm as well; the article keeps the authors' wording."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-SLP-036",
+      "claim": "They rose in the first days and then barely moved, and the authors wrote that the subjects were \"largely unaware\" of their growing deficits",
+      "source_id": "6",
+      "url": "https://doi.org/10.1093/sleep/26.2.117",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 'Subjective sleepiness ratings showed an acute response to sleep restriction but only small further increases on subsequent days'; 'subjects were largely unaware of these increasing cognitive deficits'. Quote checked."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-SLP-036",
+      "claim": "Researchers describe \"natural short sleep\" as a lifelong tendency to sleep only four to six hours a night and feel well rested",
+      "source_id": "7",
+      "url": "https://doi.org/10.1016/j.neuron.2019.07.026",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'individuals who have a life-long tendency to sleep only 4-6 hours/night and to feel well rested' (attributed there to He et al., 2009, which was not opened)."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-SLP-036",
+      "claim": "The variant they reported in 2019 occurs at a rate of about 4 per 100,000 in a large genetic database, and the team had identified more than 50 such families in total",
+      "source_id": "7",
+      "url": "https://doi.org/10.1016/j.neuron.2019.07.026",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'a rare mutation with an incidence of 4.028/100,000 according to the Exome Aggregation Consortium database'; 'The >50 FNSS families identified to date'. The 4 per 100,000 is the frequency of one variant, not the prevalence of natural short sleep, which the paper does not give. 'The trait exists, and it is rare' rests on this and is the article's summary."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-SLP-036",
+      "claim": "Nearly all the cohort studies relied on self-report",
+      "source_id": "3",
+      "url": "https://doi.org/10.1161/JAHA.117.005947",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'nearly all studies relied on sleep duration that was self-reported by questionnaire or interview' (48 questionnaire, 19 interview)."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-SLP-036",
+      "claim": "When 669 middle-aged adults in Chicago wore wrist monitors, they reported 6.8 hours on average while the devices measured 6",
+      "source_id": "8",
+      "url": "https://doi.org/10.1097/EDE.0b013e318187a7b0",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: n = 669 (CARDIA, Chicago site); measured 6 hours, reported 6.8 hours; correlation 0.47. Matches sibling VILO-SLP-009. The sentence after it about not comparing study hours with tracker hours is labeled in the text as our inference."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-SLP-036",
+      "claim": "Unmeasured confounding cannot be ruled out, and the 2017 authors call for randomized trials ... A single answer may not reflect habits over decades",
+      "source_id": "3",
+      "url": "https://doi.org/10.1161/JAHA.117.005947",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text limitations: residual or unmeasured confounding; 'A single measure of exposure may not fully capture the sustained effects of sleep duration over time'; 'Longer term randomized controlled trials are needed to establish causality'."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-SLP-036",
+      "claim": "The consensus statement says healthy sleep also requires \"good quality, appropriate timing and regularity\" and the absence of sleep disorders",
+      "source_id": "1",
+      "url": "https://doi.org/10.5665/sleep.4716",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Verbatim: 'Healthy sleep requires adequate duration, good quality, appropriate timing and regularity, and the absence of sleep disturbances or disorders.' Quote checked."
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-SLP-036",
+      "claim": "In the 2024 National Health Interview Survey, 30.5% of US adults reported sleeping less than seven hours",
+      "source_id": "9",
+      "url": "https://www.cdc.gov/nchs/products/databriefs/db559.htm",
+      "evidence_type": "official statistics",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page opened through a summarizing fetch tool: 30.5% of adults, based on a response of 0-6 hours to average sleep in a 24-hour period. A second search result for the NCHS sleep-health page gave 69.5% with sufficient sleep in 2024, which is consistent. A direct download for a verbatim check was blocked; reviewer should confirm on the page."
+    },
+    {
+      "claim_id": "C22",
+      "article_id": "VILO-SLP-036",
+      "claim": "The consensus statement gives the same advice to anyone concerned that they sleep too little or too much",
+      "source_id": "1",
+      "url": "https://doi.org/10.5665/sleep.4716",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Verbatim: 'People concerned they are sleeping too little or too much should consult their healthcare provider.' The specific triggers listed before it (cannot get seven hours, sleepy despite seven, changed need) are the article's own, not from the source."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-SLP-009",
+    "VILO-SLP-018",
+    "VILO-WEA-008",
+    "VILO-SLP-010"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-SLP-009",
+      "href": "/blog/why-am-i-tired-after-9-hours-of-sleep/",
+      "anchor": "why you can feel tired after sleeping nine hours",
+      "placement": "body and Keep reading",
+      "relation": "sibling (long sleep side of the same cluster)"
+    },
+    {
+      "article_id": "VILO-SLP-018",
+      "href": "/blog/sleep-regularity-and-health/",
+      "anchor": "how sleep regularity relates to health",
+      "placement": "body and Keep reading",
+      "relation": "sibling (regularity as the other dimension)"
+    },
+    {
+      "article_id": "VILO-WEA-008",
+      "href": "/blog/how-accurate-are-wearable-sleep-stages/",
+      "anchor": "how accurate wearable sleep stages are",
+      "placement": "body and Keep reading",
+      "relation": "related (limits of tracker sleep estimates)"
+    },
+    {
+      "article_id": "VILO-SLP-010",
+      "href": "/blog/how-to-build-a-consistent-sleep-schedule/",
+      "anchor": "How Can You Build a More Consistent Sleep Schedule?",
+      "placement": "Keep reading",
+      "relation": "sibling (action lab)"
+    }
+  ],
+  "parent_article_id": null,
+  "sibling_article_ids": [
+    "VILO-SLP-009",
+    "VILO-SLP-018",
+    "VILO-SLP-010"
+  ],
+  "faq": [
+    {
+      "question": "Is six hours of sleep enough?",
+      "answer": "For most adults, no. Six hours is below both expert recommendations. In a two-week laboratory study, adults held to six hours in bed showed steadily worsening cognitive performance while their own sleepiness ratings changed little. A rare inherited trait lets some people do well on four to six hours."
+    },
+    {
+      "question": "Do older adults need less sleep?",
+      "answer": "Slightly less at the top of the range, by one recommendation. The National Sleep Foundation advises seven to eight hours for older adults, against seven to nine for younger adults. The floor is still seven. The Academy and Society statement covers ages 18 to 60 only."
+    },
+    {
+      "question": "Is it bad to sleep more than nine hours?",
+      "answer": "Not necessarily. The consensus statement says more than nine hours may be appropriate for young adults, people recovering from sleep debt and people who are ill. Habitual long sleep is associated with higher mortality in cohort studies, but it has not been shown to be the cause. A new or growing need for sleep is worth raising with a clinician."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessed by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure and quotation re-checked against raw abstract text or PMC XML, except the CDC figure, which was read through a summarizing fetch tool. Five of nine sources were available as abstract only."
+      },
+      "evidence_quality": {
+        "score": 17,
+        "max": 20,
+        "note": "Two expert-panel recommendations, three meta-analyses of prospective cohorts, one randomized laboratory experiment, one genetics paper, one measurement study, one national survey. The cohort evidence is observational and self-reported, and the article says so."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answer in the first sentence; covers the floor, the range, older adults, six hours and long sleep."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Explains that the figure is a panel judgment, that the studies count reported sleep (which runs above measured sleep), and that subjective sleepiness does not track deficits. Competing pages seen in search mostly restate the 7 to 9 range."
+      },
+      "geo_answer_clarity": {
+        "score": 13,
+        "max": 15,
+        "note": "Short answer block, descriptive headings, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 8,
+        "max": 10,
+        "note": "One paragraph in the cohort section is dense with risk ratios; terms defined on first use."
+      }
+    },
+    "total": 86,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "Self-check only. All nine sources opened: three read in full text (1, 3, 7), five as abstract only (2, 4, 5, 6, 8), one official web page through a summarizing tool (9). No community sources used: reddit.com was blocked and no other forum thread was opened.",
+    "safety_check": "pass",
+    "safety_check_note": "Associations are written as associations; no diagnosis from wearable data; no medication or supplement advice; no Vilo product capability claimed and no competitor device named; clinician referral included.",
+    "word_count": 1143,
+    "word_count_note": "Body from the short answer to the end of 'What this means in practice'; excludes title, dek, FAQ and references. Range for evidence-brief: 800-1,200.",
+    "known_gaps": [
+      "Five sources read as abstract only (2, 4, 5, 6, 8).",
+      "The definition of short sleep in [4] is not in its abstract.",
+      "The CDC figure [9] could not be checked verbatim.",
+      "No community sources could be read.",
+      "No search volume or difficulty data.",
+      "The companion methodology paper to [1] was not available in full text, so the article does not describe how the panel weighed individual outcomes."
+    ],
+    "reviewer_priorities": [
+      "C21: 30.5% of US adults under seven hours in 2024 (NCHS Data Brief 559) was read through a summarizing tool; confirm on the page.",
+      "C16: the 4 per 100,000 figure is the database frequency of one gene variant, not the prevalence of natural short sleepers; check that the sentence reads that way."
+    ],
+    "qa_pass": "2026-12-17: figures and quotations for C1-C20 and C22 checked against raw abstract text (NCBI E-utilities) or PMC XML; three wording corrections made after the check (variant frequency, 'generally healthy people', tracker sentence)."
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-01-09",
+  "content_hash": "2cef212d8aa9def69426c143a295554b478c3eaf9a1bebf313b27d7b262aaa8e",
+  "versions": [],
+  "cover_image": "/images/blog/how-much-sleep-do-adults-need.jpg"
+}

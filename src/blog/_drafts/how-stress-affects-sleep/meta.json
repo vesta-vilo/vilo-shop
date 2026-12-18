@@ -1,0 +1,477 @@
+{
+  "article_id": "VILO-STR-037",
+  "title": "How Does Stress Affect Sleep?",
+  "slug": "how-stress-affects-sleep",
+  "meta_title": "How Does Stress Affect Sleep?",
+  "meta_description": "Stress makes sleep lighter and more broken: lower sleep efficiency, more awakenings, a slower path to deep sleep. What studies show and why people differ.",
+  "category": "stress",
+  "pillar": "stress",
+  "cluster": "Stress and Sleep",
+  "format": "evidence-brief",
+  "primary_query": "How does stress affect sleep?",
+  "secondary_queries": [
+    "does stress reduce deep sleep",
+    "can stress cause insomnia",
+    "why can't I sleep when I'm stressed",
+    "stress and sleep quality",
+    "what is sleep reactivity",
+    "does stress affect REM sleep"
+  ],
+  "research_brief": "src/blog/_drafts/how-stress-affects-sleep/brief.md",
+  "body_markdown": "src/blog/_drafts/how-stress-affects-sleep/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "authors": "Kim EJ, Dimsdale JE",
+      "title": "The effect of psychosocial stress on sleep: a review of polysomnographic evidence",
+      "journal": "Behavioral Sleep Medicine",
+      "year": 2007,
+      "url": "https://doi.org/10.1080/15402000701557383",
+      "evidence_type": "systematic review",
+      "sample_size": null,
+      "access": "abstract read in raw PMC XML (PMC4266573); full-text page seen only through a fetch tool's summary, not used for figures"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "authors": "Åkerstedt T, Kecklund G, Axelsson J",
+      "title": "Impaired sleep after bedtime stress and worries",
+      "journal": "Biological Psychology",
+      "year": 2007,
+      "url": "https://doi.org/10.1016/j.biopsycho.2007.07.010",
+      "evidence_type": "experimental (within-person home polysomnography)",
+      "sample_size": 16,
+      "access": "abstract only (PubMed 17884278)"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "authors": "Kalmbach DA, Anderson JR, Drake CL",
+      "title": "The impact of stress on sleep: pathogenic sleep reactivity as a vulnerability to insomnia and circadian disorders",
+      "journal": "Journal of Sleep Research",
+      "year": 2018,
+      "url": "https://doi.org/10.1111/jsr.12710",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "full text (PMC7045300 author manuscript, raw XML)"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "authors": "Petersen H, Kecklund G, D'Onofrio P, Nilsson J, Åkerstedt T",
+      "title": "Stress vulnerability and the effects of moderate daily stress on sleep polysomnography and subjective sleepiness",
+      "journal": "Journal of Sleep Research",
+      "year": 2013,
+      "url": "https://doi.org/10.1111/j.1365-2869.2012.01034.x",
+      "evidence_type": "experimental (within-person home polysomnography)",
+      "sample_size": 28,
+      "access": "abstract only (PubMed 22835074)"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "authors": "Hall M, Vasko R, Buysse D, Ombao H, Chen Q, Cashmere JD, Kupfer D, Thayer JF",
+      "title": "Acute stress affects heart rate variability during sleep",
+      "journal": "Psychosomatic Medicine",
+      "year": 2004,
+      "url": "https://doi.org/10.1097/01.psy.0000106884.58744.09",
+      "evidence_type": "RCT (randomized laboratory experiment)",
+      "sample_size": 59,
+      "access": "abstract only (PubMed 14747638)"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "authors": "National Heart, Lung, and Blood Institute",
+      "title": "Insomnia: Causes and Risk Factors",
+      "journal": "NIH (official guidance)",
+      "year": 2022,
+      "url": "https://www.nhlbi.nih.gov/health/insomnia/causes",
+      "evidence_type": "guideline",
+      "sample_size": null,
+      "access": "full page (raw HTML read)"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "authors": "Drake CL, Pillai V, Roth T",
+      "title": "Stress and sleep reactivity: a prospective investigation of the stress-diathesis model of insomnia",
+      "journal": "Sleep",
+      "year": 2014,
+      "url": "https://doi.org/10.5665/sleep.3916",
+      "evidence_type": "cohort",
+      "sample_size": 2316,
+      "access": "abstract only (raw PMC XML, PMC4096198)"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "authors": "Yap Y, Slavish DC, Taylor DJ, Bei B, Wiley JF",
+      "title": "Bi-directional relations between stress and self-reported and actigraphy-assessed sleep: a daily intensive longitudinal study",
+      "journal": "Sleep",
+      "year": 2020,
+      "url": "https://doi.org/10.1093/sleep/zsz250",
+      "evidence_type": "cohort (daily intensive longitudinal)",
+      "sample_size": 326,
+      "access": "abstract only (raw PMC XML, PMC7066487)"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "authors": "National Heart, Lung, and Blood Institute",
+      "title": "What Is Insomnia?",
+      "journal": "NIH (official guidance)",
+      "year": 2022,
+      "url": "https://www.nhlbi.nih.gov/health/insomnia",
+      "evidence_type": "guideline",
+      "sample_size": null,
+      "access": "full page (raw HTML read)"
+    },
+    {
+      "source_id": "S10",
+      "ref_number": 10,
+      "authors": "Edinger JD, Arnedt JT, Bertisch SM, et al.",
+      "title": "Behavioral and psychological treatments for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline",
+      "journal": "Journal of Clinical Sleep Medicine",
+      "year": 2021,
+      "url": "https://doi.org/10.5664/jcsm.8986",
+      "evidence_type": "guideline",
+      "sample_size": null,
+      "access": "abstract with recommendation statements (raw PMC XML, PMC7853203)"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-STR-037",
+      "claim": "In a review of 63 articles on sleep-lab recordings, experimental stress fairly consistently lowered sleep efficiency (the share of time in bed spent asleep), increased awakenings and reduced deep and REM sleep.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1080/15402000701557383",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract checked in raw XML: 'Sixty-three articles'; 'fairly consistent changes: decreases in slow wave sleep, REM sleep, and sleep efficiency (SE), as well as increases in awakenings'. Table-level percentages were seen only via a tool summary and deliberately left out."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-STR-037",
+      "claim": "They also say data on non-experimental stressors were limited, and that stress was defined too loosely across studies to draw definitive conclusions.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1080/15402000701557383",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 'Data were limited in terms of response to non-experimental stressors, except for ... PTSD'; 'Future research needs to define stress more precisely ... difficult to draw definitive conclusions'. 'Too loosely' is our paraphrase. The PTSD exception is not mentioned in the article."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-STR-037",
+      "claim": "Swedish researchers recorded 33 people's sleep at home on three nights and analyzed the 16 whose bedtime stress or worry differed between nights. On the higher-stress night, sleep efficiency was 81.0% versus 85.2%, the share of the night spent awake was 22.6% versus 15.6%, and it took 33.9 minutes to reach stage 3 (deep) sleep versus 18.3. No other sleep measure changed.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1016/j.biopsycho.2007.07.010",
+      "evidence_type": "experimental (within-person home polysomnography)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "All figures match the PubMed abstract exactly (33 participants, 16 analysed, 81.0/85.2, 22.6/15.6, 33.9/18.3 min, 'None of the other sleep variables were affected'). Abstract only; n=16 analysed. 'Swedish' from author affiliation (Stockholm)."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-STR-037",
+      "claim": "In 28 teachers recorded at home during one high-stress and one low-stress period, sleep efficiency was lower in the high-stress period. The authors again call the effect moderate.",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1111/j.1365-2869.2012.01034.x",
+      "evidence_type": "experimental (within-person home polysomnography)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 28 teachers, PSG at home, 'decrease in sleep efficiency during the high stress condition'; 'moderate daily stress is associated with a moderate negative effect'. Abstract only; no effect size given there."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-STR-037",
+      "claim": "Researchers randomly assigned 59 healthy adults to a control condition or to a speech task shortly before bed, and recorded their heart rhythm all night. The stressed group showed lower parasympathetic activity during both non-REM and REM sleep. In the control group, parasympathetic activity rose across successive non-REM periods; in the stressed group it stayed flat. A heart-rhythm balance tilted toward the sympathetic side during non-REM sleep was associated with poorer sleep maintenance and less deep-sleep brain activity.",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1097/01.psy.0000106884.58744.09",
+      "evidence_type": "RCT (randomized laboratory experiment)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract checked: N=59 healthy men and women, randomised, speech task in 'immediate presleep period', EKG all night; HF power decreased in NREM and REM; LF/HF higher in NREM; increases across NREM cycles 'blunted ... essentially unchanged'; higher LF/HF associated with poorer sleep maintenance and lower delta activity. Abstract only. LF/HF as an index of 'sympathovagal balance' is contested in later HRV literature; the article describes it loosely and labels the pathway a hypothesis."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-STR-037",
+      "claim": "In the teacher study, saliva cortisol showed no effect of stress even though sleep efficiency fell.",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1111/j.1365-2869.2012.01034.x",
+      "evidence_type": "experimental (within-person home polysomnography)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 'Saliva samples of cortisol showed no effect of stress.'"
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-STR-037",
+      "claim": "A review of stress-sensitive sleepers describes one study finding an exaggerated cortisol response to a lab stressor and another finding a blunted one.",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1111/jsr.12710",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text section 11.1: Chen et al. 2017 (adolescents) greater HPA reactivity to the Trier Social Stress Test; Drake et al. 2017 blunted cortisol response in good sleepers with high sleep reactivity. 'Exaggerated versus blunted' is the review's own wording. Primary studies not opened."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-STR-037",
+      "claim": "The National Heart, Lung, and Blood Institute (NHLBI) says stress or worry about work, school, relationships, money or a death raises the risk of insomnia, and that worrying about whether you will get enough sleep, and watching the clock, can raise the risk or make insomnia worse.",
+      "source_id": "S6",
+      "url": "https://www.nhlbi.nih.gov/health/insomnia/causes",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Checked against raw page text; near-verbatim ('death of a loved one')."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-STR-037",
+      "claim": "Sleep researchers call the trait-like degree to which stress disrupts a person's sleep sleep reactivity. Highly reactive sleepers have marked trouble falling and staying asleep when stressed; others carry on largely undisturbed. The review that sets out this idea reports that genetics, a family history of insomnia, female gender and environmental stress all influence it. It cites a twin study that put heritability at 29% for women and 43% for men.",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1111/jsr.12710",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text checked: abstract definition; '29% for women and 43% for men' from 988 monozygotic and 1,086 dizygotic twins (Drake et al. 2011, cited by the review). Figure attributed to the review; primary twin study not opened."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-STR-037",
+      "claim": "Among the 9 teachers classed as stress-sensitive sleepers, the high-stress period brought more arousals and sleep-stage shifts and less REM sleep. The 19 resilient sleepers showed the opposite pattern.",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1111/j.1365-2869.2012.01034.x",
+      "evidence_type": "experimental (within-person home polysomnography)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: high n=9, low n=19; 'sensitive group had an increase in arousals and stage transitions ... and a decrease in REM, whereas the opposite was seen in the resilient group'. Very small groups, stated in the text."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-STR-037",
+      "claim": "In a study of 2,316 adults with no history of insomnia or depression, the number of stressful events people reported was associated with higher odds of insomnia one year later (odds ratio 1.13), and so was intrusive thinking about those events (odds ratio 1.61). High sleep reactivity was itself associated with higher odds (odds ratio 1.78), and the link with intrusive thinking was stronger in highly reactive sleepers.",
+      "source_id": "S7",
+      "url": "https://doi.org/10.5665/sleep.3916",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract checked in raw XML: n=2,316; OR 1.13, 1.61, 1.78 (all P<0.01); moderation P<0.05. The abstract does not state the unit for each OR (per event / per scale point); a reviewer with full text should confirm. Self-report, observational."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-STR-037",
+      "claim": "In a daily study of 326 young adults covering more than 2,500 nights, with sleep tracked by actigraphy and diaries, higher evening stress predicted shorter sleep that night, and shorter sleep predicted higher stress the next day. Lower sleep efficiency also predicted higher next-day stress.",
+      "source_id": "S8",
+      "url": "https://doi.org/10.1093/sleep/zsz250",
+      "evidence_type": "cohort (daily intensive longitudinal)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract checked: 326 young adults, '>2,500 nights', actigraphy and diaries, within-person effects for TST both directions; lower actigraphic and self-reported SE predicted higher next-day stress. Abstract only; no effect sizes there."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-STR-037",
+      "claim": "NHLBI notes that short-term insomnia may be caused by stress and can last for a few days or weeks.",
+      "source_id": "S9",
+      "url": "https://www.nhlbi.nih.gov/health/insomnia",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Verbatim from raw page text."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-STR-037",
+      "claim": "See a clinician if trouble sleeping happens three or more nights a week for more than three months, which is how NHLBI describes chronic insomnia, or sooner if stress, anxiety or low mood is making daily life hard.",
+      "source_id": "S9",
+      "url": "https://www.nhlbi.nih.gov/health/insomnia",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page: 'Chronic (long-term) insomnia occurs 3 or more nights a week, lasts more than 3 months, and cannot be fully explained by another health problem.' The 'see a clinician' advice is ours."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-STR-037",
+      "claim": "For chronic insomnia, the American Academy of Sleep Medicine strongly recommends cognitive behavioral therapy for insomnia (CBT-I).",
+      "source_id": "S10",
+      "url": "https://doi.org/10.5664/jcsm.8986",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 'We recommend that clinicians use multicomponent cognitive behavioral therapy for insomnia ... (STRONG)'."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-STR-037",
+      "claim": "Consumer devices also tend to undercount time awake, as we explain in how accurate wearable sleep stages are.",
+      "source_id": "internal",
+      "url": "/blog/how-accurate-are-wearable-sleep-stages/",
+      "evidence_type": "internal cross-reference",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Not cited to an external source here; rests on the validation studies cited in VILO-WEA-008 (how-accurate-are-wearable-sleep-stages), which the sentence links to."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-STR-023",
+    "VILO-SLP-002",
+    "VILO-WEA-008",
+    "VILO-STR-014"
+  ],
+  "parent_article_id": null,
+  "sibling_article_ids": [
+    "VILO-STR-023",
+    "VILO-STR-014",
+    "VILO-STR-019",
+    "VILO-STR-031"
+  ],
+  "internal_links": [
+    {
+      "slug": "how-accurate-are-wearable-sleep-stages",
+      "url": "/blog/how-accurate-are-wearable-sleep-stages/",
+      "anchor": "how accurate wearable sleep stages are",
+      "placement": "body and Keep reading",
+      "target_status": "PUBLISHED"
+    },
+    {
+      "slug": "what-does-a-wearable-stress-score-measure",
+      "url": "/blog/what-does-a-wearable-stress-score-measure/",
+      "anchor": "wearable stress score",
+      "placement": "body and Keep reading",
+      "target_status": "SCHEDULED 2026-12-21"
+    },
+    {
+      "slug": "why-do-i-wake-up-at-3am",
+      "url": "/blog/why-do-i-wake-up-at-3am/",
+      "anchor": "why you wake up at 3 AM",
+      "placement": "body and Keep reading",
+      "target_status": "PUBLISHED"
+    },
+    {
+      "slug": "slow-breathing-and-stress",
+      "url": "/blog/slow-breathing-and-stress/",
+      "anchor": "slow breathing",
+      "placement": "body and Keep reading",
+      "target_status": "PUBLISHED"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does stress reduce deep sleep?",
+      "answer": "In sleep-lab experiments, stress fairly consistently reduced slow wave (deep) sleep, along with REM sleep and sleep efficiency. In a home study of everyday stress, people took longer to reach deep sleep on higher-stress nights (33.9 versus 18.3 minutes), but no other sleep measure changed apart from lower sleep efficiency and more time awake."
+    },
+    {
+      "question": "Can stress cause insomnia?",
+      "answer": "Stress raises the risk. NHLBI lists stress and worry among the risk factors for insomnia, and in a study of 2,316 adults, stressful events and intrusive thoughts about them were associated with higher odds of insomnia a year later. Most stress-related sleep trouble is short-term. Only a clinician can diagnose insomnia."
+    },
+    {
+      "question": "Why does stress ruin my sleep but not my partner's?",
+      "answer": "People differ in sleep reactivity, the degree to which stress disrupts their sleep. A review reports that it behaves like a stable trait and is influenced by genetics, family history of insomnia, gender and environmental stress."
+    },
+    {
+      "question": "Can a wearable show that stress is affecting my sleep?",
+      "answer": "It can show a pattern, such as more awake time during a demanding week. It cannot show the cause. Wearable sleep and stress numbers are estimates built from movement and heart signals, and many things besides stress move them."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "self_assessed": true,
+    "note": "Writer's self-assessment, not a review. A human must verify the ledger.",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure re-checked against raw abstract or page text. Mechanism paragraph rests on one 2004 experiment and is labelled a hypothesis."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "One systematic review, one randomized lab experiment (n=59), two small home PSG studies (n=16, n=28), two observational cohorts, one narrative review, official guidance. Six of eight papers read as abstracts only; several are 2004 to 2013."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Direct answer in the first paragraph; covers what changes, why, who is affected and when to seek help."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Puts measured effect sizes from home PSG next to the usual 'stress ruins sleep' claim, and brings in sleep reactivity and the mixed cortisol evidence."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Answer box, descriptive headings, four self-contained FAQs."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; terms defined on first use."
+      }
+    },
+    "total": 87,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "evidence_check_note": "All quantitative claims confirmed against source abstracts or page text in the QA pass. Figures available only via a fetch tool's summary of Kim & Dimsdale's tables were excluded. Twin-study heritability is attributed to the review that reports it. Community posts not used as evidence.",
+    "safety_check_note": "No diagnosis from wearable data; says only a clinician can diagnose insomnia; gives the chronic-insomnia threshold and advises seeing a clinician, sooner if stress, anxiety or low mood affects daily life. No medication or supplement advice. No Vilo product claims; no named competitor devices.",
+    "body_word_count": 1163
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-01-11",
+  "content_hash": "fe72f213baa31ce29e93f8856364cf5768e7bc6f07050d397c915252c1a65905",
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-17",
+      "reason": "Initial draft",
+      "sources_added": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+      ],
+      "sources_removed": [],
+      "reviewer": null,
+      "approval_status": "DRAFT_READY"
+    }
+  ],
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "cover_image": "/images/blog/how-stress-affects-sleep.jpg"
+}

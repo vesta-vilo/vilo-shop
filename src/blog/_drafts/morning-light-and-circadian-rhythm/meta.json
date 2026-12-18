@@ -1,0 +1,436 @@
+{
+  "article_id": "VILO-CIR-035",
+  "title": "How Much Morning Light Does Your Body Clock Need?",
+  "slug": "morning-light-and-circadian-rhythm",
+  "meta_title": "How Much Morning Light Does Your Body Clock Need?",
+  "meta_description": "No study sets a minimum number of minutes. What the research supports: outdoor light in the first two hours after waking, at the same time each day.",
+  "category": "circadian",
+  "pillar": "circadian",
+  "cluster": "Light",
+  "format": "action-lab",
+  "primary_query": "How Much Morning Light Does Your Body Clock Need?",
+  "secondary_queries": [
+    "how many minutes of morning sunlight",
+    "does morning light through a window count",
+    "morning sunlight on a cloudy day",
+    "best time for morning light",
+    "can a light box replace morning sunlight"
+  ],
+  "research_brief": "src/blog/_drafts/morning-light-and-circadian-rhythm/brief.md",
+  "body_markdown": "src/blog/_drafts/morning-light-and-circadian-rhythm/article.md",
+  "body_word_count": 986,
+  "source_ids": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+  ],
+  "sources": [
+    {
+      "id": "1",
+      "title": "Recommendations for daytime, evening, and nighttime indoor light exposure to best support physiology, sleep, and wakefulness in healthy adults",
+      "authors": "Brown TM, Brainard GC, Cajochen C, Czeisler CA, Hanifin JP, Lockley SW, Lucas RJ, Münch M, O'Hagan JB, Peirson SN, Price LLA, Roenneberg T, Schlangen LJM, Skene DJ, Spitschan M, Vetter C, Zee PC, Wright KP Jr",
+      "year": 2022,
+      "journal": "PLoS Biology",
+      "citation": "2022;20(3):e3001571",
+      "url": "https://doi.org/10.1371/journal.pbio.3001571",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8929548/",
+      "evidence_type": "guideline (expert consensus)",
+      "sample_size": null,
+      "access": "full text; figures matched against PMC full-text XML"
+    },
+    {
+      "id": "2",
+      "title": "Entrainment of the human circadian clock to the natural light-dark cycle",
+      "authors": "Wright KP Jr, McHill AW, Birks BR, Griffin BR, Rusterholz T, Chinoy ED",
+      "year": 2013,
+      "journal": "Current Biology",
+      "citation": "2013;23(16):1554-1558",
+      "url": "https://doi.org/10.1016/j.cub.2013.06.039",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4020279/",
+      "evidence_type": "experimental",
+      "sample_size": "8",
+      "access": "full text (author manuscript); figures matched against PMC full-text XML"
+    },
+    {
+      "id": "3",
+      "title": "Human phase response curve to a 1 h pulse of bright white light",
+      "authors": "St Hilaire MA, Gooley JJ, Khalsa SBS, Kronauer RE, Czeisler CA, Lockley SW",
+      "year": 2012,
+      "journal": "The Journal of Physiology",
+      "citation": "2012;590(13):3035-3045",
+      "url": "https://doi.org/10.1113/jphysiol.2012.227892",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3406389/",
+      "evidence_type": "experimental (randomized laboratory study)",
+      "sample_size": "18 bright light, 18 dim control randomized (abstract)",
+      "access": "full text read through a fetch tool; abstract matched verbatim through the NCBI API"
+    },
+    {
+      "id": "4",
+      "title": "Relationship between circadian phase delay without morning light and phase advance by bright light exposure the following morning",
+      "authors": "Ohashi M, Eto T, Takasu T, Motomura Y, Higuchi S",
+      "year": 2023,
+      "journal": "Clocks & Sleep",
+      "citation": "2023;5(4):615-626",
+      "url": "https://doi.org/10.3390/clockssleep5040041",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10594521/",
+      "evidence_type": "experimental",
+      "sample_size": "27 analysed (28 recruited)",
+      "access": "full text; figures matched against PMC full-text XML"
+    },
+    {
+      "id": "5",
+      "title": "Time spent in outdoor light is associated with mood, sleep, and circadian rhythm-related outcomes: a cross-sectional and longitudinal study in over 400,000 UK Biobank participants",
+      "authors": "Burns AC, Saxena R, Vetter C, Phillips AJK, Lane JM, Cain SW",
+      "year": 2021,
+      "journal": "Journal of Affective Disorders",
+      "citation": "2021;295:347-352",
+      "url": "https://doi.org/10.1016/j.jad.2021.08.056",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8892387/",
+      "evidence_type": "cohort (cross-sectional and longitudinal)",
+      "sample_size": "411,875 in the chronotype model",
+      "access": "full text (author manuscript); figures matched against PMC full-text XML"
+    },
+    {
+      "id": "6",
+      "title": "A systematic review of the amount and timing of light in association with objective and subjective sleep outcomes in community-dwelling adults",
+      "authors": "Dautovich ND, Schreiber DR, Imel JL, Tighe CA, Shoji KD, Cyrus J, Bryant N, Lisech A, O'Brien C, Dzierzewski JM",
+      "year": 2019,
+      "journal": "Sleep Health",
+      "citation": "2019;5(1):31-48",
+      "url": "https://doi.org/10.1016/j.sleh.2018.09.006",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6814154/",
+      "evidence_type": "systematic review",
+      "sample_size": "45 studies",
+      "access": "full text (author manuscript); figures matched against PMC full-text XML"
+    },
+    {
+      "id": "7",
+      "title": "Seasonal Affective Disorder",
+      "authors": "National Institute of Mental Health",
+      "year": 2023,
+      "publisher": "NIMH, NIH Publication No. 23-MH-8138",
+      "url": "https://www.nimh.nih.gov/health/publications/seasonal-affective-disorder",
+      "evidence_type": "guideline",
+      "access": "full page read through a fetch tool"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-CIR-035",
+      "claim": "Nobody has established a minimum number of minutes.",
+      "source_id": "none",
+      "url": null,
+      "evidence_type": "editorial statement about our own search",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Limited, non-systematic search on 2026-12-17. Source 1 gives intensity targets and no duration; source 6 says most studies did not test dose-response. A reviewer should confirm no trial of short outdoor doses was missed."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-CIR-035",
+      "claim": "an international expert group recommends that indoor light reach at least 250 lux of melanopic EDI (a daylight-equivalent measure) at the eye throughout the daytime, using daylight where possible",
+      "source_id": "1",
+      "url": "https://doi.org/10.1371/journal.pbio.3001571",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Source text: 'Throughout the daytime, the recommended minimum melanopic EDI is 250 lux at the eye... If available, daylight should be used in the first instance'. Matched in full-text XML."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-CIR-035",
+      "claim": "Your body clock is most responsive to clock-advancing light in the first two hours after you wake",
+      "source_id": "2",
+      "url": "https://doi.org/10.1016/j.cub.2013.06.039",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Source text: 'the first 2h after awakening, when the human circadian clock is most sensitive to the phase advancing effects of light' (the paper cites earlier work for this; it is background in that paper, not its own result). Matched in XML."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-CIR-035",
+      "claim": "Eighteen healthy young adults each received a single hour of about 8,000 lux at a different point in the body's cycle. On the fitted response curve, the gap between the largest shift later and the largest shift earlier was 2.20 hours. That was about 40% of the response to a 6.7-hour exposure, from 15% of the duration",
+      "source_id": "3",
+      "url": "https://doi.org/10.1113/jphysiol.2012.227892",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract matched verbatim through the NCBI API: n = 18 bright light at 1 of 18 circadian phases; fitted peak-to-trough amplitude 2.20 h; about 40% of the 6.7 h PRC with 15% of the duration. The fetch-tool reading of the full text reported 18 analysed in the light group. 'First hour does a disproportionate share' is labeled in the article as a suggestion. Cross-study comparison."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-CIR-035",
+      "claim": "light in the evening and early night pushes the clock later, and light from late in the night into the morning pulls it earlier",
+      "source_id": "3",
+      "url": "https://doi.org/10.1113/jphysiol.2012.227892",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "From the fetch-tool reading of the full text: response changed from advances to delays about 3 h before melatonin onset and back to advances about 9 h after it. Stated qualitatively; the crossover times were not verified verbatim."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-CIR-035",
+      "claim": "In 27 university students in Japan, a day spent in very dim light (about 3 lux) let the evening rise of melatonin drift 0.24 hours later, about 14 minutes. One hour of 8,000 lux, starting 30 minutes after waking the next morning, moved it 0.18 hours earlier, about 11 minutes",
+      "source_id": "4",
+      "url": "https://doi.org/10.3390/clockssleep5040041",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Matched in XML: 27 analysed; -0.24 ± 0.33 h; +0.18 ± 0.36 h; 8000 lx for 1 h starting 30 min after waking; dim room about 3 lx. Minutes are our conversion (14.4 and 10.8)."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-CIR-035",
+      "claim": "Eight adults camped for a week in Colorado in July. Their average light exposure during waking hours rose from 979 to 4,487 lux, and in the first two hours awake from 934 to 3,074 lux. Their internal clock markers ran about two hours earlier afterward",
+      "source_id": "2",
+      "url": "https://doi.org/10.1016/j.cub.2013.06.039",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Matched in XML: n = 8; 979 ± 352 vs 4487 ± 552 lux; 934 ± 867 vs 3074 ± 1035 lux in first 2 h awake; markers about 2 h earlier. The 979 lux baseline was itself higher than typical, per the authors."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-CIR-035",
+      "claim": "In more than 400,000 UK Biobank adults, each extra hour a day spent outdoors was linked to lower odds of a later, more evening chronotype (odds ratio 0.76), greater ease of getting up (1.47) and slightly fewer insomnia symptoms (0.96)",
+      "source_id": "5",
+      "url": "https://doi.org/10.1016/j.jad.2021.08.056",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Matched in XML: fully adjusted model, chronotype (eveningness) OR 0.76 (0.75-0.77), N = 411,875; ease of getting up 1.47 (1.46-1.49); insomnia 0.96 (0.94-0.97). Self-reported; observational. Chronotype was a four-level ordinal item."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-CIR-035",
+      "claim": "A systematic review of 45 studies found that brighter morning light was associated with an earlier sleep period and better self-reported sleep",
+      "source_id": "6",
+      "url": "https://doi.org/10.1016/j.sleh.2018.09.006",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Matched in XML: 45 studies; 'brighter morning light was associated with an advance of the sleep period'; 'brighter light delivered in the morning was associated with self-reported sleep improvements'."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-CIR-035",
+      "claim": "Melanopic EDI, short for melanopic equivalent daylight illuminance, rates a light by how strongly it stimulates melanopsin, the light-sensitive pigment in the eye that signals the body clock, with standard daylight as the reference",
+      "source_id": "1",
+      "url": "https://doi.org/10.1371/journal.pbio.3001571",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Paraphrase of the paper's description of alpha-opic EDI relative to a D65 daylight spectrum. Simplified for lay readers; a reviewer may want to check the wording."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-CIR-035",
+      "claim": "an overcast day is about 1,000 lux, an office about 500 and a living room about 300",
+      "source_id": "6",
+      "url": "https://doi.org/10.1016/j.sleh.2018.09.006",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Matched in XML: '~1000 lux=overcast day, ~500 lux=indoor office, ~300 lux=living area within a home'. Photopic lux, not melanopic EDI; the article says the comparison is approximate."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-CIR-035",
+      "claim": "In our search we found no trial testing the 5-to-20-minute doses often quoted online.",
+      "source_id": "none",
+      "url": null,
+      "evidence_type": "editorial statement about our own search",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Limited search on 2026-12-17. The minute counts were seen in search-result summaries of consumer pages that were not opened and are not cited."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-CIR-035",
+      "claim": "The recommendations are meant to be applied at the same time each day",
+      "source_id": "1",
+      "url": "https://doi.org/10.1371/journal.pbio.3001571",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Source text: 'These recommendations should therefore be applied at the same time each day, so far as possible.' Matched in XML."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-CIR-035",
+      "claim": "recommends no more than 10 lux of melanopic EDI from at least three hours before bed",
+      "source_id": "1",
+      "url": "https://doi.org/10.1371/journal.pbio.3001571",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Source text: 'starting at least 3 hours before bedtime, the recommended maximum melanopic EDI is 10 lux'. Matched in XML."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-CIR-035",
+      "claim": "Both one-hour studies kept volunteers in dim light beforehand, and the authors of one say this may have overstated the effect of the light",
+      "source_id": "3, 4",
+      "url": "https://doi.org/10.1113/jphysiol.2012.227892",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Source 4 matched in XML ('possible that the dim environment increased subjects' photosensitivity and that the effects of light exposure were overestimated'). Source 3: constant routines in under 3 lux before the pulse (abstract)."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-CIR-035",
+      "claim": "They apply to healthy adults aged 18 to 55 with regular daytime schedules",
+      "source_id": "1",
+      "url": "https://doi.org/10.1371/journal.pbio.3001571",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Matched in XML."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-CIR-035",
+      "claim": "Indoor light levels are typically at least ten times lower than outdoor daylight",
+      "source_id": "1",
+      "url": "https://doi.org/10.1371/journal.pbio.3001571",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Source text: existing guidelines restrict indoor illuminance 'to levels that are typically at least 1 order of magnitude below the natural light environment outdoors'. Matched in XML."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-CIR-035",
+      "claim": "The National Institute of Mental Health describes 10,000 lux for about 30 to 45 minutes each morning as a treatment for winter-pattern seasonal affective disorder, and notes that people with certain eye diseases or on certain medications may need medical supervision",
+      "source_id": "7",
+      "url": "https://www.nimh.nih.gov/health/publications/seasonal-affective-disorder",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Quoted passages returned by the fetch tool: '10,000 lux', 'about 30-45 minutes', 'usually first thing in the morning', eye diseases and medications caveat. Presented as treatment for a diagnosed condition, not as advice."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-SLP-010",
+    "VILO-CIR-026",
+    "VILO-CIR-017"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-SLP-010",
+      "href": "/blog/how-to-build-a-consistent-sleep-schedule/",
+      "anchor": "how to build a consistent sleep schedule",
+      "placement": "body and Keep reading",
+      "relation": "related action lab (PUBLISHED)"
+    },
+    {
+      "article_id": "VILO-CIR-026",
+      "href": "/blog/what-is-a-chronotype/",
+      "anchor": "What is a chronotype",
+      "placement": "body and Keep reading",
+      "relation": "sibling in pillar (scheduled 2026-12-25, earlier than this article)"
+    },
+    {
+      "article_id": "VILO-CIR-017",
+      "href": "/blog/why-does-my-sleep-score-change-after-traveling/",
+      "anchor": "travel across time zones",
+      "placement": "body and Keep reading",
+      "relation": "sibling in pillar (PUBLISHED)"
+    }
+  ],
+  "parent_article_id": null,
+  "sibling_article_ids": [
+    "VILO-CIR-026",
+    "VILO-CIR-017",
+    "VILO-CIR-007"
+  ],
+  "faq": [
+    {
+      "question": "Is 10 minutes of morning sunlight enough?",
+      "answer": "It may help, but no study we found has tested it. The published daytime target is a brightness of at least 250 lux of melanopic EDI at the eye, not a number of minutes. Laboratory studies that measured a shift in the body clock used one hour of bright light."
+    },
+    {
+      "question": "Does morning light through a window count?",
+      "answer": "Daylight is the recommended way to reach the daytime light target indoors. Indoor light levels are typically at least ten times lower than outdoor daylight, and we found no measured guidance on how much a window reduces the dose. Going outside is the more reliable option."
+    },
+    {
+      "question": "Does morning light help on a cloudy day?",
+      "answer": "Probably, because overcast daylight is still brighter than most rooms. One review lists an overcast day at about 1,000 lux and a living room at about 300. Those are approximate figures, and no trial we found compared cloudy and sunny mornings directly."
+    },
+    {
+      "question": "Can a light box replace morning sunlight?",
+      "answer": "A light box is an established treatment for winter-pattern seasonal affective disorder, at 10,000 lux for about 30 to 45 minutes each morning. People with certain eye diseases or on certain medications may need medical supervision, so ask a clinician before using one as a treatment."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "scheduled_for": "2027-01-08",
+  "quality_report": {
+    "assessment_type": "self-assessed by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Figures from sources 1, 2, 4, 5 and 6 matched against PMC full-text XML; source 3 against its abstract. The direction-of-shift sentence and the melanopic EDI definition are simplified paraphrases."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "One expert consensus, one systematic review, two laboratory studies, one small field study, one large observational cohort, one official guidance page. No trial of real-world morning light dose."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers the dose question directly, including that no minimum is established."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Separates brightness target, timing window and tested duration; states that popular minute counts are untested as far as a limited search shows."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Answer in the first 100 words; descriptive headings; four self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 8,
+        "max": 10,
+        "note": "Melanopic EDI is an unavoidable technical term; the rationale section is number-heavy."
+      }
+    },
+    "total": 87,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "Every cited source was opened on 2026-12-17 and each citation supports its sentence as read. Source 3's full text and source 7 were read through a fetch tool that summarizes page text; source 3's abstract was matched verbatim. Two statements are about our own limited search and are labeled as such.",
+    "safety_check": "pass",
+    "safety_check_note": "No diagnosis from wearable data; observational findings labeled as associations; light-box figures quoted from NIMH as treatment for a diagnosed condition with its supervision caveat; readers pointed to a clinician; warns against looking at the sun; no Vilo product claims and no named competitor devices.",
+    "known_gaps": [
+      "No community thread opened (reddit.com blocked; gap recorded in brief.md)",
+      "No source on window glass or pre-sunrise waking"
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "content_hash": "5e7ab835621cac0d5a83b164ed7101ff5e7cb5437ae32d0f97df0f4051f850f0",
+  "versions": [],
+  "cover_image": "/images/blog/morning-light-and-circadian-rhythm.jpg"
+}

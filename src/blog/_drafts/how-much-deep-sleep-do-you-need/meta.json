@@ -1,0 +1,524 @@
+{
+  "article_id": "VILO-DSR-039",
+  "title": "How Much Deep Sleep Do You Need?",
+  "slug": "how-much-deep-sleep-do-you-need",
+  "meta_title": "How Much Deep Sleep Do You Need?",
+  "meta_description": "There is no official deep sleep target. In sleep-lab studies of healthy adults it averages about 20% of the night, roughly 80 minutes, with wide variation.",
+  "category": "deep-sleep-rem",
+  "pillar": "deep-sleep-rem",
+  "cluster": "Sleep Stages",
+  "format": "evidence-brief",
+  "primary_query": "How much deep sleep do you need?",
+  "secondary_queries": [
+    "how much deep sleep is normal",
+    "what percentage of sleep should be deep sleep",
+    "is one hour of deep sleep enough",
+    "how much deep sleep by age",
+    "average deep sleep per night"
+  ],
+  "research_brief": "src/blog/_drafts/how-much-deep-sleep-do-you-need/brief.md",
+  "body_markdown": "src/blog/_drafts/how-much-deep-sleep-do-you-need/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "title": "Recommended amount of sleep for a healthy adult: a joint consensus statement of the American Academy of Sleep Medicine and Sleep Research Society",
+      "authors": "Watson NF, Badr MS, Belenky G, et al.",
+      "year": 2015,
+      "journal": "Journal of Clinical Sleep Medicine",
+      "url": "https://doi.org/10.5664/jcsm.4758",
+      "pmid": "25979105",
+      "evidence_type": "official consensus statement",
+      "sample_size": null,
+      "access": "full text"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "title": "Normal polysomnography parameters in healthy adults: a systematic review and meta-analysis",
+      "authors": "Boulos MI, Jairam T, Kendzerska T, Im J, Mekhael A, Murray BJ",
+      "year": 2019,
+      "journal": "The Lancet Respiratory Medicine",
+      "url": "https://doi.org/10.1016/S2213-2600(19)30057-8",
+      "pmid": "31006560",
+      "evidence_type": "systematic review and meta-analysis",
+      "sample_size": "169 studies, 5,273 participants",
+      "access": "abstract plus the authors' posted Table 2 and Table 3 (https://omc.ohri.ca/psgnorms); article text not read"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "title": "Regulation and functional correlates of slow wave sleep",
+      "authors": "Dijk DJ",
+      "year": 2009,
+      "journal": "Journal of Clinical Sleep Medicine",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2824213/",
+      "pmid": "19998869",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "full text"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "title": "How Much Sleep Is Enough?",
+      "authors": "National Heart, Lung, and Blood Institute",
+      "year": 2022,
+      "journal": "NHLBI, NIH",
+      "url": "https://www.nhlbi.nih.gov/health/sleep/how-much-sleep",
+      "pmid": null,
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "full text"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "title": "Accuracy of three commercial wearable devices for sleep tracking in healthy adults",
+      "authors": "Robbins R, Weaver MD, Sullivan JP, et al.",
+      "year": 2024,
+      "journal": "Sensors",
+      "url": "https://doi.org/10.3390/s24206532",
+      "pmid": "39460013",
+      "evidence_type": "device validation study",
+      "sample_size": "35 adults",
+      "access": "full text"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "title": "Meta-analysis of quantitative sleep parameters from childhood to old age in healthy individuals: developing normative sleep values across the human lifespan",
+      "authors": "Ohayon MM, Carskadon MA, Guilleminault C, Vitiello MV",
+      "year": 2004,
+      "journal": "Sleep",
+      "url": "https://doi.org/10.1093/sleep/27.7.1255",
+      "pmid": "15586779",
+      "evidence_type": "meta-analysis",
+      "sample_size": "65 studies, 3,577 subjects",
+      "access": "full text"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "title": "The effects of age, sex, ethnicity, and sleep-disordered breathing on sleep architecture",
+      "authors": "Redline S, Kirchner HL, Quan SF, Gottlieb DJ, Kapur V, Newman A",
+      "year": 2004,
+      "journal": "Archives of Internal Medicine",
+      "url": "https://doi.org/10.1001/archinte.164.4.406",
+      "pmid": "14980992",
+      "evidence_type": "cross-sectional community cohort",
+      "sample_size": "2,685 participants",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "title": "Association between slow-wave sleep loss and incident dementia",
+      "authors": "Himali JJ, Baril AA, Cavuoto MG, et al.",
+      "year": 2023,
+      "journal": "JAMA Neurology",
+      "url": "https://doi.org/10.1001/jamaneurol.2023.3889",
+      "pmid": "37902739",
+      "evidence_type": "prospective cohort",
+      "sample_size": "346 participants",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "title": "Sleep Apnea: Symptoms",
+      "authors": "National Heart, Lung, and Blood Institute",
+      "year": 2025,
+      "journal": "NHLBI, NIH",
+      "url": "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms",
+      "pmid": null,
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "full text"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-DSR-039",
+      "claim": "There is no official recommended amount of deep sleep. The US sleep-medicine consensus sets a target only for total sleep: 7 or more hours a night for adults.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.5664/jcsm.4758",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full statement read on PMC; wording '7 or more hours per night on a regular basis' matches. 'No official amount' is our reading of two official sources that give none; a reviewer may know of another body's guidance."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-DSR-039",
+      "claim": "The statement does not mention sleep stages.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.5664/jcsm.4758",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Text search of the PMC page for 'stage', 'deep', 'slow', 'REM' returned nothing in the article text."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-DSR-039",
+      "claim": "The consensus statement adds that sleep need varies between individuals with genetic, behavioral, medical and environmental factors.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.5664/jcsm.4758",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Matches the Discussion sentence on individual variability."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-DSR-039",
+      "claim": "A 2019 meta-analysis of 169 studies covering 5,273 healthy adults, all scored with the 2007 or 2012 American Academy of Sleep Medicine rules.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1016/S2213-2600(19)30057-8",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Matches PubMed abstract."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-DSR-039",
+      "claim": "N3 made up 20.4% of total sleep time (95% confidence interval 19.0 to 21.8).",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1016/S2213-2600(19)30057-8",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Read from the authors' posted Table 2 image (total sample, k=107). Article text not read; reviewer should confirm against the journal table."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-DSR-039",
+      "claim": "Pooled total sleep time was 394.6 minutes, about 6.6 hours. Multiplying the two gives roughly 80 minutes.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1016/S2213-2600(19)30057-8",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "394.6 from Table 2 (k=158). 394.6 x 0.204 = 80.5; labeled in the article as our arithmetic. The two estimates pool different numbers of control groups."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-DSR-039",
+      "claim": "21.4% at ages 18 to 34, 20.4% at 35 to 49, 18.1% at 50 to 64 and 19.9% at 65 to 79.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1016/S2213-2600(19)30057-8",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Read from Table 2 image, rows by mean age. The 80+ row (one control group) omitted."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-DSR-039",
+      "claim": "Normal subjects spend between 10% and 25% of total sleep time in it. Applied to 7 to 9 hours of sleep, that is about 40 to 135 minutes.",
+      "source_id": "S3",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2824213/",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Verbatim in PMC full text, where Dijk cites an older textbook source. 0.10 x 420 = 42 and 0.25 x 540 = 135; labeled as our arithmetic."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-DSR-039",
+      "claim": "In 35 healthy adults aged 20 to 50, each given an 8-hour sleep episode, PSG scored 95 minutes of deep sleep on average with a standard deviation of 35 minutes.",
+      "source_id": "S5",
+      "url": "https://doi.org/10.3390/s24206532",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Table 4 in PMC XML: PSG deep sleep 95 (35), n=35; '8 h sleep episode' in Methods."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-DSR-039",
+      "claim": "In adults the percentage of slow-wave sleep fell by about 2% per decade of age (65 studies published between 1960 and 2003, 3,577 healthy people aged 5 to 102).",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1093/sleep/27.7.1255",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'percentage of SWS (n = 1544) linearly decreased at a rate of about 2% per decade of age'. The adult SWS analysis used 1,544 subjects, not all 3,577."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-DSR-039",
+      "claim": "The 2019 analysis found a change of -0.1% per decade, which was not statistically significant.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1016/S2213-2600(19)30057-8",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: N3 -0.1% (95% CI -0.1 to 0.0), 'not significant'."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-DSR-039",
+      "claim": "In a community study of 2,685 people aged 37 to 92, women had on average 106% more slow-wave sleep than men.",
+      "source_id": "S7",
+      "url": "https://doi.org/10.1001/archinte.164.4.406",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; wording and numbers match. Absolute percentages not available from the abstract."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-DSR-039",
+      "claim": "22.1% in women-only groups and 21.0% in men-only groups, with overlapping confidence intervals.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1016/S2213-2600(19)30057-8",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Table 2 image: women only 22.1% (20.8-23.4), men only 21.0% (19.5-22.4)."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-DSR-039",
+      "claim": "Deep sleep is under homeostatic control. In experiments where researchers disrupted slow-wave sleep with sounds, it rebounded during the undisturbed sleep that followed.",
+      "source_id": "S3",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2824213/",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: homeostatic mechanism 'is the principal mechanism'; 'SWS deprivation results in a SWS rebound during undisturbed subsequent sleep' (acoustic stimulation studies)."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-DSR-039",
+      "claim": "People differ markedly in slow-wave sleep even within a narrow age range and one sex, and these differences hold up after sleep deprivation.",
+      "source_id": "S3",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2824213/",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, 'Genes and Individual Differences' section; 'trait-like'. 'Two people can sleep the same hours...' is our inference from it."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-DSR-039",
+      "claim": "Experiments that removed slow-wave sleep to test waking function produced results the review calls equivocal.",
+      "source_id": "S3",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2824213/",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'the results have been equivocal'."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-DSR-039",
+      "claim": "Among 346 Framingham Heart Study participants aged 60 and older, each percentage decrease in slow-wave sleep per year was associated with a 27% higher risk of dementia over the next 17 years.",
+      "source_id": "S8",
+      "url": "https://doi.org/10.1001/jamaneurol.2023.3889",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; HR 1.27 (95% CI 1.06-1.54), 52 cases. Observational; wording follows the abstract and VILO-DSR-001."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-DSR-039",
+      "claim": "N3 was 20.7% on a first lab night and 22.3% on later nights.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1016/S2213-2600(19)30057-8",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Table 2 image: first night 20.7% (19.6-21.8), second night or later 22.3% (18.5-26.2). Intervals overlap; the article states the two values without claiming a significant difference."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-DSR-039",
+      "claim": "Three consumer devices averaged 0, 15 and 43 minutes less deep sleep than PSG; one of the manufacturers funded the study.",
+      "source_id": "S5",
+      "url": "https://doi.org/10.3390/s24206532",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Table 4 and text: 95 vs 95, 79 vs 94, 51 vs 94 min. Funding statement: Oura Ring Inc. Devices not named in the article."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-DSR-039",
+      "claim": "People concerned they sleep too little or too much should consult their healthcare provider.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.5664/jcsm.4758",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Final sentence of the consensus statement."
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-DSR-039",
+      "claim": "60 minutes and 130 minutes of deep sleep were both within one standard deviation of the healthy group's average.",
+      "source_id": "S5",
+      "url": "https://doi.org/10.3390/s24206532",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Derived from mean 95, SD 35 (60 to 130). The paper does not report individual values; this is arithmetic on its summary statistics."
+    },
+    {
+      "claim_id": "C22",
+      "article_id": "VILO-DSR-039",
+      "claim": "Frequent loud snoring, breathing that starts and stops, gasping during sleep and daytime sleepiness are listed symptoms of sleep apnea.",
+      "source_id": "S9",
+      "url": "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "NHLBI page read through the fetch tool; symptom list matches."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-DSR-001",
+    "VILO-DSR-011",
+    "VILO-WEA-008",
+    "VILO-DSR-027"
+  ],
+  "parent_article": "VILO-DSR-001",
+  "sibling_article_ids": [
+    "VILO-DSR-011",
+    "VILO-DSR-027"
+  ],
+  "internal_links": [
+    {
+      "slug": "what-happens-during-deep-sleep",
+      "url": "/blog/what-happens-during-deep-sleep/",
+      "anchor": "what happens during deep sleep",
+      "placement": "body, keep reading",
+      "target_status": "PUBLISHED"
+    },
+    {
+      "slug": "how-accurate-are-wearable-sleep-stages",
+      "url": "/blog/how-accurate-are-wearable-sleep-stages/",
+      "anchor": "how accurate wearable sleep stages are",
+      "placement": "body, keep reading",
+      "target_status": "PUBLISHED"
+    },
+    {
+      "slug": "why-is-my-deep-sleep-low-after-8-hours",
+      "url": "/blog/why-is-my-deep-sleep-low-after-8-hours/",
+      "anchor": "why deep sleep can be low after eight hours",
+      "placement": "body, keep reading",
+      "target_status": "PUBLISHED"
+    },
+    {
+      "slug": "what-does-rem-sleep-do",
+      "url": "/blog/what-does-rem-sleep-do/",
+      "anchor": "What Does REM Sleep Actually Do?",
+      "placement": "keep reading",
+      "target_status": "SCHEDULED 2026-12-27"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is one hour of deep sleep enough?",
+      "answer": "No threshold has been established, so there is no pass or fail. In a lab study of 35 healthy adults aged 20 to 50, deep sleep averaged 95 minutes with a standard deviation of 35 minutes, so an hour sat within one standard deviation of that group's average. How you function during the day tells you more than the minutes."
+    },
+    {
+      "question": "What percentage of sleep should be deep sleep?",
+      "answer": "There is no \"should\". Across 169 studies of healthy adults, deep sleep averaged 20.4% of total sleep time, and a review gives 10% to 25% as the span for normal subjects. Both describe what people get, not what they need."
+    },
+    {
+      "question": "Do you need less deep sleep as you get older?",
+      "answer": "Studies measure how much deep sleep people get, not how much they need. One meta-analysis found the share falling about 2% per decade in adults; a newer one found no significant change with age."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending_human_review",
+  "quality_report": {
+    "self_assessed": true,
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure checked against source text or tables; two derived figures are labeled as our arithmetic. Boulos article text not read."
+      },
+      "evidence_quality": {
+        "score": 17,
+        "max": 20,
+        "note": "Two meta-analyses, one consensus statement, one full-text review, two NIH pages; two sources abstract only; no source defines a required amount."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Gives the number readers want in the first paragraph and says what kind of number it is."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Traces the percentage to pooled lab data, shows the minutes arithmetic and sets out the conflict between the two age analyses."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Direct answer block, descriptive headings, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; N3, PSG, standard deviation and homeostatic defined on first use."
+      }
+    },
+    "total": 88,
+    "minimum_target": 85,
+    "meets_minimum_target": true,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "word_count": 1059,
+    "word_count_scope": "article body from the short answer through 'How to use these numbers'; excludes title, dek, FAQ and references",
+    "known_gaps": [
+      "Boulos 2019: abstract and the authors' posted tables read, not the article text.",
+      "Redline 2004 and Himali 2023 read as abstracts only.",
+      "Reddit not accessible; one public device-forum post used as a labeled anecdote.",
+      "No source defines a minimum healthy amount of deep sleep, so the article gives none."
+    ],
+    "reviewer_priority_claims": [
+      "C5/C6: N3 20.4% and total sleep 394.6 min were read from an image of the authors' posted Table 2; the roughly 80-minute figure is our multiplication of the two.",
+      "C1: 'no official recommended amount of deep sleep' rests on two official sources that give none."
+    ],
+    "qa_pass": {
+      "date": "2026-12-17",
+      "summary": "Re-checked every figure against PMC XML (Robbins), extracted full text (Ohayon), PMC page text (Dijk, Watson), PubMed abstracts (Boulos, Redline, Himali) and the Boulos Table 2 image. Tightened the scoring-rules wording, replaced an unsupported '60 and 110 minutes' example with the 1-SD range, and softened two 'no threshold established' statements to 'no guideline sets'."
+    }
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "content_hash": "34cd36565a6b67b00caf4091e8a21baf9b33a82446ea3d65044b1209acebb0f6",
+  "versions": [],
+  "cover_image": "/images/blog/how-much-deep-sleep-do-you-need.jpg",
+  "scheduled_for": "2027-01-14"
+}

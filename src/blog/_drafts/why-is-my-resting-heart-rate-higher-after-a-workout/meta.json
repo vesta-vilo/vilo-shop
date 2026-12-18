@@ -1,0 +1,619 @@
+{
+  "article_id": "VILO-REC-040",
+  "title": "Why Is My Resting Heart Rate Higher the Day After a Workout?",
+  "slug": "why-is-my-resting-heart-rate-higher-after-a-workout",
+  "meta_title": "Resting Heart Rate Higher After a Workout? Why It Happens",
+  "meta_description": "A higher resting heart rate the day after a hard, long or late workout is usually a normal after-effect. How big it gets, what else causes it, and when to act.",
+  "category": "recovery",
+  "pillar": "recovery",
+  "cluster": "Training Recovery",
+  "format": "real-world-signal",
+  "primary_query": "Why Is My Resting Heart Rate Higher the Day After a Workout?",
+  "secondary_queries": [
+    "resting heart rate elevated after workout",
+    "how long does resting heart rate stay elevated after exercise",
+    "higher resting heart rate after hard workout normal",
+    "sleeping heart rate high after evening workout",
+    "resting heart rate up 5 bpm after training",
+    "elevated resting heart rate overtraining or sick"
+  ],
+  "research_brief": "src/blog/_drafts/why-is-my-resting-heart-rate-higher-after-a-workout/brief.md",
+  "body_markdown": "src/blog/_drafts/why-is-my-resting-heart-rate-higher-after-a-workout/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "title": "Effects of moderate and heavy endurance exercise on nocturnal HRV",
+      "authors": "Hynynen E, Vesterinen V, Rusko H, Nummela A",
+      "year": 2010,
+      "journal": "International Journal of Sports Medicine",
+      "citation": "2010;31(6):428-432",
+      "doi": "10.1055/s-0030-1249625",
+      "url": "https://doi.org/10.1055/s-0030-1249625",
+      "read_at": "NCBI E-utilities efetch (PubMed 20419617 abstract)",
+      "evidence_type": "experimental (within-subject)",
+      "sample_size": "10 healthy, physically active men",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "title": "Cardiac parasympathetic reactivation following exercise: implications for training prescription",
+      "authors": "Stanley J, Peake JM, Buchheit M",
+      "year": 2013,
+      "journal": "Sports Medicine",
+      "citation": "2013;43(12):1259-1277",
+      "doi": "10.1007/s40279-013-0083-4",
+      "url": "https://doi.org/10.1007/s40279-013-0083-4",
+      "read_at": "NCBI E-utilities efetch (PubMed 23912805 abstract); publisher page redirected to a login",
+      "evidence_type": "quantitative review",
+      "sample_size": null,
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "title": "What Is behind Changes in Resting Heart Rate and Heart Rate Variability? A Large-Scale Analysis of Longitudinal Measurements Acquired in Free-Living",
+      "authors": "Altini M, Plews D",
+      "year": 2021,
+      "journal": "Sensors (Basel)",
+      "citation": "2021;21(23):7932",
+      "doi": "10.3390/s21237932",
+      "url": "https://doi.org/10.3390/s21237932",
+      "read_at": "NCBI E-utilities efetch (PMC8659706 full-text XML) and PMC page",
+      "evidence_type": "large observational analysis of app data",
+      "sample_size": "28,175 users; 9,032,749 measurements",
+      "access": "full text"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "title": "Effects of exercise intensity and duration on nocturnal heart rate variability and sleep quality",
+      "authors": "Myllymäki T, Rusko H, Syväoja H, Juuti T, Kinnunen ML, Kyröläinen H",
+      "year": 2012,
+      "journal": "European Journal of Applied Physiology",
+      "citation": "2012;112(3):801-809",
+      "doi": "10.1007/s00421-011-2034-9",
+      "url": "https://doi.org/10.1007/s00421-011-2034-9",
+      "read_at": "NCBI E-utilities efetch (PubMed 21667290 abstract)",
+      "evidence_type": "experimental (within-subject)",
+      "sample_size": "14 healthy men",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "title": "High-intensity exercise in the evening does not disrupt sleep in endurance runners",
+      "authors": "Thomas C, Jones H, Whitworth-Turner C, Louis J",
+      "year": 2020,
+      "journal": "European Journal of Applied Physiology",
+      "citation": "2020;120(2):359-368 (online December 2019)",
+      "doi": "10.1007/s00421-019-04280-w",
+      "url": "https://doi.org/10.1007/s00421-019-04280-w",
+      "read_at": "NCBI E-utilities efetch (PMC6989626 full-text XML) and PMC page",
+      "evidence_type": "randomised crossover trial",
+      "sample_size": "8 endurance-trained male runners",
+      "access": "full text"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "title": "Dose-response relationship between evening exercise and sleep",
+      "authors": "Leota J, Presby DM, Le F, Czeisler MÉ, Mascaro L, Capodilupo ER, Wiley JF, Drummond SPA, Rajaratnam SMW, Facer-Childs ER",
+      "year": 2025,
+      "journal": "Nature Communications",
+      "citation": "2025;16:3297",
+      "doi": "10.1038/s41467-025-58271-x",
+      "url": "https://doi.org/10.1038/s41467-025-58271-x",
+      "read_at": "NCBI E-utilities efetch (PMC12000559 full-text XML)",
+      "evidence_type": "large observational study (wearable data)",
+      "sample_size": "14,689 participants; 4,084,354 person-nights",
+      "access": "full text (main text and Table 4; supplementary tables not read)"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "title": "All About Heart Rate",
+      "authors": "American Heart Association",
+      "year": 2024,
+      "journal": null,
+      "citation": "Last reviewed May 13, 2024; accessed 2026-12-17",
+      "doi": null,
+      "url": "https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse",
+      "read_at": "heart.org page (fetch tool and direct download of page text)",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "full page"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "title": "Is heart rate a convenient tool to monitor over-reaching? A systematic review of the literature",
+      "authors": "Bosquet L, Merkari S, Arvisais D, Aubert AE",
+      "year": 2008,
+      "journal": "British Journal of Sports Medicine",
+      "citation": "2008;42(9):709-714",
+      "doi": "10.1136/bjsm.2007.042200",
+      "url": "https://doi.org/10.1136/bjsm.2007.042200",
+      "read_at": "NCBI E-utilities efetch (PubMed 18308872 abstract)",
+      "evidence_type": "systematic review with meta-analysis",
+      "sample_size": null,
+      "access": "abstract only (an erratum exists, Br J Sports Med 2008;42(12):1016, not read)"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "title": "Prevention, diagnosis, and treatment of the overtraining syndrome: joint consensus statement of the European College of Sport Science and the American College of Sports Medicine",
+      "authors": "Meeusen R, Duclos M, Foster C, Fry A, Gleeson M, Nieman D, Raglin J, Rietjens G, Steinacker J, Urhausen A",
+      "year": 2013,
+      "journal": "Medicine & Science in Sports & Exercise",
+      "citation": "2013;45(1):186-205",
+      "doi": "10.1249/MSS.0b013e318279a10a",
+      "url": "https://doi.org/10.1249/MSS.0b013e318279a10a",
+      "read_at": "NCBI E-utilities efetch (PubMed 23247672 abstract)",
+      "evidence_type": "guideline (consensus statement)",
+      "sample_size": null,
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S10",
+      "ref_number": 10,
+      "title": "Help, what is my RHR telling me?",
+      "authors": "TrainerRoad Forum users",
+      "year": 2022,
+      "journal": null,
+      "citation": "Forum thread started May 9, 2022",
+      "doi": null,
+      "url": "https://www.trainerroad.com/forum/t/help-what-is-my-rhr-telling-me/72406",
+      "read_at": "trainerroad.com (thread page 1, 20 posts, Markdown view downloaded)",
+      "evidence_type": "community anecdote",
+      "sample_size": null,
+      "access": "full thread page; anecdote only"
+    },
+    {
+      "source_id": "S11",
+      "ref_number": 11,
+      "title": "Validation of nocturnal resting heart rate and heart rate variability in consumer wearables",
+      "authors": "Dial MB, Hollander ME, Vatne EA, Emerson AM, Edwards NA, Hagen JA",
+      "year": 2025,
+      "journal": "Physiological Reports",
+      "citation": "2025;13(16):e70527",
+      "doi": "10.14814/phy2.70527",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "read_at": "NCBI E-utilities efetch (PubMed 40834291 abstract)",
+      "evidence_type": "validation study",
+      "sample_size": "13 healthy adults; 536 nights",
+      "access": "abstract only"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-REC-040",
+      "claim": "heart rate during sleep was about 9% higher than on a rest day after a moderate endurance session, and about 30% higher after a marathon",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1055/s-0030-1249625",
+      "evidence_type": "experimental (within-subject)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract text read directly: nocturnal heart rate \"109+/-6% and 130+/-11% of baseline\" after moderate endurance exercise and marathon, baseline being the night after a rest day; \"ten healthy, physically active men\"; \"continuous four-hour period starting 30 min after going to bed\". Abstract only: details of the moderate session and timing of exercise not seen."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-REC-040",
+      "claim": "takes up to 24 hours to recover after easy aerobic exercise and at least 48 hours after high-intensity exercise",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1007/s40279-013-0083-4",
+      "evidence_type": "quantitative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract text: \"up to 24 h following low-intensity exercise, 24-48 h following threshold-intensity exercise and at least 48 h following high-intensity exercise\". Refers to cardiac autonomic (parasympathetic) recovery, not resting heart rate; the article says so. Abstract only."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-REC-040",
+      "claim": "After days they rated as average or intense, morning heart rate was 0.7% higher; after rest or easy days it was 0.6% lower.",
+      "source_id": "S3",
+      "url": "https://doi.org/10.3390/s21237932",
+      "evidence_type": "large observational analysis of app data",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text: \"heart rate was reduced by 0.6% after low-intensity training but was increased by 0.7% after high-intensity training\"; low = rest or easy, high = average or intense (Methods). 28,175 users confirmed; measurement \"right after waking up while still lying down\". The paper does not spell out the reference level for these percentages in the text read."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-REC-040",
+      "claim": "After days rated hard, it was about 1% higher.",
+      "source_id": "S3",
+      "url": "https://doi.org/10.3390/s21237932",
+      "evidence_type": "large observational analysis of app data",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text: four-category split, \"increased physiological stress after hard training (+1% heart rate, -4.8% rMSSD, p < 0.05)\". Category label in the questionnaire is \"intense\"; the Results call it \"hard\"."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-REC-040",
+      "claim": "from 0.8% in people aged 20 to 30 to 0.3% in those aged 50 to 60",
+      "source_id": "S3",
+      "url": "https://doi.org/10.3390/s21237932",
+      "evidence_type": "large observational analysis of app data",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text: \"the change in heart rate further reduced with age, going from 0.8% for the 20-30 age group to 0.3% for the 50-60 age group (p < 0.05)\". Whether this is the rise after high-intensity days or the low-versus-high difference is ambiguous in the text; the article calls it \"the response\"."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-REC-040",
+      "claim": "At a resting heart rate of 60, 1% is less than one beat per minute (our arithmetic).",
+      "source_id": "S3",
+      "url": "https://doi.org/10.3390/s21237932",
+      "evidence_type": "large observational analysis of app data",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: arithmetic by the drafting agent (60 x 0.01 = 0.6), labelled as such in the text."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-REC-040",
+      "claim": "one author develops the app",
+      "source_id": "S3",
+      "url": "https://doi.org/10.3390/s21237932",
+      "evidence_type": "large observational analysis of app data",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: conflict-of-interest statement as reported by the fetch tool from the PMC page (M.A. develops HRV4Training); self-selected sample and self-reported annotations are in the Limitations section read in the XML."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-REC-040",
+      "claim": "Higher intensity raised heart rate during the following night compared with a control day, and a 90-minute run raised it more than 30- or 60-minute runs. Sleep quality was not affected",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1007/s00421-011-2034-9",
+      "evidence_type": "experimental (within-subject)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract: 14 healthy men, runs \"starting at 6 p.m.\"; \"Increased exercise intensity elevated nocturnal HR compared to control day (p < 0.001)\"; \"Nocturnal HR was greater after the day with 90- than 30- or 60-min exercises\"; no impact on actigraphic or subjective sleep quality. Abstract only; no bpm values given."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-REC-040",
+      "claim": "Their average heart rate that night was 50 beats per minute, against 47 after an easy run or no exercise. They did not sleep worse",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1007/s00421-019-04280-w",
+      "evidence_type": "randomised crossover trial",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text: \"HIGH increased average nocturnal HR (50 +/- 5 beats/min) compared to LOW [47 +/- 5 ...] and CON (47 +/- 5 ...)\"; eight endurance-trained male runners; \"end of exercise 3.5 h before bedtime\"; total sleep time was longer after HIGH than control. The p-value for HIGH vs LOW differs between abstract (0.02) and Results (0.002); no p-value is quoted in the article."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-REC-040",
+      "claim": "every level of exercise strain was associated with a higher overnight resting heart rate than on non-exercise days",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1038/s41467-025-58271-x",
+      "evidence_type": "large observational study (wearable data)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text: \"All levels of exercise strain were associated with higher RHR compared to non-exercise days.\" 14,689 participants, one year, WHOOP wrist-worn device."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-REC-040",
+      "claim": "For light sessions that ended two or more hours before the person's usual sleep time, the difference was under half a beat per minute.",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1038/s41467-025-58271-x",
+      "evidence_type": "large observational study (wearable data)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Table 4, \"Light - None\" row: 0.49, 0.47, 0.40, 0.33 and 0.45 beats/min at 10, 8, 6, 4 and 2 h before habitual sleep onset. Read from the XML text of the table."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-REC-040",
+      "claim": "3.9 beats higher when it ended two hours before usual sleep time, and 9.4 beats higher when it ended two hours after",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1038/s41467-025-58271-x",
+      "evidence_type": "large observational study (wearable data)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text: \"maximal exercise instead of light exercise is associated with a 6.8% (3.9 beats/min) increase in RHR if the exercise ended 2-h before habitual sleep onset, and a 15.0% (9.4 beats/min) increase in RHR if the exercise ended 2-h after\". Observational; competing-interest statement names two WHOOP-affiliated authors."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-REC-040",
+      "claim": "including controlling body temperature and moving nutrients and waste products, and to shifts in blood plasma volume over the following 1 to 48 hours",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1007/s40279-013-0083-4",
+      "evidence_type": "quantitative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract: \"thermoregulation and delivery/removal of nutrients and waste products\"; \"baroreflex stimulation (e.g. exercise-induced changes in plasma volume) probably mediates parasympathetic reactivation in the intermediate term (1-48 h post-exercise)\"; \"mechanisms ... are not completely understood\". Abstract only."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-REC-040",
+      "claim": "Recovery was faster in people with greater aerobic fitness",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1007/s40279-013-0083-4",
+      "evidence_type": "quantitative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract: \"Cardiac autonomic recovery occurs more rapidly in individuals with greater aerobic fitness.\""
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-REC-040",
+      "claim": "it describes the data on strength training as limited",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1007/s40279-013-0083-4",
+      "evidence_type": "quantitative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract: \"limited data currently available on parasympathetic reactivation following strength/resistance-based exercise\"."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-REC-040",
+      "claim": "heart rate was 6% higher after high self-reported alcohol intake and 6% higher on days users reported being sick",
+      "source_id": "S3",
+      "url": "https://doi.org/10.3390/s21237932",
+      "evidence_type": "large observational analysis of app data",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text: \"heart rate increased by 6% after high alcohol intake\"; \"For sickness ... heart rate increased by 6% with respect to when not sick\". \"High\" intake is not defined in the text read."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-REC-040",
+      "claim": "a rise in body temperature, stress, anxiety and pain among the things that raise heart rate",
+      "source_id": "S7",
+      "url": "https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: page text: \"an increase in body temperature may increase the heart rate\"; \"Your pulse can increase if you are stressed, anxious, happy or sad. Pain may also increase your heart rate.\""
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-REC-040",
+      "claim": "short periods of overload training, under two weeks, produced a moderate increase in resting heart rate. Longer interventions did not change resting values.",
+      "source_id": "S8",
+      "url": "https://doi.org/10.1136/bjsm.2007.042200",
+      "evidence_type": "systematic review with meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract: short-term interventions (2-week limit) \"resulted in a moderate increase in both resting HR (SMD = 0.55; p = 0.01)\"; long-term interventions \"without alteration of resting values\"; conclusion on day-to-day variability and need for other signs. Abstract only; erratum not read."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-REC-040",
+      "claim": "no marker is generally accepted for detecting overtraining, and that assessment involves ruling out illness and other causes",
+      "source_id": "S9",
+      "url": "https://doi.org/10.1249/MSS.0b013e318279a10a",
+      "evidence_type": "guideline (consensus statement)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract: \"none of them meet all the criteria to make their use generally accepted\"; \"exclusion of organic diseases or infections and factors such as dietary caloric restriction...\". Abstract only."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-REC-040",
+      "claim": "several cyclists described resting heart rate climbing during hard training blocks and falling with recovery; one said a rise of 5 to 10 beats means they are getting sick",
+      "source_id": "S10",
+      "url": "https://www.trainerroad.com/forum/t/help-what-is-my-rhr-telling-me/72406",
+      "evidence_type": "community anecdote",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: thread text read directly. Several posts describe RHR rising over a training block and dropping with recovery; one post: \"when my RHR goes up 5 to 10 beets I know I am getting sick\". Anecdote, labelled as such."
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-REC-040",
+      "claim": "four consumer devices had average errors of roughly 2% to 3% for overnight resting heart rate",
+      "source_id": "S11",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "evidence_type": "validation study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract: RHR MAPE 1.67%, 1.94%, 2.71% and 3.00% for the four devices analysed (a fifth was excluded from the RHR analysis); 13 healthy adults, 536 nights, ECG reference. Abstract only. Device names are not repeated in the article."
+    },
+    {
+      "claim_id": "C22",
+      "article_id": "VILO-REC-040",
+      "claim": "A shift of several beats is probably larger than the measurement error (our inference).",
+      "source_id": "S11",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "evidence_type": "validation study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: inference by the drafting agent from the error figures, labelled as such in the text."
+    },
+    {
+      "claim_id": "C23",
+      "article_id": "VILO-REC-040",
+      "claim": "gives 60 to 100 beats per minute as the normal resting range and notes that lower rates are common in athletes",
+      "source_id": "S7",
+      "url": "https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: page text: \"A normal resting heart rate is between 60 and 100 beats per minute if you are sitting or lying and you are calm and feeling well\"; \"A lower heart rate is also common for athletes.\""
+    },
+    {
+      "claim_id": "C24",
+      "article_id": "VILO-REC-040",
+      "claim": "advises telling a healthcare professional if your heart rate has been faster than usual, and calling 911 if it is suddenly very high or very low for you, especially with chest pain, shortness of breath, dizziness or fainting",
+      "source_id": "S7",
+      "url": "https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: page text: \"Tell your healthcare professional if you have noticed that your heart rate has been beating slower or faster than usual\"; \"Call 911 if your heart rate is suddenly very high or very low for you, especially if you have symptoms that may include chest pain, shortness of breath, dizziness, fainting\"."
+    },
+    {
+      "claim_id": "C25",
+      "article_id": "VILO-REC-040",
+      "claim": "heart rate during sleep was about 3 beats per minute higher after evening intervals in trained runners",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1007/s00421-019-04280-w",
+      "evidence_type": "randomised crossover trial",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: FAQ: 50 versus 47 beats/min, difference computed by the drafting agent."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-REC-020",
+    "VILO-REC-015",
+    "VILO-HRV-013",
+    "VILO-HRV-012",
+    "VILO-REC-021",
+    "VILO-WEA-028"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-REC-020",
+      "slug": "what-to-track-to-understand-recovery",
+      "url": "/blog/what-to-track-to-understand-recovery/",
+      "anchor": "What to track to understand recovery",
+      "placement": "body and keep-reading",
+      "relation": "sibling (recovery)"
+    },
+    {
+      "article_id": "VILO-REC-015",
+      "slug": "does-exercise-timing-affect-sleep",
+      "url": "/blog/does-exercise-timing-affect-sleep/",
+      "anchor": "does exercise timing affect sleep",
+      "placement": "body and keep-reading",
+      "relation": "sibling (recovery); shares the Leota 2025 dataset"
+    },
+    {
+      "article_id": "VILO-HRV-013",
+      "slug": "how-alcohol-affects-hrv-and-sleep",
+      "url": "/blog/how-alcohol-affects-hrv-and-sleep/",
+      "anchor": "how alcohol affects HRV and sleep",
+      "placement": "body and keep-reading",
+      "relation": "related (hrv)"
+    },
+    {
+      "article_id": "VILO-HRV-012",
+      "slug": "why-does-my-hrv-drop-after-a-rest-day",
+      "url": "/blog/why-does-my-hrv-drop-after-a-rest-day/",
+      "anchor": "Why Does My HRV Drop After a Rest Day?",
+      "placement": "keep-reading",
+      "relation": "related (hrv); same question for HRV"
+    }
+  ],
+  "internal_links_note": "All four targets are PUBLISHED in registry.json on 2026-12-17. Later articles that would fit once live: VILO-HRV-044 (normal resting heart rate), VILO-REC-053 (overtraining early signs), VILO-HRV-063 (HRV low after a hard workout), VILO-HRV-051 (sleeping heart rate high). They are scheduled after 2027-01-15 and are not linked.",
+  "knowledge_graph": {
+    "parent": null,
+    "role": "Long-tail question in the recovery pillar, Training Recovery cluster; resting-heart-rate counterpart of VILO-HRV-012",
+    "siblings": [
+      "VILO-REC-020",
+      "VILO-REC-015",
+      "VILO-REC-003",
+      "VILO-REC-029",
+      "VILO-HRV-012"
+    ]
+  },
+  "faq": [
+    {
+      "question": "How long does resting heart rate stay elevated after a hard workout?",
+      "answer": "Often one night, sometimes two. A 2013 review estimated that the nervous system's control of the heart recovers within 24 hours after low-intensity aerobic exercise, in 24 to 48 hours after threshold-intensity exercise and in at least 48 hours after high-intensity exercise, faster in fitter people. Those estimates describe parasympathetic activity, not resting heart rate directly."
+    },
+    {
+      "question": "How much higher is normal the day after exercise?",
+      "answer": "It depends on the session. Among 28,175 app users, morning heart rate was about 1% higher after days rated hard. In small lab studies, heart rate during sleep was about 3 beats per minute higher after evening intervals in trained runners and 30% higher after a marathon."
+    },
+    {
+      "question": "Should I train if my resting heart rate is elevated?",
+      "answer": "One elevated reading does not decide it. A meta-analysis in athletes concluded that resting heart rate changes are meaningful only alongside other signs, such as fatigue and falling performance. Consider how you feel and whether the rise persists. If you have symptoms of illness, rest, and see a clinician if they continue."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessment by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure checked against source text or tables. Six of nine scientific sources were read as abstracts only, and the 24/48-hour estimate concerns parasympathetic recovery, not resting heart rate itself (stated in the article)."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "One meta-analysis, one randomised crossover trial, two large observational datasets, one consensus statement. The lab studies are small and all-male; the two large datasets are self-selected app or device users with declared commercial ties."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Says in the first 100 words that it is usually normal, gives the size, the other causes and when to seek care."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Sets the small average next-morning effect (about 1%) against the larger overnight effects of late and extreme sessions, and separates morning readings from overnight averages; competing pages seen in search mostly give a single rule of thumb."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Answer box, descriptive headings, three self-contained FAQ answers, terms defined."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; the timing bullet is dense."
+      }
+    },
+    "total": 88,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "All 11 sources opened on 2026-12-17 (3 full text, 1 full official page, 1 full forum thread page, 6 abstract only). Figures matched to the source wording in the downloaded abstract, XML or page text, not to tool summaries. Two statements are the drafting agent's arithmetic or inference and are labelled in the text.",
+    "safety_check": "pass",
+    "safety_check_note": "No diagnosis from wearable data; normal range and when to contact a healthcare professional or call 911 quoted from the American Heart Association; no medication or supplement advice; observational findings described as associations; Vilo product not mentioned; no device brands named.",
+    "body_word_count": 1000,
+    "known_gaps": [
+      "reddit.com could not be fetched (tried once); a TrainerRoad forum thread is the community source.",
+      "A Fitbit community thread on this exact question now redirects to a Google Health community index and could not be read.",
+      "Hynynen 2010, Stanley 2013, Myllymäki 2012, Bosquet 2008, Meeusen 2013 and Dial 2025 were read as abstracts only.",
+      "No study was found that measures next-day resting heart rate after a single strength session; the article says strength-training data are limited.",
+      "No source gives a validated threshold (in beats or days) for when an elevated resting heart rate needs medical review; the article quotes AHA wording instead of inventing one.",
+      "Search volume and ranking difficulty were not measured."
+    ],
+    "reviewer_first_look": [
+      "Leota 2025 Table 4 figures (under 0.5, 3.9 and 9.4 beats/min) and the wording of the timing bullet.",
+      "Use of Stanley 2013 (parasympathetic recovery, abstract only) to explain a resting heart rate rise and the \"watch the next two nights\" step."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-01-15",
+  "content_hash": "84b129d76bbfb1cee05d1507f41f8889a16dabe40744a4b682b65f24d0d7c560",
+  "versions": [],
+  "cover_image": "/images/blog/why-is-my-resting-heart-rate-higher-after-a-workout.jpg"
+}

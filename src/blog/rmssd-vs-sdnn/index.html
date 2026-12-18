@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <script>(function(d){var t=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Los_Angeles'}).format(new Date());if(t<d)location.replace('/blog/');})('2027-01-03');</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RMSSD vs SDNN: Which HRV Metric Does Your Wearable Show? | Vilo</title>
+  <meta name="description" content="RMSSD and SDNN are two different HRV formulas. See which one Apple Watch, Fitbit, Oura, Garmin and WHOOP report, and why the two numbers cannot be compared.">
+  <link rel="canonical" href="https://vilo.co/blog/rmssd-vs-sdnn/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="RMSSD vs SDNN: Which HRV Number Is Your Wearable Showing?">
+  <meta property="og:description" content="RMSSD and SDNN are two different HRV formulas. See which one Apple Watch, Fitbit, Oura, Garmin and WHOOP report, and why the two numbers cannot be compared.">
+  <meta property="og:url" content="https://vilo.co/blog/rmssd-vs-sdnn/">
+  <meta property="og:image" content="https://vilo.co/images/blog/rmssd-vs-sdnn.jpg">
+  <meta property="article:published_time" content="2027-01-03T12:00:00Z">
+  <meta property="article:modified_time" content="2027-01-03T12:00:00Z">
+  <link rel="icon" type="image/png" href="/images/favicon.png">
+  <link rel="stylesheet" href="/styles/index.css">
+  <load src="/_page-components/tags-and-pixels-head.html" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "RMSSD vs SDNN: Which HRV Number Is Your Wearable Showing?",
+    "description": "RMSSD and SDNN are two different HRV formulas. See which one Apple Watch, Fitbit, Oura, Garmin and WHOOP report, and why the two numbers cannot be compared.",
+    "image": "https://vilo.co/images/blog/rmssd-vs-sdnn.jpg",
+    "datePublished": "2027-01-03T12:00:00Z",
+    "dateModified": "2027-01-03T12:00:00Z",
+    "mainEntityOfPage": "https://vilo.co/blog/rmssd-vs-sdnn/",
+    "articleSection": "HRV & Cardiovascular Health",
+    "author": { "@type": "Organization", "name": "Vilo", "url": "https://vilo.co/" },
+    "publisher": { "@type": "Organization", "name": "Vilo", "url": "https://vilo.co/" }
+  }
+  </script>
+</head>
+
+<body>
+  <load src="/_page-components/tags-and-pixels-body.html" />
+  <load src="/_page-components/mobile-menu.html" />
+  <header>
+    <load src="/_page-components/desktop-menu.html" />
+    <load src="/_page-components/header-content.html" />
+  </header>
+
+  <main class="article-main">
+    <article class="article-content article-content--guide">
+      <div class="article-header-content">
+        <div class="article-meta">
+          <a href="/blog/" class="article-back-link">← Back to Blog</a>
+        </div>
+        <p class="article-kicker">
+          <span class="blog-tag">HRV &amp; Cardiovascular Health</span>
+          <span class="blog-tag blog-tag--format">Evidence Brief</span>
+        </p>
+        <h1 class="article-title">RMSSD vs SDNN: Which HRV Number Is Your Wearable Showing?</h1>
+        <p class="article-dek">Both are "HRV in milliseconds," but they are different calculations, and one of them changes far more with the length of the recording.</p>
+        <p class="article-byline">
+          <span>By the Vilo Editorial Team</span>
+          <span>Published <time datetime="2027-01-03">January 3, 2027</time></span>
+        </p>
+      </div>
+
+      <img class="article-cover" src="/images/blog/rmssd-vs-sdnn.jpg" alt="" width="1200" height="750" fetchpriority="high" decoding="async">
+
+      <div class="article-body">
+        <div class="article-answer">
+          <span class="article-answer__label">Short answer</span>
+          <p>RMSSD and SDNN are two formulas for heart rate variability (HRV), both reported in milliseconds. RMSSD measures how much each beat-to-beat interval differs from the next, and mainly reflects fast, parasympathetic ("rest and digest") control of the heart. SDNN is the standard deviation of all the intervals in a recording, so it captures every source of variation and depends heavily on how long the recording is.<sup class="article-cite"><a href="#ref-1">[1]</a></sup> Apple's HealthKit stores HRV as SDNN.<sup class="article-cite"><a href="#ref-2">[2]</a></sup> Fitbit says it uses RMSSD,<sup class="article-cite"><a href="#ref-3">[3]</a></sup> and a 2025 validation study reports that the Garmin, Oura, Polar and WHOOP models it tested all report RMSSD.<sup class="article-cite"><a href="#ref-4">[4]</a></sup></p>
+        </div>
+
+
+        <h2 id="two-formulas">Two formulas built from the same heartbeats</h2>
+        <p>Both metrics start from the same raw material: the time between consecutive normal heartbeats, called NN or inter-beat intervals. Our explainer on <a href="/blog/what-is-heart-rate-variability/">what heart rate variability measures</a> covers where that variation comes from.</p>
+        <ul>
+          <li><strong>RMSSD</strong> (root mean square of successive differences) takes the difference between each interval and the next, squares those differences, averages them and takes the square root.<sup class="article-cite"><a href="#ref-1">[1]</a></sup> It only ever compares neighbors.</li>
+          <li><strong>SDNN</strong> (standard deviation of NN intervals) asks how widely all the intervals in the recording are spread around their average.<sup class="article-cite"><a href="#ref-1">[1]</a></sup> It does not care which beat came after which.</li>
+        </ul>
+        <p>Because RMSSD is built from beat-to-beat differences, it mostly indexes fast oscillations in heart rate and, in the words of Shaffer and Ginsberg's review, is "largely unaffected by trends" across a longer recording. The same review calls it the primary time-domain measure of vagally mediated change, meaning change driven by the vagus nerve, the main parasympathetic nerve to the heart.<sup class="article-cite"><a href="#ref-1">[1]</a></sup></p>
+        <p>SDNN reflects both the sympathetic and parasympathetic branches. What dominates depends on the conditions: in short resting recordings the main source is still parasympathetic, breathing-linked variation, while in 24-hour recordings slower rhythms contribute substantially.<sup class="article-cite"><a href="#ref-1">[1]</a></sup></p>
+
+        <h2 id="which-devices">Which devices report which</h2>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Device or platform</th>
+              <th scope="col">Metric</th>
+              <th scope="col">Source</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Apple Watch (HealthKit)</th>
+              <td>SDNN</td>
+              <td>Apple developer documentation<sup class="article-cite"><a href="#ref-2">[2]</a></sup></td>
+            </tr>
+            <tr>
+              <th scope="row">Fitbit</th>
+              <td>RMSSD, from the longest sleep period in the past 24 hours</td>
+              <td>Fitbit Help<sup class="article-cite"><a href="#ref-3">[3]</a></sup></td>
+            </tr>
+            <tr>
+              <th scope="row">Garmin Fenix 6, Oura Gen 3 and Gen 4, Polar Grit X Pro, WHOOP 4.0</th>
+              <td>RMSSD, measured during sleep</td>
+              <td>Dial et al. 2025<sup class="article-cite"><a href="#ref-4">[4]</a></sup></td>
+            </tr>
+          </tbody>
+        </table>
+        <p>Apple's documentation says HealthKit "uses SDNN heart rate variability" and that samples are recorded automatically on Apple Watch.<sup class="article-cite"><a href="#ref-2">[2]</a></sup> Fitbit counts only sleep periods longer than three hours.<sup class="article-cite"><a href="#ref-3">[3]</a></sup> The validation study describes different rules across the brands it tested: some average the whole sleep period, one uses the first four hours after sleep onset, and one weights its value toward the last period of slow-wave (deep) sleep. Two RMSSD devices are therefore not necessarily measuring the same stretch of the night.<sup class="article-cite"><a href="#ref-4">[4]</a></sup> Methods can change, so check your device's current documentation.</p>
+
+        <h2 id="recording-window">Why the recording window matters more for SDNN</h2>
+        <p>In a Dutch study, Munoz and colleagues took four- to five-minute resting recordings from 3,387 adults in a general-population cohort, then recalculated both metrics from shorter slices of the same recordings.<sup class="article-cite"><a href="#ref-5">[5]</a></sup></p>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Slice of the same recording</th>
+              <th scope="col">Mean SDNN</th>
+              <th scope="col">Mean RMSSD</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">10 seconds</th>
+              <td>25.5 ms</td>
+              <td>27.8 ms</td>
+            </tr>
+            <tr>
+              <th scope="row">30 seconds</th>
+              <td>29.1 ms</td>
+              <td>28.2 ms</td>
+            </tr>
+            <tr>
+              <th scope="row">120 seconds</th>
+              <td>34.0 ms</td>
+              <td>29.2 ms</td>
+            </tr>
+            <tr>
+              <th scope="row">Full 240–300 seconds</th>
+              <td>35.8 ms</td>
+              <td>29.5 ms</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>Mean SDNN rose by about 10 ms as the window lengthened. Mean RMSSD moved by less than 2 ms. On every agreement measure the authors used, RMSSD from a short slice matched the full recording better than SDNN did. They concluded that a single 10-second recording gives a valid RMSSD, while SDNN needs 30 seconds or several averaged 10-second recordings.<sup class="article-cite"><a href="#ref-5">[5]</a></sup></p>
+        <p>Two things follow. First, SDNN is not always the bigger number: in the 10-second slices, RMSSD was slightly higher on average. Second, an SDNN value means little without its recording length. The review states that shorter recordings produce smaller values and that 24-hour, short-term (about five minutes) and ultra-short-term values are not interchangeable.<sup class="article-cite"><a href="#ref-1">[1]</a></sup></p>
+
+        <h2 id="clinical-sdnn">The SDNN in health research is usually not the SDNN on your wrist</h2>
+        <p>Much of the evidence linking HRV to health outcomes uses SDNN. The review calls 24-hour SDNN the "gold standard" for medical stratification of cardiac risk, and the often-quoted categories (below 50 ms unhealthy, above 100 ms healthy) come from 24-hour monitoring of heart attack survivors.<sup class="article-cite"><a href="#ref-1">[1]</a></sup> It also notes that 24-hour SDNN predicts future heart attack risk where five-minute SDNN does not.<sup class="article-cite"><a href="#ref-1">[1]</a></sup></p>
+        <p>In people without known cardiovascular disease, a meta-analysis of eight studies (21,988 participants) found that those with the lowest SDNN had a higher risk of a first cardiovascular event than those with the highest (relative risk 1.35, 95% CI 1.10 to 1.67).<sup class="article-cite"><a href="#ref-6">[6]</a></sup> That is an association across groups. It does not show that low SDNN causes heart disease, and it says nothing about a single spot reading from a watch.</p>
+        <p>For rings specifically, RMSSD looks like the sturdier output. In 35 healthy adults monitored overnight against an ECG, an Oura ring measured RMSSD accurately both in five-minute segments and as a nightly average. SDNN calculated from the ring's beat intervals was acceptable only as a nightly average.<sup class="article-cite"><a href="#ref-7">[7]</a></sup></p>
+
+        <div class="article-note">
+          <span class="article-note__label">Limits of this evidence</span>
+          <ul>
+            <li>The device table rests on one company's developer documentation, one help page and one study of specific models.</li>
+            <li>The window comparison used finger-pressure recordings in adults lying still in a quiet room, with a mean age of 53.<sup class="article-cite"><a href="#ref-5">[5]</a></sup> It was not done with wearables, during sleep or during daily life.</li>
+            <li>The ring study was small, enrolled healthy adults and tested a single ring model.<sup class="article-cite"><a href="#ref-7">[7]</a></sup></li>
+            <li>We could not open the 1996 Task Force standards that define these metrics; the definitions here come from the 2017 review.<sup class="article-cite"><a href="#ref-1">[1]</a></sup></li>
+            <li>We found no published formula for converting SDNN to RMSSD. Given how differently the two respond to window length, we would not expect a reliable one; that is our inference, not a tested finding.</li>
+          </ul>
+        </div>
+
+        <h2 id="reading-your-number">What this means for reading your own number</h2>
+        <ul>
+          <li><strong>Find out which metric you have</strong> before comparing with a chart, an article or a friend. An <a href="/blog/what-is-a-good-hrv-by-age/">HRV-by-age table</a> built on RMSSD does not apply to an SDNN reading.</li>
+          <li><strong>Do not compare across metrics or devices.</strong> A 40 ms SDNN and a 40 ms RMSSD are not the same result, and neither is better.</li>
+          <li><strong>Do not apply 24-hour clinical SDNN categories</strong> to a wearable reading.<sup class="article-cite"><a href="#ref-1">[1]</a></sup></li>
+          <li><strong>Follow your own trend on one device.</strong> Both metrics rise and fall with your physiology; the direction over days and weeks is more informative than the absolute value. Since both depend on clean beat timing, it helps to know <a href="/blog/how-wearables-measure-heart-rate/">how wearables measure heart rate</a>.</li>
+          <li><strong>See a clinician for symptoms.</strong> Palpitations, fainting, chest pain or breathlessness need attention whichever HRV metric you track and whatever it shows. Neither number can diagnose or rule out a heart condition.</li>
+        </ul>
+
+        <h2 id="faq">Related questions</h2>
+        <div class="article-faq">
+          <details>
+            <summary>Is RMSSD or SDNN better?</summary>
+            <p>Neither is better in general. RMSSD is the more specific marker of fast, parasympathetic activity and holds up better in short recordings.<sup class="article-cite"><a href="#ref-1">[1]</a></sup><sup class="article-cite"><a href="#ref-5">[5]</a></sup> SDNN captures overall variability and is the metric used in 24-hour clinical risk research.<sup class="article-cite"><a href="#ref-1">[1]</a></sup> Which is more useful depends on the recording length and the question.</p>
+          </details>
+          <details>
+            <summary>Can I convert Apple Watch SDNN to RMSSD?</summary>
+            <p>We found no validated conversion. The two formulas respond differently to recording length: in one study of 3,387 adults, mean SDNN rose about 10 ms between 10-second and five-minute windows while mean RMSSD rose less than 2 ms.<sup class="article-cite"><a href="#ref-5">[5]</a></sup> Compare each number only with its own history.</p>
+          </details>
+          <details>
+            <summary>Why is my HRV different on my watch and my ring?</summary>
+            <p>The devices may use different formulas, and even devices that share a formula can measure over different parts of the night.<sup class="article-cite"><a href="#ref-3">[3]</a></sup><sup class="article-cite"><a href="#ref-4">[4]</a></sup> Sensor placement and signal processing differ too. A gap between two devices is not, by itself, a sign that either is wrong or that anything is wrong with you.</p>
+          </details>
+        </div>
+
+        <h2 id="references">References</h2>
+        <div class="article-references">
+          <ol>
+            <li id="ref-1">Shaffer F, Ginsberg JP. An Overview of Heart Rate Variability Metrics and Norms. <em>Frontiers in Public Health</em>. 2017;5:258. <a href="https://doi.org/10.3389/fpubh.2017.00258" rel="noopener" target="_blank">https://doi.org/10.3389/fpubh.2017.00258</a></li>
+            <li id="ref-2">Apple Inc. heartRateVariabilitySDNN. <em>Apple Developer Documentation, HealthKit</em> (manufacturer documentation). Accessed December 17, 2026. <a href="https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier/heartratevariabilitysdnn" rel="noopener" target="_blank">https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier/heartratevariabilitysdnn</a></li>
+            <li id="ref-3">Google. Track your heart rate with your Pixel Watch or Fitbit device. <em>Fitbit Help</em> (manufacturer content). Accessed December 17, 2026. <a href="https://support.google.com/fitbit/answer/14237938" rel="noopener" target="_blank">https://support.google.com/fitbit/answer/14237938</a></li>
+            <li id="ref-4">Dial MB, Hollander ME, Vatne EA, Emerson AM, Edwards NA, Hagen JA. Validation of nocturnal resting heart rate and heart rate variability in consumer wearables. <em>Physiological Reports</em>. 2025;13(16):e70527. <a href="https://doi.org/10.14814/phy2.70527" rel="noopener" target="_blank">https://doi.org/10.14814/phy2.70527</a></li>
+            <li id="ref-5">Munoz ML, van Roon A, Riese H, Thio C, Oostenbroek E, Westrik I, de Geus EJC, Gansevoort R, Lefrandt J, Nolte IM, Snieder H. Validity of (Ultra-)Short Recordings for Heart Rate Variability Measurements. <em>PLoS ONE</em>. 2015;10(9):e0138921. <a href="https://doi.org/10.1371/journal.pone.0138921" rel="noopener" target="_blank">https://doi.org/10.1371/journal.pone.0138921</a></li>
+            <li id="ref-6">Hillebrand S, Gast KB, de Mutsert R, Swenne CA, Jukema JW, Middeldorp S, Rosendaal FR, Dekkers OM. Heart rate variability and first cardiovascular event in populations without known cardiovascular disease: meta-analysis and dose-response meta-regression. <em>Europace</em>. 2013;15(5):742–749. <a href="https://doi.org/10.1093/europace/eus341" rel="noopener" target="_blank">https://doi.org/10.1093/europace/eus341</a></li>
+            <li id="ref-7">Cao R, Azimi I, Sarhaddi F, Niela-Vilen H, Axelin A, Liljeberg P, Rahmani AM. Accuracy Assessment of Oura Ring Nocturnal Heart Rate and Heart Rate Variability in Comparison With Electrocardiography in Time and Frequency Domains: Comprehensive Analysis. <em>Journal of Medical Internet Research</em>. 2022;24(1):e27487. <a href="https://doi.org/10.2196/27487" rel="noopener" target="_blank">https://doi.org/10.2196/27487</a></li>
+          </ol>
+        </div>
+
+        <p class="article-disclaimer">This article is for general education and is not medical advice. Consumer wearables estimate signals such as sleep stages and HRV; they do not diagnose medical conditions. Talk to a qualified clinician about symptoms, and before changing any prescribed treatment.</p>
+      </div>
+
+      <nav class="article-related" aria-labelledby="related-title">
+        <h2 class="article-related__title" id="related-title">Keep reading</h2>
+        <ul class="article-related__list">
+          <li><a href="/blog/what-is-heart-rate-variability/"><small>HRV &amp; Cardiovascular Health</small>What Is Heart Rate Variability, and What Does It Actually Measure?</a></li>
+          <li><a href="/blog/what-is-a-good-hrv-by-age/"><small>HRV &amp; Cardiovascular Health</small>What Is a Good HRV for Your Age?</a></li>
+          <li><a href="/blog/how-wearables-measure-heart-rate/"><small>Wearables &amp; Health Intelligence</small>How Do Wearables Measure Heart Rate?</a></li>
+        </ul>
+      </nav>
+    </article>
+  </main>
+  <load src="/_page-components/footer.html" />
+  <load src="/_page-components/email-subscribe-dialog.html" />
+  <script type="module" src="/scripts/index.js"></script>
+</body>
+
+</html>

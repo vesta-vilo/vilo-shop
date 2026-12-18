@@ -588,12 +588,13 @@
       "primary_query": "What Is the Difference Between Acute and Chronic Stress?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 4,
       "scheduled_for": "2027-01-02",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/acute-vs-chronic-stress.jpg"
     },
     {
       "article_id": "VILO-HRV-032",
@@ -605,12 +606,13 @@
       "primary_query": "RMSSD vs SDNN: Which HRV Number Is Your Wearable Showing?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 4,
       "scheduled_for": "2027-01-03",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/rmssd-vs-sdnn.jpg"
     },
     {
       "article_id": "VILO-REC-033",
@@ -622,12 +624,13 @@
       "primary_query": "How Does Sleep Affect Muscle Recovery?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 4,
       "scheduled_for": "2027-01-05",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/how-sleep-affects-muscle-recovery.jpg"
     },
     {
       "article_id": "VILO-WH-034",
@@ -639,12 +642,13 @@
       "primary_query": "How Does Perimenopause Affect Sleep?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 4,
       "scheduled_for": "2027-01-06",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/how-perimenopause-affects-sleep.jpg"
     },
     {
       "article_id": "VILO-CIR-035",
@@ -656,12 +660,13 @@
       "primary_query": "How Much Morning Light Does Your Body Clock Need?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 4,
       "scheduled_for": "2027-01-08",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/morning-light-and-circadian-rhythm.jpg"
     },
     {
       "article_id": "VILO-SLP-036",
@@ -673,12 +678,13 @@
       "primary_query": "How Much Sleep Do Adults Actually Need?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 4,
       "scheduled_for": "2027-01-09",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/how-much-sleep-do-adults-need.jpg"
     },
     {
       "article_id": "VILO-STR-037",
@@ -690,12 +696,13 @@
       "primary_query": "How Does Stress Affect Sleep?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 4,
       "scheduled_for": "2027-01-11",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/how-stress-affects-sleep.jpg"
     },
     {
       "article_id": "VILO-HRV-038",
@@ -707,12 +714,13 @@
       "primary_query": "Why Is My HRV Different Every Day?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 4,
       "scheduled_for": "2027-01-12",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/why-does-my-hrv-change-every-day.jpg"
     },
     {
       "article_id": "VILO-DSR-039",
@@ -724,12 +732,13 @@
       "primary_query": "How Much Deep Sleep Do You Need?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 4,
       "scheduled_for": "2027-01-14",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/how-much-deep-sleep-do-you-need.jpg"
     },
     {
       "article_id": "VILO-REC-040",
@@ -741,12 +750,13 @@
       "primary_query": "Why Is My Resting Heart Rate Higher the Day After a Workout?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 4,
       "scheduled_for": "2027-01-15",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/why-is-my-resting-heart-rate-higher-after-a-workout.jpg"
     },
     {
       "article_id": "VILO-SLP-041",
