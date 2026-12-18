@@ -516,8 +516,8 @@
     "notes": "Published on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
   },
   "created_at": "2026-12-15",
-  "updated_at": "2026-12-15",
-  "published_at": "2026-12-15",
+  "updated_at": "2026-12-16",
+  "published_at": "2026-12-02",
   "content_hash": "ae046ca6bb8a744f6dc74740b5260bfcdd789ab23c842b6c8346f60bed9571af",
   "versions": [
     {
@@ -530,5 +530,7 @@
       "approval_status": "Owner-approved; scientific review pending"
     }
   ],
-  "cover_image": "/images/blog/how-the-menstrual-cycle-affects-sleep.jpg"
+  "cover_image": "/images/blog/how-the-menstrual-cycle-affects-sleep.jpg",
+  "first_deployed_at": "2026-12-15",
+  "date_note": "Publication date set by the site owner on 2026-12-17; the page first went live on 2026-12-15."
 }

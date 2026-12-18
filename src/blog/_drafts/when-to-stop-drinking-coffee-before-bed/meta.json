@@ -411,8 +411,8 @@
     "qa_pass": "2026-12-15: flagged claims re-checked; half-life range removed, two dosing steps corrected to tested or modelled values, decaf statement labelled as inference."
   },
   "created_at": "2026-12-15",
-  "updated_at": "2026-12-15",
-  "published_at": "2026-12-15",
+  "updated_at": "2026-12-16",
+  "published_at": "2026-11-04",
   "content_hash": "d06dcc02cd183967f552ad227397fb7e5a0a3f7da29a9e1905a61851a1d99a0d",
   "versions": [
     {
@@ -432,5 +432,7 @@
     "scientific_reviewer": null,
     "notes": "Published on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
   },
-  "cover_image": "/images/blog/when-to-stop-drinking-coffee-before-bed.jpg"
+  "cover_image": "/images/blog/when-to-stop-drinking-coffee-before-bed.jpg",
+  "first_deployed_at": "2026-12-15",
+  "date_note": "Publication date set by the site owner on 2026-12-17; the page first went live on 2026-12-15."
 }

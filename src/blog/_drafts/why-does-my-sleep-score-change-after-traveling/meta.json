@@ -594,8 +594,8 @@
     "notes": "Published on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
   },
   "created_at": "2026-12-15",
-  "updated_at": "2026-12-15",
-  "published_at": "2026-12-15",
+  "updated_at": "2026-12-16",
+  "published_at": "2026-12-06",
   "content_hash": "b254bf1bbd1156284c2b7b781c6972210d0241779f32c0accf3345ba616c4205",
   "content_hash_algorithm": "sha256 of article.md",
   "versions": [
@@ -609,5 +609,7 @@
       "approval_status": "Owner-approved; scientific review pending"
     }
   ],
-  "cover_image": "/images/blog/why-does-my-sleep-score-change-after-traveling.jpg"
+  "cover_image": "/images/blog/why-does-my-sleep-score-change-after-traveling.jpg",
+  "first_deployed_at": "2026-12-15",
+  "date_note": "Publication date set by the site owner on 2026-12-17; the page first went live on 2026-12-15."
 }

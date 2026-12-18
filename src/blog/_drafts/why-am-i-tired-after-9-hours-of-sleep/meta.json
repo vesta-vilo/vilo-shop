@@ -461,8 +461,8 @@
     ]
   },
   "created_at": "2026-12-15",
-  "updated_at": "2026-12-15",
-  "published_at": "2026-12-15",
+  "updated_at": "2026-12-16",
+  "published_at": "2026-11-10",
   "content_hash": "c581e625d6133bff734236f57b96decf437c27e63407792caf21b4c41ddd725a",
   "content_hash_algorithm": "sha256 of article.md",
   "versions": [
@@ -483,5 +483,7 @@
     "scientific_reviewer": null,
     "notes": "Published on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
   },
-  "cover_image": "/images/blog/why-am-i-tired-after-9-hours-of-sleep.jpg"
+  "cover_image": "/images/blog/why-am-i-tired-after-9-hours-of-sleep.jpg",
+  "first_deployed_at": "2026-12-15",
+  "date_note": "Publication date set by the site owner on 2026-12-17; the page first went live on 2026-12-15."
 }

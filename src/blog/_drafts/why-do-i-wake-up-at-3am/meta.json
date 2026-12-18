@@ -470,8 +470,8 @@
     "notes": "Published on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
   },
   "created_at": "2026-12-15",
-  "updated_at": "2026-12-15",
-  "published_at": "2026-12-15",
+  "updated_at": "2026-12-16",
+  "published_at": "2026-10-19",
   "content_hash": "dc7466b039d7db72ddf910b133a5982e17bf41ed24d25bda80fb2403ba032467",
   "versions": [
     {
@@ -484,5 +484,7 @@
       "approval_status": "Owner-approved; scientific review pending"
     }
   ],
-  "cover_image": "/images/blog/why-do-i-wake-up-at-3am.jpg"
+  "cover_image": "/images/blog/why-do-i-wake-up-at-3am.jpg",
+  "first_deployed_at": "2026-12-15",
+  "date_note": "Publication date set by the site owner on 2026-12-17; the page first went live on 2026-12-15."
 }

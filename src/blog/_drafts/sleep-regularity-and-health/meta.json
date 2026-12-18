@@ -554,8 +554,8 @@
     "notes": "Published on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
   },
   "created_at": "2026-12-15",
-  "updated_at": "2026-12-15",
-  "published_at": "2026-12-15",
+  "updated_at": "2026-12-16",
+  "published_at": "2026-12-09",
   "content_hash": "c19d24a98240da4eb19c884e0eb1b333548eb579a95cb74160401d7b5a67c12c",
   "versions": [
     {
@@ -568,5 +568,7 @@
       "approval_status": "Owner-approved; scientific review pending"
     }
   ],
-  "cover_image": "/images/blog/sleep-regularity-and-health.jpg"
+  "cover_image": "/images/blog/sleep-regularity-and-health.jpg",
+  "first_deployed_at": "2026-12-15",
+  "date_note": "Publication date set by the site owner on 2026-12-17; the page first went live on 2026-12-15."
 }

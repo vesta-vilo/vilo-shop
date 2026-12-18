@@ -512,8 +512,8 @@
     }
   },
   "created_at": "2026-12-15",
-  "updated_at": "2026-12-15",
-  "published_at": "2026-12-15",
+  "updated_at": "2026-12-16",
+  "published_at": "2026-12-12",
   "content_hash": "b26b3da2113bc6762897d627d05baf1d55ff6d93338a136b0c33d77d6f3cdfe0",
   "versions": [
     {
@@ -557,5 +557,7 @@
     "scientific_reviewer": null,
     "notes": "Published on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
   },
-  "cover_image": "/images/blog/why-is-my-hrv-low-when-i-dont-feel-stressed.jpg"
+  "cover_image": "/images/blog/why-is-my-hrv-low-when-i-dont-feel-stressed.jpg",
+  "first_deployed_at": "2026-12-15",
+  "date_note": "Publication date set by the site owner on 2026-12-17; the page first went live on 2026-12-15."
 }

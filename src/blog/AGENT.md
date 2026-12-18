@@ -92,47 +92,65 @@ measured research and performance data.
 
 ## 3. Publishing a draft (human-approved only)
 
-Do this only when `meta.json` shows `publication_status: "APPROVED_FOR_PUBLISHING"` with a
-named human in `approval.approved_by`. An agent may carry out these steps; it may not set that
-status.
+Publishing is done by `tools/blog-sync.mjs`, never by hand-copying files.
 
-1. Copy `_drafts/<slug>/article.html` to `src/blog/<slug>/index.html`. Fill the published and
-   updated dates (visible text, `datetime` attributes, Open Graph tags and JSON-LD).
-2. Check every internal link points to a page that is already public. Remove or hold links to
-   articles that are still drafts.
-3. Add the card from `card.html` at the top of the grid in `src/blog/index.html`, between the
-   `BLOG-CARDS:START` and `BLOG-CARDS:END` comments (newest first):
+**Approving and scheduling.** When a human approves a draft, set, in both the draft's
+`meta.json` and its `registry.json` entry: `publication_status: "SCHEDULED"`, a
+`scheduled_for` date (`YYYY-MM-DD`), and in `meta.json` the `approval` record naming the person.
+An agent may make these edits when a person has told it to; it may not decide to. To pull an
+article from the schedule, set its registry status to `HOLD`.
 
-   ```html
-   <a class="blog-post-card" href="/blog/<slug>/" data-pillar="<pillar-key>">
-     <div class="blog-post-content">
-       <p class="blog-card-meta">
-         <span class="blog-tag">Pillar name</span>
-         <time datetime="2027-01-04">January 4, 2027</time>
-       </p>
-       <h3 class="blog-post-title">Article title</h3>
-       <p class="blog-post-excerpt">One or two sentences that answer the question.</p>
-       <span class="blog-read-link">Read article <span aria-hidden="true">→</span></span>
-     </div>
-   </a>
-   ```
+**What the script does** (`node tools/blog-sync.mjs [YYYY-MM-DD]`, default: today in
+US Pacific time):
 
-   The card and the article page both use the article's cover, `/images/blog/<slug>.jpg`
-   (a `.blog-post-image` block before `.blog-post-content` on the card, an `.article-cover`
-   image above the article body, plus `og:image` and the JSON-LD `image`). Covers are
-   generative art, one sketch per pillar, rendered by `tools/blog-covers/render.sh` from
-   sketches adapted from Kjetil Golid's MIT-licensed p5ycho (generated.space). Render the
-   cover for a new article with that script; set `cover_seed` on its registry entry to pick
-   a different variation. Do not use stock or AI-generated images that imply clinical
-   settings or people who do not exist.
-4. Update the article's entry in `registry.json` (`publication_status: "PUBLISHED"`,
-   `published_at`, `updated_at`, `content_hash`).
-5. Run the build and look at the page at mobile and desktop widths.
-6. The sitemap picks the new URL up on the next build (section 13.4).
+1. Every `SCHEDULED` article whose `scheduled_for` has arrived becomes `PUBLISHED`, with
+   `published_at` and `updated_at` set to that date. An article is held back, with a line in
+   the output, if a draft file or its cover image is missing or if it links to a `/blog/`
+   page that is not live.
+2. The page of every `PUBLISHED` guide article, `src/blog/<slug>/index.html`, is rebuilt from
+   `_drafts/<slug>/article.html` with the registry dates filled in (visible text, `datetime`
+   attributes, Open Graph tags, JSON-LD). So the draft's `article.html` stays the source of
+   the page: edit the draft and run the script, do not edit the page.
+3. The card block in `src/blog/index.html`, between the `BLOG-CARDS:START` and
+   `BLOG-CARDS:END` comments, is rebuilt from each article's `card.html`, newest first.
 
-Structured data: the template ships `BlogPosting` JSON-LD with Vilo as the organization author.
-Name a person as author, or add `reviewedBy`, only when that person is real, did the work and
-agreed to be named. Never add ratings, endorsements or claims the page does not show.
+The script is idempotent. An article goes live when the script has run on or after its date
+and the result is on `main`: run it, commit `src/blog`, and push. The sitemap is regenerated
+on each build (section 13.4).
+
+**Card markup** (`_drafts/<slug>/card.html`):
+
+```html
+<a class="blog-post-card" href="/blog/<slug>/" data-pillar="<pillar-key>">
+  <div class="blog-post-image">
+    <img src="/images/blog/<slug>.jpg" alt="" width="1200" height="750" loading="lazy" decoding="async">
+  </div>
+  <div class="blog-post-content">
+    <p class="blog-card-meta">
+      <span class="blog-tag">Pillar name</span>
+      <time datetime="{{PUBLISHED_DATE}}">{{PUBLISHED_HUMAN}}</time>
+    </p>
+    <h3 class="blog-post-title">Article title</h3>
+    <p class="blog-post-excerpt">One or two sentences that answer the question.</p>
+    <span class="blog-read-link">Read article <span aria-hidden="true">→</span></span>
+  </div>
+</a>
+```
+
+**Covers.** The card and the article page both use `/images/blog/<slug>.jpg` (also the
+`og:image` and JSON-LD `image`). Covers are generative art, one sketch per pillar, rendered
+by `tools/blog-covers/render.sh` from sketches adapted from Kjetil Golid's MIT-licensed
+p5ycho (generated.space). Render the cover before the article's date; set `cover_seed` on
+the registry entry to pick a different variation. Do not use stock or AI-generated images
+that imply clinical settings or people who do not exist.
+
+**Dates.** `published_at` is the date shown as "Published". `updated_at` is shown as
+"Updated" when it differs. `first_deployed_at`, where present, records when the page really
+first went live if the owner chose a different publication date.
+
+**Structured data.** The template ships `BlogPosting` JSON-LD with Vilo as the organization
+author. Name a person as author, or add `reviewedBy`, only when that person is real, did the
+work and agreed to be named. Never add ratings, endorsements or claims the page does not show.
 
 ## 4. Mission and strategy
 
@@ -378,8 +396,9 @@ cannibalization. Link only to articles that exist in `registry.json`.
 | F. Publishing Status | `meta.json` → `publication_status` |
 
 Publishing statuses, in order: `RESEARCH_REQUIRED`, `DRAFT_READY`, `EDITORIAL_REVIEW`,
-`SCIENTIFIC_REVIEW`, `APPROVED_FOR_PUBLISHING`, then `PUBLISHED` once the page is live.
-Agents set only the first two.
+`SCIENTIFIC_REVIEW`, `APPROVED_FOR_PUBLISHING`, `SCHEDULED` (approved, waiting for its
+`scheduled_for` date), then `PUBLISHED` once the page is live. A drafting agent sets only the
+first two. `HOLD` takes an article out of the schedule until someone sets it back.
 
 ## 9. Evidence quality control
 
@@ -529,3 +548,50 @@ Every verified research asset should be reusable across Vilo:
 One verified asset can feed website articles, in-app education, Vibes Agent knowledge, Signal
 Cards, Tiny Hacks, health explainers and interactive tools. Keep briefs and citation ledgers
 clean enough that another team can reuse them without redoing the research.
+
+## 15. Brief for a drafting agent
+
+When you are asked to draft one article by its `article_id`, do exactly this.
+
+1. Read this whole file, `src/blog/_template/article.html`, and `src/blog/registry.json`. Find
+   your entry in the registry: it gives your slug, working title, pillar, cluster, format and
+   `scheduled_for` date. You may sharpen the title; you may not change the slug, pillar or
+   format.
+2. Find the two to four registry entries closest to your topic. Where a draft exists
+   (`src/blog/_drafts/<slug>/article.md`), read it, so you link to it instead of repeating it
+   and stay consistent with the facts and figures it states. Never edit another article.
+3. Research on the live web before writing (section 8.1). Load `WebSearch` and `WebFetch` with
+   `ToolSearch` if they are deferred. Known obstacles: reddit.com blocks these tools (try once,
+   then use another public forum as anecdote or record the gap); PubMed pages often block
+   fetchers, while PMC full text, Europe PMC and the NCBI E-utilities API usually work. Open
+   every source you cite. With no working web access, write only `brief.md` saying so, set
+   `RESEARCH_REQUIRED`, and stop.
+4. Write the six outputs of section 8.9 into `src/blog/_drafts/<slug>/` and nowhere else:
+   `brief.md`, `article.md`, `article.html`, `card.html`, `meta.json`.
+   - `article.html` is the template filled in. Keep its structure and classes. Leave the six
+     date placeholders (`{{PUBLISHED_ISO}}`, `{{UPDATED_ISO}}`, `{{PUBLISHED_DATE}}`,
+     `{{PUBLISHED_HUMAN}}`, `{{UPDATED_DATE}}`, `{{UPDATED_HUMAN}}`) untouched; fill every other
+     placeholder; remove the template's top comment and unused example blocks. Keep the cover
+     image, `og:image` and JSON-LD `image` lines pointing at `/images/blog/<slug>.jpg`.
+   - `card.html` is the index card from section 3, with the cover image block and the two
+     date placeholders in its `<time>`.
+   - `meta.json` carries the fields of section 13.1, with `quality_report.total` numeric,
+     `quality_report.evidence_check` and `safety_check` as `"pass"` or `"fail"`, every ledger
+     row `Pending` with `reviewer: null`, every `approval` field `null`, `created_at` today,
+     and `content_hash` the SHA-256 of the final `article.md`.
+   - Internal links (in the body and in "Keep reading"): two to four, only to registry
+     articles that are already `PUBLISHED` or whose `scheduled_for` date is earlier than
+     yours, as `/blog/<slug>/`. A link to a page that is not live yet would be broken.
+5. Run your own evidence QA before you finish. Go back to each source and check every figure,
+   unit, sample size and quotation against the source's own text or tables, not a tool's
+   summary. Confirm it, or correct it, or state the finding qualitatively without the number,
+   or label it in the text as an inference or estimate, or delete it. Attribute a figure to
+   the review that reports it when you could not open the primary study. Do not leave a
+   figure you believe may be wrong. Record what you checked in the ledger notes.
+6. Set `publication_status` to `DRAFT_READY` only if both checks pass; otherwise leave
+   `RESEARCH_REQUIRED` and say why in `brief.md`.
+7. Do not edit `registry.json`, `index.html` or any file outside your draft folder, and do not
+   run git commands.
+
+Final reply, under 70 words: status, body word count, number of sources (full text / abstract
+only), self-assessed score, and at most two claims a human reviewer should look at first.

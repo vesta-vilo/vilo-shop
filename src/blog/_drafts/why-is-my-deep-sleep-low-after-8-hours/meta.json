@@ -658,8 +658,8 @@
     "notes": "Published on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
   },
   "created_at": "2026-12-15",
-  "updated_at": "2026-12-15",
-  "published_at": "2026-12-15",
+  "updated_at": "2026-12-16",
+  "published_at": "2026-11-17",
   "content_hash": "1188a192ad38a02e1835081c2c87d20fc0f215f94c4dac47a27a5a4b57f412f0",
   "content_hash_algorithm": "sha256 of article.md",
   "versions": [
@@ -673,5 +673,7 @@
       "approval_status": "Owner-approved; scientific review pending"
     }
   ],
-  "cover_image": "/images/blog/why-is-my-deep-sleep-low-after-8-hours.jpg"
+  "cover_image": "/images/blog/why-is-my-deep-sleep-low-after-8-hours.jpg",
+  "first_deployed_at": "2026-12-15",
+  "date_note": "Publication date set by the site owner on 2026-12-17; the page first went live on 2026-12-15."
 }

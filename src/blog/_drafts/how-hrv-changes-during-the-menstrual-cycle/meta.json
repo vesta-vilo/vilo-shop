@@ -397,8 +397,8 @@
     "notes": "Published on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
   },
   "created_at": "2026-12-15",
-  "updated_at": "2026-12-15",
-  "published_at": "2026-12-15",
+  "updated_at": "2026-12-16",
+  "published_at": "2026-11-01",
   "content_hash": "bcefaa5c05ede41dce079e114af7159fb8ef5172e69994045d57ff9d3bcae286",
   "versions": [
     {
@@ -411,5 +411,7 @@
       "approval_status": "Owner-approved; scientific review pending"
     }
   ],
-  "cover_image": "/images/blog/how-hrv-changes-during-the-menstrual-cycle.jpg"
+  "cover_image": "/images/blog/how-hrv-changes-during-the-menstrual-cycle.jpg",
+  "first_deployed_at": "2026-12-15",
+  "date_note": "Publication date set by the site owner on 2026-12-17; the page first went live on 2026-12-15."
 }

@@ -476,8 +476,8 @@
     ]
   },
   "created_at": "2026-12-15",
-  "updated_at": "2026-12-15",
-  "published_at": "2026-12-15",
+  "updated_at": "2026-12-16",
+  "published_at": "2026-11-26",
   "content_hash": "381f7377582699bd404b9d7794d807fef944babe9a39df1e923decdc90911d3b",
   "versions": [
     {
@@ -497,5 +497,7 @@
     "scientific_reviewer": null,
     "notes": "Published on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
   },
-  "cover_image": "/images/blog/slow-breathing-and-stress.jpg"
+  "cover_image": "/images/blog/slow-breathing-and-stress.jpg",
+  "first_deployed_at": "2026-12-15",
+  "date_note": "Publication date set by the site owner on 2026-12-17; the page first went live on 2026-12-15."
 }

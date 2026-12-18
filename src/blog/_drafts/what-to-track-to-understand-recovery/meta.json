@@ -531,7 +531,7 @@
     "notes": "Published on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
   },
   "created_at": "2026-12-15",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "published_at": "2026-12-15",
   "content_hash": "b4e0515b9f9504ef6dbe6256b1185f8e83636c6ddc6307ab9b2fe5be7a80172b",
   "versions": [
@@ -545,5 +545,7 @@
       "approval_status": "Owner-approved; scientific review pending"
     }
   ],
-  "cover_image": "/images/blog/what-to-track-to-understand-recovery.jpg"
+  "cover_image": "/images/blog/what-to-track-to-understand-recovery.jpg",
+  "first_deployed_at": "2026-12-15",
+  "date_note": "Publication date set by the site owner on 2026-12-17; the page first went live on 2026-12-15."
 }

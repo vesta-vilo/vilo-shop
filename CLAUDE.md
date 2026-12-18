@@ -162,7 +162,7 @@ Reference: `src/styles/components/media-icons.css`, `src/_page-components/SECTIO
 
 ### Blog (`src/blog/`)
 
-`src/blog/AGENT.md` is the playbook for planning, researching, writing and publishing blog articles (Vilo GEO & Content Growth System). Read it before touching an article. Drafts live in `src/blog/_drafts/<slug>/` and the page template in `src/blog/_template/article.html`; neither is built because no file there is named `index.html` — keep it that way. An article becomes public only as `src/blog/<slug>/index.html`, after human approval. `src/blog/registry.json` lists every article and its status. The index (`src/blog/index.html`) has a featured card, a "Latest articles" grid that stays hidden until it holds a `.blog-post-card`, and a topic filter (`blog-filter.js`, gated on `.js-blog-filter`) keyed by `data-pillar`.
+`src/blog/AGENT.md` is the playbook for planning, researching, writing and publishing blog articles (Vilo GEO & Content Growth System). Read it before touching an article. Drafts live in `src/blog/_drafts/<slug>/` and the page template in `src/blog/_template/article.html`; neither is built because no file there is named `index.html` — keep it that way. An article becomes public only as `src/blog/<slug>/index.html`, which `tools/blog-sync.mjs` generates from the draft once the article is approved and its `scheduled_for` date has arrived; edit the draft, not the generated page. `src/blog/registry.json` lists every article and its status. The index (`src/blog/index.html`) has a featured card, a "Latest articles" grid that stays hidden until it holds a `.blog-post-card`, and a topic filter (`blog-filter.js`, gated on `.js-blog-filter`) keyed by `data-pillar`.
 
 ### Assets
 

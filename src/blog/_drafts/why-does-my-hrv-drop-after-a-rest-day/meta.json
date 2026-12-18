@@ -417,8 +417,8 @@
     "notes": "Published on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
   },
   "created_at": "2026-12-15",
-  "updated_at": "2026-12-15",
-  "published_at": "2026-12-15",
+  "updated_at": "2026-12-16",
+  "published_at": "2026-11-20",
   "content_hash": "0f33d3427d7fdb99b1c6a80b322551b185744eb3bbe18078f9cdb1fc240e6476",
   "versions": [
     {
@@ -431,5 +431,7 @@
       "approval_status": "Owner-approved; scientific review pending"
     }
   ],
-  "cover_image": "/images/blog/why-does-my-hrv-drop-after-a-rest-day.jpg"
+  "cover_image": "/images/blog/why-does-my-hrv-drop-after-a-rest-day.jpg",
+  "first_deployed_at": "2026-12-15",
+  "date_note": "Publication date set by the site owner on 2026-12-17; the page first went live on 2026-12-15."
 }
