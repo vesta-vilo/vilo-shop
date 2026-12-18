@@ -1,0 +1,651 @@
+{
+  "article_id": "VILO-DSR-079",
+  "title": "Why Do I Remember My Dreams Some Nights and Not Others?",
+  "slug": "why-do-i-remember-dreams-some-nights",
+  "meta_title": "Why Do I Remember My Dreams Some Nights and Not Others?",
+  "meta_description": "You likely dream every night. Whether you remember one depends on sleep length, how you woke and your first minute awake. Here is what the research shows.",
+  "category": "deep-sleep-rem",
+  "pillar": "deep-sleep-rem",
+  "cluster": "Dreaming",
+  "format": "real-world-signal",
+  "primary_query": "Why Do I Remember My Dreams Some Nights and Not Others?",
+  "secondary_queries": [
+    "why don't I remember my dreams",
+    "does remembering dreams mean bad sleep",
+    "do you dream every night",
+    "does an alarm make you forget your dreams",
+    "does not remembering dreams mean no REM sleep"
+  ],
+  "research_brief": "src/blog/_drafts/why-do-i-remember-dreams-some-nights/brief.md",
+  "body_markdown": "src/blog/_drafts/why-do-i-remember-dreams-some-nights/article.md",
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "sources": [
+    {
+      "source_id": 1,
+      "authors": "Elce V, Bergamo D, Bontempi G, Pedreschi B, Bellesi M, Handjaras G, Bernardi G",
+      "title": "The individual determinants of morning dream recall",
+      "journal": "Communications Psychology",
+      "year": 2025,
+      "citation": "2025;3(1):25",
+      "url": "https://doi.org/10.1038/s44271-025-00191-z",
+      "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11836467&retmode=xml",
+      "evidence_type": "cohort (prospective observational, 15 days at home)",
+      "sample_size": "204 analysed of 217 enrolled; 2,900 morning reports; EEG headband subsample 42 (37 in the REM analysis)",
+      "access": "full text",
+      "notes": "PMC11836467 XML text-extracted and read directly, including Results and Tables 1-6. Healthy Italian adults 18-70 sleeping 6-8 h; actigraphy and a consumer-grade EEG headband, not PSG; broad definition of 'dream' and voice reports raise recall rates versus other studies (authors' limitation). Funded by the Bial Foundation."
+    },
+    {
+      "source_id": 2,
+      "authors": "National Institute of Neurological Disorders and Stroke",
+      "title": "Brain Basics: Understanding Sleep",
+      "journal": "NINDS, National Institutes of Health",
+      "year": 2025,
+      "citation": "Last reviewed February 25, 2025",
+      "url": "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep",
+      "read_at": "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep",
+      "evidence_type": "guideline (official public education)",
+      "sample_size": null,
+      "access": "full text",
+      "notes": "Page downloaded and read directly (the page-summary tool got HTTP 403; a direct download worked). Educational summary; gives no source for the two-hours figure."
+    },
+    {
+      "source_id": 3,
+      "authors": "Stucky B",
+      "title": "We are the Sensors of Consciousness! A Review and Analysis on How Awakenings During Sleep Influence Dream Recall",
+      "journal": "Nature and Science of Sleep",
+      "year": 2025,
+      "citation": "2025;17:709-729",
+      "url": "https://doi.org/10.2147/NSS.S506461",
+      "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12053782&retmode=xml",
+      "evidence_type": "review with quantitative analysis of 69 awakening studies (not a registered systematic review)",
+      "sample_size": "69 studies (2000-2024)",
+      "access": "full text",
+      "notes": "PMC12053782 XML text-extracted and read directly. Single author. 91% of the studies were in laboratories; averages are study-level means; the name-vs-alarm contrast had corrected p = 0.046."
+    },
+    {
+      "source_id": 4,
+      "authors": "Schredl M, Fulda S",
+      "title": "Dream recall and sleep duration: state or trait factor",
+      "journal": "Perceptual and Motor Skills",
+      "year": 2005,
+      "citation": "2005;101(2):613-616",
+      "url": "https://doi.org/10.2466/pms.101.2.613-616",
+      "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=16383098&rettype=abstract&retmode=text",
+      "evidence_type": "observational (diary study)",
+      "sample_size": "196",
+      "access": "abstract only",
+      "notes": "PMID 16383098. Abstract gives no effect size and does not state the direction in words; used only for 'related to'."
+    },
+    {
+      "source_id": 5,
+      "authors": "Eichenlaub JB, Bertrand O, Morlet D, Ruby P",
+      "title": "Brain reactivity differentiates subjects with high and low dream recall frequencies during both sleep and wakefulness",
+      "journal": "Cerebral Cortex",
+      "year": 2014,
+      "citation": "2014;24(5):1206-1215",
+      "url": "https://doi.org/10.1093/cercor/bhs388",
+      "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=23283685&rettype=abstract&retmode=text",
+      "evidence_type": "experimental (between-groups laboratory study)",
+      "sample_size": "36 (18 high recallers, 18 low recallers)",
+      "access": "abstract only",
+      "notes": "PMID 23283685. The awake-time figures are not in the abstract; they were read in source 6, which reproduces this study's sleep table."
+    },
+    {
+      "source_id": 6,
+      "authors": "Vallat R, Lajnef T, Eichenlaub JB, Berthomier C, Jerbi K, Morlet D, Ruby PM",
+      "title": "Increased Evoked Potentials to Arousing Auditory Stimuli during Sleep: Implication for the Understanding of Dream Recall",
+      "journal": "Frontiers in Human Neuroscience",
+      "year": 2017,
+      "citation": "2017;11:132",
+      "url": "https://doi.org/10.3389/fnhum.2017.00132",
+      "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5360011&retmode=xml",
+      "evidence_type": "experimental (reanalysis of the source 5 laboratory data)",
+      "sample_size": "36 (18 high recallers, 18 low recallers)",
+      "access": "full text",
+      "notes": "PMC5360011 XML text-extracted and read directly, including Table 1. One lab night with sounds presented during sleep; young healthy adults; the two-minute threshold is the authors' proposal."
+    },
+    {
+      "source_id": 7,
+      "authors": "Tribl GG, Wetter TC, Schredl M",
+      "title": "Dreaming under antidepressants: a systematic review on evidence in depressive patients and healthy volunteers",
+      "journal": "Sleep Medicine Reviews",
+      "year": 2013,
+      "citation": "2013;17(2):133-142",
+      "url": "https://doi.org/10.1016/j.smrv.2012.05.001",
+      "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=22800769&rettype=abstract&retmode=text",
+      "evidence_type": "systematic review",
+      "sample_size": "21 clinical studies and 25 case reports",
+      "access": "abstract only",
+      "notes": "PMID 22800769. Literature to August 2010; the authors call the evidence scarce."
+    },
+    {
+      "source_id": 8,
+      "authors": "Robbins R, Weaver MD, Sullivan JP, Quan SF, Gilmore K, Shaw S, Benz A, Qadri S, Barger LK, Czeisler CA, Duffy JF",
+      "title": "Accuracy of Three Commercial Wearable Devices for Sleep Tracking in Healthy Adults",
+      "journal": "Sensors (Basel)",
+      "year": 2024,
+      "citation": "2024;24(20):6532",
+      "url": "https://doi.org/10.3390/s24206532",
+      "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11511193&retmode=xml",
+      "evidence_type": "experimental (device validation vs PSG)",
+      "sample_size": "35",
+      "access": "full text",
+      "notes": "PMC11511193 XML text-extracted and read directly. Funded by Oura Ring Inc. One night, healthy adults. Devices are not named in the article."
+    },
+    {
+      "source_id": 9,
+      "authors": "MedlinePlus",
+      "title": "Nightmares",
+      "journal": "National Library of Medicine, National Institutes of Health",
+      "year": 2026,
+      "citation": "Review date May 15, 2026",
+      "url": "https://medlineplus.gov/ency/article/003209.htm",
+      "read_at": "https://medlineplus.gov/ency/article/003209.htm",
+      "evidence_type": "guideline (official health reference)",
+      "sample_size": null,
+      "access": "full text",
+      "notes": "Page downloaded and read directly. A.D.A.M. Medical Encyclopedia content hosted by NLM."
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-DSR-079",
+      "claim": "In a study that collected 2,900 morning reports from 204 adults, people reported a dream on about 72% of mornings",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://doi.org/10.1038/s44271-025-00191-z"
+      ],
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed in Results: 204 participants, 2900 reports; CD + WD probability 0.72 ± 0.22."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-DSR-079",
+      "claim": "the nights that ended with a dream report were longer and lighter than the nights that did not",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://doi.org/10.1038/s44271-025-00191-z"
+      ],
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed: within-person comparison, 'long light sleep' (PC2) higher for CD + WD than ND, q < 0.001, |g| = 0.28. 'Longer and lighter' paraphrases the authors' label for an actigraphy principal component; it is not a direct minutes comparison."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-DSR-079",
+      "claim": "\"Everyone dreams.\" It estimates about two hours of dreaming a night, most of it not remembered, and notes that dreams can occur in all sleep stages but are usually most vivid in REM",
+      "source_id": [
+        2
+      ],
+      "url": [
+        "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep"
+      ],
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed against page text: 'Everyone dreams. You spend about two hours each night dreaming but may not remember most of your dreams.' and 'Dreams can be experienced in all stages of sleep but usually are most vivid in REM sleep.' The quotation is two words."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-DSR-079",
+      "claim": "A 2025 analysis of 69 such studies found that people recalled an experience after 83% of awakenings from REM sleep and 60% of awakenings from non-REM sleep, on average",
+      "source_id": [
+        3
+      ],
+      "url": [
+        "https://doi.org/10.2147/NSS.S506461"
+      ],
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed in Results: experiences with recall 83.4% in REM, 59.5% in NREM; rounded. Study-level averages, mostly laboratory awakenings."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-DSR-079",
+      "claim": "58% of morning reports contained a dream with content, 14% were \"white dreams\" ... and 28% were no dream at all",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://doi.org/10.1038/s44271-025-00191-z"
+      ],
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed: CD 0.58 ± 0.24, WD 0.14 ± 0.13, ND 0.28 ± 0.22 (mean per-participant proportions)."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-DSR-079",
+      "claim": "Those same people had guessed beforehand that they remembered fewer than three dreams a week; their recordings showed about five",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://doi.org/10.1038/s44271-025-00191-z"
+      ],
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed: self-reported recall 2.66 ± 2.29 per week vs 5.04 ± 1.54 from the diary. 'Guessed' = retrospective questionnaire item."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-DSR-079",
+      "claim": "Nights followed by a dream report scored higher on a pattern the authors call \"long light sleep\": more time asleep, with a smaller share of deep sleep. The effect was small. Fragmented sleep did not differ between dream and no-dream nights",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://doi.org/10.1038/s44271-025-00191-z"
+      ],
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed: PC2 labelled 'long, non-N3 sleep'; |g| = 0.28; PC1 (fragmentation) P = 0.101 uncorrected. The N3 link comes from the 42-person EEG subsample."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-DSR-079",
+      "claim": "An older diary study of 196 people, which we read as an abstract, also found that a person's own changes in sleep length were related to dream recall",
+      "source_id": [
+        4
+      ],
+      "url": [
+        "https://doi.org/10.2466/pms.101.2.613-616"
+      ],
+      "evidence_type": "observational",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY: 'intra-individual fluctuations in sleep duration were significantly related to dream recall'. Direction and size not stated in the abstract; the text says only 'related'."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-DSR-079",
+      "claim": "REM periods get longer later in the night ... as our inference, a longer night gives you more chances to wake out of a vivid dream",
+      "source_id": [
+        2
+      ],
+      "url": [
+        "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep"
+      ],
+      "evidence_type": "guideline plus writer's inference",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "NINDS: 'increasingly longer, deeper REM periods occurring later in the sleep session'. The second half is LABELLED AS OUR INFERENCE in the text."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-DSR-079",
+      "claim": "waking people by calling their name gave recall rates about 10 percentage points higher than waking them with an alarm, buzzer or tone",
+      "source_id": [
+        3
+      ],
+      "url": [
+        "https://doi.org/10.2147/NSS.S506461"
+      ],
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed: 'calling by name – alarm/buzzer/sound/tone (+10.1%, p = 0.046, d = 0.59)'. The text flags that these are lab awakenings."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-DSR-079",
+      "claim": "The author links this to interference",
+      "source_id": [
+        3
+      ],
+      "url": [
+        "https://doi.org/10.2147/NSS.S506461"
+      ],
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed in Discussion: 'in line with the interference hypothesis, stating that dream recall can be more difficult in the presence of distractors such as an alarm clock'. 'A jarring wake-up competes with a fragile memory' is the writer's paraphrase."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-DSR-079",
+      "claim": "The \"arousal-retrieval\" model is a hypothesis that a dream reaches long-term memory only if you wake up long enough afterward",
+      "source_id": [
+        5,
+        6
+      ],
+      "url": [
+        "https://doi.org/10.1093/cercor/bhs388",
+        "https://doi.org/10.3389/fnhum.2017.00132"
+      ],
+      "evidence_type": "hypothesis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed: source 5 abstract ('dream encoding depends on intrasleep wakefulness'); source 6 ('ISW is the enabling factor for dreams to be encoded in long term memory'). Labelled a hypothesis."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-DSR-079",
+      "claim": "18 people who often remembered dreams spent about 30 minutes awake during the night, against 14 minutes for 18 people who rarely did",
+      "source_id": [
+        5,
+        6
+      ],
+      "url": [
+        "https://doi.org/10.1093/cercor/bhs388",
+        "https://doi.org/10.3389/fnhum.2017.00132"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed in source 6 Table 1 (reproduced from source 5): WASO 30 ± 4 vs 14 ± 5 min; n = 18 per group. Read in source 6, not in the source 5 full text."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-DSR-079",
+      "claim": "Their awakenings averaged about two minutes against one, and the authors propose that roughly two minutes awake is needed for a dream to be stored",
+      "source_id": [
+        6
+      ],
+      "url": [
+        "https://doi.org/10.3389/fnhum.2017.00132"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed: 'average awakenings duration of 2 min vs. 1 min in HR vs. LR'; 'the minimum duration for an awakening to allow for memory encoding is approximately 2 min'. A proposal, worded as such."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-DSR-079",
+      "claim": "The home study found no such effect night to night",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://doi.org/10.1038/s44271-025-00191-z"
+      ],
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Refers to PC1 (sleep fragmentation), not significant between nights with and without a dream report, and not a significant between-person predictor either (Table 5, P = 0.156). A reviewer should confirm that actigraphic fragmentation is a fair proxy for intra-sleep wakefulness here."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-DSR-079",
+      "claim": "people who were more easily distracted on a standard attention test more often woke knowing they had dreamed but not what",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://doi.org/10.1038/s44271-025-00191-z"
+      ],
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed: Stroop-based vulnerability to interference predicted CD vs WD (Table 6, P = 0.0005); Discussion: 'individuals with a higher vulnerability to interference tend to more often forget the content of their dreams upon awakening'. A between-person association."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-DSR-079",
+      "claim": "The authors' reading is that turning off an alarm or thinking about the day ahead can displace the dream",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://doi.org/10.1038/s44271-025-00191-z"
+      ],
+      "evidence_type": "hypothesis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Discussion gives these as examples of situational and internal interference. Worded as the authors' reading."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-DSR-079",
+      "claim": "A systematic review of 21 clinical studies and 25 case reports found that antidepressants reduce how often dreams are recalled, most consistently for tricyclics, and that starting or stopping some of them can intensify dreaming",
+      "source_id": [
+        7
+      ],
+      "url": [
+        "https://doi.org/10.1016/j.smrv.2012.05.001"
+      ],
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY: 'decrease of dream recall frequency (DRF) under ADs ... rather consistent effect in tricyclic ADs and phenelzine, less consistently documented also for SSRIs/SNRIs'; 'Intake and even more withdrawal of SSRIs/SNRIs seem to intensify dreaming'. The text says only the abstract was read."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-DSR-079",
+      "claim": "The home study found more dream reports in people with a positive attitude toward dreams and in people prone to mind wandering",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://doi.org/10.1038/s44271-025-00191-z"
+      ],
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed: Table 5, attitude towards dreaming P < 0.0001, mind wandering P = 0.0002; associations, not causes."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-DSR-079",
+      "claim": "in one lab test of three devices in 35 healthy adults, funded by one of the device makers, agreement with the lab recording on each person's nightly REM total was rated poor",
+      "source_id": [
+        8
+      ],
+      "url": [
+        "https://doi.org/10.3390/s24206532"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed in full text: 35 participants; 'poor concordance in the cases of deep sleep and REM sleep'; 'This research was funded by Oura Ring Inc.'"
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-DSR-079",
+      "claim": "In the 37 home-study participants analyzed with an EEG headband, the link between REM share and reporting a dream did not survive statistical correction",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://doi.org/10.1038/s44271-025-00191-z"
+      ],
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed: N = 37, uncorrected P = 0.025, q = 0.125. An analysis of the last 2 h of sleep gave uncorrected P = 0.018; the article does not mention it. Headband staging, not PSG."
+    },
+    {
+      "claim_id": "C22",
+      "article_id": "VILO-DSR-079",
+      "claim": "MedlinePlus ... advises contacting a provider if you have nightmares more than once a week, if they keep you from a good night's rest or from daily activities for a long period, or if they began shortly after a new medicine, and not to stop that medicine before talking to your provider",
+      "source_id": [
+        9
+      ],
+      "url": [
+        "https://medlineplus.gov/ency/article/003209.htm"
+      ],
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed against the page's 'When to Contact a Medical Professional' section."
+    },
+    {
+      "claim_id": "C23",
+      "article_id": "VILO-DSR-079",
+      "claim": "Physically acting out dreams is another reason",
+      "source_id": [],
+      "url": [],
+      "evidence_type": "editorial safety advice",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "No citation here; the linked article VILO-DSR-027 cites the evidence on REM sleep behavior disorder."
+    },
+    {
+      "claim_id": "C24",
+      "article_id": "VILO-DSR-079",
+      "claim": "the study's authors say the direction of cause is an open question: interest may improve recall, or recall may create interest",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://doi.org/10.1038/s44271-025-00191-z"
+      ],
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed in Discussion: 'the causal relationship still represents an open question'."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-DSR-027",
+    "VILO-DSR-052",
+    "VILO-WEA-008",
+    "VILO-SLP-002"
+  ],
+  "parent_article": "VILO-DSR-027",
+  "sibling_article_ids": [
+    "VILO-DSR-052",
+    "VILO-WEA-008"
+  ],
+  "internal_links": [
+    {
+      "slug": "how-accurate-are-wearable-sleep-stages",
+      "url": "/blog/how-accurate-are-wearable-sleep-stages/",
+      "anchor": "how accurate wearable sleep stages are",
+      "placement": "body and Keep reading",
+      "relation": "sibling (measurement accuracy); PUBLISHED"
+    },
+    {
+      "slug": "why-is-my-rem-sleep-low",
+      "url": "/blog/why-is-my-rem-sleep-low/",
+      "anchor": "why your REM sleep might be low",
+      "placement": "body and Keep reading",
+      "relation": "sibling (REM estimate); SCHEDULED 2027-02-02"
+    },
+    {
+      "slug": "what-does-rem-sleep-do",
+      "url": "/blog/what-does-rem-sleep-do/",
+      "anchor": "what REM sleep does",
+      "placement": "body and Keep reading",
+      "relation": "parent (the dreaming stage; dream enactment); SCHEDULED 2026-12-27"
+    },
+    {
+      "slug": "why-do-i-wake-up-at-3am",
+      "url": "/blog/why-do-i-wake-up-at-3am/",
+      "anchor": "why you wake at 3 AM",
+      "placement": "body and Keep reading",
+      "relation": "related (night wakings); PUBLISHED"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does not remembering my dreams mean I didn't get REM sleep?",
+      "answer": "No. NIH's sleep primer says everyone dreams and that most dreams are not remembered [2]. In a 15-day home study, 28% of morning reports contained no dream at all, and the share of REM sleep was not reliably linked to whether a dream was reported [1]."
+    },
+    {
+      "question": "Does remembering a lot of dreams mean I slept badly?",
+      "answer": "Not necessarily. In one home study, nights followed by a dream report were longer with a smaller share of deep sleep, and were not more fragmented [1]. In a lab comparison, frequent dream recallers did spend about 16 more minutes awake during the night than infrequent recallers [5][6]. Judge your sleep by how you function during the day."
+    },
+    {
+      "question": "Can I train myself to remember more dreams?",
+      "answer": "Possibly. People with a more positive attitude toward dreams reported more of them, but the study's authors say the direction of cause is an open question: interest may improve recall, or recall may create interest [1]. Keeping still on waking and recording the dream at once is a reasonable thing to try."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "self_assessed": true,
+    "note": "Writer's self-assessment, not an independent review.",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure re-checked against source text or tables; one inference is labelled; the conflict between the lab awakening finding and the home study is stated."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "No RCTs exist for this question. The main source is one 204-person observational study; three of nine sources are abstract only (4, 5, 7); the awakening-method finding comes from a single-author review of lab studies."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Scenario and direct answer inside the first 100 words; explanations map to things a reader can check."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Separates night-to-night from person-to-person evidence, and says where the popular 'you woke up briefly' explanation is weaker than usually stated."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Short answer box, descriptive headings, terms defined, three self-contained FAQs."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; the explanations list is long."
+      }
+    },
+    "total": 87,
+    "minimum_target": 85,
+    "meets_minimum_target": true,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "evidence_check_notes": "All nine sources opened on 2026-12-17. Six read in full as page text or PMC XML (1, 2, 3, 6, 8, 9); three as PubMed abstracts via NCBI E-utilities (4, 5, 7). QA pass the same day re-checked each figure against the saved source text. Changes made in QA: removed a sex-difference sentence whose direction was not stated in the abstract read (Schredl and Reinhard 2008, dropped as a source); reworded the tracker note, which had implied wake time tracked with recall; added the direction of the distraction finding.",
+    "safety_check_notes": "No diagnosis from wearable data; a morning without a remembered dream is described as normal; the antidepressant bullet says not to stop or change a prescription; nightmare thresholds quoted from MedlinePlus with advice to contact a provider; dream enactment directed to a clinician via the linked article; no dose advice; no Vilo product claim; no device brand named in the text.",
+    "word_count": 1098,
+    "word_count_scope": "article body from the opening scenario to the end of the last body section; excludes title, dek, FAQ and references",
+    "known_gaps": [
+      "Sources 4, 5 and 7 read as abstracts only; the text says so for 4 and 7. Source 5's awake-time figures were read in source 6, which reproduces its table.",
+      "The night-to-night evidence rests mainly on one study of healthy Italian adults using actigraphy and a consumer EEG headband.",
+      "The alarm finding is from laboratory awakenings pooled across studies by a single author; no study of home alarm clocks was found.",
+      "The lab finding on intra-sleep wakefulness (between people) and the home study's null result on fragmentation (between nights, actigraphy) measure different things; presented as conflicting.",
+      "Reddit returned HTTP 403 and no other forum thread was opened, so the article carries no community anecdote; the scenario is the writer's illustration.",
+      "Alcohol, cannabis, stress and season were not covered. The home study reports lower recall in winter than spring (between-participant comparison); left out for length.",
+      "'Physically acting out dreams' as a reason to see a clinician carries no citation here; the linked article VILO-DSR-027 cites it.",
+      "Body length is 1,098 words by whitespace count, at the top of the 700 to 1,100 range."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-03-15",
+  "content_hash": "5bf6015d0723157f5c8137663f13298586105968d4a45ab899170ef4679bf6ca",
+  "content_hash_algorithm": "sha256 of article.md",
+  "versions": [],
+  "cover_image": "/images/blog/why-do-i-remember-dreams-some-nights.jpg"
+}

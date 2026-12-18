@@ -1308,12 +1308,13 @@
       "primary_query": "Why Does My Heart Rate Dip Late in the Night?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 8,
       "scheduled_for": "2027-03-03",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/what-your-overnight-heart-rate-curve-means.jpg"
     },
     {
       "article_id": "VILO-REC-072",
@@ -1325,12 +1326,13 @@
       "primary_query": "How Many Rest Days Do You Need per Week?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 8,
       "scheduled_for": "2027-03-04",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/how-many-rest-days-per-week.jpg"
     },
     {
       "article_id": "VILO-SLP-073",
@@ -1342,12 +1344,13 @@
       "primary_query": "Does Screen Time Before Bed Really Affect Sleep?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 8,
       "scheduled_for": "2027-03-06",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/does-screen-time-before-bed-affect-sleep.jpg"
     },
     {
       "article_id": "VILO-WH-074",
@@ -1359,12 +1362,13 @@
       "primary_query": "Should You Train Differently Across Your Cycle?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 8,
       "scheduled_for": "2027-03-07",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/cycle-syncing-workouts-evidence.jpg"
     },
     {
       "article_id": "VILO-CIR-075",
@@ -1376,12 +1380,13 @@
       "primary_query": "Why Does Daylight Saving Time Disrupt My Sleep?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 8,
       "scheduled_for": "2027-03-09",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/why-daylight-saving-time-affects-sleep.jpg"
     },
     {
       "article_id": "VILO-REC-076",
@@ -1393,12 +1398,13 @@
       "primary_query": "Does Dehydration Affect Heart Rate and Recovery?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 8,
       "scheduled_for": "2027-03-10",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/does-dehydration-affect-recovery.jpg"
     },
     {
       "article_id": "VILO-STR-077",
@@ -1410,12 +1416,13 @@
       "primary_query": "Can a Short Walk Lower Stress?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 8,
       "scheduled_for": "2027-03-12",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/does-walking-reduce-stress.jpg"
     },
     {
       "article_id": "VILO-HRV-078",
@@ -1427,12 +1434,13 @@
       "primary_query": "Is a Higher HRV Always Better?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 8,
       "scheduled_for": "2027-03-13",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/is-high-hrv-always-good.jpg"
     },
     {
       "article_id": "VILO-DSR-079",
@@ -1444,12 +1452,13 @@
       "primary_query": "Why Do I Remember My Dreams Some Nights and Not Others?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 8,
       "scheduled_for": "2027-03-15",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/why-do-i-remember-dreams-some-nights.jpg"
     },
     {
       "article_id": "VILO-SLP-080",
@@ -1461,12 +1470,13 @@
       "primary_query": "Why Do I Sleep Worse on Sunday Nights?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 8,
       "scheduled_for": "2027-03-16",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/why-do-i-sleep-worse-on-sunday-nights.jpg"
     },
     {
       "article_id": "VILO-REC-081",

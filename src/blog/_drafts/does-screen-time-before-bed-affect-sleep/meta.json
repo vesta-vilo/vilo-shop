@@ -1,0 +1,461 @@
+{
+  "article_id": "VILO-SLP-073",
+  "title": "Does Screen Time Before Bed Really Affect Sleep?",
+  "slug": "does-screen-time-before-bed-affect-sleep",
+  "meta_title": "Does Screen Time Before Bed Affect Sleep? The Evidence",
+  "meta_description": "Screens before bed are linked to slightly later, shorter and poorer sleep in adults. The differences are small, and screen light is probably not the main cause.",
+  "category": "sleep",
+  "pillar": "sleep",
+  "cluster": "Sleep Habits",
+  "format": "evidence-brief",
+  "primary_query": "Does Screen Time Before Bed Really Affect Sleep?",
+  "secondary_queries": [
+    "does blue light from phones affect sleep",
+    "how long before bed should you stop using screens",
+    "does night mode help you sleep",
+    "do blue light glasses help sleep",
+    "is watching tv before bed bad for sleep"
+  ],
+  "research_brief": "src/blog/_drafts/does-screen-time-before-bed-affect-sleep/brief.md",
+  "body_markdown": "src/blog/_drafts/does-screen-time-before-bed-affect-sleep/article.md",
+  "source_ids": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+  ],
+  "sources": [
+    {
+      "id": "1",
+      "title": "Electronic Screen Use and Sleep Duration and Timing in Adults",
+      "authors": "Zhong C, Masters M, Donzella SM, Diver WR, Patel AV",
+      "year": 2025,
+      "journal": "JAMA Network Open",
+      "citation": "2025;8(3):e252493",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2025.2493",
+      "evidence_type": "cross-sectional analysis within a prospective cohort (Cancer Prevention Study-3)",
+      "sample_size": "122,058",
+      "access": "full text (PMC11950897 XML via NCBI E-utilities, read as raw text)",
+      "main_findings": "Daily screen use in the hour before bed vs none: PR 1.33 for poor sleep quality, 7.64 fewer minutes of sleep and 18.82 minutes later bedtime on workdays (multivariable model); larger duration gap in evening chronotypes (8.36 vs 5.64 min).",
+      "limitations": "Cross-sectional; self-reported screens and sleep; 80% women, 89.2% White, median age 56; shift workers excluded."
+    },
+    {
+      "id": "2",
+      "title": "The impact of screen use on sleep health across the lifespan: A National Sleep Foundation consensus statement",
+      "authors": "Hartstein LE, Mathew GM, Reichenberger DA, Rodriguez I, Allen N, Chang AM, Chaput JP, Christakis DA, Garrison M, Gooley JJ, Koos JA, Van Den Bulck J, Woods H, Zeitzer JM, Dzierzewski JM, Hale L",
+      "year": 2024,
+      "journal": "Sleep Health",
+      "citation": "2024;10(4):373-384",
+      "url": "https://doi.org/10.1016/j.sleh.2024.05.001",
+      "evidence_type": "expert consensus statement based on a systematic review (modified Delphi RAND/UCLA)",
+      "sample_size": "16 panelists",
+      "access": "full text (author manuscript PMC13181348 XML via NCBI E-utilities, read as raw text)",
+      "main_findings": "Consensus on 5 of 10 statements: screen use in general and pre-sleep content impair sleep health in children and adolescents; behavioral strategies can reduce negative effects. No consensus for adults or on light at any age.",
+      "limitations": "Expert opinion; consensus threshold 80%; 'no consensus' does not mean the statement is false; panelists received an honorarium from NSF."
+    },
+    {
+      "id": "3",
+      "title": "A bidirectional model of sleep and technology use: A theoretical review of How much, for whom, and which mechanisms",
+      "authors": "Bauducco S, Pillion M, Bartel K, Reynolds C, Kahn M, Gradisar M",
+      "year": 2024,
+      "journal": "Sleep Medicine Reviews",
+      "citation": "2024;76:101933",
+      "url": "https://doi.org/10.1016/j.smrv.2024.101933",
+      "evidence_type": "theoretical (narrative) review",
+      "sample_size": "not applicable",
+      "access": "abstract only (Europe PMC record for PMID 38657359, raw text)",
+      "main_findings": "Names four originally proposed mechanisms (bright light, arousal, nighttime sleep disruptions, sleep displacement) and proposes that sleep problems also precede technology use (time filler, emotional regulation).",
+      "limitations": "Theoretical review, not a meta-analysis; only the abstract was read, so no figures are taken from it."
+    },
+    {
+      "id": "4",
+      "title": "Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness",
+      "authors": "Chang AM, Aeschbach D, Duffy JF, Czeisler CA",
+      "year": 2015,
+      "journal": "Proceedings of the National Academy of Sciences",
+      "citation": "2015;112(4):1232-1237",
+      "url": "https://doi.org/10.1073/pnas.1418490112",
+      "evidence_type": "randomized crossover laboratory experiment",
+      "sample_size": "12",
+      "access": "full text (PMC4313820 HTML page fetched and read as raw text)",
+      "main_findings": "Tablet vs printed book for about 4 h before a 10 p.m. bedtime, five evenings each: sleep latency 25.65 vs 15.75 min; melatonin suppressed 55.12%; melatonin onset more than 1.5 h later; REM 109.04 vs 120.86 min; no difference in total sleep time.",
+      "limitations": "12 healthy young adults; 4-hour exposure; comparison condition was very dim room light; fixed 8-hour sleep opportunity; melatonin analyses in 11 participants."
+    },
+    {
+      "id": "5",
+      "title": "Melanopic irradiance defines the impact of evening display light on sleep latency, melatonin and alertness",
+      "authors": "Schöllhorn I, Stefani O, Lucas RJ, Spitschan M, Slawik HC, Cajochen C",
+      "year": 2023,
+      "journal": "Communications Biology",
+      "citation": "2023;6(1):228",
+      "url": "https://doi.org/10.1038/s42003-023-04598-4",
+      "evidence_type": "laboratory experiment (within-subject high vs low melanopic light, four between-subject intensity groups)",
+      "sample_size": "72",
+      "access": "full text (PMC9974389 XML via NCBI E-utilities, read as raw text)",
+      "main_findings": "3.5 h of display light starting 4 h before habitual bedtime. Sleep latency rose with log melanopic EDI; about 50% longer mean latency at about 150 lx than at about 5 lx. High vs low melanopic difference significant only in the brightest group (284 cd/m2).",
+      "limitations": "Healthy men aged 18 to 35 only; 18 per intensity group; authors note the small number of participants."
+    },
+    {
+      "id": "6",
+      "title": "Recommendations for daytime, evening, and nighttime indoor light exposure to best support physiology, sleep, and wakefulness in healthy adults",
+      "authors": "Brown TM, Brainard GC, Cajochen C, Czeisler CA, Hanifin JP, Lockley SW, Lucas RJ, Münch M, O'Hagan JB, Peirson SN, Price LLA, Roenneberg T, Schlangen LJM, Skene DJ, Spitschan M, Vetter C, Zee PC, Wright KP",
+      "year": 2022,
+      "journal": "PLoS Biology",
+      "citation": "2022;20(3):e3001571",
+      "url": "https://doi.org/10.1371/journal.pbio.3001571",
+      "evidence_type": "expert consensus recommendations",
+      "sample_size": "not applicable",
+      "access": "full text (PMC8929548 XML via NCBI E-utilities, read as raw text)",
+      "main_findings": "Evening: starting at least 3 hours before bedtime, recommended maximum melanopic EDI of 10 lux at the eye. Sleep environment as dark as possible, maximum 1 lux.",
+      "limitations": "Consensus for the 'average' healthy adult; individual light sensitivity varies; about ambient light, not screens specifically."
+    },
+    {
+      "id": "7",
+      "title": "How and when screens are used: comparing different screen activities and sleep in Norwegian university students",
+      "authors": "Hjetland GJ, Skogen JC, Hysing M, Gradisar M, Sivertsen B",
+      "year": 2025,
+      "journal": "Frontiers in Psychiatry",
+      "citation": "2025;16:1548273",
+      "url": "https://doi.org/10.3389/fpsyt.2025.1548273",
+      "evidence_type": "cross-sectional survey",
+      "sample_size": "45,202",
+      "access": "full text (PMC12015757 XML via NCBI E-utilities, read as raw text)",
+      "main_findings": "One-hour increase in screen time after going to bed: 59% higher odds of insomnia symptoms and 24 minutes less sleep; no difference for social media vs other activities.",
+      "limitations": "Cross-sectional, self-reported; response rate 35.1%; students aged 18 to 28 in Norway; authors state causality cannot be inferred."
+    },
+    {
+      "id": "8",
+      "title": "Effect of restricting bedtime mobile phone use on sleep, arousal, mood, and working memory: A randomized pilot trial",
+      "authors": "He JW, Tu ZH, Xiao L, Su T, Tang YX",
+      "year": 2020,
+      "journal": "PLoS One",
+      "citation": "2020;15(2):e0228756",
+      "url": "https://doi.org/10.1371/journal.pone.0228756",
+      "evidence_type": "randomized controlled pilot trial",
+      "sample_size": "38",
+      "access": "full text (PMC7010281 XML via NCBI E-utilities, read as raw text)",
+      "main_findings": "Avoiding the phone for 30 minutes before bedtime for four weeks reduced sleep latency and increased sleep duration (sleep diary) versus control.",
+      "limitations": "Pilot, 19 per group, no sample size calculation; college students in China with PSQI > 5; self-reported outcomes."
+    },
+    {
+      "id": "9",
+      "title": "Does iPhone night shift mitigate negative effects of smartphone use on sleep outcomes in emerging adults?",
+      "authors": "Duraccio KM, Zaugg KK, Blackburn RC, Jensen CD",
+      "year": 2021,
+      "journal": "Sleep Health",
+      "citation": "2021;7(4):478-484",
+      "url": "https://doi.org/10.1016/j.sleh.2021.03.005",
+      "evidence_type": "randomized three-arm experiment",
+      "sample_size": "167",
+      "access": "abstract only (Europe PMC record for PMID 33867308, raw text)",
+      "main_findings": "Seven nights of iPhone use with Night Shift, without Night Shift, or no phone in the hour before bed: no significant differences in accelerometer-measured sleep across the groups. Exploratory: among those averaging more than 6.8 h of sleep, the no-phone group had the best sleep efficiency and WASO.",
+      "limitations": "Undergraduates aged 18 to 24, 71.3% female; one week; the subgroup result is post hoc. Abstract only."
+    },
+    {
+      "id": "10",
+      "title": "Blue-light filtering spectacle lenses for visual performance, sleep, and macular health in adults",
+      "authors": "Singh S, Keller PR, Busija L, McMillan P, Makrai E, Lawrenson JG, Hull CC, Downie LE",
+      "year": 2023,
+      "journal": "Cochrane Database of Systematic Reviews",
+      "citation": "2023;8:CD013244",
+      "url": "https://doi.org/10.1002/14651858.CD013244.pub2",
+      "evidence_type": "systematic review of randomized controlled trials",
+      "sample_size": "17 RCTs; 6 RCTs (148 participants) for sleep",
+      "access": "PMC10436683 HTML page fetched; only the abstract passages were read and checked",
+      "main_findings": "Sleep quality: inconsistent findings across six RCTs (148 participants); three reported significant improvement, three no significant difference; very low-certainty evidence.",
+      "limitations": "Small, short trials (follow-up under one day to five weeks); mixed populations; no pooled sleep estimate."
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-SLP-073",
+      "claim": "In a study of 122,058 US adults, using a screen every night in the hour before bed was linked to 7.6 fewer minutes of sleep on work nights and a 33% higher prevalence of poor sleep quality than no screen use",
+      "source_id": "1",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2025.2493",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text raw: '122 058 participants'; 'prevalence ratio, 1.33; 95% CI, 1.27-1.39'; '7.64 fewer minutes of sleep on workdays'. 7.64 rounded to 7.6. Multivariable model."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-SLP-073",
+      "claim": "A National Sleep Foundation expert panel agreed that screens impair sleep in children and adolescents, but did not reach consensus for adults, or on screen light as the cause at any age",
+      "source_id": "2",
+      "url": "https://doi.org/10.1016/j.sleh.2024.05.001",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text raw: Statements 1a, 1b reached consensus; 1c 'did not reach consensus'; Statement 3 parts a, b, c each 'did not reach consensus'."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-SLP-073",
+      "claim": "Researchers describe four routes from a screen to worse sleep: bright light, mental or emotional arousal, sleep being interrupted during the night, and displacement",
+      "source_id": "3",
+      "url": "https://doi.org/10.1016/j.smrv.2024.101933",
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract raw: 'originally proposed mechanisms of bright light, arousal, nighttime sleep disruptions, and sleep displacement'. Abstract only. 'Mental or emotional' is my gloss on 'arousal'."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-SLP-073",
+      "claim": "Light reaching the eye in the evening suppresses melatonin and can shift the body clock later. The receptors involved respond most strongly to short-wavelength (blue) light",
+      "source_id": "4",
+      "url": "https://doi.org/10.1073/pnas.1418490112",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Chang introduction and discussion: evening light 'suppresses the release of ... melatonin and shifts the circadian clock to a later time'; short-wavelength light induces 'greater circadian and alerting responses'. Background statement from the paper's review of prior work, not its own finding. 'Receptors' wording is a simplification; reviewer may prefer source 6 here."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-SLP-073",
+      "claim": "12 healthy young adults in a laboratory for 14 days; tablet for about four hours before a 10 p.m. bedtime for five evenings vs printed book; nearly 10 minutes longer to fall asleep (25.65 versus 15.75 minutes), evening melatonin suppressed by about 55%, melatonin rhythm more than 1.5 hours later, less REM sleep, total sleep time did not differ",
+      "source_id": "4",
+      "url": "https://doi.org/10.1073/pnas.1418490112",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text raw: 'Twelve healthy young adults ... 14-d inpatient protocol'; '25.65 ± 18.78 min vs. 15.75 ± 13.09 min'; '55.12 ± 20.12%'; 'Dim light melatonin onset was >1.5 h later'; REM '109.04 ... vs. 120.86'; 'no difference between conditions in TST'. Device was an iPad; the article says 'tablet'."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-SLP-073",
+      "claim": "Seventy-two healthy men aged 18 to 35 viewed a display for 3.5 hours before bed; mean sleep latency was about 50% longer at the highest setting (about 150 lux) than at the lowest (about 5 lux); the difference between the two versions was statistically significant only for the brightest display",
+      "source_id": "5",
+      "url": "https://doi.org/10.1038/s42003-023-04598-4",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text raw: 'Seventy-two healthy male participants (18–35 years'; 'for 3.5 h, starting 4 h before habitual bedtime'; 'about a 50% increase in mean sleep latency between ... (~5 lx mEDI) and ... (~150 lx mEDI)'; group 4 p = 0.024, group 3 p = 0.057, groups 1-3 not significant. Exposure ended about 30 minutes before bedtime; the article says 'before bed'."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-SLP-073",
+      "claim": "An international expert group recommends keeping light at the eye below 10 lux melanopic EDI from at least three hours before bedtime, and the bedroom as dark as possible",
+      "source_id": "6",
+      "url": "https://doi.org/10.1371/journal.pbio.3001571",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text raw: 'starting at least 3 hours before bedtime, the recommended maximum melanopic EDI is 10 lux measured at the eye'; 'The sleep environment should be as dark as possible'. The follow-on sentence ('about 15 times that limit ... about half') is my arithmetic from 150 and 5 lux in source 5."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-SLP-073",
+      "claim": "Daily users went to bed about 19 minutes later on work nights; the gap in sleep duration was wider in evening chronotypes (8.4 minutes) than morning (5.6 minutes); roughly 50 minutes less sleep a week",
+      "source_id": "1",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2025.2493",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text raw: Table 2 multivariable workday bedtime '18.82 (17.70 to 19.93)'; '8.36 minutes' vs '5.64 minutes'; 'approximately 50 minutes less sleep each week'. 2018 survey confirmed."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-SLP-073",
+      "claim": "A Norwegian survey of 45,202 university students aged 18 to 28: each additional hour of screen use after getting into bed was associated with 59% higher odds of insomnia symptoms and 24 minutes less sleep; no different for social media than other activities",
+      "source_id": "7",
+      "url": "https://doi.org/10.3389/fpsyt.2025.1548273",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text raw: 'n=45,202 participants aged 18-28 years'; '59% higher odds of having symptoms of insomnia and a reduction in sleep duration of 24 minutes'; 'did not differ for social media use versus other activities'."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-SLP-073",
+      "claim": "A 2024 theoretical review proposes that sleep problems also lead to screen use, to fill the time or to manage mood",
+      "source_id": "3",
+      "url": "https://doi.org/10.1016/j.smrv.2024.101933",
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract raw: 'technology before sleep might be used as a time filler and/or as an emotional regulation strategy'. Abstract only."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-SLP-073",
+      "claim": "The National Sleep Foundation convened 16 experts, who voted on 10 statements and reached consensus on five; light effects were typically small or came from laboratory designs that did not reflect normal use",
+      "source_id": "2",
+      "url": "https://doi.org/10.1016/j.sleh.2024.05.001",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text raw: '16-person multidisciplinary expert panel'; 'achieving consensus on 5 out of the 10 statements'; 'effects were typically small or the consequence of laboratory design that did not represent how people typically use screen-based digital media'."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-SLP-073",
+      "claim": "In a pilot trial, 38 college students with poor sleep quality were randomized to avoid their phones for 30 minutes before bed for four weeks; the restricted group reported falling asleep faster and sleeping longer",
+      "source_id": "8",
+      "url": "https://doi.org/10.1371/journal.pone.0228756",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text raw: 'Thirty-eight participants were randomized' (19 per group); '30 minutes before bedtime'; 'for four weeks was effective in reducing sleep latency, increasing sleep duration'; inclusion PSQI>5; 'college students'. No effect size quoted in the article because I did not extract the table values."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-SLP-073",
+      "claim": "167 adults aged 18 to 24 used an iPhone with Night Shift on, off, or no phone in the hour before bed for seven nights; sleep measured by wrist accelerometer did not differ between the three groups",
+      "source_id": "9",
+      "url": "https://doi.org/10.1016/j.sleh.2021.03.005",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract raw: '167 emerging adults (ages 18-24; 71.3% female)'; 'seven consecutive nights'; 'no significant differences in sleep outcomes across the three experimental groups'. Abstract only. The article does not report the post hoc subgroup finding (no-phone group slept best among those averaging more than 6.8 h); a reviewer may want it added."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-SLP-073",
+      "claim": "A Cochrane review of blue-light filtering glasses found six small trials that measured sleep, with 148 participants in total; three reported better sleep scores and three no difference; very low certainty",
+      "source_id": "10",
+      "url": "https://doi.org/10.1002/14651858.CD013244.pub2",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract raw: 'very low‐certainty evidence'; 'Inconsistent findings were evident across six RCTs (148 participants); three studies reported a significant improvement in sleep scores ... and the other three studies reported no significant difference'."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-SLP-073",
+      "claim": "The panel found that interventions aimed at interactive evening screen use, such as gaming and social media, were generally successful",
+      "source_id": "2",
+      "url": "https://doi.org/10.1016/j.sleh.2024.05.001",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text raw: 'strategies that targeted evening interactive screen use were generally successful'; 'interactive screen-based content such as video games or social media'."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-CIR-026",
+    "VILO-SLP-010",
+    "VILO-SLP-049",
+    "VILO-CIR-035"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-CIR-026",
+      "href": "/blog/what-is-a-chronotype/",
+      "anchor": "chronotype",
+      "placement": "body and Keep reading",
+      "relation": "related (defines the term used in the population-study section); scheduled 2026-12-25"
+    },
+    {
+      "article_id": "VILO-SLP-010",
+      "href": "/blog/how-to-build-a-consistent-sleep-schedule/",
+      "anchor": "consistent sleep schedule",
+      "placement": "body and Keep reading",
+      "relation": "sibling action article; PUBLISHED 2026-11-13"
+    },
+    {
+      "article_id": "VILO-SLP-049",
+      "href": "/blog/why-does-it-take-so-long-to-fall-asleep/",
+      "anchor": "take a long time to fall asleep",
+      "placement": "body and Keep reading",
+      "relation": "sibling; cites the same e-reader experiment; scheduled 2027-01-29"
+    },
+    {
+      "article_id": "VILO-CIR-035",
+      "href": "/blog/morning-light-and-circadian-rhythm/",
+      "anchor": "How Much Morning Light Does Your Body Clock Need?",
+      "placement": "Keep reading",
+      "relation": "related (same light recommendations, daytime side); scheduled 2027-01-08"
+    }
+  ],
+  "parent_article_id": null,
+  "sibling_article_ids": [
+    "VILO-SLP-010",
+    "VILO-SLP-049"
+  ],
+  "faq": [
+    {
+      "question": "How long before bed should you stop using screens?",
+      "answer": "No study has established a required cutoff. One small trial tested 30 minutes without a phone before bed and found self-reported improvements in sleep latency and duration. An expert group recommends keeping light at the eye very low for at least three hours before bed, which is a limit on brightness and not a ban on screens."
+    },
+    {
+      "question": "Does night mode or a blue-light filter help you sleep?",
+      "answer": "There is no good evidence that it does. A one-week randomized study of 167 young adults found no difference in measured sleep between using an iPhone with Night Shift, using it without, and not using it. A Cochrane review rated the evidence for blue-light filtering glasses and sleep as very low certainty."
+    },
+    {
+      "question": "Is watching TV before bed as bad as scrolling on a phone?",
+      "answer": "It is not known for adults. In a survey of 45,202 Norwegian students, the link between screen time in bed and poorer sleep did not differ between social media and other activities. A National Sleep Foundation panel reported that interventions reducing interactive use, such as gaming and social media, were generally successful, but did not reach consensus that pre-sleep content impairs adult sleep."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessed by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure re-checked against raw full text (8 sources) or raw abstract text (sources 3 and 9; source 10 abstract passages on the full-text page). Two sentences are my own gloss or arithmetic and are flagged in the ledger (C4, C7)."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "One Cochrane review, one consensus statement built on a systematic review, three randomized experiments (12, 38 and 167 participants), one dose-response lab study, two large cross-sectional surveys, one consensus light recommendation, one theoretical review. No meta-analysis of pre-bed screen effects in adults was read in full."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "'Yes, but modestly' opens the answer; covers blue light, night mode, glasses, cutoff time and content type."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Separates light from displacement and content, reports the NSF panel's non-consensus for adults, and puts lab light doses next to the 10 lux recommendation."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Direct answer with two figures inside the first 100 words; descriptive headings; three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Short sentences; melatonin, melanopic EDI, cross-sectional and displacement defined on first use."
+      }
+    },
+    "total": 87,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "evidence_check_notes": "All ten sources opened. Sources 3 and 9 abstract only; no figure from source 3; source 9 figures are in its abstract. Community research gap: reddit.com blocked the fetch tool and no forum post is cited.",
+    "safety_check_notes": "No diagnosis from wearable data; associations labelled as such; no medication or supplement advice; no claims about Vilo products; the Night Shift statement is limited to what source 9 reports; reader is pointed to a clinician for persistent sleep problems.",
+    "word_count_body": 1119,
+    "reviewer_priorities": [
+      "C6: the Schöllhorn dose-response summary ('about 50% longer' between about 5 and 150 lux; only the brightest group significant) compresses a complex design; check against the paper's Fig. 2 and Fig. 5.",
+      "C13: Night Shift result is from the abstract only, and the article omits the post hoc finding that the no-phone group slept best among longer sleepers."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-03-06",
+  "content_hash": "31f2f805799a157449415503ab6b6c4b77e4507b1e29dacaa646b002be5f156c",
+  "versions": [],
+  "cover_image": "/images/blog/does-screen-time-before-bed-affect-sleep.jpg"
+}

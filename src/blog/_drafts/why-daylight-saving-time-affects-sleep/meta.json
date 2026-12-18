@@ -1,0 +1,586 @@
+{
+  "article_id": "VILO-CIR-075",
+  "title": "Why Does Daylight Saving Time Disrupt My Sleep?",
+  "slug": "why-daylight-saving-time-affects-sleep",
+  "meta_title": "Why Does Daylight Saving Time Disrupt My Sleep?",
+  "meta_description": "Springing forward costs an hour of sleep and leaves your body clock behind the new schedule. What studies measured, how long it lasts and what helps.",
+  "category": "circadian",
+  "pillar": "circadian",
+  "cluster": "Jet Lag and Travel",
+  "format": "real-world-signal",
+  "primary_query": "Why Does Daylight Saving Time Disrupt My Sleep?",
+  "secondary_queries": [
+    "how long does it take to adjust to daylight saving time",
+    "why is spring forward harder than fall back",
+    "daylight saving time sleep loss how much",
+    "does fall back give you an extra hour of sleep",
+    "sleep tracker wrong after daylight saving time"
+  ],
+  "research_brief": "src/blog/_drafts/why-daylight-saving-time-affects-sleep/brief.md",
+  "body_markdown": "src/blog/_drafts/why-daylight-saving-time-affects-sleep/article.md",
+  "source_ids": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+  ],
+  "sources": [
+    {
+      "id": "1",
+      "title": "Permanent standard time is the optimal choice for health and safety: an American Academy of Sleep Medicine position statement",
+      "authors": "Rishi MA, Cheng JY, Strang AR, et al.",
+      "year": 2024,
+      "journal": "Journal of Clinical Sleep Medicine",
+      "citation": "2024;20(1):121-125",
+      "url": "https://doi.org/10.5664/jcsm.10898",
+      "evidence_type": "guideline (professional society position statement)",
+      "sample_size": null,
+      "access": "full text (PMC HTML page read directly)",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10758561/"
+    },
+    {
+      "id": "2",
+      "title": "The effects of daylight saving time clock changes on accelerometer-measured sleep duration in the UK Biobank",
+      "authors": "de Lange MA, Richmond RC, Birnie K, Shapland CY, Tilling K, Davies NM",
+      "year": 2025,
+      "journal": "Journal of Sleep Research",
+      "citation": "2025;34(3):e14335",
+      "url": "https://doi.org/10.1111/jsr.14335",
+      "evidence_type": "cross-sectional (between-individual comparison of accelerometer data)",
+      "sample_size": "11,780 (4,569 around spring changes; 7,211 around autumn changes)",
+      "access": "full text (PMC XML via NCBI E-utilities)",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12069741/"
+    },
+    {
+      "id": "3",
+      "title": "The human circadian clock's seasonal adjustment is disrupted by daylight saving time",
+      "authors": "Kantermann T, Juda M, Merrow M, Roenneberg T",
+      "year": 2007,
+      "journal": "Current Biology",
+      "citation": "2007;17(22):1996-2000",
+      "url": "https://doi.org/10.1016/j.cub.2007.10.025",
+      "evidence_type": "observational (survey plus 8-week longitudinal follow-up)",
+      "sample_size": "about 55,000 (survey); 50 (longitudinal)",
+      "access": "abstract only (PubMed PMID 17964164)"
+    },
+    {
+      "id": "4",
+      "title": "Changing to daylight saving time cuts into sleep and increases workplace injuries",
+      "authors": "Barnes CM, Wagner DT",
+      "year": 2009,
+      "journal": "Journal of Applied Psychology",
+      "citation": "2009;94(5):1305-1317",
+      "url": "https://doi.org/10.1037/a0015320",
+      "evidence_type": "cross-sectional (time-use survey and injury database)",
+      "sample_size": "not stated in the abstract",
+      "access": "abstract only (PubMed PMID 19702372)"
+    },
+    {
+      "id": "5",
+      "title": "Sleep and alcohol use patterns during federal holidays and daylight saving time transitions in the United States",
+      "authors": "Heacock RM, Capodilupo ER, Czeisler MÉ, Weaver MD, Czeisler CA, Howard ME, Rajaratnam SMW",
+      "year": 2022,
+      "journal": "Frontiers in Physiology",
+      "citation": "2022;13:884154",
+      "url": "https://doi.org/10.3389/fphys.2022.884154",
+      "evidence_type": "cohort (retrospective observational, wearable data)",
+      "sample_size": "24,250",
+      "access": "full text (PMC XML; tables also read on the publisher page)",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9309397/"
+    },
+    {
+      "id": "6",
+      "title": "The impact of daylight saving time on sleep and related behaviours",
+      "authors": "Harrison Y",
+      "year": 2013,
+      "journal": "Sleep Medicine Reviews",
+      "citation": "2013;17(4):285-292",
+      "url": "https://doi.org/10.1016/j.smrv.2012.10.001",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "abstract only (PubMed PMID 23477947)"
+    },
+    {
+      "id": "7",
+      "title": "A chronobiological evaluation of the acute effects of daylight saving time on traffic accident risk",
+      "authors": "Fritz J, VoPham T, Wright KP Jr, Vetter C",
+      "year": 2020,
+      "journal": "Current Biology",
+      "citation": "2020;30(4):729-735.e2",
+      "url": "https://doi.org/10.1016/j.cub.2019.12.045",
+      "evidence_type": "observational (registry analysis)",
+      "sample_size": "732,835 fatal motor vehicle accidents",
+      "access": "abstract only (PubMed PMID 32008905)"
+    },
+    {
+      "id": "8",
+      "title": "Daylight saving time and acute myocardial infarction: a meta-analysis",
+      "authors": "Manfredini R, Fabbian F, Cappadona R, De Giorgi A, Bravi F, Carradori T, Flacco ME, Manzoli L",
+      "year": 2019,
+      "journal": "Journal of Clinical Medicine",
+      "citation": "2019;8(3):404",
+      "url": "https://doi.org/10.3390/jcm8030404",
+      "evidence_type": "meta-analysis",
+      "sample_size": "7 studies; more than 115,000 subjects",
+      "access": "full text (PMC XML)",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6463000/"
+    },
+    {
+      "id": "9",
+      "title": "Daylight saving time practice and the rate of adverse cardiovascular events in the United States: a probabilistic assessment in a large nationwide study",
+      "authors": "Satterfield BA, Dikilitas O, Van Houten H, Yao X, Gersh BJ",
+      "year": 2024,
+      "journal": "Mayo Clinic Proceedings: Innovations, Quality & Outcomes",
+      "citation": "2024;8(1):45-52",
+      "url": "https://doi.org/10.1016/j.mayocpiqo.2023.12.006",
+      "evidence_type": "cohort (administrative claims)",
+      "sample_size": "36,116,951",
+      "access": "abstract only (PubMed PMID 38274333; full text exists as PMC10809088 but was not read)"
+    },
+    {
+      "id": "10",
+      "title": "Daylight savings - incorrect sleep calculation (user forum thread)",
+      "authors": "Garmin Forums user",
+      "year": 2023,
+      "journal": "Garmin Forums",
+      "citation": null,
+      "url": "https://forums.garmin.com/sports-fitness/running-multisport/f/forerunner-955-series/327057/daylight-savings---incorrect-sleep-calculation",
+      "evidence_type": "community anecdote",
+      "sample_size": null,
+      "access": "thread page read directly"
+    },
+    {
+      "id": "11",
+      "title": "American Academy of Sleep Medicine provides expert advice to prevent negative effects of change to Daylight Saving Time",
+      "authors": "American Academy of Sleep Medicine",
+      "year": 2019,
+      "journal": "AASM news release",
+      "citation": null,
+      "url": "https://aasm.org/daylight-saving-time-advice/",
+      "evidence_type": "guideline (official consumer advisory)",
+      "sample_size": null,
+      "access": "page read directly"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-CIR-075",
+      "claim": "under daylight saving time mornings are darker and evenings brighter, which pushes that clock later, not earlier",
+      "source_id": "1",
+      "url": "https://doi.org/10.5664/jcsm.10898",
+      "evidence_type": "guideline (professional society position statement)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'By increasing the exposure to both morning darkness and evening light, DST impacts sleep-wake patterns adversely' and 'Later-evening light and morning darkness cause a delay in the circadian clock'."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-CIR-075",
+      "claim": "In one large accelerometer study the lost sleep was confined to the night of the change",
+      "source_id": "2",
+      "url": "https://doi.org/10.1111/jsr.14335",
+      "evidence_type": "cross-sectional (between-individual comparison of accelerometer data)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text conclusion: 'While sleep loss occurred on the Sunday of the Spring clock change, sleep duration on the weekdays following the transitions was not adversely affected.'"
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-CIR-075",
+      "claim": "the timing of daily activity can stay out of step for weeks, especially in night owls",
+      "source_id": "3",
+      "url": "https://doi.org/10.1016/j.cub.2007.10.025",
+      "evidence_type": "observational (survey plus 8-week longitudinal follow-up)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: timing analyzed 'for 8 weeks around each DST transition in 50 subjects'; 'the timing of activity does not adjust to the DST imposition in spring, especially in late chronotypes'. 'For weeks' is my reading of the 8-week window; the number of weeks after the change is not given in the abstract."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-CIR-075",
+      "claim": "daylight saving time begins at 2:00 a.m. on the second Sunday in March",
+      "source_id": "1",
+      "url": "https://doi.org/10.5664/jcsm.10898",
+      "evidence_type": "guideline (professional society position statement)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'DST begins on the second Sunday in March at 2:00 am'. 'Clocks jump to 3:00' is the plain consequence of the one-hour advance."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-CIR-075",
+      "claim": "describes this as the loss of one hour of sleep opportunity, because morning obligations do not move",
+      "source_id": "1",
+      "url": "https://doi.org/10.5664/jcsm.10898",
+      "evidence_type": "guideline (professional society position statement)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'results in the loss of 1 hour of sleep opportunity, due to the presence of continuing social or occupational demands in early morning hours'."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-CIR-075",
+      "claim": "Light in the evening, or a lack of light in the morning, delays it",
+      "source_id": "1",
+      "url": "https://doi.org/10.5664/jcsm.10898",
+      "evidence_type": "guideline (professional society position statement)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'delaying phase ... when exposed to light in the evening or deprived of light in the morning'."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-CIR-075",
+      "claim": "\"a change in social clocks, not environmental ones\"",
+      "source_id": "3",
+      "url": "https://doi.org/10.1016/j.cub.2007.10.025",
+      "evidence_type": "observational (survey plus 8-week longitudinal follow-up)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; quotation checked character by character: 'This reflects a change in social clocks, not environmental ones (e.g., dawn).' The contrast with a flight east is the article's own framing, not a finding of this study."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-CIR-075",
+      "claim": "The AASM links the mismatch that persists under daylight saving time to [social jet lag]",
+      "source_id": "1",
+      "url": "https://doi.org/10.5664/jcsm.10898",
+      "evidence_type": "guideline (professional society position statement)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'Under DST, the chronic misalignment ... This condition has been called \"social jet lag.\"'"
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-CIR-075",
+      "claim": "wrist accelerometer data from 11,780 adults aged 43 to 78, of whom 4,569 were recorded around a spring change. Sleep on the Sunday of the spring change was 65 minutes shorter than on the Sunday before",
+      "source_id": "2",
+      "url": "https://doi.org/10.1111/jsr.14335",
+      "evidence_type": "cross-sectional (between-individual comparison of accelerometer data)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Summary and Table 1: n = 11,780, aged 43-78, spring 4,569; '65 min lower ... (95% CI -72 to -58 min)'. Between-individual comparison: no participant had data for the whole period, so different people are compared on different Sundays. UK clocks change at 01:00."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-CIR-075",
+      "claim": "workers slept an average of 40 minutes less on the Monday after the change",
+      "source_id": "4",
+      "url": "https://doi.org/10.1037/a0015320",
+      "evidence_type": "cross-sectional (time-use survey and injury database)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: 'on Mondays directly following the switch to Daylight Saving Time, workers sleep on average 40 min less than on other days'; Bureau of Labor Statistics time-use data 2003-2006. Self-reported time use."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-CIR-075",
+      "claim": "among 24,250 US subscribers to the WHOOP wrist device in March 2021, sleep on the transition night was under 10 minutes shorter than on the same weekday in surrounding weeks",
+      "source_id": "5",
+      "url": "https://doi.org/10.3389/fphys.2022.884154",
+      "evidence_type": "cohort (retrospective observational, wearable data)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. The paper is internally inconsistent: Results text gives 7h07m vs 7h12m baseline (-0.8%), Table 2 gives 7h05m vs 7h12m. Both are under 10 minutes, so the article says 'under 10 minutes'. Baseline = same weekday in the 4 weeks before and 4 weeks after. Spring Ahead date 14 March 2021."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-CIR-075",
+      "claim": "That sample was 74.5% male and recorded during the COVID-19 pandemic, and two of its authors are affiliated with the device maker",
+      "source_id": "5",
+      "url": "https://doi.org/10.3389/fphys.2022.884154",
+      "evidence_type": "cohort (retrospective observational, wearable data)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text abstract ('74.5% male', 'conducted during the COVID-19 pandemic') and conflict-of-interest statement ('Two of the authors (EC, RH) are affiliated to the commercial company WHOOP Inc.'). A third author reports institutional grants from WHOOP."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-CIR-075",
+      "claim": "more broken sleep and a longer time to fall asleep add up to a cumulative loss across at least the following week",
+      "source_id": "6",
+      "url": "https://doi.org/10.1016/j.smrv.2012.10.001",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: 'increased sleep fragmentation and sleep latency present a cumulative effect of sleep loss, at least across the following week, perhaps longer'."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-CIR-075",
+      "claim": "Weekday sleep after the spring change averaged 7.4 minutes longer than before, which the authors read as catch-up sleep",
+      "source_id": "2",
+      "url": "https://doi.org/10.1111/jsr.14335",
+      "evidence_type": "cross-sectional (between-individual comparison of accelerometer data)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'The mean difference in sleep duration between weekdays (Monday-Friday) after and before the Spring clock change was 7.4 min'; 'some evidence of catch-up sleep'."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-CIR-075",
+      "claim": "women tended to sleep less on those weekdays while men slept more",
+      "source_id": "2",
+      "url": "https://doi.org/10.1111/jsr.14335",
+      "evidence_type": "cross-sectional (between-individual comparison of accelerometer data)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'In Spring ... women slept less on the weekdays after the clock change than before, whilst men slept more.'"
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-CIR-075",
+      "claim": "Researchers followed 50 people for eight weeks around each transition. Sleep and activity timing adjusted readily in autumn. In spring, the timing of activity did not adjust, especially in people with a late",
+      "source_id": "3",
+      "url": "https://doi.org/10.1016/j.cub.2007.10.025",
+      "evidence_type": "observational (survey plus 8-week longitudinal follow-up)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; wording follows the abstract closely."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-CIR-075",
+      "claim": "the mismatch may weigh more on teenagers and young adults, whose body clocks already run late, and may be worse in the western part of a time zone, where the sun sets later by the clock",
+      "source_id": "1",
+      "url": "https://doi.org/10.5664/jcsm.10898",
+      "evidence_type": "guideline (professional society position statement)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'adolescents and young adults are most impacted by the dissociation between solar and social time, as they already have a biological drive toward later bedtime'; 'may be worse in the western-most areas within a given time zone, where sunset occurs at a later clock time'. These statements concern life under DST generally, not only the transition week."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-CIR-075",
+      "claim": "In a US registry of 732,835 fatal crashes from 1996 to 2017, the spring change was followed by a 6% rise in fatal crash risk that faded over the following week. The autumn change showed no effect",
+      "source_id": "7",
+      "url": "https://doi.org/10.1016/j.cub.2019.12.045",
+      "evidence_type": "observational (registry analysis)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: '732,835 fatal MVAs ... (1996-2017)'; 'spring DST significantly increased fatal MVA risk by 6%'; 'waned in the week subsequent to DST'; 'no effects of the fall-back transition'. Observational."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-CIR-075",
+      "claim": "A meta-analysis of seven studies found 5% higher odds of heart attack in the week after the spring change (odds ratio 1.05, 95% confidence interval 1.02 to 1.07)",
+      "source_id": "8",
+      "url": "https://doi.org/10.3390/jcm8030404",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text Results 3.3: 'OR = 1.05; 95% CI: 1.02-1.07' for the first week after the spring shift; seven datasets. Authors report intermediate-to-high heterogeneity and that only one study adjusted for confounders. '5% higher odds' restates the odds ratio."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-CIR-075",
+      "claim": "A later US insurance-claims study of 36 million people concluded that the transitions are unlikely to meaningfully affect cardiovascular event rates",
+      "source_id": "9",
+      "url": "https://doi.org/10.1016/j.mayocpiqo.2023.12.006",
+      "evidence_type": "cohort (administrative claims)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: 36,116,951 individuals, OptumLabs claims 2015-2019; 'DST transitions are unlikely to meaningfully impact the rate of cardiovascular events'. The abstract also reports a suggestive 3% to 4% increase on the Monday and Friday after the spring change."
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-CIR-075",
+      "claim": "one person reported that a sleep of eight hours on the night of the spring change was logged as seven",
+      "source_id": "10",
+      "url": "https://forums.garmin.com/sports-fitness/running-multisport/f/forerunner-955-series/327057/daylight-savings---incorrect-sleep-calculation",
+      "evidence_type": "community anecdote",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Anecdote only. Thread read directly, first post dated 2023-03-12: slept 3:15am-11:15am after the change, recorded as 7 hours. One user; not confirmed by the manufacturer in the thread."
+    },
+    {
+      "claim_id": "C22",
+      "article_id": "VILO-CIR-075",
+      "claim": "An AASM advisory from 2019 says the change can affect sleep duration and quality for about five to seven days",
+      "source_id": "11",
+      "url": "https://aasm.org/daylight-saving-time-advice/",
+      "evidence_type": "guideline (official consumer advisory)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'can have a negative impact on sleep duration and sleep quality, lasting approximately five to seven days'. News release dated 2019-02-25 citing an AASM health advisory; the underlying advisory was not opened."
+    },
+    {
+      "claim_id": "C23",
+      "article_id": "VILO-CIR-075",
+      "claim": "Moving bedtime 15 or 20 minutes earlier each night, starting two to three nights before",
+      "source_id": "11",
+      "url": "https://aasm.org/daylight-saving-time-advice/",
+      "evidence_type": "guideline (official consumer advisory)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'Gradually adjust your sleep and wake times beginning two to three nights before the time change. Shift your bedtime 15 or 20 minutes earlier each night.' Other bullets (seven hours for adults, earlier dinner, Sunday morning sunlight, early Sunday bedtime) checked against the same list."
+    },
+    {
+      "claim_id": "C24",
+      "article_id": "VILO-CIR-075",
+      "claim": "sleep loss in that week may raise the risk of drowsy driving",
+      "source_id": "11",
+      "url": "https://aasm.org/daylight-saving-time-advice/",
+      "evidence_type": "guideline (official consumer advisory)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text, quotation from the AASM president: 'it may increase your risk of driving drowsy, especially if you don't get plenty of sleep during the week leading up to the time change'."
+    },
+    {
+      "claim_id": "C25",
+      "article_id": "VILO-CIR-075",
+      "claim": "people slept 33 minutes more on the Sunday of the autumn change than on the Sunday before",
+      "source_id": "2",
+      "url": "https://doi.org/10.1111/jsr.14335",
+      "evidence_type": "cross-sectional (between-individual comparison of accelerometer data)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text Summary: '33 min higher than the Sunday before (95% CI 27-39 min)'."
+    },
+    {
+      "claim_id": "C26",
+      "article_id": "VILO-CIR-075",
+      "claim": "A 2013 review found little evidence of extra sleep that night and suggested that earlier rising over the following days leads to a net loss across the week",
+      "source_id": "6",
+      "url": "https://doi.org/10.1016/j.smrv.2012.10.001",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: 'little evidence of extra sleep on that night. The cumulative effect of five consecutive days of earlier rise times following the autumn change again suggests a net loss of sleep across the week.'"
+    }
+  ],
+  "related_article_ids": [
+    "VILO-CIR-017",
+    "VILO-CIR-046",
+    "VILO-CIR-035",
+    "VILO-CIR-026"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-CIR-017",
+      "href": "/blog/why-does-my-sleep-score-change-after-traveling/",
+      "anchor": "why your sleep score changes after traveling",
+      "placement": "body and Keep reading",
+      "relation": "sibling (same cluster, travel jet lag; PUBLISHED)"
+    },
+    {
+      "article_id": "VILO-CIR-046",
+      "href": "/blog/what-is-social-jet-lag/",
+      "anchor": "social jet lag",
+      "placement": "body and Keep reading",
+      "relation": "related concept (scheduled 2027-01-24)"
+    },
+    {
+      "article_id": "VILO-CIR-026",
+      "href": "/blog/what-is-a-chronotype/",
+      "anchor": "chronotype",
+      "placement": "body and Keep reading",
+      "relation": "parent concept (scheduled 2026-12-25)"
+    },
+    {
+      "article_id": "VILO-CIR-035",
+      "href": "/blog/morning-light-and-circadian-rhythm/",
+      "anchor": "how much morning light your body clock needs",
+      "placement": "body and Keep reading",
+      "relation": "related action lab (scheduled 2027-01-08)"
+    }
+  ],
+  "parent_article_id": "VILO-CIR-017",
+  "sibling_article_ids": [
+    "VILO-CIR-046",
+    "VILO-CIR-035",
+    "VILO-CIR-026"
+  ],
+  "future_link_candidates": [
+    "VILO-CIR-085 (how-to-adjust-to-a-new-time-zone; scheduled after this article)",
+    "VILO-SLP-080 (why-do-i-sleep-worse-on-sunday-nights; scheduled after this article)",
+    "VILO-SLP-010 (how-to-build-a-consistent-sleep-schedule; published, not linked to stay within four links)"
+  ],
+  "faq": [
+    {
+      "question": "How long does it take to adjust to daylight saving time?",
+      "answer": "An AASM advisory says sleep duration and quality can be affected for about five to seven days. In a large accelerometer study, sleep duration was back to normal on the weekdays after the change. Timing is slower: in a study of 50 people, activity timing did not adjust in spring, especially in late chronotypes."
+    },
+    {
+      "question": "Why is spring forward harder than fall back?",
+      "answer": "Spring removes an hour of sleep opportunity and asks you to sleep and wake earlier, while darker mornings and brighter evenings push the body clock later. In one study, sleep and activity timing adjusted readily in autumn but activity timing did not adjust in spring, and a US analysis found a rise in fatal crash risk after the spring change only."
+    },
+    {
+      "question": "Do you get an extra hour of sleep when the clocks go back?",
+      "answer": "Usually less than an hour. In UK accelerometer data, people slept 33 minutes more on the Sunday of the autumn change than on the Sunday before. A 2013 review found little evidence of extra sleep that night and suggested that earlier rising over the following days leads to a net loss across the week."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessed by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure and the one quotation re-checked on 2026-12-17 against the source's own text: full text for four papers and two web pages, PubMed abstract for five papers."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "One society position statement, one meta-analysis, two large objective sleep datasets, a registry study and a claims study. All observational. Five of eleven sources were read as abstract only, including the one study on sleep timing after the change."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Explains the two mechanisms inside the first 100 words, then size, duration and who is affected."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Sets conflicting sleep-loss estimates side by side, contrasts the clock change with a one-zone flight, and adds the clock-arithmetic note for reading tracker times. No original data."
+      },
+      "geo_answer_clarity": {
+        "score": 13,
+        "max": 15,
+        "note": "Short answer, descriptive headings, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; circadian rhythm and odds ratio context given on first use."
+      }
+    },
+    "total": 86,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_notes": "No figure is left that I believe may be wrong. The WHOOP paper gives two slightly different values for transition-night sleep (text 7h07m, table 7h05m, baseline 7h12m), so the article says 'under 10 minutes shorter'. 'For weeks' in the short answer is an inference from an 8-week study window read in the abstract. Two search-snippet figures (a 2024 medRxiv label for the UK Biobank paper, and vendor blog statistics) were not used; the UK Biobank paper is cited in its peer-reviewed version.",
+    "safety_check": "pass",
+    "safety_check_notes": "No diagnosis from wearable data; crash and heart-attack findings are stated as population associations with a contrary study alongside; no medication or supplement advice (melatonin is not mentioned); behavioral tips are quoted from an AASM advisory; tells readers when to see a clinician; no Vilo product feature is mentioned; named devices (WHOOP, Garmin) appear only as reported by the cited study and forum thread.",
+    "body_word_count": 1095,
+    "word_count_note": "Scenario and short answer through the practical section; excludes title, dek, FAQ and references. Target for this format is 700 to 1,100.",
+    "reviewer_first_look": [
+      "Kantermann 2007 [3] was read as abstract only: 'activity timing does not adjust in spring, especially in late chronotypes' and the article's 'for weeks' should be checked against the full paper.",
+      "Heacock 2022 [5]: 'under 10 minutes shorter' covers an inconsistency in the paper (7h07m in the text, 7h05m in Table 2, baseline 7h12m)."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-03-09",
+  "content_hash": "d53d1d991309d3012db8fd822cdc590e285e550e844084bd03258f9d4188fdb6",
+  "versions": [],
+  "cover_image": "/images/blog/why-daylight-saving-time-affects-sleep.jpg"
+}

@@ -1,0 +1,571 @@
+{
+  "article_id": "VILO-WH-074",
+  "title": "Should You Train Differently Across Your Cycle?",
+  "slug": "cycle-syncing-workouts-evidence",
+  "meta_title": "Should You Train Differently Across Your Cycle?",
+  "meta_description": "Not by the calendar. Trials and meta-analyses find little effect of cycle phase on performance or gains. Adjust for symptoms on the day instead.",
+  "category": "womens-health",
+  "pillar": "womens-health",
+  "cluster": "Cycle and Training",
+  "format": "action-lab",
+  "primary_query": "Should You Train Differently Across Your Cycle?",
+  "secondary_queries": [
+    "cycle syncing workouts",
+    "does cycle syncing work",
+    "should I lift lighter in the luteal phase",
+    "are you weaker on your period",
+    "is it OK to work out on your period",
+    "why is my recovery score low before my period"
+  ],
+  "research_brief": "src/blog/_drafts/cycle-syncing-workouts-evidence/brief.md",
+  "body_markdown": "src/blog/_drafts/cycle-syncing-workouts-evidence/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "title": "The Effects of Menstrual Cycle Phase on Exercise Performance in Eumenorrheic Women: A Systematic Review and Meta-Analysis",
+      "authors": "McNulty KL, Elliott-Sale KJ, Dolan E, Swinton PA, Ansdell P, Goodall S, Thomas K, Hicks KM",
+      "year": 2020,
+      "journal": "Sports Medicine",
+      "citation": "2020;50(10):1813-1827",
+      "doi": "10.1007/s40279-020-01319-3",
+      "url": "https://doi.org/10.1007/s40279-020-01319-3",
+      "read_at": "PMC7497427 full-text XML via NCBI E-utilities",
+      "evidence_type": "meta-analysis",
+      "sample_size": "78 studies, 1,193 participants",
+      "access": "full text"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "title": "Menstrual Cycle Phase Does Not Influence Training-Induced Muscle Hypertrophy or Strength: A Randomized Controlled Trial",
+      "authors": "D'Souza AC, Van Every DW, Bhinder A, Elango S, Lamont GAC, Lees MJ, Lim C, McKendry J, Newbold JP, Naphin C, Rebalka IA, Roxburgh L, Suthaharan A, Wilson BK, Phillips SM",
+      "year": 2026,
+      "journal": "Medicine & Science in Sports & Exercise",
+      "citation": "2026;58(10):2255-2273",
+      "doi": "10.1249/MSS.0000000000004031",
+      "url": "https://doi.org/10.1249/MSS.0000000000004031",
+      "read_at": "PMC13561106 full-text XML via NCBI E-utilities; PubMed abstract PMID 42160459",
+      "evidence_type": "RCT",
+      "sample_size": "24 women (within-participant, legs randomized)",
+      "access": "full text"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "title": "Current evidence shows no influence of women's menstrual cycle phase on acute strength performance or adaptations to resistance exercise training",
+      "authors": "Colenso-Semple LM, D'Souza AC, Elliott-Sale KJ, Phillips SM",
+      "year": 2023,
+      "journal": "Frontiers in Sports and Active Living",
+      "citation": "2023;5:1054542",
+      "doi": "10.3389/fspor.2023.1054542",
+      "url": "https://doi.org/10.3389/fspor.2023.1054542",
+      "read_at": "PMC10076834 full-text XML via NCBI E-utilities",
+      "evidence_type": "systematic review",
+      "sample_size": "umbrella review of 5 reviews",
+      "access": "full text"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "title": "Variations in strength-related measures during the menstrual cycle in eumenorrheic women: A systematic review and meta-analysis",
+      "authors": "Blagrove RC, Bruinvels G, Pedlar CR",
+      "year": 2020,
+      "journal": "Journal of Science and Medicine in Sport",
+      "citation": "2020;23(12):1220-1227",
+      "doi": "10.1016/j.jsams.2020.04.022",
+      "url": "https://doi.org/10.1016/j.jsams.2020.04.022",
+      "read_at": "PubMed abstract PMID 32456980 via NCBI E-utilities",
+      "evidence_type": "meta-analysis",
+      "sample_size": "21 studies",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "title": "The Effect of Menstrual Cycle Phase, Symptoms, Motivation, and Readiness to Perform on Resistance Training Performance",
+      "authors": "Munteanu G, Halson SL, Huynh M, Jukic I, Garcia-Ramos A, Fernandez F, Cowley N, Weakley J",
+      "year": 2026,
+      "journal": "Sports Medicine",
+      "citation": "2026;56(9):2325-2339",
+      "doi": "10.1007/s40279-026-02459-8",
+      "url": "https://doi.org/10.1007/s40279-026-02459-8",
+      "read_at": "PMC13499881 full-text XML via NCBI E-utilities; PubMed abstract PMID 42177355",
+      "evidence_type": "cohort",
+      "sample_size": "28 resistance-trained women",
+      "access": "full text"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "title": "Menstrual cycle phase does not influence muscle protein synthesis or whole-body myofibrillar proteolysis in response to resistance exercise",
+      "authors": "Colenso-Semple LM, McKendry J, Lim C, Atherton PJ, Wilkinson DJ, Smith K, Phillips SM",
+      "year": 2025,
+      "journal": "The Journal of Physiology",
+      "citation": "2025;603(5):1109-1121",
+      "doi": "10.1113/JP287342",
+      "url": "https://doi.org/10.1113/JP287342",
+      "read_at": "PMC11870050 full-text XML via NCBI E-utilities",
+      "evidence_type": "experimental",
+      "sample_size": "12 women (crossover)",
+      "access": "full text"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "title": "Prevalence and frequency of menstrual cycle symptoms are associated with availability to train and compete: a study of 6812 exercising women recruited using the Strava exercise app",
+      "authors": "Bruinvels G, Goldsmith E, Blagrove R, Simpkin A, Lewis N, Morton K, Suppiah A, Rogers JP, Ackerman KE, Newell J, Pedlar C",
+      "year": 2021,
+      "journal": "British Journal of Sports Medicine",
+      "citation": "2021;55(8):438-443",
+      "doi": "10.1136/bjsports-2020-102792",
+      "url": "https://doi.org/10.1136/bjsports-2020-102792",
+      "read_at": "PubMed abstract PMID 33199360 via NCBI E-utilities",
+      "evidence_type": "cross-sectional",
+      "sample_size": "6,812 women",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "title": "Exercise for dysmenorrhoea",
+      "authors": "Armour M, Ee CC, Naidoo D, Ayati Z, Chalmers KJ, Steel KA, de Manincor MJ, Delshad E",
+      "year": 2019,
+      "journal": "Cochrane Database of Systematic Reviews",
+      "citation": "2019;9:CD004142",
+      "doi": "10.1002/14651858.CD004142.pub4",
+      "url": "https://doi.org/10.1002/14651858.CD004142.pub4",
+      "read_at": "PubMed abstract PMID 31538328 via NCBI E-utilities (PMC6753056 holds the abridged abstract)",
+      "evidence_type": "systematic review",
+      "sample_size": "12 trials, 854 women",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "title": "TR training plan to work with the menstrual cycle (forum thread)",
+      "authors": "TrainerRoad Forum users",
+      "year": 2021,
+      "journal": "TrainerRoad Forum",
+      "citation": "December 2021",
+      "doi": null,
+      "url": "https://www.trainerroad.com/forum/t/tr-training-plan-to-work-with-the-menstrual-cycle/66861",
+      "read_at": "Thread JSON fetched directly",
+      "evidence_type": "anecdote (community)",
+      "sample_size": null,
+      "access": "full page"
+    },
+    {
+      "source_id": "S10",
+      "ref_number": 10,
+      "title": "Physical activity and your menstrual cycle",
+      "authors": "Office on Women's Health, U.S. Department of Health and Human Services",
+      "year": 2021,
+      "journal": "womenshealth.gov",
+      "citation": "Page last updated February 16, 2021",
+      "doi": null,
+      "url": "https://womenshealth.gov/getting-active/physical-activity-menstrual-cycle",
+      "read_at": "Page HTML fetched directly",
+      "evidence_type": "guideline",
+      "sample_size": null,
+      "access": "full page"
+    },
+    {
+      "source_id": "S11",
+      "ref_number": 11,
+      "title": "A Novel method for quantifying fluctuations in wearable derived daily cardiovascular parameters across the menstrual cycle",
+      "authors": "Jasinski SR, Presby DM, Grosicki GJ, Capodilupo ER, Lee VH",
+      "year": 2024,
+      "journal": "npj Digital Medicine",
+      "citation": "2024;7:373",
+      "doi": "10.1038/s41746-024-01394-0",
+      "url": "https://doi.org/10.1038/s41746-024-01394-0",
+      "read_at": "PMC11666598 full-text XML via NCBI E-utilities",
+      "evidence_type": "cohort",
+      "sample_size": "11,590 participants, 45,811 cycles",
+      "access": "full text"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-WH-074",
+      "claim": "A meta-analysis of 78 studies found that exercise performance \"might be trivially reduced\" in the first days of the cycle and was consistent across the other phases",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1007/s40279-020-01319-3",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. Abstract conclusion: 'exercise performance might be trivially reduced during the early follicular phase of the MC, compared to all other phases'; Discussion: 'Performance was consistent between all other MC phases.' 78 included studies confirmed. 'First days of the cycle' is our wording for early follicular (days 1-5)."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-WH-074",
+      "claim": "In a 2026 randomized trial, concentrating strength training in the first half of the cycle, or in the second, built no more muscle or strength than training evenly throughout",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1249/MSS.0000000000004031",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text and abstract. 'no differences (all, p >= 0.17) between any of the training conditions (EX, HV-FOL, and HV-LUT)'. 'First half/second' is our wording for follicular/luteal; phases were individually verified, not calendar halves."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-WH-074",
+      "claim": "A 2023 review of reviews traced the case for phase-based strength training to two early studies that reported better gains from follicular-phase training. The reviewers concluded that prescribing resistance training by hormonal phase \"is not an evidence-based approach\"",
+      "source_id": "S3",
+      "url": "https://doi.org/10.3389/fspor.2023.1054542",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, section 3.3: 'stems from preliminary evidence from two papers'; section 6: 'the development of RET prescriptions based on cyclical hormonal changes is not an evidence-based approach.' The quoted words are exact; the sentence around them is paraphrase. QA: removed 'small' (only one sample size, 20, was seen)."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-WH-074",
+      "claim": "The 78-study meta-analysis covered 1,193 women with natural, regular cycles. Performance in the early follicular phase (days 1 to 5) was lower than in other phases by a pooled effect size of 0.06, with a credible interval that included zero",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1007/s40279-020-01319-3",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. '78 studies with a total of 1193 participants'; ES0.5 = -0.06 [95% CrI -0.16 to 0.04]; early follicular defined as days 1-5. Note: the pairwise estimate comes from 51 of the 78 studies (709 participants); the article gives the review total."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-WH-074",
+      "claim": "Most studies were rated low or very low quality. The authors wrote that general guidelines \"cannot be formed\" and recommended a personalised approach",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1007/s40279-020-01319-3",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. Quality: 8% high, 24% moderate, 42% low, 26% very low. Abstract: 'general guidelines on exercise performance across the MC cannot be formed; rather, it is recommended that a personalised approach should be taken'."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-WH-074",
+      "claim": "A separate meta-analysis of 21 strength studies found only small or trivial, non-significant differences between phases, according to its abstract",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1016/j.jsams.2020.04.022",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. '21 studies'; 'Non-significant and small or trivial effect sizes (p>=0.26, Hedges g<=0.35)'. Abstract also warns of high risk of bias."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-WH-074",
+      "claim": "28 resistance-trained women did about eight weeks of supervised lifting while researchers recorded bar speed. Across six cycle phases, speed differed from each lifter's expected value by about 0.01 to 0.02 meters per second. Motivation to train predicted performance. Self-rated readiness did not",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1007/s40279-026-02459-8",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text and abstract. 'Twenty-eight resistance trained females ... two mesocycles of supervised resistance training'; post-training testing at ~8 weeks; 'differed by ~0.01-0.02 m/s across menstrual cycle phases'; 'motivation to train was a strong predictor ... whereas readiness to perform was not'. Six phases, three verified by serum hormones and three estimated. The paper also reports statistically significant differences in some phases; the article gives the magnitude only."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-WH-074",
+      "claim": "The 2026 trial enrolled 24 previously untrained women whose cycles were verified with urine ovulation tests and blood hormone measurements. Over three cycles, each leg was randomly assigned to one of four programs: no training, even training, high volume in the follicular phase with low volume in the luteal phase, or the reverse",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1249/MSS.0000000000004031",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. '24 young, healthy, untrained recreationally active females with eumenorrhea'; LH surge by urinary ovulation predictor tests plus serum hormone profile; 'three consecutive MCs (12.2 +/- 1.3 wk)'; four conditions CON, EX, HV-FOL, HV-LUT. QA: 'ovulation was confirmed' changed to 'cycles were verified', because the source calls the LH surge 'indicative of presumed ovulation'."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-WH-074",
+      "claim": "Trained legs gained more thigh lean mass and strength than untrained legs under every program, and the three training programs did not differ significantly from one another (all p ≥ 0.17). The authors concluded that phase-based adjustments \"could be based on individual preference but are not necessary\"",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1249/MSS.0000000000004031",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract and full text. 'All RET conditions produced greater gains than CON for thigh lean mass, VL CSA, FFM, and 1RM strength (all, p < 0.001), with no differences (all, p >= 0.17)'. Quote from Conclusions: 'MC phase-based adjustments in RET could be based on individual preference but are not necessary to achieve muscular adaptations to RET.' Muscle fiber size did not change in any condition (not mentioned in the article)."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-WH-074",
+      "claim": "An earlier study from the same lab found no phase difference in muscle protein synthesis after resistance exercise in 12 women",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1113/JP287342",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. 'Participants (n = 12)'; 'no effect of menstrual cycle phase on either resting or exercise-stimulated MPS or MPB'. Same senior author (Phillips, McMaster)."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-WH-074",
+      "claim": "In a survey of 6,812 women recruited through an exercise app, none using combined hormonal contraception, 86.2% reported tiredness or fatigue and 84.2% reported stomach cramps. A higher symptom score was associated with a greater likelihood of missing or changing training",
+      "source_id": "S7",
+      "url": "https://doi.org/10.1136/bjsports-2020-102792",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. '6812 adult women ... not using combined hormonal contraception ... recruited via the Strava exercise app'; 'tiredness/fatigue (86.2%), stomach cramps (84.2%)'; MSi OR 1.09 (CI 1.08 to 1.10) for missing or changing training. Self-report. Several authors affiliated with Orreco; conflict statement not read."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-WH-074",
+      "claim": "In the 2026 trial, total training volume-load was associated with several adaptations, and phase-based scheduling was not",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1249/MSS.0000000000004031",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 'Training volume-load, not MCPBT, was associated with several adaptations.' An association within the trial, not a randomized comparison of volumes."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-WH-074",
+      "claim": "A Cochrane review of 12 trials (854 women with moderate-to-severe period pain) found low-quality evidence that exercising for about 45 to 60 minutes, three or more times a week, may reduce period pain by around 25 mm on a 100 mm scale",
+      "source_id": "S8",
+      "url": "https://doi.org/10.1002/14651858.CD004142.pub4",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. '12 trials with 854 women'; pain estimate from 9 RCTs, n = 632, I2 = 91%, low-quality evidence; 'about 45 to 60 minutes each time, three times per week or more ... around 25 mm on a 100 mm VAS'. Population (moderate-to-severe primary dysmenorrhoea) added to the sentence during QA."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-WH-074",
+      "claim": "The US Office on Women's Health suggests keeping a fitness journal of your cycle and your energy during each workout for a few months",
+      "source_id": "S10",
+      "url": "https://womenshealth.gov/getting-active/physical-activity-menstrual-cycle",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'Try keeping a fitness journal to track your menstrual cycle and your energy levels during each workout. After a few months, you should be able to see when you have more or less energy during your cycle.'"
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-WH-074",
+      "claim": "In a wrist-tracker dataset of 45,811 cycles, analyzed by the maker's own researchers, naturally cycling users' resting heart rate averaged 2.73 beats per minute higher, and heart rate variability (HRV) 4.65 milliseconds lower, in the last week of the cycle than on days 2 to 8",
+      "source_id": "S11",
+      "url": "https://doi.org/10.1038/s41746-024-01394-0",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. 'For RHRamp, the mean value was 2.73 bpm for those naturally cycling'; 'RMSSDamp ... 4.65 ms'; amplitude defined as days 2-8 versus the final 7 days. 45,811 cycles is the whole dataset (naturally cycling 9,968 users plus 1,661 pill users). Table 4 prints 2.3 bpm; text and abstract give 2.73 (same figure as sibling VILO-WH-006). Authors employed by WHOOP. The following sentence about recovery scores is labelled in the article as our inference."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-WH-074",
+      "claim": "Regular periods do not prove that ovulation occurred or when",
+      "source_id": "S3",
+      "url": "https://doi.org/10.3389/fspor.2023.1054542",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'regular menstruation cannot be used to assume that ovulation has occurred'; and counting days 'incorrectly assumes a correlation between cycle length and the timing of ovulation'."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-WH-074",
+      "claim": "The studies enrolled women with regular natural cycles who were not using hormonal contraception",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1007/s40279-020-01319-3",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "S1 title and inclusion: eumenorrheic women. S2: excluded hormonal contraception within 3 months, cycle lengths 21-35 days. Also true of S5 (no hormonal contraceptive within 3 months)."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-WH-074",
+      "claim": "The trial lasted three cycles and tested leg training in untrained women. Its authors say it is unclear whether people with more severe symptoms or a longer training history would respond differently",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1249/MSS.0000000000004031",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Limitations: 'It also remains unclear whether females with hormonal disturbances, more severe menstrual symptoms, or higher training backgrounds would respond differently'."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-WH-074",
+      "claim": "Exercising too much can cause missed periods. The Office on Women's Health advises talking to a doctor or nurse if you have irregular or missed periods",
+      "source_id": "S10",
+      "url": "https://womenshealth.gov/getting-active/physical-activity-menstrual-cycle",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'Exercising too much can cause missed menstrual periods or make your periods stop entirely.' 'Talk to your doctor or nurse if you have irregular or missed periods.' The next sentence in the article (pain or bleeding that stops training) is our own safety advice, not from the page."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-WH-074",
+      "claim": "The US Office on Women's Health says there are \"almost no risks\" to regular physical activity such as walking, which may also help you feel better during your period",
+      "source_id": "S10",
+      "url": "https://womenshealth.gov/getting-active/physical-activity-menstrual-cycle",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'There are almost no risks to regular physical activity, like walking, which may also help you feel better during your period.' FAQ only."
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-WH-074",
+      "claim": "one rider wrote of struggling to recover from high intensity in the five to seven days before a period, and of planning longer, easier sessions then",
+      "source_id": "S9",
+      "url": "https://www.trainerroad.com/forum/t/tr-training-plan-to-work-with-the-menstrual-cycle/66861",
+      "evidence_type": "anecdote (community)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Thread JSON, post by the original poster, 2021-12-31: 'if I hit the high intensities in the 5-7 days before the 1st phase of my cycle I'm going to struggle to recover ... focus on longer, less intense sessions in the late luteal phase'. Anecdote; labelled as such in the article."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-WH-006",
+    "VILO-REC-048",
+    "VILO-WH-064",
+    "VILO-WH-016"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-WH-006",
+      "slug": "how-hrv-changes-during-the-menstrual-cycle",
+      "url": "/blog/how-hrv-changes-during-the-menstrual-cycle/",
+      "anchor": "how HRV changes during the menstrual cycle",
+      "placement": "body and keep-reading",
+      "relation": "parent (cycle and wearable signals)",
+      "target_status_on_2026_12_17": "PUBLISHED"
+    },
+    {
+      "article_id": "VILO-REC-048",
+      "slug": "should-you-train-with-a-low-recovery-score",
+      "url": "/blog/should-you-train-with-a-low-recovery-score/",
+      "anchor": "whether to work out when a recovery score is low",
+      "placement": "body and keep-reading",
+      "relation": "related (recovery), decision article",
+      "target_status_on_2026_12_17": "SCHEDULED 2027-01-27"
+    },
+    {
+      "article_id": "VILO-WH-064",
+      "slug": "does-birth-control-affect-hrv-and-temperature",
+      "url": "/blog/does-birth-control-affect-hrv-and-temperature/",
+      "anchor": "whether birth control affects HRV and temperature",
+      "placement": "body and keep-reading",
+      "relation": "sibling (women's health)",
+      "target_status_on_2026_12_17": "SCHEDULED 2027-02-20"
+    },
+    {
+      "article_id": "VILO-WH-016",
+      "slug": "how-the-menstrual-cycle-affects-sleep",
+      "url": "/blog/how-the-menstrual-cycle-affects-sleep/",
+      "anchor": "How Does the Menstrual Cycle Affect Sleep?",
+      "placement": "keep-reading",
+      "relation": "sibling (women's health)",
+      "target_status_on_2026_12_17": "PUBLISHED"
+    }
+  ],
+  "internal_links_note": "All four targets are PUBLISHED or scheduled before this article's date (2027-03-07) in registry.json on 2026-12-17.",
+  "knowledge_graph": {
+    "parent": "VILO-WH-006",
+    "role": "Training decision article of the Women's Health pillar: what to do with cycle phase in a training plan",
+    "siblings": [
+      "VILO-WH-016",
+      "VILO-WH-025",
+      "VILO-WH-064"
+    ],
+    "later_related": [
+      "VILO-WH-084",
+      "VILO-WH-094",
+      "VILO-REC-072"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Are you weaker during your period?",
+      "answer": "On average, barely. A meta-analysis of 78 studies found performance \"might be trivially reduced\" in the early follicular phase, which includes the period, with large variation between studies. A meta-analysis of strength studies found no significant difference between phases. Individuals differ, and a day with heavy cramps or fatigue can still be a worse day."
+    },
+    {
+      "question": "Is it OK to work out on your period?",
+      "answer": "Yes, for most people. The US Office on Women's Health says there are \"almost no risks\" to regular physical activity such as walking, which may also help you feel better during your period. A Cochrane review found low-quality evidence that regular exercise may reduce period pain. Talk to a clinician if pain or bleeding regularly stops you from exercising."
+    },
+    {
+      "question": "Should I lift lighter in the luteal phase?",
+      "answer": "Not as a rule. In a randomized trial of 24 women, putting most of the training volume in the follicular phase or in the luteal phase produced muscle and strength gains no different from even training. Lifting lighter on a day when symptoms are bad is reasonable. Lifting lighter for two weeks every cycle has no trial support."
+    },
+    {
+      "question": "Why is my recovery score lower before my period?",
+      "answer": "Resting heart rate tends to run higher and HRV lower late in the cycle. In one large wearable dataset the average differences were 2.73 beats per minute and 4.65 milliseconds. A score built on those signals may dip for that reason, though that step is our inference. The figures are averages for people not using birth control pills, and not everyone shows the pattern."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessment by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure and quotation checked against source text; three sources are abstract-only; the recovery-score sentence is labelled as inference."
+      },
+      "evidence_quality": {
+        "score": 17,
+        "max": 20,
+        "note": "One meta-analysis of mostly low-quality studies, one umbrella review, one small randomized trial (untrained women, three cycles), one longitudinal study; three of these share a lab. Symptom data are self-reported."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers in the first sentence and gives a four-step rule."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Includes the 2026 trial and the wearable-signal point; no original data."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Direct answer, descriptive headings, four self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; the research section is dense with numbers."
+      }
+    },
+    "total": 88,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "body_word_count": 996,
+    "notes": "Body runs from the short answer to the end of 'Limits of this advice', excluding FAQ and references. Reviewer should look first at C4 (the 0.06 pooled effect comes from 51 of the 78 studies; the article gives the review totals alongside it) and C15 (the step from a late-cycle HRV and heart-rate shift to a lower recovery score is our inference, and the source's own table prints 2.3 bpm where its text gives 2.73)."
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "content_hash": "77c858fc30b33dc8c2f4ac42b5726f2479c0ff2cb000f0d67d1a11b9c34161a6",
+  "versions": [],
+  "cover_image": "/images/blog/cycle-syncing-workouts-evidence.jpg",
+  "scheduled_for": "2027-03-07"
+}

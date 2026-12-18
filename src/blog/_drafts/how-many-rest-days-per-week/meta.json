@@ -1,0 +1,530 @@
+{
+  "article_id": "VILO-REC-072",
+  "title": "How Many Rest Days Do You Need per Week?",
+  "slug": "how-many-rest-days-per-week",
+  "meta_title": "How Many Rest Days a Week Do You Need?",
+  "meta_description": "No guideline sets a number. One or two days a week without hard training is a reasonable default. What the research on spacing and days off supports.",
+  "category": "recovery",
+  "pillar": "recovery",
+  "cluster": "Training Load",
+  "format": "action-lab",
+  "primary_query": "How Many Rest Days Do You Need per Week?",
+  "secondary_queries": [
+    "how many rest days a week",
+    "is it ok to work out every day",
+    "do you need 48 hours between strength workouts",
+    "can you lift weights on consecutive days",
+    "does walking count as a rest day",
+    "how many rest days for beginners"
+  ],
+  "research_brief": "src/blog/_drafts/how-many-rest-days-per-week/brief.md",
+  "body_markdown": "src/blog/_drafts/how-many-rest-days-per-week/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "title": "Physical Activity Guidelines for Americans, 2nd edition",
+      "authors": "U.S. Department of Health and Human Services",
+      "year": 2018,
+      "journal": "U.S. Department of Health and Human Services (federal guideline)",
+      "citation": "Washington, DC; 2018",
+      "doi": null,
+      "url": "https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf",
+      "read_at": "PDF at the same URL, text extracted locally and searched",
+      "evidence_type": "guideline",
+      "sample_size": null,
+      "access": "full text (key guidelines for adults, 'How Many Days a Week and for How Long?', and the safety chapter read; whole text searched for 'rest day', 'day off', 'days off', 'consecutive'; not read end to end)"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "title": "Training-related risk factors in the etiology of overuse injuries in endurance sports",
+      "authors": "Ristolainen L, Kettunen JA, Waller B, Heinonen A, Kujala UM",
+      "year": 2014,
+      "journal": "The Journal of Sports Medicine and Physical Fitness",
+      "citation": "2014;54(1):78-87",
+      "doi": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24445548/",
+      "read_at": "PubMed record PMID 24445548 (NCBI E-utilities)",
+      "evidence_type": "cross-sectional (12-month retrospective questionnaire)",
+      "sample_size": "446 athletes",
+      "access": "abstract only (no DOI listed in PubMed; no open full text found)"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "title": "American College of Sports Medicine position stand. Quantity and quality of exercise for developing and maintaining cardiorespiratory, musculoskeletal, and neuromotor fitness in apparently healthy adults: guidance for prescribing exercise",
+      "authors": "Garber CE, Blissmer B, Deschenes MR, Franklin BA, Lamonte MJ, Lee IM, Nieman DC, Swain DP",
+      "year": 2011,
+      "journal": "Medicine & Science in Sports & Exercise",
+      "citation": "2011;43(7):1334-1359",
+      "doi": "10.1249/MSS.0b013e318213fefb",
+      "url": "https://doi.org/10.1249/MSS.0b013e318213fefb",
+      "read_at": "PubMed record PMID 21694556 (NCBI E-utilities)",
+      "evidence_type": "guideline (position stand)",
+      "sample_size": null,
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "title": "Effects of Consecutive Versus Non-consecutive Days of Resistance Training on Strength, Body Composition, and Red Blood Cells",
+      "authors": "Yang Y, Bay PB, Wang YR, Huang J, Teo HWJ, Goh J",
+      "year": 2018,
+      "journal": "Frontiers in Physiology",
+      "citation": "2018;9:725",
+      "doi": "10.3389/fphys.2018.00725",
+      "url": "https://doi.org/10.3389/fphys.2018.00725",
+      "read_at": "PMC6015912 full-text XML via NCBI E-utilities",
+      "evidence_type": "RCT",
+      "sample_size": "30 men (15 per group)",
+      "access": "full text (abstract, introduction, methods passages read; not read end to end)"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "title": "American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews",
+      "authors": "Currier BS, D'Souza AC, Singh MAF, Lowisz CV, Rawson ES, Schoenfeld BJ, Smith-Ryan AE, Steen JP, Thomas GA, Triplett NT, Washington TA, Werner TJ, Phillips SM",
+      "year": 2026,
+      "journal": "Medicine & Science in Sports & Exercise",
+      "citation": "2026;58(4):851-872",
+      "doi": "10.1249/MSS.0000000000003897",
+      "url": "https://doi.org/10.1249/MSS.0000000000003897",
+      "read_at": "PMC12965823 full-text XML via NCBI E-utilities",
+      "evidence_type": "overview of systematic reviews (position stand)",
+      "sample_size": "137 systematic reviews, more than 30,000 participants",
+      "access": "full text (abstract and frequency passages in results read; searched for 'rest day', 'consecutive', '48 h'; not read end to end)"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "title": "How many times per week should a muscle be trained to maximize muscle hypertrophy? A systematic review and meta-analysis of studies examining the effects of resistance training frequency",
+      "authors": "Schoenfeld BJ, Grgic J, Krieger J",
+      "year": 2019,
+      "journal": "Journal of Sports Sciences",
+      "citation": "2019;37(11):1286-1295",
+      "doi": "10.1080/02640414.2018.1555906",
+      "url": "https://doi.org/10.1080/02640414.2018.1555906",
+      "read_at": "PubMed record PMID 30558493 (NCBI E-utilities)",
+      "evidence_type": "meta-analysis",
+      "sample_size": "25 studies",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "title": "Accelerometer-Derived \"Weekend Warrior\" Physical Activity and Incident Cardiovascular Disease",
+      "authors": "Khurshid S, Al-Alusi MA, Churchill TW, Guseh JS, Ellinor PT",
+      "year": 2023,
+      "journal": "JAMA",
+      "citation": "2023;330(3):247-252",
+      "doi": "10.1001/jama.2023.10875",
+      "url": "https://doi.org/10.1001/jama.2023.10875",
+      "read_at": "PubMed record PMID 37462704 (NCBI E-utilities)",
+      "evidence_type": "cohort (retrospective analysis of UK Biobank)",
+      "sample_size": "89,573 participants",
+      "access": "abstract only (full text exists as PMC10354673; only the abstract was read and used)"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "title": "Prevention, diagnosis, and treatment of the overtraining syndrome: joint consensus statement of the European College of Sport Science and the American College of Sports Medicine",
+      "authors": "Meeusen R, Duclos M, Foster C, Fry A, Gleeson M, Nieman D, Raglin J, Rietjens G, Steinacker J, Urhausen A",
+      "year": 2013,
+      "journal": "Medicine & Science in Sports & Exercise",
+      "citation": "2013;45(1):186-205",
+      "doi": "10.1249/MSS.0b013e318279a10a",
+      "url": "https://doi.org/10.1249/MSS.0b013e318279a10a",
+      "read_at": "PubMed record PMID 23247672 (NCBI E-utilities)",
+      "evidence_type": "guideline (consensus statement)",
+      "sample_size": null,
+      "access": "abstract only (two open manuscript copies were tried: one returned a bot-protection page, one an empty file)"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "title": "Overtraining Syndrome: A Practical Guide",
+      "authors": "Kreher JB, Schwartz JB",
+      "year": 2012,
+      "journal": "Sports Health",
+      "citation": "2012;4(2):128-138",
+      "doi": "10.1177/1941738111434406",
+      "url": "https://doi.org/10.1177/1941738111434406",
+      "read_at": "PMC3435910 full-text XML via NCBI E-utilities",
+      "evidence_type": "narrative clinical review",
+      "sample_size": null,
+      "access": "full text (prevention section and Table 5 read; not read end to end)"
+    },
+    {
+      "source_id": "S10",
+      "ref_number": 10,
+      "title": "Rest day vs Recovery ride",
+      "authors": "TrainerRoad Forum members",
+      "year": 2021,
+      "journal": "TrainerRoad Forum (user forum thread, anecdotal)",
+      "citation": "September 2021",
+      "doi": null,
+      "url": "https://www.trainerroad.com/forum/t/rest-day-vs-recovery-ride/63439",
+      "read_at": "thread JSON at the same forum (/t/63439.json)",
+      "evidence_type": "community anecdote",
+      "sample_size": null,
+      "access": "first 8 of 21 posts read"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-REC-072",
+      "claim": "The US physical activity guidelines say aerobic activity should preferably be spread over at least three days a week, and they do not prescribe days off",
+      "source_id": "S1",
+      "url": "https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, p. 58: aerobic activity 'preferably should be spread throughout the week'; activity 'on at least 3 days a week produces health benefits'. Text search of the whole PDF for 'rest day', 'day off', 'days off', 'days of rest' returned nothing. 'Do not prescribe days off' is an absence finding from that search."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-REC-072",
+      "claim": "fewer than two [rest days] a week was associated with more overuse injuries / Among 446 top-level Finnish endurance athletes, those who reported fewer than two rest days a week in the training season had a 5.2-fold risk of an overuse injury (95% CI 1.89 to 14.06)",
+      "source_id": "S2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24445548/",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. Abstract: 446 men and women top-level Finnish athletes, three endurance sports, ages 15-35; 'less than 2 rest days per week during the training season had 5.2-fold risk (95% CI 1.89-14.06, P=0.001)'. Twelve-month retrospective postal questionnaire. Adjustment variables not visible in the abstract; article labels it an association. Full text not seen: reviewer should check first."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-REC-072",
+      "claim": "If you are new to exercise, start with more days off and add training days gradually / The federal guidelines advise inactive people to begin at moderate intensity and add minutes and days gradually",
+      "source_id": "S1",
+      "url": "https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, p. 90: 'Generally, start with relatively moderate-intensity activity'; 'First, increase the number of minutes per session (duration) and the number of days a week (frequency)'. 'Start with more days off' is the article's practical translation, not the guideline's wording."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-REC-072",
+      "claim": "150 to 300 minutes of moderate aerobic activity, or 75 to 150 minutes of vigorous activity, plus muscle-strengthening work on two or more days. Spreading aerobic activity across at least three days, they add, may help reduce injury risk and prevent excessive fatigue",
+      "source_id": "S1",
+      "url": "https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Key Guidelines for Adults and p. 58 ('may also help reduce the risk of injury and prevent excessive fatigue'). Figures match."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-REC-072",
+      "claim": "ACSM recommends moderate cardio on five or more days a week, or vigorous cardio on three or more, and resistance exercise for each major muscle group on two to three days",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1249/MSS.0b013e318213fefb",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. Abstract: moderate >=30 min/d on >=5 d/wk, vigorous >=20 min/d on >=3 d/wk; 'On 2-3 d/wk, adults should also perform resistance exercises for each of the major muscle groups'."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-REC-072",
+      "claim": "The authors of a 2018 trial summarize the ACSM advice as leaving at least 48 hours between resistance sessions",
+      "source_id": "S4",
+      "url": "https://doi.org/10.3389/fphys.2018.00725",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Introduction: 'The recommendation is to perform the RT sessions at least 48 h apart, i.e., on NC days (Garber et al., 2011)'. Attributed to the trial authors because the ACSM 2011 full text was not opened."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-REC-072",
+      "claim": "30 recreationally active young men did the same full-body routine three days a week for 12 weeks, either on consecutive days or with 48 to 72 hours between sessions. Strength and body composition improved similarly in both groups. Both groups still had four days a week without lifting",
+      "source_id": "S4",
+      "url": "https://doi.org/10.3389/fphys.2018.00725",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. 30 completed (15 per group; two others withdrew early); 5 exercises (leg press, lat pulldown, leg curl, shoulder press, leg extension), 3 x 10 at 10RM; ~24 h vs ~48-72 h between sessions; no training x group interaction (p = 0.075-0.974). 'Full-body' is my description of the five-exercise routine. 'Four days without lifting' is arithmetic from three sessions a week. QA: a sentence on the earlier 7-week trial (Carvalho 2016, n=21) was removed for length."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-REC-072",
+      "claim": "The ACSM's 2026 position stand, drawing on 137 systematic reviews, found that strength gains were greater with two or more sessions a week and could not identify an upper limit. Muscle growth was not affected by frequency",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1249/MSS.0000000000003897",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. Abstract: '137 systematic reviews (>30,000 participants)'; strength enhanced by '>=2 sessions/wk'. Results: 'higher frequency (>=2 d/wk, though the upper limit cannot, from our analysis, be undetermined)' (source wording, apparently a typo for 'determined'); 'muscle hypertrophy was not affected by frequency'. The stand defines frequency as days per week of resistance training, not per muscle group."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-REC-072",
+      "claim": "A meta-analysis of 25 studies found no significant difference in muscle growth between higher and lower frequencies when weekly volume was equal",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1080/02640414.2018.1555906",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. '25 studies'; 'no significant difference between higher and lower frequency on a volume-equated basis'. Non-volume-equated studies showed a modest effect favouring higher frequency; not stated in the article."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-REC-072",
+      "claim": "In 89,573 UK adults who wore an accelerometer for a week, those who fit half or more of at least 150 weekly minutes into one or two days had similarly lower risks of heart attack, heart failure, atrial fibrillation and stroke as those who spread activity out",
+      "source_id": "S7",
+      "url": "https://doi.org/10.1001/jama.2023.10875",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. 89,573 UK Biobank participants, one week of accelerometry; weekend warrior = >=150 min with >=50% of MVPA in 1-2 days; both active patterns had similarly lower hazard ratios than inactive for all four outcomes at the 150-minute threshold. At the 230.4-minute threshold stroke was no longer significant; not stated in the article. Mean age 62: an older cohort, and the outcome is cardiovascular disease, not fitness or injury."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-REC-072",
+      "claim": "successful training must avoid combining excessive overload with inadequate recovery",
+      "source_id": "S8",
+      "url": "https://doi.org/10.1249/MSS.0b013e318279a10a",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. Abstract: 'Successful training not only must involve overload but also must avoid the combination of excessive overload plus inadequate recovery.' A secondary source (ACE Fitness, search summary only) says the statement advises at least one passive rest day a week; I could not open the full text to confirm, so the article does not say it."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-REC-072",
+      "claim": "A clinical review adds that there are no evidence-based means of preventing overtraining syndrome",
+      "source_id": "S9",
+      "url": "https://doi.org/10.1177/1941738111434406",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Prevention section: 'there are no evidence-based means of preventing OTS'. QA: the second author was first typed as 'Schneider'; corrected to Schwartz from the PMC record."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-REC-072",
+      "claim": "Lift at least twice a week",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1249/MSS.0000000000003897",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "S1 key guideline: muscle-strengthening on 2 or more days a week. S5: strength enhanced by >=2 sessions/wk. QA: first draft said 'each major muscle group at least twice a week'; changed because S5 defines frequency as training days, not per muscle group."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-REC-072",
+      "claim": "The guidelines tell adults to move more and sit less",
+      "source_id": "S1",
+      "url": "https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Key Guidelines for Adults: 'Adults should move more and sit less throughout the day.'"
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-REC-072",
+      "claim": "On a cycling forum, one rider said they protect one day off the bike each week, while another said two full days off left them feeling stale",
+      "source_id": "S10",
+      "url": "https://www.trainerroad.com/forum/t/rest-day-vs-recovery-ride/63439",
+      "evidence_type": "anecdote",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Anecdote only. Post 6 (2021-09-25): prefers at least one true off-the-bike day. Post 7 (2021-09-25): taking Monday and Friday completely off left them feeling stale the next day. Not used as evidence."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-REC-072",
+      "claim": "A clinical review describes a usual workload feeling harder as one of the first signs of overreaching",
+      "source_id": "S9",
+      "url": "https://doi.org/10.1177/1941738111434406",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'one of the initial signs of overreaching is increased rating of perceived exertion for a given workload'. Consistent with sibling VILO-REC-053."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-REC-072",
+      "claim": "Adults with chronic conditions or symptoms should be under a healthcare provider's care",
+      "source_id": "S1",
+      "url": "https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'Adults with chronic conditions or symptoms should be under the care of a health care provider.'"
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-REC-072",
+      "claim": "one or two days a week without hard training is a reasonable default, but that is a convention, not a tested dose",
+      "source_id": null,
+      "url": null,
+      "evidence_type": "editorial default (no source)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "No source supports a number. This is the article's own practical default, labelled as a convention in the text. It matches what consumer articles recommend (Nike, Peloton, GoodRx and others, seen as search-result summaries on 2026-12-17). No trial randomizing rest-day counts was found. No source is attached. Reviewer should judge whether the default is acceptable. Review first."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-REC-048",
+    "VILO-REC-053",
+    "VILO-REC-042",
+    "VILO-REC-029"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-REC-048",
+      "slug": "should-you-train-with-a-low-recovery-score",
+      "url": "/blog/should-you-train-with-a-low-recovery-score/",
+      "anchor": "training with a low recovery score",
+      "placement": "body and keep-reading",
+      "relation": "sibling (recovery decisions)",
+      "target_status_on_2026_12_17": "SCHEDULED 2027-01-27"
+    },
+    {
+      "article_id": "VILO-REC-053",
+      "slug": "overtraining-early-signs",
+      "url": "/blog/overtraining-early-signs/",
+      "anchor": "the early signs of overtraining",
+      "placement": "body and keep-reading",
+      "relation": "sibling (training load)",
+      "target_status_on_2026_12_17": "SCHEDULED 2027-02-04"
+    },
+    {
+      "article_id": "VILO-REC-042",
+      "slug": "why-do-i-feel-tired-after-a-rest-day",
+      "url": "/blog/why-do-i-feel-tired-after-a-rest-day/",
+      "anchor": "why you can feel tired after a rest day",
+      "placement": "body and keep-reading",
+      "relation": "sibling (rest days)",
+      "target_status_on_2026_12_17": "SCHEDULED 2027-01-18"
+    },
+    {
+      "article_id": "VILO-REC-029",
+      "slug": "why-am-i-still-sore-days-after-a-workout",
+      "url": "/blog/why-am-i-still-sore-days-after-a-workout/",
+      "anchor": "soreness that changes how you move",
+      "placement": "body and keep-reading",
+      "relation": "sibling (soreness)",
+      "target_status_on_2026_12_17": "SCHEDULED 2026-12-30"
+    }
+  ],
+  "internal_links_note": "All four targets are scheduled before this article's date (2027-03-04) in registry.json on 2026-12-17.",
+  "knowledge_graph": {
+    "parent": "VILO-REC-053",
+    "role": "Planning article of the Training Load cluster: how to space training and rest across a week",
+    "siblings": [
+      "VILO-REC-048",
+      "VILO-REC-042",
+      "VILO-REC-029"
+    ],
+    "later_related": [
+      "VILO-REC-081",
+      "VILO-REC-096"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Is it OK to work out every day?",
+      "answer": "It depends on what the days contain. Moderate activity such as brisk walking is recommended on five or more days a week. Daily hard training is a different matter: in one study of elite endurance athletes, fewer than two rest days a week was associated with more overuse injuries. Mixing hard, easy and off days is a reasonable approach, though no trial has set an exact ratio."
+    },
+    {
+      "question": "Do I need 48 hours between strength workouts?",
+      "answer": "It is the standard advice for the same muscle groups, but the direct evidence is thin. In a 12-week trial of 30 young men, lifting on three consecutive days produced similar gains in strength and body composition to lifting on non-consecutive days. The trial was small, and both groups had four days a week without lifting."
+    },
+    {
+      "question": "Does walking count as a rest day?",
+      "answer": "An easy walk is compatible with a rest day from training. The US guidelines advise adults to move more and sit less throughout the day, and they do not ask for days without activity. If a walk is long or strenuous enough to leave you tired, count it as a training day."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessment by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 21,
+        "max": 25,
+        "note": "Every figure matched to source text; five sources are abstract-only; the headline default of one or two days is stated as a convention because no source gives a number."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "One federal guideline, two ACSM position stands, one small RCT, one meta-analysis, one large cohort and one retrospective athlete questionnaire. No trial tests the number of rest days directly."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Gives a default number in the second sentence and a way to adjust it."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Says plainly that no guideline gives a number, and separates spacing between sessions from the count of days off; no original data."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Direct answer block, descriptive headings, numbered steps, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; one confidence interval."
+      }
+    },
+    "total": 85,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "Self-assessed after an evidence QA pass on 2026-12-17. Every cited source was opened (local text of the federal guideline PDF; PMC full-text XML for S4, S5, S9; PubMed abstracts for S2, S3, S6, S7, S8; forum thread JSON for S10) and each figure was matched to the source's own text by text search, not a tool summary. Corrections in QA: Kreher's co-author corrected from Schneider to Schwartz; 'train each major muscle group at least twice a week' changed to 'lift at least twice a week' (C13); a claim that the 2013 consensus statement recommends one passive rest day a week was never written because the full text could not be opened (C11); 'spacing trials' changed to singular after the second trial was cut. Open for a human: full texts of S2, S3, S6, S7, S8, and the unsourced default in C18.",
+    "safety_check": "pass",
+    "safety_check_note": "Self-assessed. No diagnosis from wearable data; persistent pain, lasting fatigue and warning symptoms are sent to a clinician; associations are labelled as associations; no medication or supplement advice; no Vilo product claims; no named competitor devices.",
+    "word_count": 986,
+    "word_count_note": "Body from the short answer to the end of the limits section, whitespace split of article.md with Markdown markers included. Dek, FAQ and references excluded. Close to the 1,000-word ceiling for Action Lab.",
+    "known_gaps": [
+      "No trial was found that randomizes people to different numbers of rest days per week; the article says so.",
+      "The 'one or two days' default is a convention with no direct source (C18).",
+      "Ristolainen 2014 (the only study counting rest days) was read as an abstract; adjustment for training volume is unknown.",
+      "The 2013 ECSS/ACSM consensus statement full text could not be opened, so its prevention advice is quoted from the abstract only.",
+      "ACSM 2011 full text not opened; the 48-hour spacing advice is attributed to Yang 2018's summary of it.",
+      "The ACSM page announcing the 2026 position stand returned HTTP 403; the stand itself was read in PMC.",
+      "Reddit blocked the fetch tool (one attempt); MyFitnessPal and LetsRun returned HTTP 403. Community context is one TrainerRoad thread.",
+      "Nothing specific to women, older adults or team sports; the spacing trial was in young men.",
+      "Competing articles were read only as search-result summaries. No search volume or difficulty data was available; none is stated."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "content_hash": "ebae1ea613b4bf506d5c2b7911bf5852818844a2d6175186c34469f46099db41",
+  "versions": [],
+  "cover_image": "/images/blog/how-many-rest-days-per-week.jpg",
+  "scheduled_for": "2027-03-04"
+}

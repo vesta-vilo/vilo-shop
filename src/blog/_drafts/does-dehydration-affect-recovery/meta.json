@@ -1,0 +1,491 @@
+{
+  "article_id": "VILO-REC-076",
+  "title": "Does Dehydration Affect Heart Rate and Recovery?",
+  "slug": "does-dehydration-affect-recovery",
+  "meta_title": "Does Dehydration Affect Heart Rate and Recovery?",
+  "meta_description": "Yes. Fluid loss raises heart rate by about 3 bpm per 1% of body mass lost during exercise in the heat and slows heart rate recovery afterward. What studies show.",
+  "category": "recovery",
+  "pillar": "recovery",
+  "cluster": "Hydration",
+  "format": "evidence-brief",
+  "primary_query": "Does Dehydration Affect Heart Rate and Recovery?",
+  "secondary_queries": [
+    "does dehydration increase heart rate",
+    "does dehydration lower HRV",
+    "heart rate recovery after exercise dehydrated",
+    "can dehydration raise resting heart rate"
+  ],
+  "research_brief": "src/blog/_drafts/does-dehydration-affect-recovery/brief.md",
+  "body_markdown": "src/blog/_drafts/does-dehydration-affect-recovery/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "title": "Heat, Hydration and the Human Brain, Heart and Skeletal Muscles",
+      "authors": "Trangmar SJ, González-Alonso J",
+      "year": 2019,
+      "journal": "Sports Medicine",
+      "citation": "2019;49(Suppl 1):69-85",
+      "doi": "10.1007/s40279-018-1033-y",
+      "url": "https://doi.org/10.1007/s40279-018-1033-y",
+      "read_at": "PMC6445826 page, text extracted locally",
+      "evidence_type": "narrative review",
+      "sample_size": "n/a",
+      "access": "full text"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "title": "Influence of body mass loss on changes in heart rate during exercise in the heat: a systematic review",
+      "authors": "Adams WM, Ferraro EM, Huggins RA, Casa DJ",
+      "year": 2014,
+      "journal": "Journal of Strength and Conditioning Research",
+      "citation": "2014;28(8):2380-2389",
+      "doi": "10.1519/JSC.0000000000000501",
+      "url": "https://doi.org/10.1519/JSC.0000000000000501",
+      "read_at": "NCBI E-utilities efetch, PMID 24736771",
+      "evidence_type": "systematic review",
+      "sample_size": "20 studies",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "title": "Influence of Hydration on Physiological Function and Performance During Trail Running in the Heat",
+      "authors": "Casa DJ, Stearns RL, Lopez RM, Ganio MS, McDermott BP, Walker Yeargin S, Yamamoto LM, Mazerolle SM, Roti MW, Armstrong LE, Maresh CM",
+      "year": 2010,
+      "journal": "Journal of Athletic Training",
+      "citation": "2010;45(2):147-156",
+      "doi": "10.4085/1062-6050-45.2.147",
+      "url": "https://doi.org/10.4085/1062-6050-45.2.147",
+      "read_at": "PMC2838466 page, text extracted locally",
+      "evidence_type": "semirandomized crossover field study",
+      "sample_size": "17 runners",
+      "access": "full text"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "title": "Influence of graded dehydration on hyperthermia and cardiovascular drift during exercise",
+      "authors": "Montain SJ, Coyle EF",
+      "year": 1992,
+      "journal": "Journal of Applied Physiology",
+      "citation": "1992;73(4):1340-1350",
+      "doi": "10.1152/jappl.1992.73.4.1340",
+      "url": "https://doi.org/10.1152/jappl.1992.73.4.1340",
+      "read_at": "NCBI E-utilities efetch, PMID 1447078",
+      "evidence_type": "randomized crossover experiment",
+      "sample_size": "8 cyclists",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "title": "Hydration status after exercise affect resting metabolic rate and heart rate variability",
+      "authors": "Castro-Sepulveda M, Cerda-Kohler H, Pérez-Luco C, Monsalves M, Andrade DC, Zbinden-Foncea H, Báez-San Martín E, Ramírez-Campillo R",
+      "year": 2015,
+      "journal": "Nutrición Hospitalaria",
+      "citation": "2015;31(3):1273-1277 (PubMed date 2014 Dec 17)",
+      "doi": "10.3305/nh.2015.31.3.8523",
+      "url": "https://doi.org/10.3305/nh.2015.31.3.8523",
+      "read_at": "NCBI E-utilities efetch, PMID 25726222",
+      "evidence_type": "two-group experiment",
+      "sample_size": "14 college athletes (7 per group)",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "title": "Autonomic adaptations mediate the effect of hydration on brain functioning and mood: Evidence from two randomized controlled trials",
+      "authors": "Young HA, Cousins A, Johnston S, Fletcher JM, Benton D",
+      "year": 2019,
+      "journal": "Scientific Reports",
+      "citation": "2019;9:16412",
+      "doi": "10.1038/s41598-019-52775-5",
+      "url": "https://doi.org/10.1038/s41598-019-52775-5",
+      "read_at": "Europe PMC full-text XML (PMC6848126), text and Table 1 extracted locally",
+      "evidence_type": "two randomized controlled trials (one within-subject, one between-subject)",
+      "sample_size": "12 and 56",
+      "access": "full text"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "title": "Influence of progressive fluid restriction on mood and physiological markers of dehydration in women",
+      "authors": "Pross N, Demazières A, Girard N, Barnouin R, Santoro F, Chevillotte E, Klein A, Le Bellego L",
+      "year": 2013,
+      "journal": "British Journal of Nutrition",
+      "citation": "2013;109(2):313-321",
+      "doi": "10.1017/S0007114512001080",
+      "url": "https://doi.org/10.1017/S0007114512001080",
+      "read_at": "Cambridge Core reader page, text extracted locally (Table 1 values not captured)",
+      "evidence_type": "randomized crossover trial",
+      "sample_size": "20 women",
+      "access": "full text (heart rate table values not read)"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "title": "American College of Sports Medicine position stand. Exercise and fluid replacement",
+      "authors": "Sawka MN, Burke LM, Eichner ER, Maughan RJ, Montain SJ, Stachenfeld NS",
+      "year": 2007,
+      "journal": "Medicine & Science in Sports & Exercise",
+      "citation": "2007;39(2):377-390",
+      "doi": "10.1249/mss.0b013e31802ca597",
+      "url": "https://doi.org/10.1249/mss.0b013e31802ca597",
+      "read_at": "NCBI E-utilities efetch, PMID 17277604",
+      "evidence_type": "guideline (position stand)",
+      "sample_size": "n/a",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "title": "Dehydration",
+      "authors": "MedlinePlus, National Library of Medicine",
+      "year": 2023,
+      "journal": "MedlinePlus",
+      "citation": "Last updated December 29, 2023",
+      "doi": null,
+      "url": "https://medlineplus.gov/dehydration.html",
+      "read_at": "medlineplus.gov page, text extracted locally",
+      "evidence_type": "official guidance",
+      "sample_size": "n/a",
+      "access": "full text"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-REC-076",
+      "claim": "When you are short on fluid, blood volume falls and body temperature climbs more easily, and the heart beats faster to compensate",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1007/s40279-018-1033-y",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text: \"The increase in heart rate is a response to reduced blood volume, and elevations in core temperature and sympathoadrenal activity\". \"Climbs more easily\" is our paraphrase of the review's point that hyperthermia accompanies dehydration in the heat."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-REC-076",
+      "claim": "A systematic review of 20 studies of exercise in the heat found heart rate about 3 beats per minute higher for every 1% of body mass lost",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1519/JSC.0000000000000501",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract only: \"Twenty articles were included\"; \"The mean change in HR for every 1% ΔBML was 3 b·min-1\". Full text not opened, so included-study details are unchecked."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-REC-076",
+      "claim": "dehydrated runners' heart rates were still about 20 beats per minute higher 20 minutes after finishing a run at the same pace",
+      "source_id": "S3",
+      "url": "https://doi.org/10.4085/1062-6050-45.2.147",
+      "evidence_type": "crossover field study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text Results: 20 minutes postrun 116 vs 94 beats/min (P < .001), difference 22. The source prints the SD as \"116 ± 145\", an apparent typo that does not affect the mean. Finishing times 59.57 vs 59.44 min."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-REC-076",
+      "claim": "heart rate rising continuously during prolonged hard exercise in the heat with dehydration while stroke volume falls by about 30%",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1007/s40279-018-1033-y",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text: \"heart rate rises continuously, whereas stroke volume declines by ~ 30% [48, 49]\", in the paragraph on prolonged strenuous whole-body exercise in the heat. Primary studies not opened; attributed to the review."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-REC-076",
+      "claim": "Eight trained cyclists rode for two hours at 33°C (91°F) on four occasions, drinking different amounts and finishing between 1.1% and 4.2% lighter. The rise in heart rate, the rise in core temperature and the fall in stroke volume all tracked the amount of fluid lost",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1152/jappl.1992.73.4.1340",
+      "evidence_type": "randomized crossover experiment",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract only: eight endurance-trained cyclists, 2 h, 33 degrees C; body weight declined 4.2, 3.4, 2.3 and 1.1%; linear relations r = 0.98 to 0.99. 33°C = 91.4°F."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-REC-076",
+      "claim": "pooled 20 studies in which people exercised above 26.5°C (about 80°F) and lost at least 2% of body mass ... 4 in fixed-intensity trials and 1 in variable-intensity trials",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1519/JSC.0000000000000501",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract only: inclusion \">26.5° C [79.7 °F]\", \"dehydration reached at least 2%\"; \"Fixed intensity and variable intensity trials exhibited a mean HR change of 4 and 1 b·min-1\". The explanation (people slow down) is labelled as our reading."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-REC-076",
+      "claim": "dehydrated runners racing 12 km took 55.7 minutes against 53.2 when hydrated",
+      "source_id": "S3",
+      "url": "https://doi.org/10.4085/1062-6050-45.2.147",
+      "evidence_type": "crossover field study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text abstract: HYR 53.15 ± 6.05 min, DYR 55.7 ± 7.45 min (P < .01). 53.15 rounded to 53.2."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-REC-076",
+      "claim": "the strain of losing up to about 4% of body mass can be reduced or even prevented by drinking during exercise, exercising in the cold, or working at low intensity",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1007/s40279-018-1033-y",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text abstract: strain to \"~ 4% of body mass loss can be attenuated or even prevented by: (1) ingesting fluids during exercise, (2) exercising in cold environments, and/or (3) working at intensities that require a small fraction of the overall body functional capacity\"."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-REC-076",
+      "claim": "17 heat-acclimatized distance runners ... restricted fluid for 22 hours beforehand and drank nothing on the trail ... 4.6% below baseline weight when dehydrated and 2.0% below when hydrated",
+      "source_id": "S3",
+      "url": "https://doi.org/10.4085/1062-6050-45.2.147",
+      "evidence_type": "crossover field study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text: \"Seventeen heat-acclimatized ... runners\"; fluid restriction 22 hours before start; body mass loss DYS −4.59% ± 1.32%, HYS −2.0% ± 1.24%. Methods: \"Water (400 mL) was provided at the end of the first (4 km) and second loops (8 km) for the 2 hydrated trials\"; hydrated groups drank ad libitum beforehand. The paper says 17 in most places and \"18 participants\" once."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-REC-076",
+      "claim": "At the finish 179 vs 164 bpm; 10 minutes after 125 vs 101 bpm; 20 minutes after 116 vs 94 bpm",
+      "source_id": "S3",
+      "url": "https://doi.org/10.4085/1062-6050-45.2.147",
+      "evidence_type": "crossover field study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text Results, submaximal trials: postrun 179 ± 11 vs 164 ± 10; 10 min 125 ± 16 vs 101 ± 16; 20 min 116 vs 94 (all P < .001)."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-REC-076",
+      "claim": "Core temperature at the finish was also higher when dehydrated (39.17°C against 38.62°C)",
+      "source_id": "S3",
+      "url": "https://doi.org/10.4085/1062-6050-45.2.147",
+      "evidence_type": "crossover field study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text: \"Core body temperature immediately postrun for HYS was 38.62 ± 0.33°C, whereas for DYS, it was 39.17 ± 0.42°C\". Attribution of part of the slower recovery to heat is our inference."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-REC-076",
+      "claim": "Fourteen college athletes exercised until they had lost 3.4% of body mass. Seven then drank fluid equal to 150% of the loss over three hours and seven did not. Four hours after exercise, only the group that did not drink showed a significant drop in HRV",
+      "source_id": "S5",
+      "url": "https://doi.org/10.3305/nh.2015.31.3.8523",
+      "evidence_type": "two-group experiment",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract only: n=7 per group, −3.4 ± 0.4% body mass, 150% over 3 h, \"only dehydration group showed a significant reduction in heart rate variability\". The abstract does not say which HRV index or whether allocation was random; the text flags the small sample and abstract-only access."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-REC-076",
+      "claim": "12 men in the first, 56 men and women in the second ... 30°C (86°F) room for four hours either with or without 300 ml of water. Without water they lost under 0.6% of body weight. Their heart rate was on average 5.8 beats per minute higher than with water, and RMSSD ... was lower",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1038/s41598-019-52775-5",
+      "evidence_type": "randomized controlled trials",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text: two 150 ml glasses; 0.59% (Study 1) and 0.55% (Study 2) lost; \"a higher HR (on average 5.8 beats per minute higher) and lower HRV\"; Fig. 2 legend: lower RMSSD when hypo-hydrated (p < 0.03). RMSSD was analysed as change across the morning, so \"lower\" means a smaller rise. Acknowledgements: part funded by PepsiCo; one author a PepsiCo employee."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-REC-076",
+      "claim": "20 healthy women went 23 to 24 hours without fluid. Heart rate, measured as change from baseline, was higher than in the control condition at every time point, with no clinically significant difference in blood pressure",
+      "source_id": "S7",
+      "url": "https://doi.org/10.1017/S0007114512001080",
+      "evidence_type": "randomized crossover trial",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text: \"heart rate values expressed as changes from baseline were higher in the FD condition compared with the control condition at all time points (Table 1)\"; \"No clinically significant differences ... for blood pressure measures\". Table 1 values were not captured, so no size is given in the article."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-REC-076",
+      "claim": "the runners above showed no difference in heart rate before the start after 22 hours of fluid restriction",
+      "source_id": "S3",
+      "url": "https://doi.org/10.4085/1062-6050-45.2.147",
+      "evidence_type": "crossover field study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text: \"Hydration status before all trials did not influence pretrial HR ... (both comparisons: P > .05)\"."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-REC-076",
+      "claim": "The American College of Sports Medicine suggests weighing yourself before and after exercise, aims to prevent losses beyond 2% of body weight during exercise, and says the goal afterward is to replace the fluid and electrolyte deficit",
+      "source_id": "S8",
+      "url": "https://doi.org/10.1249/mss.0b013e31802ca597",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract only: \"prevent excessive (>2% body weight loss from water deficit) dehydration\"; \"Individual sweat rates can be estimated by measuring body weight before and after exercise\"; \"After exercise, the goal is to replace any fluid electrolyte deficit\". 2007 document; a reviewer should check for a newer ACSM statement."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-REC-076",
+      "claim": "MedlinePlus lists great thirst, dry mouth, dark urine, tiredness and dizziness as symptoms in adults, and says to get medical help right away if they come with confusion, fainting, lack of urination, rapid heartbeat, rapid breathing or shock. Older adults, people with diabetes or kidney problems and people on medicines that increase urination are at higher risk",
+      "source_id": "S9",
+      "url": "https://medlineplus.gov/dehydration.html",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: page text read directly; symptom list, \"Get medical help right away\" list and \"Who is more likely to develop dehydration\" list match. The page also lists dry skin and urinating/sweating less, omitted for length."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-REC-057",
+    "VILO-HRV-004",
+    "VILO-HRV-051",
+    "VILO-REC-040"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-REC-057",
+      "slug": "why-is-my-heart-rate-high-after-sauna",
+      "url": "/blog/why-is-my-heart-rate-high-after-sauna/",
+      "anchor": "heart rate high after a sauna",
+      "placement": "body and keep-reading",
+      "relation": "sibling (recovery)",
+      "target_status": "SCHEDULED 2027-02-10"
+    },
+    {
+      "article_id": "VILO-HRV-004",
+      "slug": "what-is-heart-rate-variability",
+      "url": "/blog/what-is-heart-rate-variability/",
+      "anchor": "what HRV measures",
+      "placement": "body and keep-reading",
+      "relation": "definition (hrv)",
+      "target_status": "PUBLISHED 2026-10-25"
+    },
+    {
+      "article_id": "VILO-HRV-051",
+      "slug": "why-is-my-sleeping-heart-rate-high",
+      "url": "/blog/why-is-my-sleeping-heart-rate-high/",
+      "anchor": "sleeping heart rate",
+      "placement": "body and keep-reading",
+      "relation": "related (hrv)",
+      "target_status": "SCHEDULED 2027-02-01"
+    },
+    {
+      "article_id": "VILO-REC-040",
+      "slug": "why-is-my-resting-heart-rate-higher-after-a-workout",
+      "url": "/blog/why-is-my-resting-heart-rate-higher-after-a-workout/",
+      "anchor": "Why Is My Resting Heart Rate Higher the Day After a Workout?",
+      "placement": "keep-reading",
+      "relation": "sibling (recovery)",
+      "target_status": "SCHEDULED 2027-01-15"
+    }
+  ],
+  "internal_links_note": "All four targets are PUBLISHED or scheduled before 2027-03-10 in registry.json on 2026-12-17.",
+  "knowledge_graph": {
+    "parent": null,
+    "role": "Evidence brief in the recovery pillar, Hydration cluster",
+    "siblings": [
+      "VILO-REC-057",
+      "VILO-REC-040",
+      "VILO-HRV-051",
+      "VILO-HRV-098"
+    ]
+  },
+  "faq": [
+    {
+      "question": "How much does dehydration raise heart rate during exercise?",
+      "answer": "In a systematic review of 20 studies of exercise in the heat, heart rate was about 3 beats per minute higher for every 1% of body mass lost as fluid. Individual studies range more widely, and the effect is smaller when people can slow their pace or exercise in cool conditions."
+    },
+    {
+      "question": "How long does heart rate stay elevated after exercising dehydrated?",
+      "answer": "The best field study measured only the first 20 minutes. At that point runners who were dehydrated were still about 20 beats per minute above their hydrated runs at the same pace. No study we found follows the difference through the rest of the day or overnight."
+    },
+    {
+      "question": "Can a smart ring or watch tell me I am dehydrated?",
+      "answer": "No. A wearable can show that your heart rate is higher or your HRV lower than usual, but heat, alcohol, illness, hard training and poor sleep produce the same change. Thirst, darker urine and your body weight before and after exercise are more direct clues."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessment by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure was re-read in source text or abstract. Inferences are labelled."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "One systematic review, one review, one guideline, small experiments. Four of nine sources were read as abstracts only; the resting and HRV evidence is thin and the article says so."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers both halves of the query (heart rate, recovery) in the first 100 words."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Separates exercise-in-heat evidence from resting and overnight evidence and states that no wearable overnight study was found."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Short answer box, descriptive headings, one data table, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 8,
+        "max": 10,
+        "note": "Study descriptions are dense in the recovery and resting sections."
+      }
+    },
+    "total": 87,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "evidence_check_note": "All 17 ledger rows traced to source text or abstract on 2026-12-17. S2, S4, S5 and S8 are abstract only. S7 heart rate values (Table 1) were not readable, so the finding is stated without a number.",
+    "safety_check_note": "No diagnosis from wearable data. MedlinePlus emergency signs quoted. No fluid volume advice beyond the ACSM position stand; the 150% figure is described as a study protocol. Readers with a clinician-set fluid limit are told to follow it.",
+    "body_word_count": 1140,
+    "known_weaknesses": [
+      "Body is near the upper limit of the 800 to 1,200 word range.",
+      "No community thread could be opened (reddit.com blocked; one forum search returned none).",
+      "Overhydration and hyponatremia are not covered because no source on them was opened.",
+      "ACSM position stand is from 2007."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-03-10",
+  "content_hash": "577eff5317e21b18fc4fb142fdc596aca52ba77b6f52ed9cdb396e703864e717",
+  "versions": [],
+  "cover_image": "/images/blog/does-dehydration-affect-recovery.jpg"
+}

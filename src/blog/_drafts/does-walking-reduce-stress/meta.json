@@ -1,0 +1,499 @@
+{
+  "article_id": "VILO-STR-077",
+  "title": "Can a Short Walk Lower Stress?",
+  "slug": "does-walking-reduce-stress",
+  "meta_title": "Can a Short Walk Lower Stress? What Studies Show",
+  "meta_description": "A 10- to 20-minute walk can modestly lift mood and ease anxiety for a while. What trials of short walks show, how to try one, and what your wearable will miss.",
+  "category": "stress",
+  "pillar": "stress",
+  "cluster": "Stress Regulation",
+  "format": "action-lab",
+  "primary_query": "Can a short walk lower stress?",
+  "secondary_queries": [
+    "does walking reduce stress",
+    "how long should I walk to reduce stress",
+    "does a 10 minute walk help anxiety",
+    "is walking in nature better for stress",
+    "does walking lower cortisol",
+    "why does my watch show stress when I walk",
+    "walking vs meditation for stress"
+  ],
+  "research_brief": "src/blog/_drafts/does-walking-reduce-stress/brief.md",
+  "body_markdown": "src/blog/_drafts/does-walking-reduce-stress/article.md",
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "sources": [
+    {
+      "source_id": 1,
+      "title": "Affective Responses to Acute Exercise: A Meta-Analysis of the Potential Beneficial Effects of a Single Bout of Exercise on General Mood, Anxiety, and Depressive Symptoms",
+      "authors": "Weinstein AA, van Aert RCM, Donovan K, Muskens L, Kop WJ",
+      "year": 2024,
+      "journal": "Psychosomatic Medicine 86(6):486-497",
+      "url": "https://doi.org/10.1097/PSY.0000000000001321",
+      "evidence_type": "meta-analysis (pre-to-post change after a single exercise bout)",
+      "sample": "103 studies, 4,671 participants",
+      "access": "abstract only (Europe PMC record, PMID 38787545); the institutional repository PDF returned HTTP 403"
+    },
+    {
+      "source_id": 2,
+      "title": "Benefits of Physical Activity",
+      "authors": "Centers for Disease Control and Prevention",
+      "year": 2025,
+      "journal": "CDC, Physical Activity Basics (page dated Dec. 4, 2025)",
+      "url": "https://www.cdc.gov/physical-activity-basics/benefits/index.html",
+      "evidence_type": "official guidance",
+      "sample": "n/a",
+      "access": "full page read"
+    },
+    {
+      "source_id": 3,
+      "title": "Experimental effects of brief, single bouts of walking and meditation on mood profile in young adults",
+      "authors": "Edwards MK, Loprinzi PD",
+      "year": 2018,
+      "journal": "Health Promotion Perspectives 8(3):171-178",
+      "url": "https://doi.org/10.15171/hpp.2018.23",
+      "evidence_type": "RCT (three arms, between-subjects)",
+      "sample": "66 young adults, 22 per group",
+      "access": "full text read (PMC6064756 XML via NCBI E-utilities)"
+    },
+    {
+      "source_id": 4,
+      "title": "Walking in (affective) circles: can short walks enhance affect?",
+      "authors": "Ekkekakis P, Hall EE, VanLanduyt LM, Petruzzello SJ",
+      "year": 2000,
+      "journal": "Journal of Behavioral Medicine 23(3):245-275",
+      "url": "https://doi.org/10.1023/A:1005558025163",
+      "evidence_type": "four experimental studies",
+      "sample": "sample sizes not given in the abstract",
+      "access": "abstract only (PubMed, PMID 10863677)"
+    },
+    {
+      "source_id": 5,
+      "title": "The effect of acute aerobic exercise on stress related blood pressure responses: a systematic review and meta-analysis",
+      "authors": "Hamer M, Taylor A, Steptoe A",
+      "year": 2006,
+      "journal": "Biological Psychology 71(2):183-190",
+      "url": "https://doi.org/10.1016/j.biopsycho.2005.04.004",
+      "evidence_type": "systematic review and meta-analysis of RCTs",
+      "sample": "15 RCTs",
+      "access": "abstract only (Europe PMC record)"
+    },
+    {
+      "source_id": 6,
+      "title": "Effects of a brisk walk on blood pressure responses to the Stroop, a speech task and a smoking cue among temporarily abstinent smokers",
+      "authors": "Taylor A, Katomeri M",
+      "year": 2006,
+      "journal": "Psychopharmacology 184(2):247-253",
+      "url": "https://doi.org/10.1007/s00213-005-0275-1",
+      "evidence_type": "RCT",
+      "sample": "60 smokers",
+      "access": "abstract only (Europe PMC record, PMID 16362400)"
+    },
+    {
+      "source_id": 7,
+      "title": "Changes in work affect in response to lunchtime walking in previously physically inactive employees: A randomized trial",
+      "authors": "Thøgersen-Ntoumani C, Loughren EA, Kinnafick FE, Taylor IM, Duda JL, Fox KR",
+      "year": 2015,
+      "journal": "Scandinavian Journal of Medicine & Science in Sports 25(6):778-787",
+      "url": "https://doi.org/10.1111/sms.12398",
+      "evidence_type": "RCT (immediate vs delayed treatment)",
+      "sample": "56 employees, 92.86% female",
+      "access": "abstract only (Europe PMC record, PMID 25559067); repository PDF returned HTTP 403"
+    },
+    {
+      "source_id": 8,
+      "title": "The Effect of Walking on Depressive and Anxiety Symptoms: Systematic Review and Meta-Analysis",
+      "authors": "Xu Z, Zheng X, Ding H, Zhang D, Cheung PMH, Yang Z, Tam KW, Zhou W, Chan DCC, Wang W, Wong SYS",
+      "year": 2024,
+      "journal": "JMIR Public Health and Surveillance 10:e48355",
+      "url": "https://doi.org/10.2196/48355",
+      "evidence_type": "systematic review and meta-analysis of RCTs",
+      "sample": "75 RCTs, 8,636 participants; anxiety vs inactive controls k = 26",
+      "access": "full text read (PMC11287235 XML), including the subgroup table"
+    },
+    {
+      "source_id": 9,
+      "title": "Urban Nature Experiences Reduce Stress in the Context of Daily Life Based on Salivary Biomarkers",
+      "authors": "Hunter MR, Gillespie BW, Chen SYP",
+      "year": 2019,
+      "journal": "Frontiers in Psychology 10:722",
+      "url": "https://doi.org/10.3389/fpsyg.2019.00722",
+      "evidence_type": "uncontrolled repeated-measures field study",
+      "sample": "36 adults, 110 nature experiences with valid cortisol pairs",
+      "access": "full text read (PMC6458297 XML)"
+    },
+    {
+      "source_id": 10,
+      "title": "Is Greener Better? Quantifying the Impact of a Nature Walk on Stress Reduction Using HRV and Saliva Cortisol Biomarkers",
+      "authors": "Aras SG, Runyon JR, Kazman JB, Thayer JF, Sternberg EM, Deuster PA",
+      "year": 2024,
+      "journal": "International Journal of Environmental Research and Public Health 21(11):1491",
+      "url": "https://doi.org/10.3390/ijerph21111491",
+      "evidence_type": "randomized-order crossover field study (exploratory)",
+      "sample": "17 analyzed of 20 recruited",
+      "access": "full text read (PMC11594215 XML)"
+    },
+    {
+      "source_id": 11,
+      "title": "Top 10 Things to Know About the Second Edition of the Physical Activity Guidelines for Americans",
+      "authors": "Office of Disease Prevention and Health Promotion, US Department of Health and Human Services",
+      "year": 2018,
+      "journal": "odphp.health.gov (accessed 2026-12-17)",
+      "url": "https://odphp.health.gov/our-work/nutrition-physical-activity/physical-activity-guidelines/current-guidelines/top-10-things-know",
+      "evidence_type": "official guidance",
+      "sample": "n/a",
+      "access": "full page read through the fetch tool; the page shows no date, 2018 is the year the second edition was issued"
+    },
+    {
+      "source_id": 12,
+      "title": "Manage stress & mindfulness in Google Health",
+      "authors": "Google",
+      "year": 2026,
+      "journal": "Google Health Help Center, manufacturer documentation (accessed 2026-12-17)",
+      "url": "https://support.google.com/fitbit/answer/14237928",
+      "evidence_type": "manufacturer documentation",
+      "sample": "n/a",
+      "access": "page read through the fetch tool"
+    },
+    {
+      "source_id": 13,
+      "title": "Walking on sunshine: scoping review of the evidence for walking and mental health",
+      "authors": "Kelly P, Williamson C, Niven AG, Hunter R, Mutrie N, Richards J",
+      "year": 2018,
+      "journal": "British Journal of Sports Medicine 52(12):800-806",
+      "url": "https://doi.org/10.1136/bjsports-2017-098827",
+      "evidence_type": "scoping review",
+      "sample": "5 systematic reviews and 50 individual papers",
+      "access": "abstract only (PubMed, PMID 29858467)"
+    },
+    {
+      "source_id": 14,
+      "title": "I'm So Stressed Out! Fact Sheet",
+      "authors": "National Institute of Mental Health",
+      "year": null,
+      "journal": "NIH Publication No. 20-MH-8125 (accessed 2026-12-17)",
+      "url": "https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet",
+      "evidence_type": "official guidance",
+      "sample": "n/a",
+      "access": "full page read through the fetch tool"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-STR-077",
+      "claim": "A 2024 meta-analysis of 103 studies (4,671 participants) found that mood and anxiety improved from before to after a single bout of exercise.",
+      "source_id": 1,
+      "url": "https://doi.org/10.1097/PSY.0000000000001321",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract re-read: 103 studies, 4671 participants; general mood g = 0.336, anxiety g = 0.497, pre- to post-exercise. Abstract only. Covers exercise in general, not walking; the article says so in the limits section. No effect size quoted in the article."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-STR-077",
+      "claim": "The CDC lists reduced short-term feelings of anxiety in adults among the benefits that follow one session of moderate-to-vigorous activity.",
+      "source_id": 2,
+      "url": "https://www.cdc.gov/physical-activity-basics/benefits/index.html",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page wording checked: benefits 'happen right after a session of moderate-to-vigorous physical activity' and include 'reduced short-term feelings of anxiety for adults'. Read through the fetch tool's quotation, not raw HTML."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-STR-077",
+      "claim": "In a randomized trial of 66 young adults, a 10-minute brisk walk lowered fatigue scores but not the overall mood score.",
+      "source_id": 3,
+      "url": "https://doi.org/10.15171/hpp.2018.23",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Checked in full text and Table 2: n = 22 per group; fatigue/inertia 12.9 to 10.1 in walkers (P = 0.03); POMS composite 39.5 to 36.0, P = 0.10. Group x time interaction for the composite was P = 0.05; the article reports the within-group result. The abstract's conclusion ('both improved mood state') is more favorable than the paper's own conclusion section; the article follows the latter."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-STR-077",
+      "claim": "Students walked on a laboratory treadmill at a brisk pace they chose themselves, 3.2 mph on average. Ten minutes of guided meditation improved both fatigue and the overall mood score, while walking improved fatigue only.",
+      "source_id": 3,
+      "url": "https://doi.org/10.15171/hpp.2018.23",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Table 1: speed mean 3.2 (SD 0.4) mph; 'self-selected' confirmed in text. Meditation composite 40.6 to 35.4, P < 0.001. Sample described by the authors as young, highly active college-aged students."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-STR-077",
+      "claim": "Four experiments on 10- to 15-minute walks found that people consistently reported feeling more activated and more positive after walking, and returned toward calm and relaxation in the 10 to 15 minutes afterward.",
+      "source_id": 4,
+      "url": "https://doi.org/10.1023/A:1005558025163",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. Wording follows the abstract ('shifts toward increased activation and more positive affective valence'; 'Recovery from walking for 10-15 min was associated with a return toward calmness and relaxation'). Sample sizes not in the abstract and not stated."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-STR-077",
+      "claim": "A meta-analysis of 15 randomized trials: in 10 of them, blood pressure rose less after exercise than after a control condition. The smallest dose with a significant effect was 30 minutes at half of maximal aerobic capacity.",
+      "source_id": 5,
+      "url": "https://doi.org/10.1016/j.biopsycho.2005.04.004",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: 15 RCTs, 10 with significant reductions, minimum dose 30 min at 50% VO2max. 'Half of maximal aerobic capacity' is a plain-language rendering of 50% VO2max. Effect sizes (0.38, 0.40) not quoted."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-STR-077",
+      "claim": "Sixty smokers who had gone two hours without a cigarette either took a 15-minute brisk walk or were assigned to a passive control condition. The walkers' blood pressure responses to a speech task and a color-word test were smaller, by up to 3.8 mmHg.",
+      "source_id": 6,
+      "url": "https://doi.org/10.1007/s00213-005-0275-1",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: n = 60, 2 h abstinence, 15-min brisk semi-self-paced walk, attenuation 'of up to 3.8 mmHg'. The abstract attaches 3.8 mmHg to systolic and diastolic responses across the Stroop, speech and lit-cigarette tasks together; a reviewer with the full text should confirm which task and measure the maximum belongs to. Smokers only; generalization to non-smokers is not claimed."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-STR-077",
+      "claim": "56 previously inactive university employees (93% women) joined three 30-minute group walks a week at lunchtime for 10 weeks. Walking improved enthusiasm, relaxation and nervousness at work, although the pattern differed between the group comparison and the within-person comparison.",
+      "source_id": 7,
+      "url": "https://doi.org/10.1111/sms.12398",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: N = 56, 92.86% female (rounded to 93%), three weekly 30-min group-led walks for 10 weeks, twice-daily phone reports on two days a week. Which effects held in which analysis is not in the abstract and is not stated."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-STR-077",
+      "claim": "A meta-analysis of 75 randomized trials (8,636 participants) found that walking programs reduced anxiety symptoms compared with inactive controls, and that walks of 10 to 30 minutes did not differ significantly from walks of 35 to 60 minutes. It did not measure stress, and only 8% of the trials were rated at low risk of bias.",
+      "source_id": 8,
+      "url": "https://doi.org/10.2196/48355",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text and subgroup table checked: 75 RCTs, 8636 participants; anxiety SMD -0.446 (26 RCTs); anxiety subgroup by walk duration 10-30 min -0.432 vs 35-60 min -0.411, P for difference .92; 6 (8%) low, 52 unclear, 17 (23%) high risk of bias. Stress is not an outcome. High heterogeneity (I2 81%). SMD not quoted in the article. FAQ adds indoor and outdoor both significant for anxiety (outdoor -0.991, indoor -0.416; 5 RCTs each)."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-STR-077",
+      "claim": "36 adults spent at least 10 minutes outdoors in a place that felt like nature, sitting or walking, at least three times a week for eight weeks. Salivary cortisol fell 21.3% per hour beyond its normal daytime decline, and the benefit per minute was greatest between 20 and 30 minutes. There was no comparison group.",
+      "source_id": 9,
+      "url": "https://doi.org/10.3389/fpsyg.2019.00722",
+      "evidence_type": "observational (uncontrolled)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text checked: n = 36, 8 weeks, 'at least three times a week for a duration of 10 min or more', '21.3%/hour drop beyond that of the hormone's 11.7% diurnal drop', efficiency greatest between 20 and 30 min. 92% female; aerobic exercise was excluded, so the walking was gentle. Cortisol response did not differ by sitting vs walking, so this is evidence about time in nature more than about walking."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-STR-077",
+      "claim": "In a study of 17 adults, cortisol fell after a 20-minute walk on both routes: by 53% on average on a woodland path and 37% on an urban road. The walks took place in the morning, and the order of the two walks changed the result.",
+      "source_id": 10,
+      "url": "https://doi.org/10.3390/ijerph21111491",
+      "evidence_type": "experimental (crossover, exploratory)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text checked: analytic sample 17; 53% vs 37%; sessions started before 9 a.m.; urban-then-green order gave a 68% decrease, green-then-urban a 9% increase on the urban walk. Authors flag diurnal decline as a possible contributor. 'When cortisol is falling anyway' is supported by source 9's diurnal slope and by the authors' own caveat."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-STR-077",
+      "claim": "US guidelines no longer require activity to come in bouts of at least 10 minutes; small amounts through the day count toward the 150 to 300 minutes a week of moderate activity recommended for adults.",
+      "source_id": 11,
+      "url": "https://odphp.health.gov/our-work/nutrition-physical-activity/physical-activity-guidelines/current-guidelines/top-10-things-know",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "HHS page quoted by the fetch tool: first edition counted 'only 10-minute bouts'; second edition 'removes this requirement'; adults need 'at least 150 to 300 minutes of moderate-intensity aerobic activity' a week."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-STR-077",
+      "claim": "Google says the alerts it calls Body Responses can be set off by brief walks, and that they \"don't track overall perceived stress levels\".",
+      "source_id": 12,
+      "url": "https://support.google.com/fitbit/answer/14237928",
+      "evidence_type": "manufacturer documentation",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text as quoted by the fetch tool: triggers include 'quickly standing up, brief walks, eating, caffeine or onset of illness'; 'Body Responses don't track overall perceived stress levels.' Claim is limited to what Google's own page says about its feature."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-STR-077",
+      "claim": "A scoping review of walking and mental health found that the evidence for psychological stress \"varied in volume and effectiveness\", and identified no harmful effects.",
+      "source_id": 13,
+      "url": "https://doi.org/10.1136/bjsports-2017-098827",
+      "evidence_type": "scoping review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; quotation checked against the PubMed abstract. The quoted phrase covers anxiety, psychological stress, well-being and loneliness together."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-STR-077",
+      "claim": "The National Institute of Mental Health advises talking to a professional if you are struggling to cope or if symptoms of stress or anxiety will not go away, and calling or texting 988 if you are in immediate distress.",
+      "source_id": 14,
+      "url": "https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Wording checked against the fact sheet as quoted by the fetch tool."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-STR-014",
+    "VILO-STR-023",
+    "VILO-STR-058",
+    "VILO-STR-031"
+  ],
+  "parent_article": null,
+  "sibling_article_ids": [
+    "VILO-STR-014",
+    "VILO-STR-097",
+    "VILO-STR-062"
+  ],
+  "internal_links": [
+    {
+      "slug": "slow-breathing-and-stress",
+      "url": "/blog/slow-breathing-and-stress/",
+      "anchor": "how slow breathing affects perceived stress",
+      "placement": "body and Keep reading",
+      "target_status": "PUBLISHED 2026-11-26"
+    },
+    {
+      "slug": "what-does-a-wearable-stress-score-measure",
+      "url": "/blog/what-does-a-wearable-stress-score-measure/",
+      "anchor": "what a wearable stress score measures",
+      "placement": "body and Keep reading",
+      "target_status": "SCHEDULED 2026-12-21"
+    },
+    {
+      "slug": "why-is-my-stress-high-when-sitting-still",
+      "url": "/blog/why-is-my-stress-high-when-sitting-still/",
+      "anchor": "why a stress reading can be high when you are sitting still",
+      "placement": "body and Keep reading",
+      "target_status": "SCHEDULED 2027-02-11"
+    },
+    {
+      "slug": "acute-vs-chronic-stress",
+      "url": "/blog/acute-vs-chronic-stress/",
+      "anchor": "What Is the Difference Between Acute and Chronic Stress?",
+      "placement": "Keep reading",
+      "target_status": "SCHEDULED 2027-01-02"
+    }
+  ],
+  "internal_links_note": "All four targets are PUBLISHED or scheduled before 2027-03-12 in registry.json as read on 2026-12-17. VILO-STR-097 (workday breaks, 2027-04-11) is a natural sibling but is scheduled later, so it is not linked.",
+  "faq": [
+    {
+      "question": "How long should a walk be to reduce stress?",
+      "answer": "There is no established minimum. Studies of single walks have tested 10 to 20 minutes, and people reported better mood or more energy afterward. In a meta-analysis of walking programs, walks of 10 to 30 minutes reduced anxiety symptoms about as much as walks of 35 to 60 minutes."
+    },
+    {
+      "question": "Is walking outside better for stress than walking on a treadmill?",
+      "answer": "Possibly, but it is not proven. In a study of 17 adults, cortisol fell more after a woodland walk than after an urban walk, yet the order of the walks affected the result. A meta-analysis of walking programs found benefits for anxiety symptoms both indoors and outdoors."
+    },
+    {
+      "question": "Why does my wearable show stress when I go for a walk?",
+      "answer": "These features respond to body arousal from any cause, not only to how you feel. Google says its Body Responses alerts can be triggered by brief walks, standing up quickly, eating or caffeine, and that they do not track overall perceived stress. A reading during a walk does not mean the walk made you more stressed."
+    },
+    {
+      "question": "Is a walk better than meditation for stress?",
+      "answer": "Not on current evidence. In a trial of 66 young adults, 10 minutes of guided meditation improved fatigue and the overall mood score, while a 10-minute brisk walk improved fatigue only. Choose the one you will actually do."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "label": "Self-assessment by the drafting agent; not a review.",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 21,
+        "max": 25,
+        "note": "Every figure re-checked against full text (sources 3, 8, 9, 10) or the abstract (1, 4, 5, 6, 7, 13). Six of ten research sources were read as abstract only, so details beyond the abstracts are not stated."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "Two meta-analyses, several small RCTs and two small cortisol field studies. Almost none measure perceived stress directly; the article says so. The nature evidence is weak and labeled as such."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers yes/no, how much and how long in the first paragraph, then gives a routine."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Separates mood, blood pressure reactivity and cortisol from felt stress, reports that meditation matched or beat the 10-minute walk, and warns against reading the wearable during the walk."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Direct answer in the first 100 words, descriptive headings, four self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; cortisol and the lab stress tasks explained in passing; one mmHg figure kept."
+      }
+    },
+    "total": 85,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "All 14 sources were opened on 2026-12-17 and each citation supports its sentence as far as the agent could verify. QA pass: examples of stress tasks removed from the Hamer sentence (not in the abstract); 'calmer afterward' reworded to the abstract's 'return toward calmness'; 'sat' changed to 'passive control condition'; Grassini 2022 nature-walk meta-analysis dropped because its printed between-group statistics are internally inconsistent. Caveat: sources 1, 4, 5, 6, 7 and 13 were read as abstracts only.",
+    "safety_check": "pass",
+    "safety_check_note": "No diagnosis from wearable data; walking presented as coping, not treatment; NIMH guidance on when to see a professional and the 988 line included; stop-and-seek-care line for chest pain, dizziness or breathlessness; no medication or supplement advice; no Vilo product claims; the only competitor statement is Google's own documentation about its feature.",
+    "word_count": 935,
+    "word_count_note": "Article body from the short answer through the limits section, excluding headings, citation markers, FAQ and references. Format range 600 to 1,000.",
+    "known_gaps": [
+      "Reddit could not be opened (blocked for the fetch tool, tried once). Community context comes from Garmin forum thread summaries returned by search; used only to frame the question, not cited.",
+      "Sources 1, 4, 5, 6, 7 and 13 read as abstracts only; two open-repository PDFs (Weinstein, Thøgersen-Ntoumani) returned HTTP 403.",
+      "No randomized trial was found that tests a walk of under 30 minutes against a control with perceived stress as the primary outcome.",
+      "Competing pages were assessed from search results, not read in full.",
+      "The draft page was not previewed in a browser.",
+      "The stop-and-get-medical-care sentence in the limits section is general safety advice without its own citation."
+    ],
+    "qa_pass": [
+      "Edwards and Loprinzi figures checked against Table 1 and Table 2 of the full text.",
+      "Xu et al. subgroup claim checked against the subgroup table (anxiety rows), risk-of-bias percentages against the results text.",
+      "Hunter et al. and Aras et al. percentages, sample sizes and timing checked against full text.",
+      "Abstract-only claims reworded to stay within the abstracts.",
+      "Miller and Krizan 2016 (incidental walking) read as abstract but not cited: the abstract gives no durations or sample sizes."
+    ]
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "content_hash": "45a0e4f61c19433d3160cfa6b20fbfcdc97ea40f43ad138cf20c5c6bed2c7b60",
+  "versions": [],
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "cover_image": "/images/blog/does-walking-reduce-stress.jpg",
+  "scheduled_for": "2027-03-12"
+}

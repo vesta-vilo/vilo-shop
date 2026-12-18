@@ -1,0 +1,443 @@
+{
+  "article_id": "VILO-SLP-080",
+  "title": "Why Do I Sleep Worse on Sunday Nights?",
+  "slug": "why-do-i-sleep-worse-on-sunday-nights",
+  "meta_title": "Why Do I Sleep Worse on Sunday Nights?",
+  "meta_description": "Sunday nights are harder because weekend lie-ins shift your body clock later, you have been awake fewer hours, and Monday is on your mind. What studies show.",
+  "category": "sleep",
+  "pillar": "sleep",
+  "cluster": "Sleep Disruption",
+  "format": "real-world-signal",
+  "primary_query": "Why do I sleep worse on Sunday nights?",
+  "secondary_queries": [
+    "why can't I fall asleep on Sunday nights",
+    "Sunday night insomnia",
+    "does sleeping in on Sunday make it harder to sleep",
+    "Sunday scaries sleep",
+    "why am I so tired on Mondays"
+  ],
+  "research_brief": "src/blog/_drafts/why-do-i-sleep-worse-on-sunday-nights/brief.md",
+  "body_markdown": "src/blog/_drafts/why-do-i-sleep-worse-on-sunday-nights/article.md",
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "source_id": 1,
+      "citation": "Yang CM, Spielman AJ, D'Ambrosio P, Serizawa S, Nunes J, Birnbaum J. A single dose of melatonin prevents the phase delay associated with a delayed weekend sleep pattern. Sleep. 2001;24(3):272-281",
+      "year": 2001,
+      "url": "https://doi.org/10.1093/sleep/24.3.272",
+      "evidence_type": "experimental (within-subject, placebo-controlled crossover; n=10)",
+      "access": "abstract only (Europe PMC record for PMID 11322709)"
+    },
+    {
+      "source_id": 2,
+      "citation": "National Heart, Lung, and Blood Institute. How Sleep Works: Your Sleep/Wake Cycle. Last updated March 24, 2022",
+      "year": 2022,
+      "url": "https://www.nhlbi.nih.gov/health/sleep/sleep-wake-cycle",
+      "evidence_type": "guideline",
+      "access": "full page (raw HTML text pulled with curl)"
+    },
+    {
+      "source_id": 3,
+      "citation": "Kecklund G, Akerstedt T. Apprehension of the subsequent working day is associated with a low amount of slow wave sleep. Biol Psychol. 2004;66(2):169-176",
+      "year": 2004,
+      "url": "https://doi.org/10.1016/j.biopsycho.2003.10.004",
+      "evidence_type": "cross-sectional (polysomnography)",
+      "access": "abstract only (Europe PMC record for PMID 15041138)"
+    },
+    {
+      "source_id": 4,
+      "citation": "American Academy of Sleep Medicine. The 'Sunday scaries' are real: a third of Gen Z and Millennials struggle to fall asleep on Sunday nights. July 25, 2022",
+      "year": 2022,
+      "url": "https://aasm.org/the-sunday-scaries-are-real-a-third-of-gen-z-and-millennials-struggle-to-fall-asleep-on-sunday-nights/",
+      "evidence_type": "cross-sectional (commissioned online survey, press release)",
+      "access": "full page through the fetch tool only; aasm.org refused a direct raw download, so figures rest on the tool's quoted sentences from two separate fetches"
+    },
+    {
+      "source_id": 5,
+      "citation": "Crowley SJ, Carskadon MA. Modifications to weekend recovery sleep delay circadian phase in older adolescents. Chronobiol Int. 2010;27(7):1469-1492",
+      "year": 2010,
+      "url": "https://doi.org/10.3109/07420528.2010.503293",
+      "evidence_type": "experimental (two home-sleep experiments with laboratory melatonin assessment)",
+      "access": "full text (PMC3415304 via NCBI efetch)"
+    },
+    {
+      "source_id": 6,
+      "citation": "Depner CM, et al. Ad libitum weekend recovery sleep fails to prevent metabolic dysregulation during a repeating pattern of insufficient sleep and weekend recovery sleep. Curr Biol. 2019;29(6):957-967",
+      "year": 2019,
+      "url": "https://doi.org/10.1016/j.cub.2019.01.069",
+      "evidence_type": "RCT (laboratory)",
+      "access": "full text (author manuscript PMC12798825 via NCBI efetch)"
+    },
+    {
+      "source_id": 7,
+      "citation": "National Heart, Lung, and Blood Institute. Sleep Deprivation and Deficiency: Healthy Sleep Habits. Last updated March 24, 2022",
+      "year": 2022,
+      "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits",
+      "evidence_type": "guideline",
+      "access": "full page (raw HTML text pulled with curl)"
+    },
+    {
+      "source_id": 8,
+      "citation": "Elfering A, Gerhardt C, Pereira D, Schenker A, Kottwitz MU. The Monday effect revisited: a diary and sleep actigraphy study. Sleep Vigil. 2020;4(2):167-176",
+      "year": 2020,
+      "url": "https://doi.org/10.1007/s41782-020-00105-5",
+      "evidence_type": "observational pilot (diary and actigraphy, one working week)",
+      "access": "abstract only (OpenAlex record; publisher and repository pages blocked automated access)"
+    },
+    {
+      "source_id": 9,
+      "citation": "Robbins R, et al. Accuracy of three commercial wearable devices for sleep tracking in healthy adults. Sensors. 2024;24(20):6532",
+      "year": 2024,
+      "url": "https://doi.org/10.3390/s24206532",
+      "evidence_type": "experimental (device validation vs polysomnography)",
+      "access": "full text (PMC11511193 via NCBI efetch)"
+    },
+    {
+      "source_id": 10,
+      "citation": "Khosla S, et al. Consumer sleep technology: an American Academy of Sleep Medicine position statement. J Clin Sleep Med. 2018;14(5):877-880",
+      "year": 2018,
+      "url": "https://doi.org/10.5664/jcsm.7128",
+      "evidence_type": "guideline (position statement)",
+      "access": "abstract only (Europe PMC record)"
+    },
+    {
+      "source_id": 11,
+      "citation": "National Heart, Lung, and Blood Institute. What Is Insomnia? Last updated March 24, 2022",
+      "year": 2022,
+      "url": "https://www.nhlbi.nih.gov/health/insomnia",
+      "evidence_type": "guideline",
+      "access": "full page (raw HTML text pulled with curl)"
+    },
+    {
+      "source_id": 12,
+      "citation": "Sletten TL, et al. The importance of sleep regularity: a consensus statement of the National Sleep Foundation sleep timing and variability panel. Sleep Health. 2023;9(6):801-820",
+      "year": 2023,
+      "url": "https://doi.org/10.1016/j.sleh.2023.07.016",
+      "evidence_type": "guideline (expert consensus with systematic literature review)",
+      "access": "abstract only (Europe PMC record for PMID 37684151)"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-SLP-080",
+      "claim": "Ten healthy volunteers with an average age of 22 went to bed and got up two hours later than usual on Friday and Saturday. Their melatonin rise came 31.6 minutes later afterward (short answer: 'about half an hour after two late nights in one small experiment')",
+      "source_id": 1,
+      "url": "https://doi.org/10.1093/sleep/24.3.272",
+      "evidence_type": "experimental (within-subject, placebo-controlled crossover; n=10)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Abstract verbatim: 'Ten healthy volunteers (mean age = 22.1 years old)'; 'sleep-wake schedules were delayed by two hours on Friday and Saturday'; 'caused a 31.6 min delay of the endogenous melatonin rhythm'. DLMO measured Friday and Monday nights. Abstract only."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-SLP-080",
+      "claim": "When the volunteers took melatonin on Sunday afternoon instead of a placebo, the delay was counteracted and they fell asleep faster that night; melatonin also made them sleepier all evening",
+      "source_id": 1,
+      "url": "https://doi.org/10.1093/sleep/24.3.272",
+      "evidence_type": "experimental (within-subject, placebo-controlled crossover; n=10)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Abstract verbatim: 'melatonin or a placebo pill was administered double blind on Sunday late afternoon'; 'Melatonin administration counteracted the phase delay'; 'increased the sleepiness throughout the evening and reduced sleep onset latency at bedtime'. The abstract states a 6 mg dose; the article deliberately gives no dose and says this is not a basis for self-treatment. Reviewer should confirm that framing is acceptable."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-SLP-080",
+      "claim": "Your circadian clock is the internal timer, on a cycle of roughly 24 hours, that tells you when it is time for sleep",
+      "source_id": 2,
+      "url": "https://www.nhlbi.nih.gov/health/sleep/sleep-wake-cycle",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Raw page text: 'These typically follow a 24-hour repeating rhythm, called the circadian rhythm'; 'Your central circadian clock, located in your brain, tells you when it is time for sleep.'"
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-SLP-080",
+      "claim": "The need for sleep grows the longer you have been awake",
+      "source_id": 2,
+      "url": "https://www.nhlbi.nih.gov/health/sleep/sleep-wake-cycle",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Raw page text: 'Your body has a biological need for sleep that increases when you have been awake for a long time.' The 13.5 versus 16.5 hours example is arithmetic, and the step from fewer waking hours to slower sleep onset on Sunday is stated in the text as following from the model with no direct study found."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-SLP-080",
+      "claim": "In sleep recordings from 37 adults, those who were apprehensive about a difficult next working day had less slow wave (deep) sleep, more anxiety at bedtime and poorer self-rated sleep; the study compared people with each other and did not look at Sundays",
+      "source_id": 3,
+      "url": "https://doi.org/10.1016/j.biopsycho.2003.10.004",
+      "evidence_type": "cross-sectional (polysomnography)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Abstract verbatim: 'two different studies (n = 37, mean age: 37 years) that provided inter-individual variation in apprehension'; 'associated with decreased amount of SWS, increased percentage of stage 2 sleep, bedtime state anxiety and subjectively poor sleep'. Abstract only. Consistent with VILO-SLP-056."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-SLP-080",
+      "claim": "In a 2022 US survey, 26% of adults said they often or always find it harder to fall asleep on Sundays than on other nights; 73% said they had lost sleep over worries about work; online poll of 2,010 adults commissioned by the American Academy of Sleep Medicine",
+      "source_id": 4,
+      "url": "https://aasm.org/the-sunday-scaries-are-real-a-third-of-gen-z-and-millennials-struggle-to-fall-asleep-on-sunday-nights/",
+      "evidence_type": "cross-sectional (commissioned online survey, press release)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Fetch-tool quotations: 'more than a quarter of respondents (26%)' ... 'always, almost always or often have a harder time falling asleep on Sunday nights compared with other nights of the week'; '73% of Americans said they have lost sleep due to worries about work'; 'commissioned an online survey of 2,010 adults in the U.S.'; fieldwork Feb. 17-24, 2022. Raw HTML could not be downloaded (site returned a stub to curl), so this was checked through two separate tool fetches, not raw text. Press release, not peer reviewed. A reviewer should open the page."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-SLP-080",
+      "claim": "In 15- to 17-year-olds who went to bed 1.5 hours later and woke 3 hours later on weekends, the melatonin rise moved about 45 minutes later",
+      "source_id": 5,
+      "url": "https://doi.org/10.3109/07420528.2010.503293",
+      "evidence_type": "experimental (two home-sleep experiments with laboratory melatonin assessment)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Full text verbatim: 'Participants were ages 15 to 17 yrs'; 'participants retired 1.5 h later and woke 3 h later on TYPICAL weekends'; 'DLMO phase delayed over TYPICAL weekends in Experiment 1 by (mean +/- SD) 45 +/- 31 min and Experiment 2 by 46 +/- 34 min'. Experiment 1 n=12; Experiment 2 n=33 across two groups. Note the large standard deviations."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-SLP-080",
+      "claim": "An earlier experiment (not opened): young adults kept their bedtime but slept in, their clocks ran about 30 minutes later, and they felt sleepier for three days",
+      "source_id": 5,
+      "url": "https://doi.org/10.3109/07420528.2010.503293",
+      "evidence_type": "experimental (two home-sleep experiments with laboratory melatonin assessment)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: This is Crowley and Carskadon's account of Taylor, Wright and Lack 2008 (Sleep Biol Rhythms 6:172-179), whose abstract and full text could not be opened. Verbatim from Crowley: 'a stable bedtime on weekend nights accompanied by ad libitum wake-up times on weekend mornings produced an average DLMO phase delay of 30 min in young adults'; 'young adults who delayed wake-up time by an average of 3 h rated themselves sleepier ... This difference in daytime sleepiness persisted for 3 days after the weekend sleep change.' Attributed in the text to the later paper. A sample size of 16 seen only in a search summary was left out."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-SLP-080",
+      "claim": "14 young adults held to five hours in bed on work nights slept freely over a weekend; they woke about 3.9 hours later than usual on Saturday and 3.5 hours later on Sunday; on Monday melatonin onset was about 1.7 hours later than baseline, with about 1.2 hours of delay already present during the short work week; authors point to light timing",
+      "source_id": 6,
+      "url": "https://doi.org/10.1016/j.cub.2019.01.069",
+      "evidence_type": "RCT (laboratory)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Full text verbatim: 'WR ... n = 14' (abstract); 'self-selected waketimes were ~3.9 +/- 0.3h and ~3.5 +/- 0.2h later (P < 0.001) on study days 9 (Saturday) and 10 (Sunday)'; 'dim-light melatonin onset was delayed (P < 0.05) ~1.2h and ~1.7h on study days 5 and 11'; 'later timing of light exposure at night and in the morning effectively increased light exposure during the evening phase delay and decreased light exposure during the morning phase advance portions'. Study day 5 is the second day of the first short work week. Consistent with VILO-SLP-010 and VILO-SLP-069."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-SLP-080",
+      "claim": "On the simulated Sunday, participants chose their own bedtime knowing the Monday alarm was two hours earlier than usual, went to bed at about their usual hour and slept 6.1 hours, against about 8 at baseline; about seven hours in bed (our reading)",
+      "source_id": 6,
+      "url": "https://doi.org/10.1016/j.cub.2019.01.069",
+      "evidence_type": "RCT (laboratory)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Full text verbatim: 'self-selected their bedtime (lights-off) knowing waketime (lights-on) on study day 11 was scheduled early to simulate Monday morning (i.e., 2h prior to habitual waketime)'; 'self-selected bedtime on study day 10 was similar (P = 0.93) to baseline'. Table 1, WR group: total sleep time 8.1 h on both baseline days and 6.1 +/- 0.3 h on SD10 Sunday; bedtime 23.1 and SD11 waketime 6.1 in clock hours, which gives about 7.0 h in bed. The seven-hour figure is the writer's subtraction from the table and is labelled as our reading."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-SLP-080",
+      "claim": "The NHLBI advises people who have trouble falling asleep at night to limit naps or take them earlier in the afternoon",
+      "source_id": 7,
+      "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Raw page text: 'if you have trouble falling asleep at night, limit naps or take them earlier in the afternoon.' The link to Sunday naps ('may work the same way') is the writer's application."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-SLP-080",
+      "claim": "The NHLBI suggests keeping weeknight and weekend schedules within about an hour of each other",
+      "source_id": 7,
+      "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Raw page text: 'Try to keep the same sleep schedule on weeknights and weekends. Limit the difference to no more than about an hour.' Consistent with VILO-SLP-069."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-SLP-080",
+      "claim": "Forty full-time employees were followed for one working week with diaries and actigraphy; the time it took to fall asleep on the night before was longer for Mondays than for other workdays; the authors call it a pilot",
+      "source_id": 8,
+      "url": "https://doi.org/10.1007/s41782-020-00105-5",
+      "evidence_type": "observational pilot (diary and actigraphy, one working week)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Abstract verbatim: 'In a pilot actigraphy study across one working week'; 'Diary data were gathered from 40 full-time employees'; 'results revealed work-related cognitive failure and sleep-onset latency on the previous night to be higher on Mondays compared to other workdays'. Abstract only (OpenAlex); no minutes available. The comparison is with other work nights, not with Friday or Saturday nights. Whether latency came from diary or actigraphy is not clear from the abstract; a reviewer with access should check."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-SLP-080",
+      "claim": "In a one-night laboratory study of 35 healthy adults, funded by a device maker, three consumer devices agreed closely with a sleep-lab recording on time to fall asleep, and one overestimated it by five minutes on average; the authors note that wearables can score quiet wakefulness as sleep",
+      "source_id": 9,
+      "url": "https://doi.org/10.3390/s24206532",
+      "evidence_type": "experimental (device validation vs polysomnography)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Full text verbatim: 'Thirty-five participants (aged 20-50 years) without a sleep disorder were enrolled in a single-night inpatient study'; 'The devices demonstrated excellent concordance for sleep latency (ICCs ranged from 0.94 to 0.95)'; 'significantly overestimated sleep latency compared to PSG by 5 min (p < 0.001)'; 'wearables erroneously score quiet wakefulness'; 'This research was funded by Oura Ring Inc.' Devices are not named in the article. 'Lying still and awake may be partly logged as sleep' is labelled as our inference."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-SLP-080",
+      "claim": "The American Academy of Sleep Medicine's position is that consumer sleep technology cannot be used to diagnose or treat sleep disorders",
+      "source_id": 10,
+      "url": "https://doi.org/10.5664/jcsm.7128",
+      "evidence_type": "guideline (position statement)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Abstract verbatim: 'CSTs cannot be utilized for the diagnosis and/or treatment of sleep disorders at this time.' Abstract only. Statement dates from 2018."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-SLP-080",
+      "claim": "The NHLBI describes chronic insomnia as occurring three or more nights a week for more than three months",
+      "source_id": 11,
+      "url": "https://www.nhlbi.nih.gov/health/insomnia",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Raw page text: 'Chronic (long-term) insomnia occurs 3 or more nights a week, lasts more than 3 months, and cannot be fully explained by another health problem.' The article omits the third clause for brevity."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-SLP-080",
+      "claim": "A National Sleep Foundation panel agreed that consistent sleep timing is important, and also that catch-up sleep on days off may be beneficial when work-night sleep is short",
+      "source_id": 12,
+      "url": "https://doi.org/10.1016/j.sleh.2023.07.016",
+      "evidence_type": "guideline (expert consensus with systematic literature review)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Abstract verbatim: 'Consistency of sleep onset and offset timing is important for health, safety, and performance. Nonetheless, when insufficient sleep is obtained during the week/work days, weekend/non-work day catch-up sleep may be beneficial.' Abstract only; the one-to-two-hour detail used in VILO-SLP-010 comes from the full text and is not repeated here."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-CIR-046",
+    "VILO-STR-037",
+    "VILO-SLP-010",
+    "VILO-CIR-055"
+  ],
+  "parent_article": null,
+  "sibling_article_ids": [
+    "VILO-SLP-049",
+    "VILO-SLP-056",
+    "VILO-SLP-069",
+    "VILO-SLP-002"
+  ],
+  "internal_links": [
+    {
+      "slug": "what-is-social-jet-lag",
+      "anchor": "social jet lag",
+      "placement": "body, keep reading"
+    },
+    {
+      "slug": "does-melatonin-work-for-sleep",
+      "anchor": "whether melatonin works for sleep",
+      "placement": "body, keep reading"
+    },
+    {
+      "slug": "how-stress-affects-sleep",
+      "anchor": "how stress affects sleep",
+      "placement": "body, keep reading"
+    },
+    {
+      "slug": "how-to-build-a-consistent-sleep-schedule",
+      "anchor": "how to build a consistent sleep schedule",
+      "placement": "body, keep reading"
+    }
+  ],
+  "internal_links_note": "Checked against registry.json on 2026-12-17: how-to-build-a-consistent-sleep-schedule is PUBLISHED; what-is-social-jet-lag (2027-01-24), how-stress-affects-sleep (2027-01-11) and does-melatonin-work-for-sleep (2027-02-07) are SCHEDULED earlier than this article's 2027-03-16.",
+  "faq": [
+    {
+      "question": "Is Sunday night insomnia a real condition?",
+      "answer": "It is a common pattern, not a diagnosis. In a 2022 US survey, 26% of adults said they often or always find it harder to fall asleep on Sunday nights. Chronic insomnia is described as trouble sleeping three or more nights a week for more than three months. If your difficulty goes beyond Sundays or affects your days, talk to a clinician."
+    },
+    {
+      "question": "Does sleeping in on Sunday make it harder to fall asleep that night?",
+      "answer": "Probably, for two reasons. Later weekend sleep has been followed by a later body clock in small experiments, and a late wake-up leaves fewer hours awake before bedtime, which means less built-up need for sleep. We found no trial that shortened the Sunday lie-in and measured how fast people fell asleep that night."
+    },
+    {
+      "question": "Why am I so tired on Mondays?",
+      "answer": "A short Sunday night is one reason, and a later body clock makes an early alarm harder. In one experiment, as described by later researchers, young adults who slept in on the weekend felt sleepier for three days afterward. Tiredness that lasts all week, or that persists despite enough sleep, is worth raising with a clinician."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessed by the writing agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure matched to source text in the QA pass. Three statements are the writer's inferences and are labelled in the text: fewer waking hours slowing Sunday sleep onset, the seven hours in bed derived from a table, and quiet wakefulness being logged as sleep."
+      },
+      "evidence_quality": {
+        "score": 14,
+        "max": 20,
+        "note": "No study isolates Sunday night against the rest of the week with objective sleep measures. Core evidence is three small circadian experiments (one in teenagers, one under sleep restriction), one 40-person pilot read as an abstract, and one commissioned poll. Five of twelve sources are abstract only; one primary study is reported second-hand."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers the question as asked and separates the three explanations a reader can check for themselves."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "States what has and has not been measured about Sunday nights specifically, and gives the caveat that the laboratory Sunday night was capped by an early alarm. Competing pages were assessed from search summaries only."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Answer starts at word 24; all three explanations fall inside the first 100 words; three self-contained FAQ answers; descriptive headings."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; circadian clock, actigraphy and slow wave sleep glossed on first use; melatonin onset described without the acronym."
+      }
+    },
+    "total": 86,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "evidence_check_notes": "QA pass 2026-12-17. Sources 5, 6 and 9 checked against PMC full-text XML (NCBI efetch), including Table 1 of source 6. Sources 2, 7 and 11 checked against raw page text pulled with curl. Sources 1, 3, 10 and 12 checked against Europe PMC abstract text; source 8 against the abstract in OpenAlex. Source 4 could only be read through the fetch tool (two fetches agreeing); its figures are from tool-quoted sentences, not raw HTML. Taylor et al. 2008 could not be opened and is reported only as described by source 5, with that attribution in the text. Figures seen only in search summaries (a sample of 16 for Taylor 2008; survey figures of 79.5% and 46%) were not used. No forum material is used.",
+    "safety_check_notes": "No diagnosis from wearable data; chronic insomnia described in NHLBI wording with a clear point at which to see a clinician; apprehension and Monday findings described as associations; the melatonin experiment is reported without a dose and with an explicit statement that it is not a basis for self-treatment; no medication or supplement advice; no Vilo product mention; competitor devices not named.",
+    "word_count": 1094,
+    "word_count_scope": "article body from the opening scenario to the end of 'What to observe for a few weekends', including headings and citation markers; excludes title, dek, FAQ and references",
+    "known_gaps": [
+      "No study found that compares Sunday night with every other night of the week using objective sleep measures",
+      "Taylor, Wright and Lack 2008 could not be opened; reported via Crowley and Carskadon 2010",
+      "Elfering et al. 2020 read as abstract only; Springer and the Bern repository blocked automated access, so no minutes are given",
+      "AASM press release could not be downloaded as raw HTML",
+      "Sources 1, 3, 10 and 12 abstract only",
+      "reddit.com blocked the fetch tool; the article has no community context",
+      "Competing articles assessed from search summaries, not read in full",
+      "Weekend alcohol and Sunday naps as contributors were not researched in depth"
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "content_hash": "63ae9c4b576519cb6d6c0e3876e452562bddc88d7ca5e75bf6ca0aba1d5c7719",
+  "versions": [],
+  "cover_image": "/images/blog/why-do-i-sleep-worse-on-sunday-nights.jpg",
+  "scheduled_for": "2027-03-16"
+}

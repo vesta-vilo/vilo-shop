@@ -1,0 +1,388 @@
+{
+  "article_id": "VILO-HRV-078",
+  "title": "Is a Higher HRV Always Better?",
+  "slug": "is-high-hrv-always-good",
+  "meta_title": "Is a Higher HRV Always Better? What Studies Show",
+  "meta_description": "Not always. Low HRV is linked to higher heart risk, but very high readings can come from irregular rhythms, extra beats or training overload.",
+  "category": "hrv",
+  "pillar": "hrv",
+  "cluster": "HRV Basics",
+  "format": "evidence-brief",
+  "primary_query": "Is a Higher HRV Always Better?",
+  "secondary_queries": [
+    "can HRV be too high",
+    "is high HRV bad",
+    "unusually high HRV meaning",
+    "why did my HRV suddenly spike",
+    "high HRV atrial fibrillation",
+    "HRV higher during overtraining"
+  ],
+  "research_brief": "src/blog/_drafts/is-high-hrv-always-good/brief.md",
+  "body_markdown": "src/blog/_drafts/is-high-hrv-always-good/article.md",
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "sources": [
+    {
+      "source_id": 1,
+      "title": "Heart rate variability and first cardiovascular event in populations without known cardiovascular disease: meta-analysis and dose-response meta-regression",
+      "authors": "Hillebrand S, Gast KB, de Mutsert R, Swenne CA, Jukema JW, Middeldorp S, Rosendaal FR, Dekkers OM",
+      "year": 2013,
+      "journal": "Europace 15(5):742-749",
+      "url": "https://doi.org/10.1093/europace/eus341",
+      "evidence_type": "meta-analysis of observational studies",
+      "sample": "8 studies, 21,988 participants",
+      "access": "abstract only (PubMed, PMID 23370966)"
+    },
+    {
+      "source_id": 2,
+      "title": "An Overview of Heart Rate Variability Metrics and Norms",
+      "authors": "Shaffer F, Ginsberg JP",
+      "year": 2017,
+      "journal": "Frontiers in Public Health 5:258",
+      "url": "https://doi.org/10.3389/fpubh.2017.00258",
+      "evidence_type": "narrative review",
+      "sample": null,
+      "access": "full text read (PMC5624990 XML)"
+    },
+    {
+      "source_id": 3,
+      "title": "Both decreased and increased heart rate variability on the standard 10-second electrocardiogram predict cardiac mortality in the elderly: the Rotterdam Study",
+      "authors": "de Bruyne MC, Kors JA, Hoes AW, Klootwijk P, Dekker JM, Hofman A, van Bemmel JH, Grobbee DE",
+      "year": 1999,
+      "journal": "American Journal of Epidemiology 150(12):1282-1288",
+      "url": "https://doi.org/10.1093/oxfordjournals.aje.a009959",
+      "evidence_type": "cohort",
+      "sample": "2,088 men and 3,184 women aged 55 or older; mean follow-up 4 years",
+      "access": "abstract only (PubMed, PMID 10604770)"
+    },
+    {
+      "source_id": 4,
+      "title": "Evidence of parasympathetic hyperactivity in functionally overreached athletes",
+      "authors": "Le Meur Y, Pichon A, Schaal K, Schmitt L, Louis J, Gueneron J, Vidal PP, Hausswirth C",
+      "year": 2013,
+      "journal": "Medicine & Science in Sports & Exercise 45(11):2061-2071",
+      "url": "https://doi.org/10.1249/MSS.0b013e3182980125",
+      "evidence_type": "randomized controlled training study",
+      "sample": "21 trained male triathletes (13 intensified, 8 control)",
+      "access": "abstract only (PubMed, PMID 24136138)"
+    },
+    {
+      "source_id": 5,
+      "title": "Sometimes higher heart rate variability is not better heart rate variability: results of graphical and nonlinear analyses",
+      "authors": "Stein PK, Domitrovich PP, Hui N, Rautaharju P, Gottdiener J",
+      "year": 2005,
+      "journal": "Journal of Cardiovascular Electrophysiology 16(9):954-959",
+      "url": "https://doi.org/10.1111/j.1540-8167.2005.40788.x",
+      "evidence_type": "cohort substudy",
+      "sample": "subset of 290 Cardiovascular Health Study participants; eligible count not given in the abstract",
+      "access": "abstract only (PubMed, PMID 16174015)"
+    },
+    {
+      "source_id": 6,
+      "title": "Resting Heart Rate, Short-Term Heart Rate Variability and Incident Atrial Fibrillation (from the Multi-Ethnic Study of Atherosclerosis (MESA))",
+      "authors": "Habibi M, Chahal H, Greenland P, Guallar E, Lima JAC, Soliman EZ, Alonso A, Heckbert SR, Nazarian S",
+      "year": 2019,
+      "journal": "The American Journal of Cardiology 124(11):1684-1689",
+      "url": "https://doi.org/10.1016/j.amjcard.2019.08.025",
+      "evidence_type": "cohort",
+      "sample": "6,261 participants; 754 incident AF; mean follow-up 11.3 years",
+      "access": "full text read (PMC6939867 author manuscript XML); tables not read"
+    },
+    {
+      "source_id": 7,
+      "title": "Heart rate variability and atrial fibrillation in the general population: a longitudinal and Mendelian randomization study",
+      "authors": "Geurts S, Tilly MJ, Arshi B, Stricker BHC, Kors JA, Deckers JW, de Groot NMS, Ikram MA, Kavousi M",
+      "year": 2023,
+      "journal": "Clinical Research in Cardiology 112(6):747-758",
+      "url": "https://doi.org/10.1007/s00392-022-02072-5",
+      "evidence_type": "cohort and Mendelian randomization",
+      "sample": "12,334 participants; 1,302 incident AF; median follow-up 9.4 years",
+      "access": "full text read (PMC10241681 XML): abstract, methods, results, discussion"
+    },
+    {
+      "source_id": 8,
+      "title": "Polysomnographic Heart Rate Variability Indices and Atrial Ectopy Associated With Incident Atrial Fibrillation Risk in Older Community-Dwelling Men",
+      "authors": "Raman D, Kaffashi F, Lui LY, Sauer WH, Redline S, Stone P, Cawthon PM, Stone KL, Ensrud KE, Ancoli-Israel S, Loparo K, Mehra R",
+      "year": 2017,
+      "journal": "JACC: Clinical Electrophysiology 3(5):451-460",
+      "url": "https://doi.org/10.1016/j.jacep.2016.09.001",
+      "evidence_type": "cohort",
+      "sample": "2,350 older men; follow-up 8.0 ± 2.6 years",
+      "access": "full text read (PMC5437978 author manuscript XML)"
+    },
+    {
+      "source_id": 9,
+      "title": "Heart rate-based indices to detect parasympathetic hyperactivity in functionally overreached athletes. A meta-analysis",
+      "authors": "Manresa-Rocamora A, Flatt AA, Casanova-Lizón A, Ballester-Ferrer JA, Sarabia JM, Vera-Garcia FJ, Moya-Ramón M",
+      "year": 2021,
+      "journal": "Scandinavian Journal of Medicine & Science in Sports 31(6):1164-1182",
+      "url": "https://doi.org/10.1111/sms.13932",
+      "evidence_type": "systematic review and meta-analysis",
+      "sample": "number of studies not stated in the abstract",
+      "access": "abstract only (PubMed, PMID 33533045)"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-HRV-078",
+      "claim": "A meta-analysis of eight studies (21,988 adults without known cardiovascular disease) found that the group with the lowest SDNN, another HRV measure, had a 35% higher risk of a first cardiovascular event than the group with the highest (relative risk 1.35, 95% CI 1.10 to 1.67).",
+      "source_id": 1,
+      "url": "https://doi.org/10.1093/europace/eus341",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. QA: 8 studies, 21,988 participants, RR 1.35 (1.10, 1.67) re-read in the abstract. Same figures as VILO-HRV-004 and VILO-HRV-059."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-HRV-078",
+      "claim": "Compared with people at the median, those at the 10th percentile had a predicted relative risk of 1.50 (95% CI 1.22 to 1.83). Those at the 90th percentile had 0.67, but with a confidence interval of 0.41 to 1.09, which includes no difference at all.",
+      "source_id": 1,
+      "url": "https://doi.org/10.1093/europace/eus341",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. QA: meta-regression figures re-read in the abstract. The following sentence (evidence firmer for low than for very high) is the article's reading of that interval. Reviewer with full text: confirm the meta-regression assumptions."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-HRV-078",
+      "claim": "In their review of HRV metrics, Shaffer and Ginsberg write that \"higher HRV is not always better since pathological conditions can produce HRV\". They give atrial fibrillation, a common irregular heart rhythm, as an example, and note that elevated HRV caused by conduction abnormalities is linked to higher mortality, particularly in older people.",
+      "source_id": 2,
+      "url": "https://doi.org/10.3389/fpubh.2017.00258",
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. QA: quotation checked against the introduction; the source sentence begins with a capital H. The review cites another paper for the mortality link; that primary was not opened."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-HRV-078",
+      "claim": "Researchers calculated SDNN from a 10-second resting ECG in 2,088 men and 3,184 women aged 55 or older, after excluding people with arrhythmia, and followed them for an average of four years. Compared with the third quartile, the lowest quartile of SDNN had a higher risk of cardiac death (hazard ratio 1.8, 95% CI 1.0 to 3.2), and so did the highest quartile (hazard ratio 2.3, 95% CI 1.3 to 4.0).",
+      "source_id": 3,
+      "url": "https://doi.org/10.1093/oxfordjournals.aje.a009959",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. QA: all figures re-read in the abstract; estimates are age and sex adjusted, and the abstract says further adjustment did not materially change them. Lower bound of 1.0 for the lowest quartile is borderline. 1999 study; number of cardiac deaths not in the abstract."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-HRV-078",
+      "claim": "Researchers examined long ECG recordings from 290 participants and scored hour-by-hour plots of beat intervals for those in normal sinus rhythm with enough usable data (average age 71). About 21% of the hourly plots looked abnormal. These abnormal patterns raised many HRV indices and were associated with higher mortality over seven years of follow-up.",
+      "source_id": 5,
+      "url": "https://doi.org/10.1111/j.1540-8167.2005.40788.x",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. QA: 290 is the subset examined; the eligible number is not given in the abstract, so the article does not state it. 21.1% of 5,815 hourly plots abnormal; abnormality score associated with mortality (P = 0.019). 'Long ECG recordings' reflects the requirement of at least 18 hours of usable data; the abstract does not use the word Holter."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-HRV-078",
+      "claim": "In the Multi-Ethnic Study of Atherosclerosis, 6,261 US adults without diagnosed cardiovascular disease had HRV measured from 10-second ECGs. Over an average of 11.3 years, 754 developed AF. The relationship was not a straight line: in fully adjusted models, people in the lowest tenth of RMSSD and people in the highest tenth both had a higher hazard of AF than those in the middle.",
+      "source_id": 6,
+      "url": "https://doi.org/10.1016/j.amjcard.2019.08.025",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text (author manuscript). QA: 6,261, 754 (12%), 11.3 ± 3.7 years, percentile categories (<10th, 10th to 90th, >90th) and the fully adjusted result re-read in the results text. Table 2 hazard ratios not readable in the XML, so none is quoted. The abstract's concluding sentence mentions only lower HRV; the results text and abstract body both report the high-RMSSD association."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-HRV-078",
+      "claim": "A later Rotterdam analysis followed 12,334 adults (average age 64.8) for a median of 9.4 years, with repeated 10-second ECGs. Higher SDNN and higher RMSSD over time were associated with new-onset AF. After the HRV values were corrected for heart rate, the associations were no longer statistically significant, and the authors say they cannot rule out that heart rate is the real factor.",
+      "source_id": 7,
+      "url": "https://doi.org/10.1007/s00392-022-02072-5",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. QA: 12,334, mean age 64.8, median 9.4 years, 1,302 AF cases; SDNN HR 1.24 (1.04, 1.47), RMSSD HR 1.33 (1.13, 1.54); SDNNc and RMSSDc not significant; discussion sentence on heart rate re-read. Hazard ratios not quoted because their unit was not extracted. Mendelian randomization result deliberately left out of the article. Not every participant had more than one ECG (8,832 had two)."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-HRV-078",
+      "claim": "Clinical HRV analysis removes ectopic beats, which start outside the heart's normal pacemaker, before calculating, and as few as two artifacts in a five-minute segment can significantly distort RMSSD.",
+      "source_id": 2,
+      "url": "https://doi.org/10.3389/fpubh.2017.00258",
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. QA: definition of normal beats and ectopic beats, and the two-artifact statement (made in the TINN paragraph, naming SDNN and RMSSD), re-read. 'Clinical HRV analysis' generalizes from the review's definition of NN intervals; reference 6 also excluded beats next to premature atrial contractions."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-HRV-078",
+      "claim": "In 2,350 older men who had overnight sleep studies, those in the highest quarter for premature atrial contractions during sleep had about three times the risk of developing AF over roughly eight years compared with the lowest quarter.",
+      "source_id": 8,
+      "url": "https://doi.org/10.1016/j.jacep.2016.09.001",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text (author manuscript). QA: 2,350, follow-up 8.0 ± 2.6 years, HR 2.99 (1.94, 4.62) re-read. The next sentence in the article (extra beats versus a calm nervous system) is the article's own framing, not a finding of this study."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-HRV-078",
+      "claim": "In a controlled study of 21 trained male triathletes, 13 did three weeks of overload training. All 13 lost running performance (about 9%) and regained it after a one-week taper, a pattern called functional overreaching. During the overload their weekly-average RMSSD went up, and during the taper that change reversed.",
+      "source_id": 4,
+      "url": "https://doi.org/10.1249/MSS.0b013e3182980125",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. QA: 21 randomized (13 intensified, 8 control), -9.0% ± 2.1%, supercompensation after taper, weekly mean Ln RMSSD effect and reversal re-read. The abstract reports probabilities of a positive effect versus control, not a millisecond change; 'went up' simplifies this. 'Regained' understates the reported supercompensation."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-HRV-078",
+      "claim": "A meta-analysis of studies in endurance athletes found no overall change in resting HRV with functional overreaching. When it looked only at studies using weekly averages, HRV was moderately higher in overreached athletes (standardized mean difference 0.81, 95% CI 0.35 to 1.26).",
+      "source_id": 9,
+      "url": "https://doi.org/10.1111/sms.13932",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. QA: SMD -0.01 (-0.51, 0.50) pooled; 0.81 (0.35, 1.26) weekly averaged; 'moderate' is the authors' word. Number of studies not in the abstract. Consistent with VILO-REC-053."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-HRV-078",
+      "claim": "Atrial fibrillation raises measured HRV, but a high reading has many other possible explanations, and an HRV number cannot diagnose a rhythm problem.",
+      "source_id": 2,
+      "url": "https://doi.org/10.3389/fpubh.2017.00258",
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "FAQ. Full text. The review says elevated HRV values can be due to problems like atrial fibrillation; only that first clause is from the source. The rest of the sentence and the answer (diagnosis needs an ECG and a clinician) is general safety guidance without a citation."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-HRV-004",
+    "VILO-HRV-024",
+    "VILO-HRV-038",
+    "VILO-REC-053"
+  ],
+  "parent_article": "VILO-HRV-004",
+  "sibling_article_ids": [
+    "VILO-HRV-024",
+    "VILO-HRV-038",
+    "VILO-HRV-059"
+  ],
+  "internal_links": [
+    {
+      "slug": "what-is-heart-rate-variability",
+      "url": "/blog/what-is-heart-rate-variability/",
+      "anchor": "what heart rate variability measures",
+      "placement": "body and Keep reading"
+    },
+    {
+      "slug": "what-is-a-good-hrv-by-age",
+      "url": "/blog/what-is-a-good-hrv-by-age/",
+      "anchor": "what is a good HRV for your age",
+      "placement": "body and Keep reading"
+    },
+    {
+      "slug": "why-does-my-hrv-change-every-day",
+      "url": "/blog/why-does-my-hrv-change-every-day/",
+      "anchor": "why HRV is different every day",
+      "placement": "body and Keep reading"
+    },
+    {
+      "slug": "overtraining-early-signs",
+      "url": "/blog/overtraining-early-signs/",
+      "anchor": "overtraining and its early signs",
+      "placement": "body and Keep reading"
+    }
+  ],
+  "internal_links_note": "All four targets are PUBLISHED or scheduled before 2027-03-13 (what-is-a-good-hrv-by-age 2026-12-22; why-does-my-hrv-change-every-day 2027-01-12; overtraining-early-signs 2027-02-04).",
+  "faq": [
+    {
+      "question": "Can HRV be too high?",
+      "answer": "There is no established cut-off. In studies of middle-aged and older adults, the highest HRV groups had more cardiac deaths or more new atrial fibrillation than middle groups. Why is not settled; one explanation researchers have proposed is that abnormal beat patterns inflate the measurement. A high value in a healthy young or fit person is common."
+    },
+    {
+      "question": "Does a very high HRV mean I have atrial fibrillation?",
+      "answer": "No. Atrial fibrillation raises measured HRV, but a high reading has many other possible explanations, and an HRV number cannot diagnose a rhythm problem. Diagnosis needs an ECG read by a clinician. Palpitations or an irregular pulse are a reason to ask for one."
+    },
+    {
+      "question": "Why did my HRV suddenly jump?",
+      "answer": "The number cannot say. Possibilities include normal night-to-night variation, a recording distorted by artifacts or extra beats, or, in people training hard, a response to overload. If the jump lasts and you feel unwell, or you notice an irregular heartbeat, see a clinician."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "scheduled_for": "2027-03-13",
+  "quality_report": {
+    "label": "Self-assessment by the drafting agent; not a review.",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure re-checked against the full text (sources 2, 6, 7, 8) or the PubMed abstract (1, 3, 4, 5, 9). Hazard ratios whose unit or table could not be read are not quoted."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "Two meta-analyses and four cohorts, but five sources are abstract only, the risk data come from short clinical ECGs in middle-aged and older adults, and nothing tests overnight wearable values."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers no in the first word of the short answer, then explains the three situations in which a high value misleads."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Gives the high-end figures, the heart-rate-correction caveat and the weak upper-percentile result, none of which appeared on the competing pages seen."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Direct answer first, descriptive headings, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 8,
+        "max": 10,
+        "note": "Terms defined on first use; several confidence intervals kept for precision make two paragraphs dense."
+      }
+    },
+    "total": 86,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "Every cited source was opened (full text or abstract, as labelled) and each citation supports its sentence as far as the agent could verify. QA pass 2026-12-17: Stein sample wording corrected (290 is the subset examined, not the eligible count); 'older adults' changed to 'middle-aged and older adults' where MESA is included; an unsupported 'most high readings' phrase and a 'probably because' explanation were reworded; MESA and Rotterdam 2023 hazard ratios left out because table values or units were not readable. Caveats: sources 1, 3, 4, 5 and 9 abstract only.",
+    "safety_check": "pass",
+    "safety_check_note": "No diagnosis from wearable data; states that an HRV value cannot diagnose or rule out atrial fibrillation; associations not presented as causation; symptom list with clinician referral; no medication or supplement advice; no Vilo product claims; no named competitor devices.",
+    "word_count": 1063,
+    "word_count_note": "Article body from the short answer through the last section before the FAQ, excluding headings, citation markers, FAQ and references. Format range 800 to 1,200.",
+    "known_gaps": [
+      "reddit.com blocked the fetch tool; no community thread was read and the article contains no anecdote.",
+      "Sources 1, 3, 4, 5 and 9 read as abstracts only.",
+      "MESA Table 2 hazard ratios and the unit of the Rotterdam 2023 hazard ratios not extracted.",
+      "No evidence found or reviewed linking high overnight wearable HRV to outcomes, or on how consumer devices filter ectopic beats.",
+      "Competing pages mostly assessed from search summaries; two opened."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "content_hash": "095a394a42d700831daef4d181471bef29ad9f0ad7c3ef7cbdc704c86118c1d4",
+  "versions": []
+}
