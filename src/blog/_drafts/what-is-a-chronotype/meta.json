@@ -1,0 +1,546 @@
+{
+  "article_id": "VILO-CIR-026",
+  "title": "What Is a Chronotype, and Can You Change It?",
+  "slug": "what-is-a-chronotype",
+  "meta_title": "What Is a Chronotype, and Can You Change It?",
+  "meta_description": "A chronotype is where your body clock sits in the day. It is partly genetic and shifts with age. What studies show about moving it earlier, and the limits.",
+  "category": "circadian",
+  "pillar": "circadian",
+  "cluster": "Body Clock",
+  "format": "evidence-brief",
+  "primary_query": "What Is a Chronotype, and Can You Change It?",
+  "secondary_queries": [
+    "can a night owl become a morning person",
+    "is chronotype genetic",
+    "does chronotype change with age",
+    "how to change your chronotype",
+    "night owl vs delayed sleep phase disorder"
+  ],
+  "research_brief": "src/blog/_drafts/what-is-a-chronotype/brief.md",
+  "body_markdown": "src/blog/_drafts/what-is-a-chronotype/article.md",
+  "source_ids": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+  ],
+  "sources": [
+    {
+      "id": "1",
+      "title": "Heritability of diurnal type: a nationwide study of 8753 adult twin pairs",
+      "authors": "Koskenvuo M, Hublin C, Partinen M, Heikkilä K, Kaprio J",
+      "year": 2007,
+      "journal": "Journal of Sleep Research",
+      "citation": "2007;16(2):156-162",
+      "url": "https://doi.org/10.1111/j.1365-2869.2007.00580.x",
+      "evidence_type": "twin study",
+      "sample_size": "8,753 twin pairs",
+      "access": "abstract only (PubMed PMID 17542945)"
+    },
+    {
+      "id": "2",
+      "title": "Chronotypes in the US: influence of age and sex",
+      "authors": "Fischer D, Lombardi DA, Marucci-Wellman H, Roenneberg T",
+      "year": 2017,
+      "journal": "PLoS One",
+      "citation": "2017;12(6):e0178782",
+      "url": "https://doi.org/10.1371/journal.pone.0178782",
+      "evidence_type": "cross-sectional",
+      "sample_size": "53,689",
+      "access": "full text (PMC XML)",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5479630/"
+    },
+    {
+      "id": "3",
+      "title": "Entrainment of the human circadian clock to the natural light-dark cycle",
+      "authors": "Wright KP Jr, McHill AW, Birks BR, Griffin BR, Rusterholz T, Chinoy ED",
+      "year": 2013,
+      "journal": "Current Biology",
+      "citation": "2013;23(16):1554-1558",
+      "url": "https://doi.org/10.1016/j.cub.2013.06.039",
+      "evidence_type": "experimental",
+      "sample_size": "8",
+      "access": "full text (author manuscript, PMC XML)",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4020279/"
+    },
+    {
+      "id": "4",
+      "title": "Resetting the late timing of 'night owls' has a positive impact on mental health and performance",
+      "authors": "Facer-Childs ER, Middleton B, Skene DJ, Bagshaw AP",
+      "year": 2019,
+      "journal": "Sleep Medicine",
+      "citation": "2019;60:236-247",
+      "url": "https://doi.org/10.1016/j.sleep.2019.05.001",
+      "evidence_type": "RCT",
+      "sample_size": "not stated in abstract",
+      "access": "abstract only (PubMed PMID 31202686)"
+    },
+    {
+      "id": "5",
+      "title": "Chronotype and social jetlag: a (self-) critical review",
+      "authors": "Roenneberg T, Pilz LK, Zerbini G, Winnebeck EC",
+      "year": 2019,
+      "journal": "Biology",
+      "citation": "2019;8(3):54",
+      "url": "https://doi.org/10.3390/biology8030054",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "full text (MDPI page; cited passages read directly)",
+      "full_text_url": "https://www.mdpi.com/2079-7737/8/3/54/htm"
+    },
+    {
+      "id": "6",
+      "title": "Genome-wide association analyses of chronotype in 697,828 individuals provides insights into circadian rhythms",
+      "authors": "Jones SE, Lane JM, Wood AR, et al.",
+      "year": 2019,
+      "journal": "Nature Communications",
+      "citation": "2019;10(1):343",
+      "url": "https://doi.org/10.1038/s41467-018-08259-7",
+      "evidence_type": "genome-wide association study",
+      "sample_size": "697,828 (85,760 with activity monitors)",
+      "access": "abstract only (PubMed PMID 30696823)"
+    },
+    {
+      "id": "7",
+      "title": "Long-term consistency of diurnal-type preferences among men",
+      "authors": "Broms U, Pitkäniemi J, Bäckmand H, Heikkilä K, Koskenvuo M, Peltonen M, Sarna S, Vartiainen E, Kaprio J, Partonen T",
+      "year": 2014,
+      "journal": "Chronobiology International",
+      "citation": "2014;31(2):182-188",
+      "url": "https://doi.org/10.3109/07420528.2013.836534",
+      "evidence_type": "cohort",
+      "sample_size": "18,087 men; 567 longitudinal",
+      "access": "abstract only (PubMed PMID 24131152)"
+    },
+    {
+      "id": "8",
+      "title": "Circadian entrainment to the natural light-dark cycle across seasons and the weekend",
+      "authors": "Stothard ER, McHill AW, Depner CM, Birks BR, Moehlman TM, Ritchie HK, Guzzetti JR, Chinoy ED, LeBourgeois MK, Axelsson J, Wright KP Jr",
+      "year": 2017,
+      "journal": "Current Biology",
+      "citation": "2017;27(4):508-513",
+      "url": "https://doi.org/10.1016/j.cub.2016.12.041",
+      "evidence_type": "experimental",
+      "sample_size": "14 in the weekend study (9 camping, 5 home)",
+      "access": "full text (author manuscript, PMC XML)",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5335920/"
+    },
+    {
+      "id": "9",
+      "title": "Associations between chronotype, morbidity and mortality in the UK Biobank cohort",
+      "authors": "Knutson KL, von Schantz M",
+      "year": 2018,
+      "journal": "Chronobiology International",
+      "citation": "2018;35(8):1045-1053",
+      "url": "https://doi.org/10.1080/07420528.2018.1454458",
+      "evidence_type": "cohort",
+      "sample_size": "433,268 (10,534 deaths)",
+      "access": "full text (author manuscript, PMC XML)",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6119081/"
+    },
+    {
+      "id": "10",
+      "title": "Chronotype and mortality: a 37-year follow-up study in Finnish adults",
+      "authors": "Hublin C, Kaprio J",
+      "year": 2023,
+      "journal": "Chronobiology International",
+      "citation": "2023;40(7):841-849",
+      "url": "https://doi.org/10.1080/07420528.2023.2215342",
+      "evidence_type": "cohort",
+      "sample_size": "23,854 (8,728 deaths)",
+      "access": "abstract only (PubMed PMID 37322846)"
+    },
+    {
+      "id": "11",
+      "title": "Circadian rhythm disorders: types",
+      "authors": "National Heart, Lung, and Blood Institute",
+      "year": null,
+      "journal": "National Institutes of Health",
+      "citation": null,
+      "url": "https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders/types",
+      "evidence_type": "guideline (official health information)",
+      "sample_size": null,
+      "access": "full page"
+    },
+    {
+      "id": "12",
+      "title": "Clinical practice guideline for the treatment of intrinsic circadian rhythm sleep-wake disorders: an update for 2015",
+      "authors": "Auger RR, Burgess HJ, Emens JS, Deriy LV, Thomas SM, Sharkey KM",
+      "year": 2015,
+      "journal": "Journal of Clinical Sleep Medicine",
+      "citation": "2015;11(10):1199-1236",
+      "url": "https://doi.org/10.5664/jcsm.5100",
+      "evidence_type": "guideline",
+      "sample_size": null,
+      "access": "abstract only (PubMed PMID 26414986)"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-CIR-026",
+      "claim": "twin data putting the genetic share at about half",
+      "source_id": "1",
+      "url": "https://doi.org/10.1111/j.1365-2869.2007.00580.x",
+      "evidence_type": "twin study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract read: broad-sense heritability 49.7% (95% CI 46.4-52.8). Self-rated four-category diurnal type, Finnish twins."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-CIR-026",
+      "claim": "it changes with age, running latest around 19 and earlier after that",
+      "source_id": "2",
+      "url": "https://doi.org/10.1371/journal.pone.0178782",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: peak in lateness at ~19 years (18.4 women, 19.2 men, smoothed). Cross-sectional."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-CIR-026",
+      "claim": "In short studies, more daylight, less evening light and fixed routines moved sleep and clock timing about two hours earlier",
+      "source_id": "3, 4",
+      "url": "https://doi.org/10.1016/j.cub.2013.06.039",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "[3] full text: all circadian markers ~2h earlier after a week of natural light, n=8. [4] abstract: ~2 h advance in sleep/wake timing and phase markers. Sample size of [4] not in abstract."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-CIR-026",
+      "claim": "Researchers report that the shift lasts only while the routine does",
+      "source_id": "5",
+      "url": "https://doi.org/10.3390/biology8030054",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Review text read directly: a late chronotype 'will relapse to the late phase as soon as the intervention stops', citing its ref 61, which was not opened. Reviewer should check the underlying study."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-CIR-026",
+      "claim": "The Munich ChronoType Questionnaire asks when you actually sleep on work days and free days, and uses the midpoint of sleep on free days",
+      "source_id": "2, 5",
+      "url": "https://doi.org/10.1371/journal.pone.0178782",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Both full texts describe MEQ (preferred timing, score) and MCTQ (actual sleep times, midsleep on free days)."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-CIR-026",
+      "claim": "In 53,689 sleep diaries from the American Time Use Survey, weekend midsleep followed a near-normal, bell-shaped distribution",
+      "source_id": "2",
+      "url": "https://doi.org/10.1371/journal.pone.0178782",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: n=53,689; 'near-normal distribution with a slight positive skew'; bell-shaped in each age group."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-CIR-026",
+      "claim": "the authors counted 40% early types (midsleep before 3:00), 44% intermediate and 16% late (after 5:00). They caution that this probably overcounts early types",
+      "source_id": "2",
+      "url": "https://doi.org/10.1371/journal.pone.0178782",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Limitations: 40% early (<3:00), 44% intermediate, 16% late (>5:00); possible over-estimation of early types because next-day alarm use is unknown."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-CIR-026",
+      "claim": "In 8,753 Finnish adult twin pairs, genetic effects explained 49.7% (95% confidence interval 46.4 to 52.8) of the differences between people",
+      "source_id": "1",
+      "url": "https://doi.org/10.1111/j.1365-2869.2007.00580.x",
+      "evidence_type": "twin study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract read; figures match."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-CIR-026",
+      "claim": "A genetic study of 697,828 people linked 351 regions of the genome to being a morning person. Among 85,760 of them who wore activity monitors, the 5% carrying the most morningness variants slept, on average, 25 minutes earlier than the 5% carrying the fewest",
+      "source_id": "6",
+      "url": "https://doi.org/10.1038/s41467-018-08259-7",
+      "evidence_type": "genome-wide association study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract read; 697,828, 351 loci, 85,760, 25 min all match. Full text not read (publisher redirect, PMC bot check)."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-CIR-026",
+      "claim": "peaked at 18.4 years in women and 19.2 in men, with weekend midsleep of 4:27 and 4:40 on the study's fitted curves",
+      "source_id": "2",
+      "url": "https://doi.org/10.1371/journal.pone.0178782",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 18.4 years (MSFWe 4:27) females, 19.2 years (4:40) males, based on smoothing functions."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-CIR-026",
+      "claim": "Men were later than women before 40 and earlier after 40",
+      "source_id": "2",
+      "url": "https://doi.org/10.1371/journal.pone.0178782",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract and full text match."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-CIR-026",
+      "claim": "567 men from 1985 to 2008. It found a significant shift away from the evening type, while morning types were the most likely to stay as they were",
+      "source_id": "7",
+      "url": "https://doi.org/10.3109/07420528.2013.836534",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract read: 567 in longitudinal analysis; significant shift from evening type to another type 1985-2008 (p=0.002); 'the more morningness the chronotype, the more persistent it remains'. Men only."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-CIR-026",
+      "claim": "describes chronotype as earlier in rural areas than in cities, and argues it is better treated as a current state than as a fixed personal trait, while still stressing its genetic basis",
+      "source_id": "5",
+      "url": "https://doi.org/10.3390/biology8030054",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Review sections 2.3 and 2.4.2 read directly; wording paraphrased."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-CIR-026",
+      "claim": "Eight adults spent a week of normal life with electric lighting, then a week camping in Colorado in July with only sunlight and campfires. After camping, their melatonin rhythm, which researchers use to mark internal clock time, ran about two hours earlier. The latest chronotypes shifted the most",
+      "source_id": "3",
+      "url": "https://doi.org/10.1016/j.cub.2013.06.039",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: eight participants (two female), July, Colorado; ~2h earlier; chronotype correlated with change in DLMO (r=0.75, p=0.031)."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-CIR-026",
+      "claim": "In nine people who camped for a summer weekend, evening melatonin onset moved about 1.4 hours earlier. In five who stayed home it moved about an hour later. The groups chose their own weekend",
+      "source_id": "8",
+      "url": "https://doi.org/10.1016/j.cub.2016.12.041",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: n=9 camping, n=5 home, self-selected; onset 1.4 hr earlier vs 0.98 hr later."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-CIR-026",
+      "claim": "Sleep timing and melatonin onset advanced by about two hours with no loss of sleep duration, and participants reported less depression and stress and did better on morning reaction-time and grip-strength tests",
+      "source_id": "4",
+      "url": "https://doi.org/10.1016/j.sleep.2019.05.001",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract read; matches. Sample size and duration not in abstract; duration (three weeks) taken from review [5]."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-CIR-026",
+      "claim": "Among 433,268 UK adults aged 38 to 73, followed for an average of 6.5 years, people who called themselves definite evening types had a 10% higher risk of death than definite morning types (hazard ratio 1.10, 95% confidence interval 1.02 to 1.18)",
+      "source_id": "9",
+      "url": "https://doi.org/10.1080/07420528.2018.1454458",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text and abstract: 433,268; 38-73; 6.5 years; HR 1.10 (1.02-1.18). The results section labels the same figure 'OR'; abstract says HR."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-CIR-026",
+      "claim": "A Finnish study of 23,854 adults followed for 37 years found a similar 9% increase (1.09, 1.01 to 1.18), but none among non-smokers who drank lightly or not at all. Its authors concluded that chronotype adds little or nothing to mortality risk on its own",
+      "source_id": "10",
+      "url": "https://doi.org/10.1080/07420528.2023.2215342",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract read; figures and conclusion match."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-CIR-026",
+      "claim": "The mortality studies relied on a single self-rated question, and the UK sample was 94% white",
+      "source_id": "9, 10",
+      "url": "https://doi.org/10.1080/07420528.2018.1454458",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "[9] full text: single question, 94% self-identified white. [10] abstract: one question with four alternatives."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-CIR-026",
+      "claim": "Delayed sleep-wake phase disorder is a recognized condition in which people fall asleep later than they want to, struggle to wake on time, and find that this interferes with work, school or social life",
+      "source_id": "11",
+      "url": "https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders/types",
+      "evidence_type": "guideline (official health information)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "NHLBI page text read directly; paraphrased."
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-CIR-026",
+      "claim": "The American Academy of Sleep Medicine's guideline endorses, with limited confidence, strategically timed melatonin and, for children and adolescents, light therapy",
+      "source_id": "12",
+      "url": "https://doi.org/10.5664/jcsm.5100",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract read: positive endorsement at a 'second-tier degree of confidence' of strategically timed melatonin for DSWPD and light therapy for children/adolescents with DSWPD. 'Limited confidence' is my paraphrase. No dose stated in the article."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-SLP-010",
+    "VILO-CIR-007",
+    "VILO-SLP-018",
+    "VILO-CIR-017"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-SLP-010",
+      "href": "/blog/how-to-build-a-consistent-sleep-schedule/",
+      "anchor": "building a consistent sleep schedule",
+      "placement": "body and Keep reading",
+      "relation": "related (the action lab for shifting and holding sleep timing)"
+    },
+    {
+      "article_id": "VILO-CIR-007",
+      "href": "/blog/when-to-stop-drinking-coffee-before-bed/",
+      "anchor": "when to stop drinking coffee before bed",
+      "placement": "body",
+      "relation": "sibling (circadian pillar)"
+    },
+    {
+      "article_id": "VILO-SLP-018",
+      "href": "/blog/sleep-regularity-and-health/",
+      "anchor": "sleep regularity and health",
+      "placement": "body and Keep reading",
+      "relation": "related (regular timing)"
+    },
+    {
+      "article_id": "VILO-CIR-017",
+      "href": "/blog/why-does-my-sleep-score-change-after-traveling/",
+      "anchor": "Why Does My Sleep Score Change After Traveling?",
+      "placement": "Keep reading",
+      "relation": "sibling (circadian pillar)"
+    }
+  ],
+  "parent_article_id": null,
+  "sibling_article_ids": [
+    "VILO-CIR-007",
+    "VILO-CIR-017"
+  ],
+  "future_link_candidates": [
+    "VILO-CIR-046 (what-is-social-jet-lag)",
+    "VILO-CIR-035 (morning-light-and-circadian-rhythm)"
+  ],
+  "faq": [
+    {
+      "question": "Is chronotype genetic?",
+      "answer": "Partly. In a study of 8,753 Finnish twin pairs, genetic effects accounted for about half of the differences between people in morningness and eveningness. A later genetic study linked 351 regions of the genome to being a morning person. Age and light exposure account for much of the rest."
+    },
+    {
+      "question": "Can a night owl become a morning person?",
+      "answer": "A night owl can shift earlier. In short studies, a week of natural light or three weeks of earlier wake times, fixed meals and adjusted light moved sleep and melatonin timing about two hours earlier. Researchers report that late types drift back when the routine stops."
+    },
+    {
+      "question": "Does chronotype change with age?",
+      "answer": "Yes, on average. In US diary data from 53,689 people, sleep timing was latest at about 19 and moved earlier through adulthood, and men were later than women only before 40. Those are group averages from different people at each age, so they do not predict one person's path."
+    },
+    {
+      "question": "When is being a night owl a medical problem?",
+      "answer": "When late sleep timing is not a choice and it interferes with work, school or social life. That pattern is called delayed sleep-wake phase disorder, and a clinician can assess it. A late schedule that suits your life does not fit that description."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessed by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure re-checked on 2026-12-17 against the source abstract or full text. Six of twelve sources were abstract only; the relapse claim rests on a review statement whose underlying reference was not opened."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "Large twin, GWAS, survey and cohort studies for the descriptive claims; the intervention evidence is three small or short studies, one read as abstract only."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers both halves of the question in the first 100 words."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Gives effect sizes, sample sizes, the relapse caveat and the Finnish replication of the mortality finding. No original data."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Short answer box, descriptive headings, four self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; technical terms defined on first use."
+      }
+    },
+    "total": 87,
+    "minimum_target": 85,
+    "body_word_count": 1192,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "evidence_check_notes": "All 21 ledger claims matched to source text. Removed during QA: an age-70 midsleep figure the source marks as extrapolated; a trial sample size (22) seen only in a news summary; the words \"small studies\" for a trial whose size I could not confirm. No community anecdote used (reddit blocked).",
+    "safety_check_notes": "No diagnosis from wearable data. Mortality associations stated as associations with the confounding explanation. Delayed sleep-wake phase disorder is referred to a clinician; melatonin and light therapy are mentioned only as guideline-endorsed, clinician-timed treatments with no dose. No Vilo product claims and no named competitor devices.",
+    "reviewer_priorities": [
+      "C4: relapse after the intervention stops rests on the review [5] citing its ref 61, not opened.",
+      "C16/C3: Facer-Childs trial read as abstract only; sample size and three-week duration not confirmed in the paper itself."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2026-12-25",
+  "content_hash": "86ceaa284fe7a875425bd2d5129e14241f2418dc465b9e780ec1ad018d5f5617",
+  "versions": [],
+  "cover_image": "/images/blog/what-is-a-chronotype.jpg"
+}

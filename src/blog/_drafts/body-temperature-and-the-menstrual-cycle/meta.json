@@ -1,0 +1,534 @@
+{
+  "article_id": "VILO-WH-025",
+  "title": "How Does Body Temperature Change Across the Menstrual Cycle?",
+  "slug": "body-temperature-and-the-menstrual-cycle",
+  "meta_title": "Body Temperature Across the Menstrual Cycle",
+  "meta_description": "Body temperature rises about 0.3 to 0.7°C after ovulation and falls before the next period. What studies and wearables show, and what the shift cannot tell you.",
+  "category": "womens-health",
+  "pillar": "womens-health",
+  "cluster": "Cycle Physiology",
+  "format": "evidence-brief",
+  "primary_query": "how does body temperature change across the menstrual cycle",
+  "secondary_queries": [
+    "why does my temperature go up before my period",
+    "basal body temperature luteal phase rise how much",
+    "skin temperature menstrual cycle wearable ring",
+    "when does temperature drop before period",
+    "can temperature tell when I ovulate"
+  ],
+  "research_brief": "src/blog/_drafts/body-temperature-and-the-menstrual-cycle/brief.md",
+  "body_markdown": "src/blog/_drafts/body-temperature-and-the-menstrual-cycle/article.md",
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Temperature regulation in women: Effects of the menstrual cycle",
+      "authors": "Baker FC, Siboza F, Fuller A",
+      "year": 2020,
+      "journal": "Temperature",
+      "url": "https://doi.org/10.1080/23328940.2020.1735927",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7575238/",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "Abstract read as raw text (NCBI E-utilities). Full text is not open-access through the API; body passages were read on the PMC page through a fetch tool that returned verbatim sentence chunks. Only the first ~100,000 characters of the page were read (the wearable-sensor section near the end was not)."
+    },
+    {
+      "id": 2,
+      "title": "Tracking Sleep, Temperature, Heart Rate, and Daily Symptoms Across the Menstrual Cycle with the Oura Ring in Healthy Women",
+      "authors": "Alzueta E, de Zambotti M, Javitz H, Dulai T, Albinni B, Simon KC, Sattari N, Zhang J, Shuster A, Mednick SC, Baker FC",
+      "year": 2022,
+      "journal": "International Journal of Women's Health",
+      "url": "https://doi.org/10.2147/IJWH.S341917",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9005074/",
+      "evidence_type": "small observational study (consumer wearable)",
+      "sample_size": "26 women aged 18-35, one cycle each",
+      "access": "full text (raw XML via NCBI E-utilities, including Table 2)"
+    },
+    {
+      "id": 3,
+      "title": "Nocturnal finger skin temperature in menstrual cycle tracking: ambulatory pilot study using a wearable Oura ring",
+      "authors": "Maijala A, Kinnunen H, Koskimäki H, Jämsä T, Kangas M",
+      "year": 2019,
+      "journal": "BMC Women's Health",
+      "url": "https://doi.org/10.1186/s12905-019-0844-9",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6883568/",
+      "evidence_type": "pilot observational study (consumer wearable vs oral thermometer)",
+      "sample_size": "22 women",
+      "access": "full text (raw XML via NCBI E-utilities)"
+    },
+    {
+      "id": 4,
+      "title": "Detection of ovulation, a review of currently available methods",
+      "authors": "Su HW, Yi YC, Wei TY, Chang TC, Cheng CM",
+      "year": 2017,
+      "journal": "Bioengineering & Translational Medicine",
+      "url": "https://doi.org/10.1002/btm2.10058",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5689497/",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "full text (raw XML via NCBI E-utilities)"
+    },
+    {
+      "id": 5,
+      "title": "Modern fertility awareness methods: wrist wearables capture the changes in temperature associated with the menstrual cycle",
+      "authors": "Shilaih M, Goodale BM, Falco L, Kübler F, De Clerck V, Leeners B",
+      "year": 2018,
+      "journal": "Bioscience Reports",
+      "url": "https://doi.org/10.1042/BSR20171279",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6265623/",
+      "evidence_type": "prospective observational study (wrist wearable)",
+      "sample_size": "136 women, 437 LH-confirmed cycles",
+      "access": "full text (raw XML via NCBI E-utilities)"
+    },
+    {
+      "id": 6,
+      "title": "Menstrual Cycle Variations in Wearable-Detected Finger Temperature and Heart Rate, But Not in Sleep Metrics, in Young and Midlife Individuals",
+      "authors": "Alzueta E, Gombert-Labedens M, Javitz H, Yuksel D, Perez-Amparan E, Camacho L, Kiss O, de Zambotti M, Sattari N, Alejandro-Pena A, Zhang J, Shuster A, Morehouse A, Simon K, Mednick S, Baker FC",
+      "year": 2024,
+      "journal": "Journal of Biological Rhythms",
+      "url": "https://doi.org/10.1177/07487304241265018",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11416332/",
+      "evidence_type": "observational study (consumer wearable)",
+      "sample_size": "120 enrolled, 116 with usable data, 96 analyzed (56 young, 40 midlife)",
+      "access": "full text (author manuscript, raw XML via NCBI E-utilities; tables not read in detail)"
+    },
+    {
+      "id": 7,
+      "title": "Age-Dependent and Seasonal Changes in Menstrual Cycle Length and Body Temperature Based on Big Data",
+      "authors": "Tatsumi T, Sampei M, Saito K, Honda Y, Okazaki Y, Arata N, Narumi K, Morisaki N, Ishikawa T, Narumi S",
+      "year": 2020,
+      "journal": "Obstetrics & Gynecology",
+      "url": "https://doi.org/10.1097/AOG.0000000000003910",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7505142/",
+      "evidence_type": "large retrospective cohort (self-entered app data)",
+      "sample_size": "310,668 users; 5,956,886 cycles; temperature data for 696,784 (follicular) and 646,412 (luteal) cycles",
+      "access": "full text (raw XML via NCBI E-utilities)"
+    },
+    {
+      "id": 8,
+      "title": "Your menstrual cycle",
+      "authors": "Office on Women's Health, U.S. Department of Health and Human Services",
+      "year": null,
+      "journal": null,
+      "url": "https://womenshealth.gov/menstrual-cycle/your-menstrual-cycle",
+      "read_at": "https://womenshealth.gov/menstrual-cycle/your-menstrual-cycle",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "page read through a fetch tool (extracted quotes)"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-WH-025",
+      "claim": "After ovulation, progesterone raises resting core temperature by about 0.3°C to 0.7°C (roughly 0.5 to 1.3°F), and it stays raised until progesterone falls as the next period approaches [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.1080/23328940.2020.1735927",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract (raw text): 'it is 0.3°C to 0.7°C higher in the post-ovulatory luteal phase when progesterone is high compared with the pre-ovulatory follicular phase'. Body sentence (fetch tool, verbatim chunks): 'remaining high until the approach to menstruation, when it declines as progesterone levels decline'. The Fahrenheit range is my own conversion (0.54 to 1.26°F), not from the source; source [4] gives 0.5-1.0°F for BBT."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-WH-025",
+      "claim": "The difference is clearest during sleep or right after waking [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.1080/23328940.2020.1735927",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract (raw text): 'most evident during sleep or immediately upon waking before any activity'."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-WH-025",
+      "claim": "Finger sensors worn at night record a shift of about 0.2°C to 0.3°C in skin temperature [2][3].",
+      "source_id": 2,
+      "url": "https://doi.org/10.2147/IJWH.S341917",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Summary of C9 and C10: 0.198 and 0.242°C [2, Table 2]; 0.30°C [3]. Wrist data from [5] are not included in this range."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-WH-025",
+      "claim": "Not every cycle shows the pattern. The rise comes after ovulation, so it cannot predict it [4][5].",
+      "source_id": 5,
+      "url": "https://doi.org/10.1042/BSR20171279",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "[5]: shift detected in 82% of cycles; 'retrospective confirmatory marker'. [4]: 'This biphasic pattern of BBT retrospectively suggests ovulation'."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-WH-025",
+      "claim": "After ovulation, the corpus luteum (the structure left behind in the ovary once the egg is released) produces progesterone [4].",
+      "source_id": 4,
+      "url": "https://doi.org/10.1002/btm2.10058",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'After ovulation, the corpus luteum begins to secret progesterone.' The gloss in brackets is a general definition, not from the source."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-WH-025",
+      "claim": "Core temperature starts to rise about 24 hours after progesterone becomes detectable in the blood, levels off within about 48 hours, and stays high until progesterone declines ahead of menstruation [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.1080/23328940.2020.1735927",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Read through fetch tool as verbatim chunks: 'a rise in core body temperature being evident about 24 h after a detectable increase in plasma progesterone levels, reaching a plateau within 48 h, and remaining high until the approach to menstruation, when it declines as progesterone levels decline.' The review cites primary studies for each step; I did not open those. Human reviewer: please confirm wording against the PDF."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-WH-025",
+      "claim": "In women tracked across several phases, average and minimum 24-hour core temperature were lowest just before ovulation, when estrogen surges [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.1080/23328940.2020.1735927",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Fetch tool, verbatim chunks: 'mean and minimum 24-h core body temperature were at their lowest during the preovulatory phase, coincident with the estrogen surge, in women tracked across several phases of the menstrual cycle'. Single primary study behind this; sample size not seen."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-WH-025",
+      "claim": "temperature sits in a lower range through the follicular phase, reaches its lowest point about a day before ovulation, rises 0.5 to 1.0°F afterward, and returns to the lower range in the one to two days before bleeding starts, or as it starts [4].",
+      "source_id": 4,
+      "url": "https://doi.org/10.1002/btm2.10058",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text section 2.5: 'until approximately 1 day before ovulation, when BBT reaches its lowest point'; 'The BBT rises 0.5-1.0°F and plateaus throughout the luteal phase'; 'returns to the lower range within 1-2 days before, or just at, the onset of menstrual bleeding'. Labelled in the article as the textbook version; [5] shows the nadir is not reliably near ovulation."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-WH-025",
+      "claim": "In most studies that confirmed ovulation, average core temperature was higher in the luteal phase and the usual overnight drop was smaller, so the gap between the day's high and the night's low narrowed [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.1080/23328940.2020.1735927",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Fetch tool, verbatim chunks: 'Most studies that confirmed the presence of ovulatory cycles found that the mean or mesor core body temperature is increased and the nocturnal decline in core body temperature is blunted, reducing the amplitude of the daily temperature rhythm in the luteal phase compared with the follicular phase'."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-WH-025",
+      "claim": "In a pilot study of the Oura ring, night-time finger temperature was 0.30°C higher in the luteal phase than in the follicular phase. Oral temperature taken on waking was 0.23°C higher. The two tracked each other moderately from day to day (r = 0.56). Two of the authors were employed by the ring's maker [3].",
+      "source_id": 3,
+      "url": "https://doi.org/10.1186/s12905-019-0844-9",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: n = 22; '0.30 °C (SD 0.12, p < 0.001) and 0.23 °C (SD 0.09, p < 0.001) for skin and oral temperature'; repeated-measures r = 0.563. Competing interests: two authors employed by Oura Health; first author received a one-month grant from Oura Health. 'Moderately' is my description of r = 0.56."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-WH-025",
+      "claim": "Compared with the days of the period, skin temperature during sleep was 0.20°C higher in the mid-luteal phase and 0.24°C higher in the late luteal phase. It was about 0.09°C lower around ovulation, a difference at the edge of statistical significance (p = 0.05) [2].",
+      "source_id": 2,
+      "url": "https://doi.org/10.2147/IJWH.S341917",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Table 2 (raw XML): distal skin temperature coefficients vs menses: ovulation -0.093 (CI -0.187 to 0.001), mid luteal 0.198, late luteal 0.242. Text: ovulation t = -1.98, p = 0.05. N = 26, ages 18-35, LH urine tests, one cycle, NIH grant RF1AG061355. Units are °C as reported by the ring; [6] notes the ring is not validated for absolute temperature."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-WH-025",
+      "claim": "Across 437 cycles with ovulation confirmed by urine test, a sustained rise in wrist temperature during sleep appeared in 82% of cycles. Several authors were current or former employees of the device's maker [5].",
+      "source_id": 5,
+      "url": "https://doi.org/10.1042/BSR20171279",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 437 cycles, 136 participants; 'We detected a shift in skin temperature in 82% of the cycles' (shift = at least 0.2°C above at least five of the preceding six days, sustained three days). Author statement: four authors current or previous employees at Ava AG; one on its medical advisory board. The paper also states 'no competing interests'. I did not use the paper's 0.33°C figure because its phase means (35.32 vs 36.04°C) do not match it."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-WH-025",
+      "claim": "A monthly wave appeared in 96 of 116 people. Its size and timing were similar in the two age groups [6].",
+      "source_id": 6,
+      "url": "https://doi.org/10.1177/07487304241265018",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 116 participants with sufficient data; oscillation 'in 96 participants (56 young and 40 midlife)'. The paper also says n = 10 showed no oscillation, which does not sum to 116; a reviewer may want to check the remaining 10. Amplitude p = 0.48 and period p = 0.16 between groups; timing 'does not shift'. Midlife inclusion is 42-55 in the abstract and 42-56 in the methods, so the article says 'forties and fifties'."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-WH-025",
+      "claim": "In the wrist study, 18% of cycles had no detectable shift even though a urine test had indicated ovulation [5].",
+      "source_id": 5,
+      "url": "https://doi.org/10.1042/BSR20171279",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'The occurrence of a monophasic, temperature pattern in ovulatory cycles in 18% of the regular ovulatory cycles'. The authors note a false-positive urine test is one possible explanation."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-WH-025",
+      "claim": "A Japanese study analyzed data that about 310,000 users entered into a period-tracking app, with temperature readings for more than 640,000 cycles. The share of cycles with a two-level pattern was 67% at ages 15 to 19, 91% at ages 30 to 39 and 69% at ages 50 to 54 [7].",
+      "source_id": 7,
+      "url": "https://doi.org/10.1097/AOG.0000000000003910",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 310,668 users; follicular temperature for 696,784 cycles and luteal for 646,412 (the 6 million figure is cycle-length data, so it is not used for temperature). Biphasic (luteal minus follicular at least 0.2°C): 15-19 67%, 30-34 91%, 35-39 91%, 50-54 69%. No ovulation data."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-WH-025",
+      "claim": "The 2020 review reports that women taking combined pills have higher resting temperatures in active-pill weeks than in the placebo week, and that their 24-hour temperatures resemble those of naturally cycling women in the luteal phase [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.1080/23328940.2020.1735927",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Fetch tool, verbatim chunks: 'Studies of women taking oral contraceptives containing an estrogen and progestin (active phase) have shown they have elevated core body temperatures while awake at rest compared with the placebo phase'; 'women taking oral contraceptives in the active phase ... have body temperatures similar to those of women in the luteal phase'. The review also notes two 24-hour studies found no difference in 24-h mean between active and placebo phases; the article does not state that nuance."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-WH-025",
+      "claim": "Fever, alcohol, stress, disturbed sleep, a change in waking time and a change in room temperature all affect readings [4].",
+      "source_id": 4,
+      "url": "https://doi.org/10.1002/btm2.10058",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'Factors influencing BBT include fever, alcohol, emotional or physical stress, sleep disturbance, change of room temperature, change of waking time, change of climate, and recent start or discontinuation of birth control pills or anti-pyretics.' This is about BBT; [5] reports wrist skin temperature was less affected by some of these."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-WH-025",
+      "claim": "In the Japanese data, temperatures in both halves of the cycle were higher in summer than in winter [7].",
+      "source_id": 7,
+      "url": "https://doi.org/10.1097/AOG.0000000000003910",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'Both follicular and luteal phase temperatures were higher in summer and lower in winter'."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-WH-025",
+      "claim": "In the pilot ring study, a participant's skin temperature varied from night to night by 0.20°C to 0.24°C (standard deviation) within a single phase, which is close to the size of the cycle shift itself [3].",
+      "source_id": 3,
+      "url": "https://doi.org/10.1186/s12905-019-0844-9",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'The average standard deviation of daily temperature values was 0.20 °C (SD 0.07) in the follicular phase and 0.24 °C (SD 0.08) in the luteal phase for skin'. The comparison with the size of the shift is my observation."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-WH-025",
+      "claim": "The authors of the 2024 ring study note that the device is not validated to give an absolute temperature in degrees, only changes [6].",
+      "source_id": 6,
+      "url": "https://doi.org/10.1177/07487304241265018",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'the Oura ring is not validated to provide an absolute measurement of temperature in degrees but only temperature variations'."
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-WH-025",
+      "claim": "The two NIH-funded ring studies followed about one cycle per person and measured no blood hormones, and most participants in the first were white [2][6].",
+      "source_id": 2,
+      "url": "https://doi.org/10.2147/IJWH.S341917",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "[2] limitations: one cycle per participant, no blood hormone levels, 'most of our participants were white women'. [6]: 75% to 150% of a cycle; 'did not collect blood samples to measure hormone levels'. NIH grant numbers stated in both."
+    },
+    {
+      "claim_id": "C22",
+      "article_id": "VILO-WH-025",
+      "claim": "The Japanese app data included no ovulation testing, and the authors say active app users may differ from other women [7].",
+      "source_id": 7,
+      "url": "https://doi.org/10.1097/AOG.0000000000003910",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text limitations: 'we did not have data on ovulation'; 'selection bias associated with being an active application user'."
+    },
+    {
+      "claim_id": "C23",
+      "article_id": "VILO-WH-025",
+      "claim": "One review reports that the day of ovulation judged from BBT matched the hormone surge, within a day, in 17 of 77 cycles [4].",
+      "source_id": 4,
+      "url": "https://doi.org/10.1002/btm2.10058",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'the time of ovulation determined by BBT coincided with the LH surge ± 1 day in only 17 of 77 cycles (22.1%)'. Attributed to the review; primary study not opened."
+    },
+    {
+      "claim_id": "C24",
+      "article_id": "VILO-WH-025",
+      "claim": "In the wrist study, among cycles that showed a shift, the lowest temperature fell in the fertile window in 41% [5].",
+      "source_id": 5,
+      "url": "https://doi.org/10.1042/BSR20171279",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'Only in 41% of the 357 cycles was the nadir detected within the fertile window (OV-5 to OV)'."
+    },
+    {
+      "claim_id": "C25",
+      "article_id": "VILO-WH-025",
+      "claim": "The Office on Women's Health advises talking to a doctor or nurse if your cycles are longer than 38 days or shorter than 24 days [8].",
+      "source_id": 8,
+      "url": "https://womenshealth.gov/menstrual-cycle/your-menstrual-cycle",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Read through a fetch tool that returned the quote: 'Talk to your doctor or nurse if you have menstrual cycles that are longer than 38 days or shorter than 24 days'. Consistent with VILO-WH-006 (normal cycle 24 to 38 days)."
+    },
+    {
+      "claim_id": "C26",
+      "article_id": "VILO-WH-025",
+      "claim": "The ring studies described above enrolled only people who were not using hormonal contraception [3][6], so their figures describe natural cycles.",
+      "source_id": 3,
+      "url": "https://doi.org/10.1186/s12905-019-0844-9",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "[3]: hormonal contraception was an exclusion criterion (n = 8 excluded). [6]: 'use of hormonal contraceptives' in exclusion criteria. Not confirmed for [2] in the main text (criteria are in its supplement), so [2] is not cited here."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-WH-016",
+    "VILO-WH-006",
+    "VILO-HRV-013"
+  ],
+  "internal_links": [
+    {
+      "slug": "how-the-menstrual-cycle-affects-sleep",
+      "article_id": "VILO-WH-016",
+      "url": "/blog/how-the-menstrual-cycle-affects-sleep/",
+      "anchor": "how the menstrual cycle affects sleep"
+    },
+    {
+      "slug": "how-hrv-changes-during-the-menstrual-cycle",
+      "article_id": "VILO-WH-006",
+      "url": "/blog/how-hrv-changes-during-the-menstrual-cycle/",
+      "anchor": "how HRV changes during the menstrual cycle"
+    },
+    {
+      "slug": "how-alcohol-affects-hrv-and-sleep",
+      "article_id": "VILO-HRV-013",
+      "url": "/blog/how-alcohol-affects-hrv-and-sleep/",
+      "anchor": "How Does Alcohol Affect HRV and Sleep? (Keep reading only)"
+    }
+  ],
+  "knowledge_graph": {
+    "parent": "Women's Health pillar / Cycle Physiology cluster",
+    "siblings": [
+      "VILO-WH-006",
+      "VILO-WH-016"
+    ],
+    "later_related": [
+      "VILO-WH-045",
+      "VILO-WH-064",
+      "VILO-WH-084",
+      "VILO-WH-094"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Why does my temperature go up before my period?",
+      "answer": "After ovulation, progesterone raises resting core temperature by about 0.3°C to 0.7°C, and it stays raised until progesterone declines ahead of the next period [1]. Finger sensors worn during sleep have recorded skin temperature about 0.2°C to 0.3°C higher in the luteal phase [2][3]. A slightly raised reading in the two weeks before a period is the usual pattern."
+    },
+    {
+      "question": "When does temperature drop before a period?",
+      "answer": "In the textbook pattern, basal body temperature returns to its lower range in the one to two days before bleeding starts, or on the day it starts, as progesterone falls [4]. Timing varies between people and between cycles, and one night's reading is not a reliable signal that a period is about to begin."
+    },
+    {
+      "question": "Can body temperature tell me when I ovulate?",
+      "answer": "Only in hindsight, and not in every cycle. The rise follows ovulation [1][4]. In a wrist-sensor study, 18% of cycles with ovulation indicated by urine test showed no sustained temperature shift [5]. Temperature from a general wellness wearable should not be used to prevent pregnancy."
+    },
+    {
+      "question": "Does hormonal birth control change my temperature pattern?",
+      "answer": "A 2020 review reports that women taking combined pills have higher resting temperatures during active-pill weeks than in the placebo week, similar to the luteal phase of a natural cycle [1]. The ring studies described above enrolled only people who were not using hormonal contraception [3][6], so their figures describe natural cycles."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "Agent-checked on 2026-12-17; all claims pending human verification. 8 sources: 6 read in full text as raw XML, 1 review (source 1) with abstract as raw text and body passages through a fetch tool, 1 official page through a fetch tool. Reddit not accessible; no community source cited.",
+  "quality_report": {
+    "label": "Self-assessment by the drafting agent; not a review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure checked against the source text or table. Source 1 body passages were read through a fetch tool, and one Fahrenheit range is my conversion."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "No meta-analysis exists for the size of the shift; evidence is one comprehensive narrative review, one methods review, four wearable or app studies (two with manufacturer-employed authors) and one official page."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Direct answer with the size, timing and cause in the first 91 words; covers the before-period rise, the drop, ovulation and birth control."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Separates core from skin temperature, gives the share of cycles with no shift and the night-to-night noise next to the size of the shift; no original data."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Short answer block, descriptive headings, defined terms, four self-contained FAQs."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; body is near the top of the word range."
+      }
+    },
+    "total": 88,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "QA pass 2026-12-17: each figure, unit and sample size re-read in the source text. Corrections made during QA: the temperature analysis in source 7 covers about 650,000 to 700,000 cycles, not 6 million; the 41% nadir figure applies to the 357 cycles with a shift; an uncited sentence comparing the shift with daily variation was removed; the 0.33°C figure in source 5 was dropped because it conflicts with the paper's own phase means. Limits for a human: source 1 body text and source 8 were read through a fetch tool; the primary studies behind the review statements were not opened.",
+    "safety_check": "pass",
+    "safety_check_note": "No diagnosis from wearable data. States that a wearable temperature trend is not contraception and cannot show when pregnancy is or is not possible, that a flat curve does not show anovulation and a sustained rise does not confirm pregnancy. Algorithm accuracy figures for ovulation detection were left out on purpose. Clinician guidance from the Office on Women's Health. Associations not framed as causes beyond the review's own statement on progesterone. No Vilo product feature mentioned. The Oura ring and the Ava wrist device are named or described only as the instruments in cited studies.",
+    "word_count": 1182,
+    "word_count_note": "Body only, from the short answer through the last section before Related questions; FAQ, references and disclaimer excluded. Range for evidence-brief: 800-1,200."
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2026-12-24",
+  "content_hash": "f66d2a94c0e00baf7950a523cb1d93910419340ed0a0d6cee355a19ba7ebcf9c",
+  "versions": [],
+  "cover_image": "/images/blog/body-temperature-and-the-menstrual-cycle.jpg"
+}

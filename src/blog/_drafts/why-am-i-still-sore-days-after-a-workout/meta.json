@@ -1,0 +1,617 @@
+{
+  "article_id": "VILO-REC-029",
+  "title": "Why Am I Still Sore Three Days After a Workout?",
+  "slug": "why-am-i-still-sore-days-after-a-workout",
+  "meta_title": "Still Sore 3 Days After a Workout? Why, and When to Worry",
+  "meta_description": "Soreness three days after a workout is usually DOMS, which peaks at 24 to 72 hours and fades within a week. What prolongs it, what helps, and warning signs.",
+  "category": "recovery",
+  "pillar": "recovery",
+  "cluster": "Training Recovery",
+  "format": "real-world-signal",
+  "primary_query": "Why Am I Still Sore Three Days After a Workout?",
+  "secondary_queries": [
+    "how long does DOMS last",
+    "is it normal to be sore 3 days after a workout",
+    "muscle soreness lasting 4 days",
+    "should I work out when still sore",
+    "does soreness mean a good workout",
+    "DOMS vs injury",
+    "does stretching prevent soreness",
+    "when is muscle soreness rhabdomyolysis"
+  ],
+  "research_brief": "src/blog/_drafts/why-am-i-still-sore-days-after-a-workout/brief.md",
+  "body_markdown": "src/blog/_drafts/why-am-i-still-sore-days-after-a-workout/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11",
+    "S12"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "title": "Eccentric Muscle Contractions: Risks and Benefits",
+      "authors": "Hody S, Croisier JL, Bury T, Rogister B, Leprince P",
+      "year": 2019,
+      "journal": "Frontiers in Physiology",
+      "citation": "2019;10:536",
+      "doi": "10.3389/fphys.2019.00536",
+      "url": "https://doi.org/10.3389/fphys.2019.00536",
+      "read_at": "NCBI E-utilities efetch (PMC6510035 full-text XML)",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "full text (body read; reference list not read). Its statements are secondary: each cites primary studies that were not opened."
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "title": "Advances in Delayed-Onset Muscle Soreness (DOMS): Part I: Pathogenesis and Diagnostics",
+      "authors": "Hotfiel T, Freiwald J, Hoppe MW, Lutter C, Forst R, Grim C, Bloch W, Hüttel M, Heiss R",
+      "year": 2018,
+      "journal": "Sportverletzung Sportschaden",
+      "citation": "2018;32(4):243-250",
+      "doi": "10.1055/a-0753-1884",
+      "url": "https://doi.org/10.1055/a-0753-1884",
+      "read_at": "NCBI E-utilities efetch (PubMed 30537791 abstract)",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "abstract only (publisher page blocked automated access)"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "title": "Is Lactic Acid Related to Delayed-Onset Muscle Soreness?",
+      "authors": "Schwane JA, Watrous BG, Johnson SR, Armstrong RB",
+      "year": 1983,
+      "journal": "The Physician and Sportsmedicine",
+      "citation": "1983;11(3):124-131",
+      "doi": "10.1080/00913847.1983.11708485",
+      "url": "https://doi.org/10.1080/00913847.1983.11708485",
+      "read_at": "NCBI E-utilities efetch (PubMed 27409551 abstract)",
+      "evidence_type": "experimental (crossover running study)",
+      "sample_size": "not stated in abstract",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "title": "Susceptibility to Exercise-Induced Muscle Damage: a Cluster Analysis with a Large Sample",
+      "authors": "Damas F, Nosaka K, Libardi CA, Chen TC, Ugrinowitsch C",
+      "year": 2016,
+      "journal": "International Journal of Sports Medicine",
+      "citation": "2016;37(8):633-640",
+      "doi": "10.1055/s-0042-100281",
+      "url": "https://doi.org/10.1055/s-0042-100281",
+      "read_at": "NCBI E-utilities efetch (PubMed 27116346 abstract)",
+      "evidence_type": "experimental (pooled analysis)",
+      "sample_size": "286 young men",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "title": "Delayed-onset muscle soreness does not reflect the magnitude of eccentric exercise-induced muscle damage",
+      "authors": "Nosaka K, Newton M, Sacco P",
+      "year": 2002,
+      "journal": "Scandinavian Journal of Medicine & Science in Sports",
+      "citation": "2002;12(6):337-346",
+      "doi": "10.1034/j.1600-0838.2002.10178.x",
+      "url": "https://doi.org/10.1034/j.1600-0838.2002.10178.x",
+      "read_at": "NCBI E-utilities efetch (PubMed 12453160 abstract)",
+      "evidence_type": "experimental",
+      "sample_size": "110 male students",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "title": "My legs still ache 3-4 days after legs day",
+      "authors": "Physical Fitness Stack Exchange user thread",
+      "year": 2013,
+      "journal": "Physical Fitness Stack Exchange",
+      "citation": null,
+      "doi": null,
+      "url": "https://fitness.stackexchange.com/questions/11643/my-legs-still-ache-3-4-days-after-legs-day",
+      "read_at": "Stack Exchange API (question 11643 and its 9 answers)",
+      "evidence_type": "community anecdote",
+      "sample_size": "1 asker",
+      "access": "full thread read; anecdote only, not evidence"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "title": "An Evidence-Based Approach for Choosing Post-exercise Recovery Techniques to Reduce Markers of Muscle Damage, Soreness, Fatigue, and Inflammation: A Systematic Review With Meta-Analysis",
+      "authors": "Dupuy O, Douzi W, Theurot D, Bosquet L, Dugué B",
+      "year": 2018,
+      "journal": "Frontiers in Physiology",
+      "citation": "2018;9:403",
+      "doi": "10.3389/fphys.2018.00403",
+      "url": "https://doi.org/10.3389/fphys.2018.00403",
+      "read_at": "NCBI E-utilities efetch (PMC5932411 full-text XML)",
+      "evidence_type": "systematic review with meta-analysis",
+      "sample_size": "99 studies; 80 for DOMS, 1,188 participants",
+      "access": "full text incl. Table 1 (figures not viewed)"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "title": "Stretching to prevent or reduce muscle soreness after exercise",
+      "authors": "Herbert RD, de Noronha M, Kamper SJ",
+      "year": 2011,
+      "journal": "Cochrane Database of Systematic Reviews",
+      "citation": "2011;(7):CD004577",
+      "doi": "10.1002/14651858.CD004577.pub3",
+      "url": "https://doi.org/10.1002/14651858.CD004577.pub3",
+      "read_at": "NCBI E-utilities efetch (PubMed 21735398 abstract)",
+      "evidence_type": "systematic review with meta-analysis (Cochrane)",
+      "sample_size": "12 studies",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "title": "Delayed onset muscle soreness: treatment strategies and performance factors",
+      "authors": "Cheung K, Hume P, Maxwell L",
+      "year": 2003,
+      "journal": "Sports Medicine",
+      "citation": "2003;33(2):145-164",
+      "doi": "10.2165/00007256-200333020-00005",
+      "url": "https://doi.org/10.2165/00007256-200333020-00005",
+      "read_at": "NCBI E-utilities efetch (PubMed 12617692 abstract)",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S10",
+      "ref_number": 10,
+      "title": "Can Heart Rate Variability Determine Recovery Following Distinct Strength Loadings? A Randomized Cross-Over Trial",
+      "authors": "Thamm A, Freitag N, Figueiredo P, Doma K, Rottensteiner C, Bloch W, Schumann M",
+      "year": 2019,
+      "journal": "International Journal of Environmental Research and Public Health",
+      "citation": "2019;16(22):4353",
+      "doi": "10.3390/ijerph16224353",
+      "url": "https://doi.org/10.3390/ijerph16224353",
+      "read_at": "NCBI E-utilities efetch (PMC6888606 full-text XML)",
+      "evidence_type": "randomized crossover trial",
+      "sample_size": "10 men",
+      "access": "full text (figures not viewed)"
+    },
+    {
+      "source_id": "S11",
+      "ref_number": 11,
+      "title": "Delayed-Onset Muscle Soreness (DOMS)",
+      "authors": "Cleveland Clinic",
+      "year": 2025,
+      "journal": "Cleveland Clinic Health Library (patient information)",
+      "citation": null,
+      "doi": null,
+      "url": "https://my.clevelandclinic.org/health/symptoms/delayed-onset-muscle-soreness",
+      "read_at": "publisher page via WebFetch",
+      "evidence_type": "medical organization patient guidance",
+      "sample_size": null,
+      "access": "page read through a fetch tool that returns extracted quotations; last reviewed 12/19/2025 per the page"
+    },
+    {
+      "source_id": "S12",
+      "ref_number": 12,
+      "title": "Signs and Symptoms of Rhabdomyolysis",
+      "authors": "CDC, National Institute for Occupational Safety and Health",
+      "year": 2024,
+      "journal": "CDC/NIOSH",
+      "citation": null,
+      "doi": null,
+      "url": "https://www.cdc.gov/niosh/rhabdo/signs-symptoms/index.html",
+      "read_at": "publisher page via WebFetch; definition taken from the companion page https://www.cdc.gov/niosh/rhabdo/about/index.html",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "page read through a fetch tool that returns extracted quotations; last reviewed January 18, 2024 per the page"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-REC-029",
+      "claim": "Soreness after unaccustomed exercise typically appears 12 to 24 hours later, peaks between 24 and 72 hours, and is gone within 5 to 7 days",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3389/fphys.2019.00536",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text re-read. Source: \"typically appears 12–24 h after unaccustomed eccentric exercise, peaks at between 24 and 72 h before progressively subsiding and disappearing within 5–7 days post-exercise\". Source says \"unaccustomed eccentric exercise\"; article says \"unaccustomed exercise\". Review statement; primary studies not opened."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-REC-029",
+      "claim": "It tends to be worse and slower to clear when the session was new to you or involved a lot of lowering or downhill work.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3389/fphys.2019.00536",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: summary of the review's passages on eccentric exercise, the repeated-bout effect and \"parameters affecting the extent and duration of EIMD and/or slower recovery\". Stated without an inline citation in the short answer; supported in the section below it."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-REC-029",
+      "claim": "DOMS is a dull, aching pain felt when you press on, contract or stretch the affected muscle",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3389/fphys.2019.00536",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: matches \"unpleasant, dull, aching pain, usually felt during palpation, contraction or stretching of the affected muscle\"."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-REC-029",
+      "claim": "A 2018 review in a sports medicine journal classes it as a mild, ultrastructural muscle injury and puts peak soreness at 48 to 72 hours after exercise",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1055/a-0753-1884",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract only. English abstract: \"a type of ultrastructural muscle injury\", \"considered a mild type of injury\", \"peak soreness at 48 - 72 h post-exercise\". Note: the German abstract of the same paper says main manifestation between 24 and 72 h. The gloss in parentheses (fibers' internal structure) is the writer's explanation of \"ultrastructural\"."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-REC-029",
+      "claim": "The same review says the exact pathway is still unknown. The leading explanation is mechanical damage to muscle cells followed by a local inflammatory response",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1055/a-0753-1884",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract: \"the exact pathophysiological pathway remains unknown, the primary mechanism is currently considered to be the ultrastructural damage of muscle cells ... which leads to further protein degradation, apoptosis and local inflammatory response\"."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-REC-029",
+      "claim": "Inflammation is now regarded as a necessary part of muscle repair, not only a side effect",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3389/fphys.2019.00536",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: source: \"it is now well accepted that the inflammatory stages are crucial for functional recovery of the muscle\". \"Necessary\" paraphrases \"crucial\"."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-REC-029",
+      "claim": "In a 1983 experiment, level treadmill running raised blood lactic acid but produced no significant soreness afterwards, while downhill running did not raise it and left runners sore",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1080/00913847.1983.11708485",
+      "evidence_type": "experimental (crossover running study)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract only; matches it. Sample size is not in the abstract and is not stated in the article. 45-minute runs, soreness followed for 72 hours."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-REC-029",
+      "claim": "Eccentric contractions, where a muscle lengthens under load, are the type linked to DOMS",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3389/fphys.2019.00536",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: source: unaccustomed eccentric exercise causes muscle damage and delayed pain; \"why eccentric contraction but not shortening contraction induces DOMS is not clearly understood\"."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-REC-029",
+      "claim": "One bout of eccentric exercise protects against damage from a similar bout later, an adaptation called the repeated-bout effect. It lasts several weeks and up to six months, and weakens over time",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3389/fphys.2019.00536",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: source: \"persists for several weeks and even up to 6 months but the magnitude of the protection decreases over time\"."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-REC-029",
+      "claim": "even trained athletes are vulnerable at the start of a season or after an unaccustomed session",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3389/fphys.2019.00536",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: source: \"particularly vulnerable to EIMD at the start of the season, or when they return to competition after injury or following an unaccustomed eccentric session\"."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-REC-029",
+      "claim": "Higher eccentric force, working the muscle at longer lengths and more contractions appear to cause more severe damage",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3389/fphys.2019.00536",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: source: \"high vs. low eccentric torque, at long vs. short muscle length and increasing numbers of eccentric contractions appear to result in more severe EIMD\"."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-REC-029",
+      "claim": "When 286 young men did the same unaccustomed maximal eccentric arm exercise, they sorted into three groups whose strength fell to about 82%, 61% and 42% of baseline. The groups had 61, 152 and 73 men, and soreness followed the same pattern",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1055/s-0042-100281",
+      "evidence_type": "experimental (pooled analysis)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract only. N=286; clusters LR n=61, MR n=152, HR n=73; cluster centres 82%, 61%, 42% of baseline MVC (largest decrease after exercise); \"all muscle damage markers were significantly different between clusters following the same pattern\". Exercise was of the elbow flexors. No soreness values are given in the abstract, so none are quoted."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-REC-029",
+      "claim": "Untrained status, genetics and older age are among the factors a review lists for more severe damage",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3389/fphys.2019.00536",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: source: \"The untrained status, genetic variations, aging and chronic diseases are other factors increasing the severity of potential EIMD\"."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-REC-029",
+      "claim": "In 110 male students who did 12, 24 or 60 maximal eccentric arm contractions, soreness correlated only weakly (r below 0.32) or not at all with strength loss, swelling and other markers. The authors concluded that soreness poorly reflects exercise-induced muscle damage",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1034/j.1600-0838.2002.10178.x",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract only. n=110; soreness on palpation \"did not correlate significantly with any indicators\"; soreness on flexion/extension \"weak (r < 0.32) but significant\"; conclusion \"DOMS is a poor reflector of eccentric exercise-induced muscle damage and inflammation\". Indicators were isometric force, joint angles, arm circumference and CK."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-REC-029",
+      "claim": "one user's account on a fitness Q&A site: six months into training legs once a week, still sore for three to four days each time",
+      "source_id": "S6",
+      "url": "https://fitness.stackexchange.com/questions/11643/my-legs-still-ache-3-4-days-after-legs-day",
+      "evidence_type": "community anecdote",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: thread re-read through the Stack Exchange API. Anecdote; labelled as such in the article."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-REC-029",
+      "claim": "soreness disappears before muscle function has fully recovered",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3389/fphys.2019.00536",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: source: \"muscle soreness disappears before the full recovery of muscle function\"."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-REC-029",
+      "claim": "A meta-analysis of 99 studies (80 measured DOMS, in 1,188 participants) found that massage had the largest effect on soreness (standardized mean difference −2.26, 95% CI −3.05 to −1.47). Active recovery, compression garments and water immersion had smaller effects, and stretching had none",
+      "source_id": "S7",
+      "url": "https://doi.org/10.3389/fphys.2018.00403",
+      "evidence_type": "systematic review with meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text and Table 1 re-read. \"99 studies met all the inclusion criteria (80 for DOMS, including 1188 participants and 106 experimental groups)\". Table 1 DOMS: massage −2.26 (−3.05; −1.47); active recovery −0.94; compression garments −0.92; immersion −0.47; contrast water therapy −0.40; cryotherapy −0.53; stretching 0.15 (0.00; 0.29), not significant. Negative values mean less soreness. The very large massage estimate deserves a reviewer's eye."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-REC-029",
+      "claim": "The authors caution that publication bias may have inflated the estimates",
+      "source_id": "S7",
+      "url": "https://doi.org/10.3389/fphys.2018.00403",
+      "evidence_type": "systematic review with meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Limitations: \"Both publication and language restriction bias may have inflated estimates of the effect\"."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-REC-029",
+      "claim": "A Cochrane review of 12 trials reached the same verdict on stretching: after exercise, it reduced next-day soreness by about one point on a 100-point scale, which is not clinically important",
+      "source_id": "S8",
+      "url": "https://doi.org/10.1002/14651858.CD004577.pub3",
+      "evidence_type": "systematic review with meta-analysis (Cochrane)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract only. \"Twelve studies\"; post-exercise stretching \"mean difference -1.04, 95% CI -6.88 to 4.79; 4 studies\"; conclusion: \"does not produce clinically important reductions in delayed-onset muscle soreness in healthy adults\"."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-REC-029",
+      "claim": "An older review describes exercise as the most effective way to ease the pain, though only temporarily. It suggests reducing intensity and duration for one to two days after a soreness-inducing session, or training less affected body parts, and introducing new or eccentric exercise progressively over one to two weeks",
+      "source_id": "S9",
+      "url": "https://doi.org/10.2165/00007256-200333020-00005",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract only, and the article says so. Abstract: \"Exercise is the most effective means of alleviating pain during DOMS, however the analgesic effect is also temporary\"; \"reduce the intensity and duration of exercise for 1-2 days\"; \"introduced progressively over a period of 1 or 2 weeks\". Advice was written for athletes who train daily."
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-REC-029",
+      "claim": "In a lab study of 10 men with strength-training experience, muscle pain was still elevated 48 hours after a leg-press session of five sets of 10 repetitions, while ECG-measured heart rate variability returned to baseline within 30 minutes. The authors concluded that HRV alone may not be sensitive enough to show recovery needs after strength training",
+      "source_id": "S10",
+      "url": "https://doi.org/10.3390/ijerph16224353",
+      "evidence_type": "randomized crossover trial",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text re-read. Ten men; HYP protocol \"five times 10 repetitions at 70% of 1RM\"; muscle pain \"remained statistically increased in HYP for up to 48 h post\" (not after the maximal-strength protocol); \"all HRV indices initially returned to baseline within 30 minutes post-exercise\"; one frequency-domain index (LF) rose at 48 h after the other protocol; \"HRV alone may not be sensitive enough to determine the recovery demands\". HRV was ECG, short recordings, not a wearable and not overnight. Follow-up ended at 48 h."
+    },
+    {
+      "claim_id": "C22",
+      "article_id": "VILO-REC-029",
+      "claim": "Cleveland Clinic lists sharp, constant pain and severe swelling around a muscle as reasons to see a healthcare provider, along with pain that lasts more than a week",
+      "source_id": "S11",
+      "url": "https://my.clevelandclinic.org/health/symptoms/delayed-onset-muscle-soreness",
+      "evidence_type": "medical organization patient guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: page re-read via fetch tool: \"The pain lasts more than a week\", \"The pain feels sharp and constant\", \"You have severe swelling around a muscle\", \"Your pee is unusually dark or has blood in it\". The page also says DOMS \"rarely lasts more than five days\"."
+    },
+    {
+      "claim_id": "C23",
+      "article_id": "VILO-REC-029",
+      "claim": "The CDC lists muscle pain that is more severe than expected, dark (tea- or cola-colored) urine, and unusual weakness or tiredness as symptoms of rhabdomyolysis, a serious condition in which damaged muscle releases its contents into the blood. Symptoms can start days after the exertion, only a blood test can confirm it, and the CDC's advice is to seek medical treatment right away",
+      "source_id": "S12",
+      "url": "https://www.cdc.gov/niosh/rhabdo/signs-symptoms/index.html",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: both CDC pages read via fetch tool. Symptoms and \"The only way to know for sure is to obtain a blood test\" and \"Seek medical treatment right away\" are from the signs page; the definition (\"serious medical condition\"; \"damaged muscle tissue releases its proteins and electrolytes into the blood\") is from the companion \"about\" page. CDC says \"hours or days after the initial muscle injury\"; the article says \"after the exertion\". The pages are written for workers."
+    },
+    {
+      "claim_id": "C24",
+      "article_id": "VILO-REC-029",
+      "claim": "Cleveland Clinic advises avoiding intense exercise with the sore muscles until the soreness passes; everyday movement is generally fine",
+      "source_id": "S11",
+      "url": "https://my.clevelandclinic.org/health/symptoms/delayed-onset-muscle-soreness",
+      "evidence_type": "medical organization patient guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: page: \"Moving and using your sore muscles in your everyday routine should be OK.\" \"try to avoid using those muscles for intense exercise while they're sore.\""
+    }
+  ],
+  "related_article_ids": [
+    "VILO-REC-020",
+    "VILO-REC-003",
+    "VILO-HRV-012"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-REC-020",
+      "slug": "what-to-track-to-understand-recovery",
+      "url": "/blog/what-to-track-to-understand-recovery/",
+      "anchor": "a daily self-rating of soreness belongs next to sensor data",
+      "placement": "body and keep-reading",
+      "relation": "sibling (recovery)"
+    },
+    {
+      "article_id": "VILO-REC-003",
+      "slug": "why-is-my-recovery-score-low-after-good-sleep",
+      "url": "/blog/why-is-my-recovery-score-low-after-good-sleep/",
+      "anchor": "why a recovery score can be low after a good night's sleep",
+      "placement": "body and keep-reading",
+      "relation": "sibling (recovery)"
+    },
+    {
+      "article_id": "VILO-HRV-012",
+      "slug": "why-does-my-hrv-drop-after-a-rest-day",
+      "url": "/blog/why-does-my-hrv-drop-after-a-rest-day/",
+      "anchor": "Why Does My HRV Drop After a Rest Day?",
+      "placement": "keep-reading",
+      "relation": "related (hrv)"
+    }
+  ],
+  "internal_links_note": "All three targets are PUBLISHED in registry.json on 2026-12-17. Later recovery articles (VILO-REC-033 sleep and muscle recovery, VILO-REC-072 rest days, VILO-REC-081 active recovery) are scheduled after this one and are not linked; add links when they are live.",
+  "knowledge_graph": {
+    "parent": null,
+    "role": "First long-tail question in the recovery pillar's Training Recovery cluster",
+    "siblings": [
+      "VILO-REC-020",
+      "VILO-REC-003",
+      "VILO-REC-033",
+      "VILO-REC-072",
+      "VILO-REC-081"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Is it normal to be sore three days after a workout?",
+      "answer": "Yes, in most cases. Delayed-onset muscle soreness typically peaks between 24 and 72 hours after unaccustomed exercise and fades within 5 to 7 days. Soreness that lasts more than a week, or comes with sharp constant pain, severe swelling or dark urine, should be checked by a healthcare provider."
+    },
+    {
+      "question": "Should I work out while I am still sore?",
+      "answer": "Everyday movement is generally fine. One review describes exercise as the most effective way to ease the pain, though only temporarily, and suggests reducing intensity and duration for one to two days after a soreness-inducing session, or training body parts that are less affected. Cleveland Clinic advises avoiding intense exercise with the sore muscles until the soreness passes."
+    },
+    {
+      "question": "Does being sore mean the workout was effective?",
+      "answer": "Not reliably. In a study of 110 men, soreness correlated weakly or not at all with other markers of muscle damage, and a repeated session causes less soreness because the muscle has adapted."
+    },
+    {
+      "question": "Does stretching prevent soreness?",
+      "answer": "Not meaningfully. A Cochrane review of 12 trials found that stretching before or after exercise does not produce clinically important reductions in soreness."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessment by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 21,
+        "max": 25,
+        "note": "Every figure re-checked against source text. Timing and risk-factor statements rest on one narrative review (S1) whose primary studies were not opened; six sources are abstract-only and the article quotes only what the abstracts state."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "One meta-analysis and one Cochrane review for treatments; two large experimental samples; but the core time course comes from narrative reviews, most lab studies are in young men doing arm exercise, and the wearable point rests on one 10-person ECG study that ended at 48 hours."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Says in the first 100 words that day three is normal, why it varies, and when it is not DOMS."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Adds the responder-cluster data, the soreness-versus-damage dissociation, and the gap between HRV recovery and muscle soreness, which competing consumer pages mostly omit."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Direct answer box, descriptive headings, four self-contained FAQ answers, defined terms."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; one effect size with CI kept for precision."
+      }
+    },
+    "total": 85,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "All 12 sources opened (4 full text or full page set, 6 abstract-only, 2 official/clinic pages via fetch tool). Every figure matched to source wording on 2026-12-17; no figure rests on a tool summary alone except the two web pages, which the fetch tool returned as quotations.",
+    "safety_check": "pass",
+    "safety_check_note": "No diagnosis from wearable data; red-flag symptoms and when to seek care stated in the short answer, the observation list and the FAQ; no medication or supplement advice; anecdote labelled; no Vilo product claims and no named competitor devices.",
+    "body_word_count": 1066,
+    "known_gaps": [
+      "reddit.com could not be fetched (tried once); Physical Fitness Stack Exchange used as the community source.",
+      "Hotfiel 2018, Cheung 2003, Nosaka 2002, Damas 2016, Herbert 2011 and Schwane 1983 were read as abstracts only.",
+      "No study was found that tracks consumer-wearable metrics alongside soreness for three or more days; the wearable section is limited to one ECG study and says so.",
+      "Most eccentric-exercise studies cited are in young men; the article does not make sex- or age-specific claims beyond the review's list of risk factors."
+    ],
+    "reviewer_first_look": [
+      "Massage effect size (SMD −2.26) from Dupuy 2018 Table 1: very large, heterogeneous, authors flag publication bias.",
+      "Thamm 2019: HRV back to baseline within 30 minutes while muscle pain stayed elevated at 48 h, in 10 men, ECG not a wearable."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2026-12-30",
+  "content_hash": "5e27a1aad9f94ad4e45ed8d41e4db6eed7500b41eea44ea295a085a4ff3a5eff",
+  "versions": [],
+  "cover_image": "/images/blog/why-am-i-still-sore-days-after-a-workout.jpg"
+}

@@ -2,14 +2,18 @@
 /**
  * Blog publisher. Run from anywhere: `node tools/blog-sync.mjs [YYYY-MM-DD]`.
  *
- * 1. Publishes every registry article whose status is SCHEDULED and whose `scheduled_for`
- *    date has arrived (date in America/Los_Angeles, or the date passed as an argument).
- * 2. Rebuilds the page of every PUBLISHED guide article from its draft
- *    (`src/blog/_drafts/<slug>/article.html`) with the dates in the registry.
- * 3. Rebuilds the card block of `src/blog/index.html`, newest first.
+ * Every approved article is uploaded ahead of time and released by date in the browser:
  *
- * It is idempotent: running it again on the same day changes nothing. The daily GitHub
- * Actions run calls it before the build and commits what changed. See src/blog/AGENT.md.
+ * 1. Builds the page of every PUBLISHED or SCHEDULED guide article from its draft
+ *    (`src/blog/_drafts/<slug>/article.html`) with its date filled in. A page whose date
+ *    is still ahead gets a small inline script that sends visitors back to /blog/ until
+ *    that date (US Pacific time).
+ * 2. Rebuilds the card block of `src/blog/index.html`, newest first. Each card carries
+ *    `data-release`; cards that are not due are `hidden` and `blog-filter.js` shows them
+ *    once their date arrives.
+ * 3. Marks SCHEDULED articles whose date has passed as PUBLISHED in the registry.
+ *
+ * It is idempotent. Re-run it after editing a draft or the registry. See src/blog/AGENT.md.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -56,73 +60,80 @@ function writeIfChanged(file, content) {
 const registry = JSON.parse(fs.readFileSync(registryPath, 'utf8'));
 const guides = registry.articles.filter((a) => a.pillar);
 const draftDir = (a) => path.join(blog, '_drafts', a.slug);
+const dateOf = (a) => a.published_at || a.scheduled_for;
 const log = [];
 
-// 1. Publish what is due. An article may only link to pages that are live once it is
-//    published, so due articles go out oldest first and a broken link holds one back.
-const live = new Set(registry.articles.filter((a) => a.publication_status === 'PUBLISHED').map((a) => a.slug));
-const due = guides
-  .filter((a) => a.publication_status === 'SCHEDULED' && a.scheduled_for && a.scheduled_for <= today)
-  .sort((a, b) => a.scheduled_for.localeCompare(b.scheduled_for));
-
-for (const article of due) {
+// Articles that go on the site: published ones, and scheduled ones whose draft is complete.
+const bySlug = new Map(registry.articles.map((a) => [a.slug, a]));
+const candidates = guides.filter(
+  (a) => ['PUBLISHED', 'SCHEDULED'].includes(a.publication_status) && dateOf(a),
+);
+const uploaded = [];
+for (const article of candidates) {
   const dir = draftDir(article);
   const problems = [];
   for (const file of ['article.html', 'card.html', 'meta.json']) {
     if (!fs.existsSync(path.join(dir, file))) problems.push(`missing ${file}`);
   }
+  if (!fs.existsSync(path.join(root, 'public', 'images', 'blog', `${article.slug}.jpg`))) {
+    problems.push('missing cover image');
+  }
   if (!problems.length) {
     const html = fs.readFileSync(path.join(dir, 'article.html'), 'utf8');
     for (const [, slug] of html.matchAll(/href="\/blog\/([^"/#]+)\/?"/g)) {
-      if (slug !== article.slug && !live.has(slug)) problems.push(`links to unpublished /blog/${slug}/`);
-    }
-    if (!fs.existsSync(path.join(root, 'public', 'images', 'blog', `${article.slug}.jpg`))) {
-      problems.push('missing cover image');
+      const target = bySlug.get(slug);
+      // A link must point at a page that is out whenever this one is: released already,
+      // or released no later than this article.
+      if (!target) problems.push(`links to unknown /blog/${slug}/`);
+      else if (target.pillar && !(dateOf(target) && (dateOf(target) <= dateOf(article) || dateOf(target) <= today))) {
+        problems.push(`links to /blog/${slug}/, which is released later`);
+      }
     }
   }
-  if (problems.length) {
-    log.push(`HELD ${article.slug}: ${[...new Set(problems)].join('; ')}`);
-    continue;
-  }
-
-  article.publication_status = 'PUBLISHED';
-  article.published_at = article.scheduled_for;
-  article.updated_at = article.scheduled_for;
-  live.add(article.slug);
-
-  const metaPath = path.join(dir, 'meta.json');
-  const meta = JSON.parse(fs.readFileSync(metaPath, 'utf8'));
-  meta.publication_status = 'PUBLISHED';
-  meta.published_at = article.published_at;
-  meta.updated_at = article.updated_at;
-  meta.versions = [
-    ...(meta.versions || []),
-    { version: 1, date: article.published_at, reason: 'Scheduled publication', reviewer: null },
-  ];
-  fs.writeFileSync(metaPath, `${JSON.stringify(meta, null, 2)}\n`);
-  log.push(`PUBLISHED ${article.slug} (${article.published_at})`);
+  if (problems.length) log.push(`HELD ${article.slug}: ${[...new Set(problems)].join('; ')}`);
+  else uploaded.push(article);
 }
 
-// 2. Pages of published guide articles.
-const published = guides.filter((a) => a.publication_status === 'PUBLISHED' && a.published_at);
-for (const article of published) {
-  const source = path.join(draftDir(article), 'article.html');
-  if (!fs.existsSync(source)) continue;
-  const html = fillDates(fs.readFileSync(source, 'utf8'), article.published_at, article.updated_at || article.published_at);
+// 3. Status follows the calendar.
+for (const article of uploaded) {
+  if (article.publication_status === 'SCHEDULED' && article.scheduled_for <= today) {
+    article.publication_status = 'PUBLISHED';
+    article.published_at = article.scheduled_for;
+    article.updated_at = article.scheduled_for;
+    const metaPath = path.join(draftDir(article), 'meta.json');
+    const meta = JSON.parse(fs.readFileSync(metaPath, 'utf8'));
+    Object.assign(meta, { publication_status: 'PUBLISHED', published_at: article.published_at, updated_at: article.updated_at });
+    fs.writeFileSync(metaPath, `${JSON.stringify(meta, null, 2)}\n`);
+    log.push(`PUBLISHED ${article.slug} (${article.published_at})`);
+  }
+}
+
+// 1. Pages.
+const gate = (date) =>
+  `  <script>(function(d){var t=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Los_Angeles'}).format(new Date());if(t<d)location.replace('/blog/');})('${date}');</script>\n`;
+for (const article of uploaded) {
+  const date = dateOf(article);
+  let html = fillDates(
+    fs.readFileSync(path.join(draftDir(article), 'article.html'), 'utf8'),
+    date,
+    article.updated_at || date,
+  );
   const left = html.match(/{{[A-Z_]+}}/g);
   if (left) throw new Error(`${article.slug}: unfilled placeholders ${[...new Set(left)].join(', ')}`);
+  if (date > today) html = html.replace(/(<meta charset="UTF-8">\n)/, `$1${gate(date)}`);
   if (writeIfChanged(path.join(blog, article.slug, 'index.html'), html)) log.push(`page ${article.slug}`);
 }
 
-// 3. Index cards, newest first.
+// 2. Index cards, newest first.
 const number = (a) => Number(a.article_id.match(/(\d+)$/)[1]);
-const cards = published
-  .filter((a) => fs.existsSync(path.join(draftDir(a), 'card.html')))
-  .sort((a, b) => b.published_at.localeCompare(a.published_at) || number(b) - number(a))
+const cards = [...uploaded]
+  .sort((a, b) => dateOf(b).localeCompare(dateOf(a)) || number(b) - number(a))
   .map((a) => {
-    const card = fillDates(fs.readFileSync(path.join(draftDir(a), 'card.html'), 'utf8'), a.published_at, a.published_at);
-    return card
+    const date = dateOf(a);
+    const card = fillDates(fs.readFileSync(path.join(draftDir(a), 'card.html'), 'utf8'), date, date)
       .trim()
+      .replace('<a class="blog-post-card"', `<a class="blog-post-card" data-release="${date}"${date > today ? ' hidden' : ''}`);
+    return card
       .split('\n')
       .map((line) => (line ? `        ${line}` : line))
       .join('\n');
@@ -137,9 +148,8 @@ if (from < 0 || to < 0) throw new Error('Card markers not found in src/blog/inde
 const nextIndex = `${index.slice(0, from)}${start}\n${cards.join('\n')}\n        ${index.slice(to)}`;
 if (writeIfChanged(indexPath, nextIndex)) log.push('index cards');
 
-const nextRegistry = `${JSON.stringify(registry, null, 2)}\n`;
-if (writeIfChanged(registryPath, nextRegistry)) log.push('registry');
+if (writeIfChanged(registryPath, `${JSON.stringify(registry, null, 2)}\n`)) log.push('registry');
 
-const waiting = guides.filter((a) => a.publication_status === 'SCHEDULED').length;
-console.log(`blog-sync ${today}: ${published.length} published, ${waiting} scheduled`);
+const released = uploaded.filter((a) => dateOf(a) <= today).length;
+console.log(`blog-sync ${today}: ${uploaded.length} uploaded, ${released} released, ${uploaded.length - released} waiting for their date`);
 for (const line of log) console.log(`  ${line}`);

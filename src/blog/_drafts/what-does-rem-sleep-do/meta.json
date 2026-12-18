@@ -1,0 +1,542 @@
+{
+  "article_id": "VILO-DSR-027",
+  "title": "What Does REM Sleep Actually Do?",
+  "slug": "what-does-rem-sleep-do",
+  "meta_title": "What Does REM Sleep Actually Do?",
+  "meta_description": "REM sleep brings near-waking brain activity, vivid dreams and paralyzed limbs. What research shows it does for emotion and memory, and what remains unproven.",
+  "category": "deep-sleep-rem",
+  "pillar": "deep-sleep-rem",
+  "cluster": "Sleep Stages",
+  "format": "evidence-brief",
+  "primary_query": "What does REM sleep actually do?",
+  "secondary_queries": [
+    "what is REM sleep",
+    "what is REM sleep for",
+    "does REM sleep consolidate memory",
+    "does REM sleep help process emotions",
+    "how much REM sleep do you need",
+    "does REM sleep decrease with age"
+  ],
+  "research_brief": "src/blog/_drafts/what-does-rem-sleep-do/brief.md",
+  "body_markdown": "src/blog/_drafts/what-does-rem-sleep-do/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11",
+    "S12",
+    "S13"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "title": "Brain Basics: Understanding Sleep",
+      "authors": "National Institute of Neurological Disorders and Stroke",
+      "year": 2025,
+      "journal": "NINDS, NIH",
+      "url": "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep",
+      "pmid": null,
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "full text"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "title": "How Sleep Works: Sleep Phases and Stages",
+      "authors": "National Heart, Lung, and Blood Institute",
+      "year": 2022,
+      "journal": "NHLBI, NIH",
+      "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+      "pmid": null,
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "full text"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "title": "Memory consolidation is similar in waking and sleep",
+      "authors": "Siegel JM",
+      "year": 2021,
+      "journal": "Current Sleep Medicine Reports",
+      "url": "https://doi.org/10.1007/s40675-020-00199-3",
+      "pmid": "34485023",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "full text"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "title": "Pharmacological REM sleep suppression paradoxically improves rather than impairs skill memory",
+      "authors": "Rasch B, Pommer J, Diekelmann S, Born J",
+      "year": 2009,
+      "journal": "Nature Neuroscience",
+      "url": "https://doi.org/10.1038/nn.2206",
+      "pmid": "18836440",
+      "evidence_type": "human experimental study",
+      "sample_size": "not stated in abstract",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "title": "Preferential consolidation of emotional memory during sleep: a meta-analysis",
+      "authors": "Lipinska G, Stuart B, Thomas KGF, Baldwin DS, Bolinger E",
+      "year": 2019,
+      "journal": "Frontiers in Psychology",
+      "url": "https://doi.org/10.3389/fpsyg.2019.01014",
+      "pmid": "31133940",
+      "evidence_type": "meta-analysis",
+      "sample_size": "31 studies, 36 datasets",
+      "access": "full text"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "title": "Sleep's impact on emotional recognition memory: a meta-analysis of whole-night, nap, and REM sleep effects",
+      "authors": "Schäfer SK, Wirth BE, Staginnus M, Becker N, Michael T, Sopp MR",
+      "year": 2020,
+      "journal": "Sleep Medicine Reviews",
+      "url": "https://doi.org/10.1016/j.smrv.2020.101280",
+      "pmid": "32179376",
+      "evidence_type": "meta-analysis",
+      "sample_size": "1,059 observations; 8 studies in the REM vs slow-wave analysis",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "title": "REM sleep depotentiates amygdala activity to previous emotional experiences",
+      "authors": "van der Helm E, Yao J, Dutt S, Rao V, Saletin JM, Walker MP",
+      "year": 2011,
+      "journal": "Current Biology",
+      "url": "https://doi.org/10.1016/j.cub.2011.10.052",
+      "pmid": "22119526",
+      "evidence_type": "human experimental imaging study",
+      "sample_size": "34 adults (18 sleep, 16 wake)",
+      "access": "full text"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "title": "Sleep and fear conditioning, extinction learning and extinction recall: a systematic review and meta-analysis of polysomnographic findings",
+      "authors": "Schenker MT, Ney LJ, Miller LN, Felmingham KL, Nicholas CL, Jordan AS",
+      "year": 2021,
+      "journal": "Sleep Medicine Reviews",
+      "url": "https://doi.org/10.1016/j.smrv.2021.101501",
+      "pmid": "34090064",
+      "evidence_type": "systematic review and meta-analysis",
+      "sample_size": "not stated in abstract",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "title": "Meta-analysis of quantitative sleep parameters from childhood to old age in healthy individuals: developing normative sleep values across the human lifespan",
+      "authors": "Ohayon MM, Carskadon MA, Guilleminault C, Vitiello MV",
+      "year": 2004,
+      "journal": "Sleep",
+      "url": "https://doi.org/10.1093/sleep/27.7.1255",
+      "pmid": "15586779",
+      "evidence_type": "meta-analysis",
+      "sample_size": "65 studies, 3,577 subjects",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S10",
+      "ref_number": 10,
+      "title": "Association of rapid eye movement sleep with mortality in middle-aged and older adults",
+      "authors": "Leary EB, Watson KT, Ancoli-Israel S, et al.",
+      "year": 2020,
+      "journal": "JAMA Neurology",
+      "url": "https://doi.org/10.1001/jamaneurol.2020.2108",
+      "pmid": "32628261",
+      "evidence_type": "cohort (two cohorts with mortality follow-up)",
+      "sample_size": "2,675 men (MrOS); 1,386 adults (WSC)",
+      "access": "full text"
+    },
+    {
+      "source_id": "S11",
+      "ref_number": 11,
+      "title": "Sleep architecture and the risk of incident dementia in the community",
+      "authors": "Pase MP, Himali JJ, Grima NA, et al.",
+      "year": 2017,
+      "journal": "Neurology",
+      "url": "https://doi.org/10.1212/WNL.0000000000004373",
+      "pmid": "28835407",
+      "evidence_type": "prospective cohort",
+      "sample_size": "321 participants, 32 dementia cases",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S12",
+      "ref_number": 12,
+      "title": "Accuracy of three commercial wearable devices for sleep tracking in healthy adults",
+      "authors": "Robbins R, Weaver MD, Sullivan JP, et al.",
+      "year": 2024,
+      "journal": "Sensors",
+      "url": "https://doi.org/10.3390/s24206532",
+      "pmid": "39460013",
+      "evidence_type": "device validation study",
+      "sample_size": "35 adults",
+      "access": "full text"
+    },
+    {
+      "source_id": "S13",
+      "ref_number": 13,
+      "title": "Risk and predictors of dementia and parkinsonism in idiopathic REM sleep behaviour disorder: a multicentre study",
+      "authors": "Postuma RB, Iranzo A, Hu M, et al.",
+      "year": 2019,
+      "journal": "Brain",
+      "url": "https://doi.org/10.1093/brain/awz030",
+      "pmid": "30789229",
+      "evidence_type": "prospective multicentre cohort",
+      "sample_size": "1,280 patients",
+      "access": "full text"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-DSR-027",
+      "claim": "REM sleep is the stage in which brain activity looks close to wakefulness, your eyes move quickly behind closed lids, most vivid dreaming happens and your arm and leg muscles are temporarily paralyzed.",
+      "source_id": "S1",
+      "url": "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text read directly; matches the NINDS REM paragraph (rapid eye movements, brain waves closer to wakefulness, most dreaming in REM, arm and leg muscles temporarily paralyzed)."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-DSR-027",
+      "claim": "The cycle restarts every 80 to 100 minutes, and most nights contain four to six cycles.",
+      "source_id": "S2",
+      "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "NHLBI page text read directly: 'The cycle starts over every 80 to 100 minutes. Usually there are four to six cycles per night.'"
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-DSR-027",
+      "claim": "The first REM period arrives about 90 minutes after you fall asleep, and REM periods get longer as the night goes on.",
+      "source_id": "S1",
+      "url": "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "NINDS text: REM first occurs about 90 minutes after falling asleep; increasingly longer REM periods later in the sleep session."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-DSR-027",
+      "claim": "During REM, breathing becomes faster and irregular, and heart rate and blood pressure rise to near waking levels. The brainstem sends signals that relax the muscles of posture and limb movement. The amygdala becomes increasingly active. Dreams can occur in any stage but are usually most vivid here.",
+      "source_id": "S1",
+      "url": "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "All four statements checked against the NINDS page text."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-DSR-027",
+      "claim": "\"Memory consolidation most likely requires both non-REM and REM sleep\"",
+      "source_id": "S1",
+      "url": "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Verbatim quotation checked against the page text. Only direct quotation in the article."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-DSR-027",
+      "claim": "According to the review: near-total REM suppression for 14 to 40 days with phenelzine, a monoamine oxidase inhibitor, had no apparent effect on cognitive function in humans; a person whose brainstem injury severely reduced REM sleep showed no deficit in forming or recalling memories; with quiet rest as the comparison the memory gain looks similar; fur seals go almost without REM sleep during their months at sea.",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1007/s40675-020-00199-3",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text (author manuscript) read; each item matches the review's wording (14 to 40 days; pontine damage; quiet waking; fur seals in water about 7 months a year with near total REM suppression). Attributed to the review in the text because the primary studies were not opened. Single-author critical review."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-DSR-027",
+      "claim": "Healthy men took a serotonin or norepinephrine reuptake inhibitor after training. The drugs suppressed REM sleep, yet consolidation of skills and word pairs was not impaired, and finger-tapping accuracy improved.",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1038/nn.2206",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; wording matches the abstract. Sample size, doses and design not in the abstract and not stated in the article. The parenthesis that these drug classes include common antidepressants is general background, not from the abstract."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-DSR-027",
+      "claim": "Two meta-analyses asked whether sleep strengthens emotional memories more than neutral ones. Neither found an overall effect. The first, covering 31 studies, found the effect only under particular test conditions, such as free recall.",
+      "source_id": "S5",
+      "url": "https://doi.org/10.3389/fpsyg.2019.01014",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; abstract states 31 studies (36 datasets), no overall effect, stronger effects with free recall or when controlling for initial learning."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-DSR-027",
+      "claim": "The second, covering 1,059 observations, included a sub-analysis of eight studies that compared REM sleep with slow-wave sleep. There, memory for emotional over neutral material was selectively better after REM sleep.",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1016/j.smrv.2020.101280",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; N = 1059 and eight studies match the abstract. No effect size quoted. The abstract also reports that with estimated wake-group parameters the emotional advantage was larger in wake groups; the article summarizes this as 'no overall effect'."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-DSR-027",
+      "claim": "Thirty-four healthy adults aged 18 to 30 rated 150 emotional pictures twice, 12 hours apart, inside an MRI scanner. In the 18 who slept, amygdala reactivity fell and the most intense ratings became less common. In the 16 who stayed awake, amygdala reactivity rose. The drop was largest in those with the lowest gamma activity during REM.",
+      "source_id": "S7",
+      "url": "https://doi.org/10.1016/j.cub.2011.10.052",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text (author manuscript) read; n = 34 (sleep 18, wake 16), 150 pictures, 12 hr, group x test interaction in amygdala, reduced 4 and 5 ratings, correlation with prefrontal REM gamma all match. Correlational with respect to REM; stated in the article."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-DSR-027",
+      "claim": "A meta-analysis of sleep-lab studies found preliminary evidence that REM sleep supports extinction learning in clinical groups with disrupted sleep, but not in healthy volunteers, and the association ran in opposite directions in men and women.",
+      "source_id": "S8",
+      "url": "https://doi.org/10.1016/j.smrv.2021.101501",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; mirrors the abstract (post-extinction REM in clinical populations but not healthy controls; diverging correlations by sex)."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-DSR-027",
+      "claim": "Newborns spend more time in REM sleep.",
+      "source_id": "S2",
+      "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "NHLBI page text: 'newborns spend more time in REM sleep.'"
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-DSR-027",
+      "claim": "A meta-analysis of 65 studies covering 3,577 healthy people aged 5 to 102 found that the percentage of REM sleep falls with age in adults.",
+      "source_id": "S9",
+      "url": "https://doi.org/10.1093/sleep/27.7.1255",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; figures and direction match. Abstract notes effect sizes depend on subject screening."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-DSR-027",
+      "claim": "Among 2,675 men with an average age of 76, followed for a median of 12.1 years, every 5% reduction in REM sleep percentage was associated with a 13% higher mortality rate after adjustment. A second cohort of 1,386 middle-aged men and women, followed for a median of 20.8 years, showed a similar association. REM sleep averaged 19.2% of sleep time in the first cohort and 17.6% in the second.",
+      "source_id": "S10",
+      "url": "https://doi.org/10.1001/jamaneurol.2020.2108",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text (PMC HTML) read; HR 1.13 (1.08-1.19) MrOS, HR 1.17 (1.03-1.34) WSC, mean REM 19.2% and 17.6% all match the Results. The paper's '5% reduction' refers to REM percentage (SD 6.6%); the article keeps the paper's wording. Journal labels the design cross-sectional. Abstract was corrected in Aug 2020; PMC version used."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-DSR-027",
+      "claim": "The mortality authors say an aging brain may produce less REM sleep, which would make low REM a marker, not a cause. More than 90% of both cohorts were white.",
+      "source_id": "S10",
+      "url": "https://doi.org/10.1001/jamaneurol.2020.2108",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Checked against the Limitations and Conclusions sections of the full text."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-DSR-027",
+      "claim": "Among 321 Framingham Heart Study participants over 60, each percentage reduction in REM sleep was associated with roughly a 9% higher risk of dementia over up to 19 years. There were only 32 cases.",
+      "source_id": "S11",
+      "url": "https://doi.org/10.1212/WNL.0000000000004373",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; n = 321, 32 cases, max follow-up 19 years, HR 0.91 (0.86-0.97) match. Wording 'each percentage reduction' kept from the abstract."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-DSR-027",
+      "claim": "In a one-night lab comparison of three popular devices in 35 healthy adults, the devices correctly labeled 67% to 83% of true REM sleep, and agreement on each person's nightly REM total was rated poor. One of the device makers funded the study.",
+      "source_id": "S12",
+      "url": "https://doi.org/10.3390/s24206532",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read; REM sensitivity 76.0%, 67.3%, 82.6%; REM ICC 0.13-0.37 described as poor concordance; funder Oura Ring Inc. 'One-night' follows the single inpatient PSG described in Methods."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-DSR-027",
+      "claim": "Physically acting out dreams can be REM sleep behavior disorder, in which the normal paralysis of REM is lost. In a study of 1,280 people with the lab-confirmed disorder, 6.3% per year developed a neurodegenerative syndrome such as Parkinson's disease or dementia with Lewy bodies.",
+      "source_id": "S13",
+      "url": "https://doi.org/10.1093/brain/awz030",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text (PMC HTML) read; definition from the Introduction, 1280 patients and 6.3% per year from the abstract (6.25% in Results). Clinic-referred patients, not a population sample."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-DSR-001",
+    "VILO-WEA-008",
+    "VILO-HRV-013",
+    "VILO-DSR-011"
+  ],
+  "parent_article": null,
+  "sibling_article_ids": [
+    "VILO-DSR-001",
+    "VILO-DSR-011"
+  ],
+  "internal_links": [
+    {
+      "slug": "how-accurate-are-wearable-sleep-stages",
+      "url": "/blog/how-accurate-are-wearable-sleep-stages/",
+      "anchor": "how accurate wearable sleep stages are",
+      "placement": "body, keep reading",
+      "target_status": "PUBLISHED"
+    },
+    {
+      "slug": "what-happens-during-deep-sleep",
+      "url": "/blog/what-happens-during-deep-sleep/",
+      "anchor": "what happens during deep sleep",
+      "placement": "body, keep reading",
+      "target_status": "PUBLISHED"
+    },
+    {
+      "slug": "how-alcohol-affects-hrv-and-sleep",
+      "url": "/blog/how-alcohol-affects-hrv-and-sleep/",
+      "anchor": "how alcohol affects HRV and sleep",
+      "placement": "body, keep reading",
+      "target_status": "PUBLISHED"
+    },
+    {
+      "slug": "why-is-my-deep-sleep-low-after-8-hours",
+      "url": "/blog/why-is-my-deep-sleep-low-after-8-hours/",
+      "anchor": "Why Is My Deep Sleep Low Even After Eight Hours?",
+      "placement": "keep reading",
+      "target_status": "PUBLISHED"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is REM sleep the same as deep sleep?",
+      "answer": "No. Deep sleep is stage 3 of non-REM sleep, with slow brain waves and the lowest heart and breathing rates of the night. In REM sleep, brain activity is closer to wakefulness, breathing is faster and irregular, and limb muscles are temporarily paralyzed."
+    },
+    {
+      "question": "Do you only dream during REM sleep?",
+      "answer": "No. Most dreaming happens in REM sleep and dreams are usually most vivid there, but dreams can occur in any sleep stage."
+    },
+    {
+      "question": "How much REM sleep do you need?",
+      "answer": "There is no official REM target. In two research cohorts of middle-aged and older adults measured with polysomnography, REM averaged 19.2% and 17.6% of sleep. The share falls with age in adults, and wearable estimates of it carry real error."
+    },
+    {
+      "question": "Does low REM sleep cause dementia or early death?",
+      "answer": "That has not been shown. Cohort studies link a lower REM percentage to higher mortality and dementia risk, but the authors of the mortality study note that an aging brain may itself produce less REM sleep."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending_human_review",
+  "quality_report": {
+    "self_assessed": true,
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure re-checked against source text or abstract; 5 of 13 sources abstract only; Siegel review claims attributed, primaries not opened."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "Four meta-analyses, two cohorts, two human experiments, two NIH pages, one critical narrative review; emotion findings are mixed and reported as such."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers the question in the opening paragraph; covers physiology, memory, emotion, age, outcomes and tracker meaning."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Presents the evidence against the REM-memory claim and the null overall meta-analytic results, which the competing page read did not."
+      },
+      "geo_answer_clarity": {
+        "score": 13,
+        "max": 15,
+        "note": "Direct answer block, descriptive headings, four self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; technical terms defined on first use."
+      }
+    },
+    "total": 87,
+    "minimum_target": 85,
+    "meets_minimum_target": true,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "word_count": 1200,
+    "word_count_scope": "article body from the short answer through the practical points; excludes title, dek, FAQ and references",
+    "known_gaps": [
+      "Reddit could not be accessed and no other forum was read, so the community research dimension is incomplete; no community content is used.",
+      "Abstract only for refs 4, 6, 8, 9 and 11; sample size for ref 4 and effect sizes for refs 6 and 8 are omitted.",
+      "Claims taken from the Siegel review (ref 3) are attributed to the review; the primary studies it cites were not opened.",
+      "No typical REM share for young adults is stated, because no opened source gave one.",
+      "NHLBI 'last updated' date was carried over from the VILO-DSR-001 draft and not re-checked on the page."
+    ],
+    "reviewer_priority_claims": [
+      "C6: REM suppression and memory, taken from one author's critical review (ref 3) without opening the primary studies; check balance and wording.",
+      "C14: '13% higher mortality rate per 5% reduction in REM sleep percentage' (ref 10); confirm the unit is percentage points of sleep time."
+    ],
+    "qa_pass": {
+      "date": "2026-12-17",
+      "summary": "Every figure, sample size and the one quotation re-checked against downloaded source text (NINDS, NHLBI, PMC full text for refs 3, 5, 7, 10, 12, 13) or the PubMed abstract (refs 4, 6, 8, 9, 11). Removed unsourced examples of dream enactment; reworded the Postuma outcome to the paper's 'neurodegenerative syndrome'; reworded phenelzine to the review's description; dropped an unverifiable 'young adults' description of ref 4; labeled the early-alarm point as an inference."
+    }
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2026-12-27",
+  "content_hash": "b34755d9d45ae64b54e09bdded80c843a48a57a29f2173ea33018d22bc8862e5",
+  "versions": [],
+  "cover_image": "/images/blog/what-does-rem-sleep-do.jpg"
+}

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How Do Wearables Measure Heart Rate? | Vilo</title>
+  <meta name="description" content="Rings and watches measure heart rate with light (PPG), counting pulses of blood under the skin. How it works, how accurate it is, and what throws it off.">
+  <link rel="canonical" href="https://vilo.co/blog/how-wearables-measure-heart-rate/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="How Do Wearables Measure Heart Rate?">
+  <meta property="og:description" content="Rings and watches measure heart rate with light (PPG), counting pulses of blood under the skin. How it works, how accurate it is, and what throws it off.">
+  <meta property="og:url" content="https://vilo.co/blog/how-wearables-measure-heart-rate/">
+  <meta property="og:image" content="https://vilo.co/images/blog/how-wearables-measure-heart-rate.jpg">
+  <meta property="article:published_time" content="{{PUBLISHED_ISO}}">
+  <meta property="article:modified_time" content="{{UPDATED_ISO}}">
+  <link rel="icon" type="image/png" href="/images/favicon.png">
+  <link rel="stylesheet" href="/styles/index.css">
+  <load src="/_page-components/tags-and-pixels-head.html" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "How Do Wearables Measure Heart Rate?",
+    "description": "Rings and watches measure heart rate with light (PPG), counting pulses of blood under the skin. How it works, how accurate it is, and what throws it off.",
+    "image": "https://vilo.co/images/blog/how-wearables-measure-heart-rate.jpg",
+    "datePublished": "{{PUBLISHED_ISO}}",
+    "dateModified": "{{UPDATED_ISO}}",
+    "mainEntityOfPage": "https://vilo.co/blog/how-wearables-measure-heart-rate/",
+    "articleSection": "Wearables & Health Intelligence",
+    "author": { "@type": "Organization", "name": "Vilo", "url": "https://vilo.co/" },
+    "publisher": { "@type": "Organization", "name": "Vilo", "url": "https://vilo.co/" }
+  }
+  </script>
+</head>
+
+<body>
+  <load src="/_page-components/tags-and-pixels-body.html" />
+  <load src="/_page-components/mobile-menu.html" />
+  <header>
+    <load src="/_page-components/desktop-menu.html" />
+    <load src="/_page-components/header-content.html" />
+  </header>
+
+  <main class="article-main">
+    <article class="article-content article-content--guide">
+      <div class="article-header-content">
+        <div class="article-meta">
+          <a href="/blog/" class="article-back-link">← Back to Blog</a>
+        </div>
+        <p class="article-kicker">
+          <span class="blog-tag">Wearables &amp; Health Intelligence</span>
+          <span class="blog-tag blog-tag--format">Evidence Brief</span>
+        </p>
+        <h1 class="article-title">How Do Wearables Measure Heart Rate?</h1>
+        <p class="article-dek">Rings and watches count pulses of blood with light rather than heartbeats with electrodes, which is why their readings are strongest when you are still.</p>
+        <p class="article-byline">
+          <span>By the Vilo Editorial Team</span>
+          <span>Published <time datetime="{{PUBLISHED_DATE}}">{{PUBLISHED_HUMAN}}</time></span>
+          <span>Updated <time datetime="{{UPDATED_DATE}}">{{UPDATED_HUMAN}}</time></span>
+        </p>
+      </div>
+
+      <img class="article-cover" src="/images/blog/how-wearables-measure-heart-rate.jpg" alt="" width="1200" height="750" fetchpriority="high" decoding="async">
+
+
+      <div class="article-body">
+        <div class="article-answer">
+          <span class="article-answer__label">Short answer</span>
+          <p>Most rings, watches and bands measure heart rate with photoplethysmography (PPG). A small LED shines light into the skin and a detector measures how much comes back. The volume of blood in the tissue under the sensor rises and falls with every heartbeat, so the returning light flickers in step with your pulse, and software counts those pulses <sup class="article-cite"><a href="#ref-1">[1]</a></sup>. Chest straps and clinical monitors instead record the heart's electrical signal, called electrocardiography or ECG <sup class="article-cite"><a href="#ref-2">[2]</a></sup>. In validation studies, optical readings sit close to ECG at rest and during sleep and drift further from it during movement <sup class="article-cite"><a href="#ref-1">[1]</a><a href="#ref-3">[3]</a></sup>.</p>
+        </div>
+
+        <h2 id="light-in-pulse-out-how-the-optical-sensor-works">Light in, pulse out: how the optical sensor works</h2>
+
+        <p>A PPG signal is, in the words of a 2022 review in <em>Proceedings of the IEEE</em>, "a measure of arterial blood volume, which fluctuates with each heartbeat" <sup class="article-cite"><a href="#ref-1">[1]</a></sup>. The sensor never sees the heart. It sees the pulse wave arriving in the tissue under the device.</p>
+
+        <p>There are two ways to arrange the parts. In transmission mode, light passes through the tissue to a detector on the other side. In reflectance mode, the LED and the detector sit side by side and the detector reads the light that bounces back. Smartwatches and fitness bands use reflectance mode at the wrist <sup class="article-cite"><a href="#ref-1">[1]</a></sup>.</p>
+
+        <p>The color of the light matters. Common wavelengths are green, red and infrared, and longer wavelengths penetrate deeper into tissue. The review reports that green, the shortest of the three, is often used in reflectance mode and gives higher-quality signals, more robustness to temperature changes and more accurate heart rate monitoring <sup class="article-cite"><a href="#ref-1">[1]</a></sup>.</p>
+
+        <h2 id="how-a-flickering-signal-becomes-a-number">How a flickering signal becomes a number</h2>
+
+        <p>The raw signal contains more than the pulse: breathing, movement and changes in contact all leave marks on it. Most methods start by filtering out frequencies that could not be a heartbeat. From there, the review describes two main routes <sup class="article-cite"><a href="#ref-1">[1]</a></sup>:</p>
+
+        <ul>
+          <li><strong>Find the dominant rhythm.</strong> The algorithm identifies the strongest repeating frequency in a window of signal and uses a tracking step so that estimates do not jump implausibly from one window to the next.</li>
+          <li><strong>Detect each pulse.</strong> The algorithm marks the peak of every pulse wave and measures the time between peaks, known as inter-beat intervals. The same intervals are the raw material for <a href="/blog/what-is-heart-rate-variability/">heart rate variability</a>.</li>
+        </ul>
+
+        <p>Movement can also be measured directly. A signal from an accelerometer (a motion sensor) can serve as a reference for what movement looks like, so that it can be removed from the optical signal <sup class="article-cite"><a href="#ref-1">[1]</a></sup>.</p>
+
+        <h2 id="what-validation-studies-show">What validation studies show</h2>
+
+        <p><strong>At rest and in controlled tests, the average error is small.</strong> A 2020 systematic review of 158 publications covering nine consumer brands found that every brand measured heart rate to within ±3% on average in controlled settings, with a slight overall tendency to read low <sup class="article-cite"><a href="#ref-4">[4]</a></sup>. The IEEE review cites a summary mean absolute error (the average size of the miss, ignoring direction) for wrist devices of 2.15 beats per minute (bpm) at rest <sup class="article-cite"><a href="#ref-1">[1]</a></sup>.</p>
+
+        <p><strong>During exercise, the error grows.</strong> The same summary puts the error at 7.70 bpm for treadmill exercise and 10.64 bpm for cycling <sup class="article-cite"><a href="#ref-1">[1]</a></sup>. In a study of 53 adults wearing six wearable devices against an ECG, absolute error during activity was on average 30% higher than at rest, and the devices differed significantly from one another <sup class="article-cite"><a href="#ref-3">[3]</a></sup>. The four consumer devices in that study missed by an average of 7.2 bpm at rest and 10.2 bpm during activity, which is larger than the summary resting figure above. That gap between studies is our observation, not a tested finding, but it suggests results depend heavily on the device and the test protocol.</p>
+
+        <p><strong>During sleep, agreement with ECG is closest.</strong> In 35 healthy adults monitored for one night, an Oura ring's average nightly heart rate correlated almost perfectly with ECG (r above 0.99), with a mean difference of less than half a beat per minute <sup class="article-cite"><a href="#ref-5">[5]</a></sup>. A 2025 study of 13 healthy adults across 536 nights compared four wearables with a chest-strap ECG and found average errors in nightly resting heart rate between about 1.7% and 3% <sup class="article-cite"><a href="#ref-2">[2]</a></sup>. This fits the review's note that PPG signal quality is highest during sleep, when movement and ambient light are minimal <sup class="article-cite"><a href="#ref-1">[1]</a></sup>.</p>
+
+        <h2 id="what-throws-an-optical-reading-off">What throws an optical reading off</h2>
+
+        <ul>
+          <li><strong>Movement.</strong> Motion shifts the sensor against the skin. With rhythmic exercise there is a specific failure called signal crossover: the sensor locks on to the repeating motion of walking or jogging and mistakes it for the heartbeat <sup class="article-cite"><a href="#ref-3">[3]</a></sup>. Small movements count too. In the 53-person study, error was higher during typing than at rest for every device <sup class="article-cite"><a href="#ref-3">[3]</a></sup>.</li>
+          <li><strong>Fit.</strong> Good skin contact is needed for a clean signal, and higher contact pressure has been found to improve accuracy during exercise <sup class="article-cite"><a href="#ref-1">[1]</a></sup>.</li>
+          <li><strong>Reduced blood flow to the skin.</strong> Narrowing of the small vessels in the hands and arms (peripheral vasoconstriction) can produce a low-quality signal <sup class="article-cite"><a href="#ref-1">[1]</a></sup>.</li>
+          <li><strong>Skin tone, possibly.</strong> Melanin absorbs light, so darker skin could in theory weaken the signal. The evidence is unsettled. A systematic review of 10 studies and 469 participants found that four reported lower accuracy in darker skin and four found no difference; none found higher accuracy in darker skin, and only three included the darkest skin type <sup class="article-cite"><a href="#ref-6">[6]</a></sup>. The 53-person study, which enrolled all six skin-type categories, found no statistically significant difference <sup class="article-cite"><a href="#ref-3">[3]</a></sup>.</li>
+        </ul>
+
+        <h2 id="limits-of-this-evidence">Limits of this evidence</h2>
+
+        <ul>
+          <li>Most validation studies are small and enroll healthy adults. They say little about people with heart rhythm disorders.</li>
+          <li>Results apply to the specific devices and software versions tested. The large systematic review was published in 2020 and covers older models <sup class="article-cite"><a href="#ref-4">[4]</a></sup>.</li>
+          <li>The ring studies cited here tested sleep only <sup class="article-cite"><a href="#ref-2">[2]</a><a href="#ref-5">[5]</a></sup>. They do not show how rings perform during exercise.</li>
+          <li>Lab protocols are short and scripted. The 53-person study compared rest, deep breathing, walking and typing <sup class="article-cite"><a href="#ref-3">[3]</a></sup>, not a full day of ordinary life.</li>
+        </ul>
+
+        <h2 id="what-this-means-for-reading-your-own-data">What this means for reading your own data</h2>
+
+        <ul>
+          <li><strong>Lean on resting and overnight numbers.</strong> They are measured under the conditions where optical sensing works best. For a closer look at another overnight estimate, see <a href="/blog/how-accurate-are-wearable-sleep-stages/">how accurate wearable sleep stages are</a>.</li>
+          <li><strong>Read workout heart rate as approximate,</strong> especially during intervals or activities with a lot of arm or hand movement.</li>
+          <li><strong>Wear the device snugly</strong> and expect noisier readings when your hands are cold.</li>
+          <li><strong>Follow trends on one device</strong> instead of comparing single readings across devices. <a href="/blog/what-to-track-to-understand-recovery/">What to track to understand recovery</a> covers how resting heart rate fits with other signals.</li>
+          <li><strong>Do not use it to rule a heart problem in or out.</strong> A wearable estimates pulse rate; it does not diagnose. Chest pain, fainting, shortness of breath, palpitations or a resting heart rate that stays unusually high or low are reasons to see a clinician, whatever the device shows.</li>
+        </ul>
+
+        <h2 id="faq">Related questions</h2>
+        <div class="article-faq">
+          <details>
+            <summary>Why do wearables use green light?</summary>
+            <p>Green is the shortest of the wavelengths commonly used in PPG and does not penetrate as deep as red or infrared. A 2022 review reports that in reflectance mode, the arrangement used at the wrist, green gives higher-quality signals and more accurate heart rate monitoring <sup class="article-cite"><a href="#ref-1">[1]</a></sup>.</p>
+          </details>
+          <details>
+            <summary>Is a chest strap more accurate than a ring or watch?</summary>
+            <p>A chest strap records the heart's electrical signal (ECG), which validation studies use as the reference that optical devices are judged against <sup class="article-cite"><a href="#ref-2">[2]</a></sup>. Optical readings come close to that reference at rest and during sleep and are less accurate during exercise <sup class="article-cite"><a href="#ref-1">[1]</a><a href="#ref-3">[3]</a></sup>.</p>
+          </details>
+          <details>
+            <summary>Does skin tone affect optical heart rate readings?</summary>
+            <p>It is not settled. In a systematic review of 10 studies, four found lower accuracy in darker skin and four found no difference <sup class="article-cite"><a href="#ref-6">[6]</a></sup>. The reviewers called the evidence inconclusive and asked for larger studies that include the full range of skin tones.</p>
+          </details>
+        </div>
+
+        <h2 id="references">References</h2>
+        <div class="article-references">
+          <ol>
+            <li id="ref-1">Charlton PH, Kyriacou PA, Mant J, Marozas V, Chowienczyk P, Alastruey J. Wearable Photoplethysmography for Cardiovascular Monitoring. <em>Proceedings of the IEEE</em>. 2022;110(3):355–381. <a href="https://doi.org/10.1109/JPROC.2022.3149785" rel="noopener" target="_blank">https://doi.org/10.1109/JPROC.2022.3149785</a></li>
+            <li id="ref-2">Dial MB, Hollander ME, Vatne EA, Emerson AM, Edwards NA, Hagen JA. Validation of nocturnal resting heart rate and heart rate variability in consumer wearables. <em>Physiological Reports</em>. 2025;13(16):e70527. <a href="https://doi.org/10.14814/phy2.70527" rel="noopener" target="_blank">https://doi.org/10.14814/phy2.70527</a></li>
+            <li id="ref-3">Bent B, Goldstein BA, Kibbe WA, Dunn JP. Investigating sources of inaccuracy in wearable optical heart rate sensors. <em>npj Digital Medicine</em>. 2020;3:18. <a href="https://doi.org/10.1038/s41746-020-0226-6" rel="noopener" target="_blank">https://doi.org/10.1038/s41746-020-0226-6</a></li>
+            <li id="ref-4">Fuller D, Colwell E, Low J, Orychock K, Tobin MA, Simango B, Buote R, Van Heerden D, Luan H, Cullen K, Slade L, Taylor NGA. Reliability and Validity of Commercially Available Wearable Devices for Measuring Steps, Energy Expenditure, and Heart Rate: Systematic Review. <em>JMIR mHealth and uHealth</em>. 2020;8(9):e18694. <a href="https://doi.org/10.2196/18694" rel="noopener" target="_blank">https://doi.org/10.2196/18694</a></li>
+            <li id="ref-5">Cao R, Azimi I, Sarhaddi F, Niela-Vilen H, Axelin A, Liljeberg P, Rahmani AM. Accuracy Assessment of Oura Ring Nocturnal Heart Rate and Heart Rate Variability in Comparison With Electrocardiography in Time and Frequency Domains: Comprehensive Analysis. <em>Journal of Medical Internet Research</em>. 2022;24(1):e27487. <a href="https://doi.org/10.2196/27487" rel="noopener" target="_blank">https://doi.org/10.2196/27487</a></li>
+            <li id="ref-6">Koerber D, Khan S, Shamsheri T, Kirubarajan A, Mehta S. Accuracy of Heart Rate Measurement with Wrist-Worn Wearable Devices in Various Skin Tones: a Systematic Review. <em>Journal of Racial and Ethnic Health Disparities</em>. 2023;10(6):2676–2684. <a href="https://doi.org/10.1007/s40615-022-01446-9" rel="noopener" target="_blank">https://doi.org/10.1007/s40615-022-01446-9</a></li>
+          </ol>
+        </div>
+
+        <p class="article-disclaimer">This article is for general education and is not medical advice. Consumer wearables estimate signals such as sleep stages and HRV; they do not diagnose medical conditions. Talk to a qualified clinician about symptoms, and before changing any prescribed treatment.</p>
+      </div>
+
+      <nav class="article-related" aria-labelledby="related-title">
+        <h2 class="article-related__title" id="related-title">Keep reading</h2>
+        <ul class="article-related__list">
+          <li><a href="/blog/what-is-heart-rate-variability/"><small>HRV &amp; Cardiovascular Health</small>What Is Heart Rate Variability, and What Does It Actually Measure?</a></li>
+          <li><a href="/blog/how-accurate-are-wearable-sleep-stages/"><small>Wearables &amp; Health Intelligence</small>How Accurate Are Wearable Sleep Stages?</a></li>
+          <li><a href="/blog/what-to-track-to-understand-recovery/"><small>Recovery &amp; Readiness</small>What Can You Track to Understand Recovery?</a></li>
+        </ul>
+      </nav>
+    </article>
+  </main>
+  <load src="/_page-components/footer.html" />
+  <load src="/_page-components/email-subscribe-dialog.html" />
+  <script type="module" src="/scripts/index.js"></script>
+</body>
+
+</html>

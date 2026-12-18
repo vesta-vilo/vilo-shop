@@ -177,7 +177,7 @@
 }
 
 /* Latest articles: hidden until the grid holds a card */
-.blog-latest:not(:has(.blog-post-card)) {
+.blog-latest:not(:has(.blog-post-card:not([hidden]))) {
     display: none;
 }
 

@@ -1,0 +1,479 @@
+{
+  "article_id": "VILO-HRV-024",
+  "title": "What Is a Good HRV for Your Age?",
+  "slug": "what-is-a-good-hrv-by-age",
+  "meta_title": "What Is a Good HRV for Your Age? Typical Ranges by Decade",
+  "meta_description": "There is no single good HRV for an age. See median RMSSD and normal ranges by age and sex from an 84,772-person ECG study, and how to read your own number.",
+  "category": "hrv",
+  "pillar": "hrv",
+  "cluster": "HRV Basics",
+  "format": "evidence-brief",
+  "primary_query": "What Is a Good HRV for Your Age?",
+  "secondary_queries": [
+    "average HRV by age",
+    "normal HRV by age and gender",
+    "what is a good HRV for a 40 year old",
+    "is 20 ms HRV bad",
+    "HRV chart by age RMSSD",
+    "do women have higher HRV than men",
+    "does HRV decrease with age"
+  ],
+  "research_brief": "src/blog/_drafts/what-is-a-good-hrv-by-age/brief.md",
+  "body_markdown": "src/blog/_drafts/what-is-a-good-hrv-by-age/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "title": "Reference values of heart rate variability from 10-second resting electrocardiograms: the Lifelines Cohort Study",
+      "authors": "Tegegne BS, Man T, van Roon AM, Snieder H, Riese H",
+      "year": 2020,
+      "journal": "European Journal of Preventive Cardiology",
+      "citation": "2020;27(19):2191-2194",
+      "doi": "10.1177/2047487319872567",
+      "url": "https://doi.org/10.1177/2047487319872567",
+      "read_at": "PMC7734556 via NCBI E-utilities",
+      "evidence_type": "cross-sectional (population reference values)",
+      "sample_size": 84772,
+      "access": "full text"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "title": "An Overview of Heart Rate Variability Metrics and Norms",
+      "authors": "Shaffer F, Ginsberg JP",
+      "year": 2017,
+      "journal": "Frontiers in Public Health",
+      "citation": "2017;5:258",
+      "doi": "10.3389/fpubh.2017.00258",
+      "url": "https://doi.org/10.3389/fpubh.2017.00258",
+      "read_at": "PMC5624990 via NCBI E-utilities",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "full text"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "title": "Are Changes in Heart Rate Variability in Middle-Aged and Older People Normative or Caused by Pathological Conditions? Findings From a Large Population-Based Longitudinal Cohort Study",
+      "authors": "Jandackova VK, Scholes S, Britton A, Steptoe A",
+      "year": 2016,
+      "journal": "Journal of the American Heart Association",
+      "citation": "2016;5(2):e002365",
+      "doi": "10.1161/JAHA.115.002365",
+      "url": "https://doi.org/10.1161/JAHA.115.002365",
+      "read_at": "PMC4802439 via NCBI E-utilities",
+      "evidence_type": "cohort (longitudinal)",
+      "sample_size": 4414,
+      "access": "full text"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "title": "Short-Term Heart Rate Variability—Influence of Gender and Age in Healthy Subjects",
+      "authors": "Voss A, Schroeder R, Heitmann A, Peters A, Perz S",
+      "year": 2015,
+      "journal": "PLoS ONE",
+      "citation": "2015;10(3):e0118308",
+      "doi": "10.1371/journal.pone.0118308",
+      "url": "https://doi.org/10.1371/journal.pone.0118308",
+      "read_at": "PMC4378923 via NCBI E-utilities",
+      "evidence_type": "cross-sectional",
+      "sample_size": 1906,
+      "access": "full text"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "title": "Heart rate variability with photoplethysmography in 8 million individuals: a cross-sectional study",
+      "authors": "Natarajan A, Pantelopoulos A, Emir-Farinas H, Natarajan P",
+      "year": 2020,
+      "journal": "The Lancet Digital Health",
+      "citation": "2020;2(12):e650-e657",
+      "doi": "10.1016/S2589-7500(20)30246-6",
+      "url": "https://doi.org/10.1016/S2589-7500(20)30246-6",
+      "read_at": "Europe PMC record for PMID 33328029; bioRxiv preprint 10.1101/772285",
+      "evidence_type": "cross-sectional",
+      "sample_size": "8,203,261 per abstract",
+      "access": "abstract only for the published paper; preprint full text opened for qualitative confirmation"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "title": "What Is the Average HRV?",
+      "authors": "Hughes L (Oura)",
+      "year": 2025,
+      "journal": "Oura Blog (manufacturer content)",
+      "citation": "published 2025-02-18; updated 2026-09-16",
+      "doi": null,
+      "url": "https://ouraring.com/blog/average-hrv/",
+      "read_at": "https://ouraring.com/blog/average-hrv/",
+      "evidence_type": "manufacturer content, not peer reviewed",
+      "sample_size": "6 million members per the page",
+      "access": "full page"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "title": "Validation of nocturnal resting heart rate and heart rate variability in consumer wearables",
+      "authors": "Dial MB, Hollander ME, Vatne EA, Emerson AM, Edwards NA, Hagen JA",
+      "year": 2025,
+      "journal": "Physiological Reports",
+      "citation": "2025;13(16):e70527",
+      "doi": "10.14814/phy2.70527",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "read_at": "PMC12367097 via NCBI E-utilities",
+      "evidence_type": "experimental (device validation)",
+      "sample_size": 13,
+      "access": "full text"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-HRV-024",
+      "claim": "In the largest ECG reference study, covering 84,772 Dutch teens and adults without cardiovascular disease, median RMSSD was about 42 to 48 ms at ages 25 to 29 and 21 to 23 ms at ages 55 to 59. The normal range at 25 to 29 ran from roughly 10 to 180 ms.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1177/2047487319872567",
+      "evidence_type": "cross-sectional (population reference values)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Table 1 read directly. 25-29: women 47.5 (11.5; 180.7), men 42.3 (10.1; 172.7). 55-59: women 22.5, men 21.0. N = 84,772, age range 13-91. 'Largest' rests on the authors' statement that the sample is at least six times larger than previous studies; a reviewer may prefer 'a large'. 'Normal range' = 2nd to 98th percentile, the paper's lower and upper limits."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-HRV-024",
+      "claim": "RMSSD, the root mean square of successive differences between beats, mostly reflects the parasympathetic nervous system slowing the heart through the vagus nerve.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.3389/fpubh.2017.00258",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. Source calls RMSSD the primary time-domain measure for vagally mediated changes."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-HRV-024",
+      "claim": "In the UK Whitehall II cohort, 3,176 men and 1,238 women aged 44 to 69 had short-term HRV measured three times over 10 years. HRV fell in both sexes, and the fall was not explained by cardiometabolic conditions or medication use, which led the authors to describe it as largely normative aging.",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1161/JAHA.115.002365",
+      "evidence_type": "cohort (longitudinal)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text; abstract and discussion checked. Abstract: changes 'seem likely to reflect the normal aging process rather than being secondary to cardiometabolic problems and medication use'."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-HRV-024",
+      "claim": "The Lifelines study excluded people with cardiovascular disease, hypertension, type 2 diabetes or obesity, and those taking antidepressants or beta-blockers. RMSSD was calculated from a 10-second resting ECG in the remaining 84,772 participants aged 13 to 91.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1177/2047487319872567",
+      "evidence_type": "cross-sectional (population reference values)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Methods. Vagal modulating agents were also excluded (not listed in the article)."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-HRV-024",
+      "claim": "Table of median RMSSD and 2nd-98th percentile by age bin (25-29, 35-39, 45-49, 55-59, 65-69) for women and men.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1177/2047487319872567",
+      "evidence_type": "cross-sectional (population reference values)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Every cell checked against Table 1. Men 65-69 lower limit is printed as 4.87 in the source and rounded to 4.9. Five of the paper's 14 age bins are shown."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-HRV-024",
+      "claim": "The 25th percentile, median and 75th percentile all declined from youth to age 60 and then stayed stable. The authors call the lower normal limit \"remarkably stable\" across the lifespan. At the 2nd percentile, women aged 25 to 29 and women aged 45 to 49 differed by about 3 ms (11.5 against 8.3).",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1177/2047487319872567",
+      "evidence_type": "cross-sectional (population reference values)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. Quotation is two words from the Results. 11.5 - 8.3 = 3.2 ms, computed from Table 1."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-HRV-024",
+      "claim": "Median RMSSD was about 5 ms higher in women than in men between ages 20 and 45, about 2.5 ms higher from 45 to 59, and not different after 60.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1177/2047487319872567",
+      "evidence_type": "cross-sectional (population reference values)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 5.02 ms (20-45), 2.53 ms (45-59), no sex differences below 20 and above 60. Note Table 1 p-values at 60-64 and 70-74 are 0.025 and 0.024, which sits awkwardly with the text's 'no sex differences above 60'; the article follows the authors' text."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-HRV-024",
+      "claim": "A German study (KORA S4) recorded five-minute ECGs, lying down, in 1,906 adults screened as healthy. Mean RMSSD fell from 42.9 ms in women and 39.7 ms in men at ages 25 to 34 to 19.1 ms in both sexes at ages 65 to 74. The standard deviation in each age group was roughly half the mean. Differences between age decades shrank sharply after the mid-50s.",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1371/journal.pone.0118308",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Tables 5 and 7 (mean ± SD): women 42.9 ± 22.8 to 19.1 ± 11.8; men 39.7 ± 19.9 to 19.1 ± 10.7. SD/mean runs from 0.47 to 0.62 across the ten groups. Discussion: from 55 onward a distinction between older decades 'seems to play no essential role'."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-HRV-024",
+      "claim": "Among participants measured all three times, high-frequency HRV fell by about 31% in men and 33% in women over 10 years. Younger participants lost it faster: about 52% over the decade in men aged 44 to 49 at the start, against about 13% in men aged 60 or older.",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1161/JAHA.115.002365",
+      "evidence_type": "cohort (longitudinal)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 30.6% and 32.8% (subset of 1,658 with all three phases, age-adjusted means); -52% and -13% from the mixed models (Table 4, -52.3% for men 44-49). The two pairs of figures come from different analyses in the same paper."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-HRV-024",
+      "claim": "Men who consistently met physical activity guidelines had higher average HRV than men who rarely did, but the rate of decline did not differ significantly between activity groups.",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1161/JAHA.115.002365",
+      "evidence_type": "cohort (longitudinal)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Results. Finding reported for men; article adds that this is an association."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-HRV-024",
+      "claim": "A cross-sectional analysis of 8.2 million Fitbit users found that HRV metrics decreased with age and varied strongly with time of day, and it published benchmark tables by age and sex.",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1016/S2589-7500(20)30246-6",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Published abstract only (Europe PMC): 8,203,261 users; 'HRV metrics decrease with age'; 'strong diurnal variation'; benchmark tables 'separately for different ages and sex'. Preprint full text opened and agrees. No benchmark values quoted because the tables could not be read."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-HRV-024",
+      "claim": "Oura reports an average sleeping HRV of 41 ms across its members and says there is no \"optimal\" HRV for an age group.",
+      "source_id": "S6",
+      "url": "https://ouraring.com/blog/average-hrv/",
+      "evidence_type": "manufacturer content, not peer reviewed",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Manufacturer page opened; wording checked in page source: 'The average HRV across all members is 41 ms'; 'there's not an \"optimal\" HRV for men, women, or even a certain age group'. Page says data are from 6 million members. Labeled as manufacturer content in the article."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-HRV-024",
+      "claim": "Values from 10-second, five-minute, overnight and 24-hour recordings are not interchangeable. Shaffer and Ginsberg summarize a systematic review of short-term recordings (44 studies, 21,438 healthy adults) in which RMSSD values across the 15 studies reporting it ranged from 19 to 75 ms, with a mean of 42 ms.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.3389/fpubh.2017.00258",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text of S2, Table 6 (Nunan et al. short-term norms): RMSSD 42 (15), range 19-75, 15 studies. The Nunan 2010 paper was not opened, so the figure is attributed to S2. S2 states non-interchangeability for 24 h versus short-term and ultra-short-term values; extending it to 'overnight' is the writer's inference."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-HRV-024",
+      "claim": "In 13 healthy adults over 536 nights, five consumer wearables differed from a chest-strap ECG by an average of about 6% to 16% for nightly RMSSD, depending on the device.",
+      "source_id": "S7",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "evidence_type": "experimental (device validation)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: HRV MAPE 5.96% to 16.32% across five devices; reference Polar H10. Same figures as VILO-HRV-004. Brands not named."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-HRV-024",
+      "claim": "Rhythm problems such as atrial fibrillation can raise measured HRV.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.3389/fpubh.2017.00258",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'Higher HRV is not always better since pathological conditions can produce HRV', with atrial fibrillation named."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-HRV-024",
+      "claim": "In Lifelines the upper limit rose again after 60, widening the range in older adults.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1177/2047487319872567",
+      "evidence_type": "cross-sectional (population reference values)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 98th percentile drops until 60 'after which it shows a rise resulting in a wider range'. The paper gives no explanation; the article says so and does not link it to arrhythmia."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-HRV-024",
+      "claim": "In the Lifelines reference study, median RMSSD at ages 40 to 44 was 33.9 ms in women and 29.0 ms in men, and the normal range ran from about 8 to more than 100 ms.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1177/2047487319872567",
+      "evidence_type": "cross-sectional (population reference values)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Table 1: women 33.9 (9.7; 123.7), men 29.0 (8.1; 105.5)."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-HRV-024",
+      "claim": "An RMSSD of 20 ms is close to the median for healthy adults around 60 and inside the normal range at every adult age in the Lifelines data.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1177/2047487319872567",
+      "evidence_type": "cross-sectional (population reference values)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Table 1: medians at 60-64 are 20.5 (women) and 19.1 (men); 2nd percentile is below 12 and 98th above 79 in every bin from 20-24 up. Reader-facing interpretation by the writer; reviewer should confirm the framing is acceptable."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-HRV-024",
+      "claim": "In the Fitbit data, low-frequency power was higher in men.",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1016/S2589-7500(20)30246-6",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: at ages 40-41, 06:00-07:00, excess low-frequency power in males, Cohen's d 0.33."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-HRV-004",
+    "VILO-REC-020",
+    "VILO-STR-019",
+    "VILO-WH-006"
+  ],
+  "internal_links": [
+    {
+      "slug": "what-is-heart-rate-variability",
+      "url": "/blog/what-is-heart-rate-variability/",
+      "anchor": "what heart rate variability actually measures",
+      "placement": "body and keep-reading",
+      "relation": "parent (hrv, foundational)"
+    },
+    {
+      "slug": "what-to-track-to-understand-recovery",
+      "url": "/blog/what-to-track-to-understand-recovery/",
+      "anchor": "what to track to understand recovery",
+      "placement": "body and keep-reading",
+      "relation": "related (recovery)"
+    },
+    {
+      "slug": "why-is-my-hrv-low-when-i-dont-feel-stressed",
+      "url": "/blog/why-is-my-hrv-low-when-i-dont-feel-stressed/",
+      "anchor": "why HRV can be low when you don't feel stressed",
+      "placement": "body and keep-reading",
+      "relation": "related (stress)"
+    },
+    {
+      "slug": "how-hrv-changes-during-the-menstrual-cycle",
+      "url": "/blog/how-hrv-changes-during-the-menstrual-cycle/",
+      "anchor": "how HRV changes during the menstrual cycle",
+      "placement": "body and keep-reading",
+      "relation": "related (womens-health)"
+    }
+  ],
+  "internal_links_note": "All four targets are PUBLISHED in registry.json on 2026-12-17. Later siblings that would fit once live: rmssd-vs-sdnn (2027-01-03), how-to-improve-hrv (2027-02-13), is-high-hrv-always-good (2027-03-13).",
+  "knowledge_graph": {
+    "parent": "VILO-HRV-004",
+    "siblings": [
+      "VILO-HRV-012",
+      "VILO-HRV-013",
+      "VILO-HRV-032",
+      "VILO-HRV-078"
+    ]
+  },
+  "faq": [
+    {
+      "question": "What is a good HRV for a 40-year-old?",
+      "answer": "There is no target value. In the Lifelines reference study, median RMSSD at ages 40 to 44 was 33.9 ms in women and 29.0 ms in men, and the normal range ran from about 8 to more than 100 ms. Those are 10-second ECG values, so a wearable's overnight average may sit higher or lower."
+    },
+    {
+      "question": "Is an HRV of 20 ms bad?",
+      "answer": "Not by itself. An RMSSD of 20 ms is close to the median for healthy adults around 60 and inside the normal range at every adult age in the Lifelines data. What matters more is whether it is normal for you. A wearable reading cannot diagnose a condition."
+    },
+    {
+      "question": "Do women have higher HRV than men?",
+      "answer": "Slightly, at some ages, for RMSSD. In Lifelines, women aged 20 to 45 had a median RMSSD about 5 ms higher than men, and the gap disappeared after 60. Other formulas behave differently: in the Fitbit data, low-frequency power was higher in men."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "scheduled_for": "2026-12-22",
+  "quality_report": {
+    "assessment_type": "self-assessment by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure re-checked against source tables or text; one source is abstract-only and used qualitatively."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "Two large ECG reference datasets and one longitudinal cohort, all read in full; no systematic review opened directly; wearable norms rest on an abstract and a manufacturer page."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers in the first sentence and gives the age table readers are looking for, with the caveat on what it means."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Percentile ranges, the stable lower limit and the longitudinal data are absent from the vendor pages seen; no original data."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Direct answer block, one table, descriptive headings, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 8,
+        "max": 10,
+        "note": "Plain language; the middle section is number-dense."
+      }
+    },
+    "total": 87,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "Self-assessed. All seven sources opened; six read in full, one as abstract plus preprint. Figures checked against the papers' own tables and text extracted from the PMC XML, not from tool summaries.",
+    "safety_check": "pass",
+    "safety_check_note": "Self-assessed. No diagnosis from wearable data, reference ranges framed as typical rather than healthy, associations not presented as causal, no medication or supplement advice, symptoms directed to a clinician, the clinician rule of thumb labeled as editorial, no Vilo product claims, one named competitor mentioned only for what its own page states.",
+    "word_count": 1190,
+    "word_count_note": "Title through the end of the practical section, counted by whitespace split on article.md; includes the dek and Markdown table markers. FAQ and references excluded.",
+    "qa_pass": "2026-12-17: corrected during QA: Nunan RMSSD range attributed to the 15 studies reporting it; 2nd-percentile comparison replaced by exact table values; activity finding limited to what the paper reports and marked as association; 'nightly' removed from a sentence that used ECG reference values.",
+    "known_gaps": [
+      "Reddit could not be opened; community context is one WHOOP community forum post, kept in the brief only.",
+      "Published full text of S5 not accessible; no wearable RMSSD-by-age values are quoted.",
+      "Nunan et al. 2010 not opened; cited through S2.",
+      "All reference data are European.",
+      "No search volume data was available; none is stated."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "content_hash": "76e6c1be880f6e0e1cb1f4c0622fdd6c2d812df53f0e1382ff3595494b778c03",
+  "versions": [],
+  "cover_image": "/images/blog/what-is-a-good-hrv-by-age.jpg"
+}

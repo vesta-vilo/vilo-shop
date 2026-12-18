@@ -1,0 +1,557 @@
+{
+  "article_id": "VILO-WEA-028",
+  "title": "How Do Wearables Measure Heart Rate?",
+  "slug": "how-wearables-measure-heart-rate",
+  "meta_title": "How Do Wearables Measure Heart Rate?",
+  "meta_description": "Rings and watches measure heart rate with light (PPG), counting pulses of blood under the skin. How it works, how accurate it is, and what throws it off.",
+  "category": "wearables",
+  "pillar": "wearables",
+  "cluster": "Sensors",
+  "format": "evidence-brief",
+  "primary_query": "How Do Wearables Measure Heart Rate?",
+  "secondary_queries": [
+    "how does a smart ring measure heart rate",
+    "what is photoplethysmography PPG",
+    "why do wearables use green light",
+    "how accurate is wearable heart rate during exercise",
+    "chest strap vs optical heart rate accuracy",
+    "does skin tone affect wearable heart rate accuracy"
+  ],
+  "research_brief": "src/blog/_drafts/how-wearables-measure-heart-rate/brief.md",
+  "body_markdown": "src/blog/_drafts/how-wearables-measure-heart-rate/article.md",
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "sources": [
+    {
+      "source_id": 1,
+      "authors": "Charlton PH, Kyriacou PA, Mant J, Marozas V, Chowienczyk P, Alastruey J",
+      "title": "Wearable Photoplethysmography for Cardiovascular Monitoring",
+      "journal": "Proceedings of the IEEE",
+      "year": 2022,
+      "citation": "2022;110(3):355-381",
+      "url": "https://doi.org/10.1109/JPROC.2022.3149785",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612541/",
+      "evidence_type": "narrative review (survey)",
+      "sample_size": null,
+      "access": "full text",
+      "notes": "Author manuscript on PMC, read through the NCBI BioC full-text API. Accuracy figures (2.15, 7.70, 10.64 bpm) are quoted from this review; the primary meta-analysis it cites was not opened."
+    },
+    {
+      "source_id": 2,
+      "authors": "Dial MB, Hollander ME, Vatne EA, Emerson AM, Edwards NA, Hagen JA",
+      "title": "Validation of nocturnal resting heart rate and heart rate variability in consumer wearables",
+      "journal": "Physiological Reports",
+      "year": 2025,
+      "citation": "2025;13(16):e70527",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12367097/",
+      "evidence_type": "experimental (device validation vs chest-strap ECG)",
+      "sample_size": 13,
+      "access": "full text",
+      "notes": "13 healthy adults, 536 nights in total; reference is a Polar H10 single-lead ECG chest strap, not a clinical ECG. Resting heart rate reported for four of the five devices."
+    },
+    {
+      "source_id": 3,
+      "authors": "Bent B, Goldstein BA, Kibbe WA, Dunn JP",
+      "title": "Investigating sources of inaccuracy in wearable optical heart rate sensors",
+      "journal": "npj Digital Medicine",
+      "year": 2020,
+      "citation": "2020;3:18",
+      "url": "https://doi.org/10.1038/s41746-020-0226-6",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7010823/",
+      "evidence_type": "experimental (device validation vs ECG)",
+      "sample_size": 53,
+      "access": "full text",
+      "notes": "Six devices (four consumer, two research grade); about one hour per participant. Supplementary figures and tables not read. Two Matters Arising comments on the skin tone finding were published in 2021 and were not read."
+    },
+    {
+      "source_id": 4,
+      "authors": "Fuller D, Colwell E, Low J, Orychock K, Tobin MA, Simango B, Buote R, Van Heerden D, Luan H, Cullen K, Slade L, Taylor NGA",
+      "title": "Reliability and Validity of Commercially Available Wearable Devices for Measuring Steps, Energy Expenditure, and Heart Rate: Systematic Review",
+      "journal": "JMIR mHealth and uHealth",
+      "year": 2020,
+      "citation": "2020;8(9):e18694",
+      "url": "https://doi.org/10.2196/18694",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7509623/",
+      "evidence_type": "systematic review",
+      "sample_size": "158 publications; 29 studies (266 comparisons) on heart rate in controlled settings",
+      "access": "full text",
+      "notes": "Multimedia appendices not read. Covers devices available before 2020."
+    },
+    {
+      "source_id": 5,
+      "authors": "Cao R, Azimi I, Sarhaddi F, Niela-Vilen H, Axelin A, Liljeberg P, Rahmani AM",
+      "title": "Accuracy Assessment of Oura Ring Nocturnal Heart Rate and Heart Rate Variability in Comparison With Electrocardiography in Time and Frequency Domains: Comprehensive Analysis",
+      "journal": "Journal of Medical Internet Research",
+      "year": 2022,
+      "citation": "2022;24(1):e27487",
+      "url": "https://doi.org/10.2196/27487",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8808342/",
+      "evidence_type": "experimental (device validation vs ECG)",
+      "sample_size": 35,
+      "access": "full text",
+      "notes": "One night per participant, healthy adults. Also cited in VILO-HRV-004 with consistent figures."
+    },
+    {
+      "source_id": 6,
+      "authors": "Koerber D, Khan S, Shamsheri T, Kirubarajan A, Mehta S",
+      "title": "Accuracy of Heart Rate Measurement with Wrist-Worn Wearable Devices in Various Skin Tones: a Systematic Review",
+      "journal": "Journal of Racial and Ethnic Health Disparities",
+      "year": 2023,
+      "citation": "2023;10(6):2676-2684",
+      "url": "https://doi.org/10.1007/s40615-022-01446-9",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9662769/",
+      "evidence_type": "systematic review",
+      "sample_size": "10 studies, 469 participants",
+      "access": "full text",
+      "notes": "Published online November 2022. Includes source 3 among its ten studies, so the two are not independent."
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-WEA-028",
+      "claim": "A small LED shines light into the skin and a detector measures how much comes back. The volume of blood in the tissue under the sensor rises and falls with every heartbeat, so the returning light flickers in step with your pulse, and software counts those pulses",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://doi.org/10.1109/JPROC.2022.3149785"
+      ],
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. Paraphrase of the review's description of the PPG signal and of reflectance-mode acquisition with an LED and photodetector."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-WEA-028",
+      "claim": "Chest straps and clinical monitors instead record the heart's electrical signal, called electrocardiography or ECG",
+      "source_id": [
+        2
+      ],
+      "url": [
+        "https://doi.org/10.14814/phy2.70527"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. The study's reference device is described as a single-lead ECG chest strap. 'Clinical monitors' is general knowledge, not taken from this source."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-WEA-028",
+      "claim": "optical readings sit close to ECG at rest and during sleep and drift further from it during movement",
+      "source_id": [
+        1,
+        3
+      ],
+      "url": [
+        "https://doi.org/10.1109/JPROC.2022.3149785",
+        "https://doi.org/10.1038/s41746-020-0226-6"
+      ],
+      "evidence_type": "review; experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Supported by the review's rest vs exercise error summary and by the 30% figure in [3]; sleep part rests on [2] and [5] cited later in the article."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-WEA-028",
+      "claim": "\"a measure of arterial blood volume, which fluctuates with each heartbeat\"",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://doi.org/10.1109/JPROC.2022.3149785"
+      ],
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Quotation checked word for word against the PMC text."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-WEA-028",
+      "claim": "Smartwatches and fitness bands use reflectance mode at the wrist",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://doi.org/10.1109/JPROC.2022.3149785"
+      ],
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Checked against text."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-WEA-028",
+      "claim": "longer wavelengths penetrate deeper into tissue ... green, the shortest of the three, is often used in reflectance mode and gives higher-quality signals, more robustness to temperature changes and more accurate heart rate monitoring",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://doi.org/10.1109/JPROC.2022.3149785"
+      ],
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Checked against the 'Wavelength of Light' paragraph. This is the review's summary statement; the underlying studies were not opened."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-WEA-028",
+      "claim": "Most methods start by filtering out frequencies that could not be a heartbeat ... two main routes (dominant frequency with tracking; pulse peak detection and inter-beat intervals)",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://doi.org/10.1109/JPROC.2022.3149785"
+      ],
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Checked against text. 'Two main routes' is our framing of the review's description."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-WEA-028",
+      "claim": "A signal from an accelerometer (a motion sensor) can serve as a reference for what movement looks like, so that it can be removed from the optical signal",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://doi.org/10.1109/JPROC.2022.3149785"
+      ],
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Checked: the review lists accelerometry as a reference motion signal for motion artifact removal."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-WEA-028",
+      "claim": "A 2020 systematic review of 158 publications covering nine consumer brands found that every brand measured heart rate to within ±3% on average in controlled settings, with a slight overall tendency to read low",
+      "source_id": [
+        4
+      ],
+      "url": [
+        "https://doi.org/10.2196/18694"
+      ],
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Checked against text: 158 publications, nine brands, 'within ±3% on average in controlled settings', estimated median error -1%."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-WEA-028",
+      "claim": "summary mean absolute error for wrist devices of 2.15 beats per minute (bpm) at rest ... 7.70 bpm for treadmill exercise and 10.64 bpm for cycling",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://doi.org/10.1109/JPROC.2022.3149785"
+      ],
+      "evidence_type": "review (secondary)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Figures match the review's text exactly. Attributed to the review; the primary meta-analysis it cites was not opened."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-WEA-028",
+      "claim": "In a study of 53 adults wearing six wearable devices against an ECG, absolute error during activity was on average 30% higher than at rest, and the devices differed significantly from one another",
+      "source_id": [
+        3
+      ],
+      "url": [
+        "https://doi.org/10.1038/s41746-020-0226-6"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Checked against abstract and results. Wording changed in QA from 'six wrist devices' because one research-grade device may not be wrist-worn."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-WEA-028",
+      "claim": "The four consumer devices in that study missed by an average of 7.2 bpm at rest and 10.2 bpm during activity",
+      "source_id": [
+        3
+      ],
+      "url": [
+        "https://doi.org/10.1038/s41746-020-0226-6"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Checked: MAE 7.2 ± 5.4 bpm at rest and 10.2 ± 7.5 bpm during activity for consumer wearables. The comparison with the review's 2.15 bpm is labelled in the text as our observation."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-WEA-028",
+      "claim": "In 35 healthy adults monitored for one night, an Oura ring's average nightly heart rate correlated almost perfectly with ECG (r above 0.99), with a mean difference of less than half a beat per minute",
+      "source_id": [
+        5
+      ],
+      "url": [
+        "https://doi.org/10.2196/27487"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Checked against the per-night table: r = 0.99968, mean bias -0.44. The table gives no unit for the heart rate bias; bpm is assumed."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-WEA-028",
+      "claim": "A 2025 study of 13 healthy adults across 536 nights compared four wearables with a chest-strap ECG and found average errors in nightly resting heart rate between about 1.7% and 3%",
+      "source_id": [
+        2
+      ],
+      "url": [
+        "https://doi.org/10.14814/phy2.70527"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Checked: MAPE 1.67%, 1.94%, 2.71%, 3.00% for the four devices with resting heart rate data. 536 is the study's total night count; nights per device were fewer."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-WEA-028",
+      "claim": "PPG signal quality is highest during sleep, when movement and ambient light are minimal",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://doi.org/10.1109/JPROC.2022.3149785"
+      ],
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Checked; the review calls this 'initial work'."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-WEA-028",
+      "claim": "signal crossover: the sensor locks on to the repeating motion of walking or jogging and mistakes it for the heartbeat",
+      "source_id": [
+        3
+      ],
+      "url": [
+        "https://doi.org/10.1038/s41746-020-0226-6"
+      ],
+      "evidence_type": "experimental (background section)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Checked against text. Described by the study as a known effect, not something it measured directly."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-WEA-028",
+      "claim": "error was higher during typing than at rest for every device",
+      "source_id": [
+        3
+      ],
+      "url": [
+        "https://doi.org/10.1038/s41746-020-0226-6"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Text: 'MAE was higher during typing compared with rest in all devices, and often nearly as high as during walking, except for the Apple Watch and the Empatica E4'. Read here as the exception applying to the second clause; supplementary figure not read. Reviewer should confirm."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-WEA-028",
+      "claim": "Good skin contact is needed for a clean signal, and higher contact pressure has been found to improve accuracy during exercise",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://doi.org/10.1109/JPROC.2022.3149785"
+      ],
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Checked against text."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-WEA-028",
+      "claim": "peripheral vasoconstriction can produce a low-quality signal",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://doi.org/10.1109/JPROC.2022.3149785"
+      ],
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Checked. The link to cold hands in the practical section is our inference and the review does not state it."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-WEA-028",
+      "claim": "A systematic review of 10 studies and 469 participants found that four reported lower accuracy in darker skin and four found no difference; none found higher accuracy in darker skin, and only three included the darkest skin type",
+      "source_id": [
+        6
+      ],
+      "url": [
+        "https://doi.org/10.1007/s40615-022-01446-9"
+      ],
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Checked against text. The remaining two studies showed mixed results."
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-WEA-028",
+      "claim": "The 53-person study, which enrolled all six skin-type categories, found no statistically significant difference",
+      "source_id": [
+        3
+      ],
+      "url": [
+        "https://doi.org/10.1038/s41746-020-0226-6"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Checked: Fitzpatrick 1 to 6, n = 7, 8, 10, 9, 9, 10; marginal model for skin tone p = 0.634. The study did find a skin tone by device interaction, not mentioned in the article."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-HRV-004",
+    "VILO-WEA-008",
+    "VILO-REC-020"
+  ],
+  "internal_links": [
+    {
+      "slug": "what-is-heart-rate-variability",
+      "url": "/blog/what-is-heart-rate-variability/",
+      "anchor": "heart rate variability",
+      "placement": "body and Keep reading",
+      "relation": "sibling (what inter-beat intervals are used for)"
+    },
+    {
+      "slug": "how-accurate-are-wearable-sleep-stages",
+      "url": "/blog/how-accurate-are-wearable-sleep-stages/",
+      "anchor": "how accurate wearable sleep stages are",
+      "placement": "body and Keep reading",
+      "relation": "sibling in the same pillar"
+    },
+    {
+      "slug": "what-to-track-to-understand-recovery",
+      "url": "/blog/what-to-track-to-understand-recovery/",
+      "anchor": "What to track to understand recovery",
+      "placement": "body and Keep reading",
+      "relation": "next step (using resting heart rate)"
+    }
+  ],
+  "internal_links_note": "All three targets are PUBLISHED in registry.json as of 2026-12-17.",
+  "parent_article": null,
+  "sibling_article_ids": [
+    "VILO-WEA-008",
+    "VILO-HRV-004"
+  ],
+  "future_link_candidates": [
+    "VILO-WEA-047 how-accurate-is-wearable-hrv",
+    "VILO-WEA-067 why-do-two-wearables-show-different-data",
+    "VILO-HRV-044 what-is-a-normal-resting-heart-rate"
+  ],
+  "faq": [
+    {
+      "question": "Why do wearables use green light?",
+      "answer": "Green is the shortest of the wavelengths commonly used in PPG and does not penetrate as deep as red or infrared. A 2022 review reports that in reflectance mode, the arrangement used at the wrist, green gives higher-quality signals and more accurate heart rate monitoring [1]."
+    },
+    {
+      "question": "Is a chest strap more accurate than a ring or watch?",
+      "answer": "A chest strap records the heart's electrical signal (ECG), which validation studies use as the reference that optical devices are judged against [2]. Optical readings come close to that reference at rest and during sleep and are less accurate during exercise [1][3]."
+    },
+    {
+      "question": "Does skin tone affect optical heart rate readings?",
+      "answer": "It is not settled. In a systematic review of 10 studies, four found lower accuracy in darker skin and four found no difference [6]. The reviewers called the evidence inconclusive and asked for larger studies that include the full range of skin tones."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "scheduled_for": "2026-12-28",
+  "quality_report": {
+    "self_assessed": true,
+    "note": "Writer's self-assessment, not an independent review.",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure and the one quotation were re-checked against the sources' full text on 2026-12-17. One reading of an ambiguous sentence (C17) and one assumed unit (C13) remain."
+      },
+      "evidence_quality": {
+        "score": 17,
+        "max": 20,
+        "note": "Two systematic reviews, one narrative review and three validation studies, all full text. The rest-vs-exercise bpm figures are secondary (quoted from the review). No ring study during exercise was found."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Explains the mechanism in the first 100 words and then answers the follow-up accuracy question."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Joins mechanism, signal processing and validation data, and flags the gap between pooled and single-study error figures. Competing pages were seen only as search summaries."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Short answer box, descriptive headings, terms defined on first use, three self-contained FAQs."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; the validation section is number-dense."
+      }
+    },
+    "total": 88,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "evidence_check_notes": "All six sources opened on 2026-12-17 and read in full text (PMC via the NCBI BioC API or efetch XML); supplements and appendices not read. Bibliographic details checked against Crossref. QA changes: 'small arteries' changed to 'tissue under the sensor'; 'pooled' changed to 'summary'; 'six wrist devices' changed to 'six wearable devices'; a sentence saying devices carry an accelerometer was reworded to what the review supports.",
+    "safety_check_notes": "No diagnosis from wearable data; symptoms and persistently unusual resting heart rate directed to a clinician; no medication advice; no statement about how Vilo's ring measures or how accurate it is; named devices appear only as reported by the cited studies.",
+    "word_count": 1088,
+    "word_count_scope": "article body from the short answer to the end of the last body section; excludes title, dek, FAQ and references",
+    "open_issues": [
+      "Reddit could not be fetched; no community material is used.",
+      "The 2.15 / 7.70 / 10.64 bpm figures are quoted from the review [1]; the primary meta-analysis was not opened.",
+      "C17: the source sentence on typing error is ambiguous and its supplementary figure was not read.",
+      "Two published Matters Arising responses to source 3 on skin tone were not read."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "content_hash": "456019f075258f3e5e541468965fe0f7d2c4316538e4973b1c302ea1c2623926",
+  "content_hash_algorithm": "sha256 of article.md",
+  "versions": [],
+  "cover_image": "/images/blog/how-wearables-measure-heart-rate.jpg"
+}

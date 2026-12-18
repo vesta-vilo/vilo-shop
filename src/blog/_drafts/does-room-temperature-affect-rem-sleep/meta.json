@@ -1,0 +1,427 @@
+{
+  "article_id": "VILO-SLP-030",
+  "title": "Does Room Temperature Affect REM Sleep?",
+  "slug": "does-room-temperature-affect-rem-sleep",
+  "meta_title": "Does Room Temperature Affect REM Sleep? The Evidence",
+  "meta_description": "Heat, especially humid heat, reduces REM sleep in lab studies. Cold matters far less once you have bedding. What the research shows and where it runs out.",
+  "category": "sleep",
+  "pillar": "sleep",
+  "cluster": "Sleep Environment",
+  "format": "evidence-brief",
+  "primary_query": "Does Room Temperature Affect REM Sleep?",
+  "secondary_queries": [
+    "best room temperature for REM sleep",
+    "does a cold room increase REM sleep",
+    "does heat reduce REM sleep",
+    "why is my REM sleep lower in summer",
+    "does humidity affect sleep stages"
+  ],
+  "research_brief": "src/blog/_drafts/does-room-temperature-affect-rem-sleep/brief.md",
+  "body_markdown": "src/blog/_drafts/does-room-temperature-affect-rem-sleep/article.md",
+  "source_ids": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "sources": [
+    {
+      "id": "1",
+      "title": "Effects of thermal environment on sleep and circadian rhythm",
+      "authors": "Okamoto-Mizuno K, Mizuno K",
+      "year": 2012,
+      "journal": "Journal of Physiological Anthropology",
+      "citation": "2012;31(1):14",
+      "url": "https://doi.org/10.1186/1880-6805-31-14",
+      "evidence_type": "narrative review",
+      "sample_size": "not applicable (review)",
+      "access": "full text (PMC XML via NCBI E-utilities, raw text read)",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3427038/"
+    },
+    {
+      "id": "2",
+      "title": "Thermoregulatory adjustments to thermal transients during slow wave sleep and REM sleep in man",
+      "authors": "Libert JP, Candas V, Muzet A, Ehrhart J",
+      "year": 1982,
+      "journal": "Journal de Physiologie (Paris)",
+      "citation": "1982;78(3):251-257",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7166740/",
+      "evidence_type": "experimental",
+      "sample_size": "5 men",
+      "access": "abstract only (PubMed, raw text)"
+    },
+    {
+      "id": "3",
+      "title": "The effects of high and low ambient temperatures on human sleep stages",
+      "authors": "Haskell EH, Palca JW, Walker JM, Berger RJ, Heller HC",
+      "year": 1981,
+      "journal": "Electroencephalography and Clinical Neurophysiology",
+      "citation": "1981;51(5):494-501",
+      "url": "https://doi.org/10.1016/0013-4694(81)90226-1",
+      "evidence_type": "experimental",
+      "sample_size": "6 men",
+      "access": "abstract only (PubMed, raw text)"
+    },
+    {
+      "id": "4",
+      "title": "Effects of humid heat exposure on human sleep stages and body temperature",
+      "authors": "Okamoto-Mizuno K, Mizuno K, Michie S, Maeda A, Iizuka S",
+      "year": 1999,
+      "journal": "Sleep",
+      "citation": "1999;22(6):767-773",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10505822/",
+      "evidence_type": "experimental",
+      "sample_size": "7 men, mean age 22.7",
+      "access": "abstract only (PubMed, raw text)"
+    },
+    {
+      "id": "5",
+      "title": "The temperature dependence of sleep",
+      "authors": "Harding EC, Franks NP, Wisden W",
+      "year": 2019,
+      "journal": "Frontiers in Neuroscience",
+      "citation": "2019;13:336",
+      "url": "https://doi.org/10.3389/fnins.2019.00336",
+      "evidence_type": "narrative review",
+      "sample_size": "not applicable (review)",
+      "access": "full text (PMC XML, raw text; only the human microclimate passage used)",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6491889/"
+    },
+    {
+      "id": "6",
+      "title": "Associations of bedroom temperature and ventilation with sleep quality",
+      "authors": "Xiong J, Lan L, Lian Z, de Dear R",
+      "year": 2020,
+      "journal": "Science and Technology for the Built Environment",
+      "citation": "2020;26(9):1274-1284",
+      "url": "https://doi.org/10.1080/23744731.2020.1756664",
+      "evidence_type": "cross-sectional field study",
+      "sample_size": "48 householders, 5 nights each",
+      "access": "abstract only (publisher page returned 403; abstract read as raw text from the Semantic Scholar API, bibliographic details from Crossref)"
+    },
+    {
+      "id": "7",
+      "title": "Nighttime ambient temperature and sleep in community-dwelling older adults",
+      "authors": "Baniassadi A, Manor B, Yu W, Travison T, Lipsitz L",
+      "year": 2023,
+      "journal": "Science of the Total Environment",
+      "citation": "2023;899:165623",
+      "url": "https://doi.org/10.1016/j.scitotenv.2023.165623",
+      "evidence_type": "longitudinal observational",
+      "sample_size": "50 adults aged 65+, 10,903 person-nights",
+      "access": "full text (author manuscript, PMC XML, raw text)",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10529213/"
+    },
+    {
+      "id": "8",
+      "title": "Sleeping for one week on a temperature-controlled mattress cover improves sleep and cardiovascular recovery",
+      "authors": "Moyen NE, Ediger TR, Taylor KM, Hancock EG, Holden LD, Tracy EE, Kay PH, Irick CR, Kotzen KJ, He DD",
+      "year": 2024,
+      "journal": "Bioengineering (Basel)",
+      "citation": "2024;11(4):352",
+      "url": "https://doi.org/10.3390/bioengineering11040352",
+      "evidence_type": "within-subject free-living intervention, not randomized, manufacturer funded",
+      "sample_size": "54 adults (27 women, 27 men)",
+      "access": "full text (PMC XML, raw text)",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11048088/",
+      "conflict_of_interest": "Funded by Eight Sleep, Inc.; most authors are employees, shareholders or paid consultants (stated in the paper)."
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-SLP-030",
+      "claim": "In sleep-lab experiments, heat exposure increases time awake and reduces both REM sleep and deep sleep, and humid heat makes it worse",
+      "source_id": "1",
+      "url": "https://doi.org/10.1186/1880-6805-31-14",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. Review: 'The increased wakefulness and decreased SWS and REM are stereotypical effects that are observed in heat exposure'; 'Humid heat exposure further increases wakefulness, decreases REM and SWS'."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-SLP-030",
+      "claim": "in studies where sleepers had bedding and sleepwear, rooms as cool as 13°C (55°F) did not change sleep stages; no significant difference across 13 to 23°C, and none across 3 to 17°C, because the temperature under the covers stayed nearly constant",
+      "source_id": "1",
+      "url": "https://doi.org/10.1186/1880-6805-31-14",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. Review: 'no significant difference was observed in sleep in a Ta range of 13°C to 23°C and 3°C to 17°C'; elsewhere 'No significant difference between sleep stages at Ta of 13°C to 23°C'; 'the bed climate temperature remained relatively constant'. The primary studies behind these ranges were not opened; figures are attributed to the review. Fahrenheit is my conversion."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-SLP-030",
+      "claim": "sensitivity to heat and cold is reduced in REM compared with non-REM sleep and wakefulness, sweating starts later and at a lower rate, and shivering during sleep is confined to the lightest stages and is not seen in REM or deep sleep",
+      "source_id": "1",
+      "url": "https://doi.org/10.1186/1880-6805-31-14",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. Matches the review's thermoregulation section ('delayed onset of sweating', 'decreased sweat rate', 'shivering during sleep is confined to stages 1 and 2'). 'Lightest stages' is my wording for stages 1 and 2."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-SLP-030",
+      "claim": "five men were heated from 25°C to 41°C during different stages; sweat gland activity continued in REM but at a lower level than in deep sleep",
+      "source_id": "2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7166740/",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. Abstract: five nude male subjects, air temperature raised from 25 to 41 degrees C during SWS and REM episodes; 'during REM sleep sweat gland activity persists at a lower level than during SWS'."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-SLP-030",
+      "claim": "when the body has to work to stay at temperature, wakefulness replaces REM and deep sleep (reviewers' interpretation)",
+      "source_id": "1",
+      "url": "https://doi.org/10.1186/1880-6805-31-14",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. Review: 'wakefulness replaces SWS and REM to maintain homeothermy'; 'REM and thermoregulation are mutually exclusive'. Presented in the article as an interpretation."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-SLP-030",
+      "claim": "REM losses in heat or cold \"probably result from a general disruption of sleep processes\" and not from anything specific to REM",
+      "source_id": "3",
+      "url": "https://doi.org/10.1016/0013-4694(81)90226-1",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. Quotation checked character by character against the PubMed abstract."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-SLP-030",
+      "claim": "six men slept in shorts, with no covers, on a nylon-webbing bed at 21, 24, 29, 34 and 37°C; 29°C treated as thermoneutral; sleep worsened similarly on either side; 21°C most disruptive; marked individual differences in sensitivity to cold",
+      "source_id": "3",
+      "url": "https://doi.org/10.1016/0013-4694(81)90226-1",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. All figures match the abstract. 'No covers' is inferred from 'slept nude except for shorts on a bed made from nylon webbing' and from the review's description of these subjects as semi-nude without bed covers; a reviewer with the full text should confirm. The abstract does not give REM minutes per condition, so none are stated."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-SLP-030",
+      "claim": "Seven young men wearing only shorts slept at 29°C or 35°C with 50% or 75% relative humidity. REM and stage 3 sleep were significantly lower at 35°C/75% than at 29°C/50% or 35°C/50%, and the men were awake more",
+      "source_id": "4",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10505822/",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. Abstract: seven healthy male volunteers, mean age 22.7; 'Stage REM and stage 3 were significantly decreased at 35/75 than at 29/50 and 35/50'; 35/75 'caused more wake' than 29/50 and 29/75."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-SLP-030",
+      "claim": "the under-cover microclimate is about 31 to 35°C in rooms of roughly 19 to 21°C (66 to 70°F); one review calls roughly 19 to 21°C optimal",
+      "source_id": "5",
+      "url": "https://doi.org/10.3389/fnins.2019.00336",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. Review: 'In optimal room temperatures, approximately 19–21°C, we attempt to establish skin microclimates between 31 and 35°C'. The review cites other work for this; primary sources not opened."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-SLP-030",
+      "claim": "in older people even mild heat exposure increases wakefulness and decreases REM",
+      "source_id": "1",
+      "url": "https://doi.org/10.1186/1880-6805-31-14",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. Review: 'In the elderly, even mild heat exposure increases wakefulness and decreases REM'. The underlying study is in older men; the article says 'older people'."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-SLP-030",
+      "claim": "32°C with 80% humidity reduced deep sleep without reducing REM; heat may affect deep sleep first under realistic conditions",
+      "source_id": "1",
+      "url": "https://doi.org/10.1186/1880-6805-31-14",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. Review conclusion: 'a Ta of 32°C with 80% relative humidity affects only SWS without affecting REM ... heat affects SWS first, whereas REM may be well-preserved in real-life situations'."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-SLP-030",
+      "claim": "48 householders monitored for five nights each with bedroom sensors and wrist-worn trackers; sleep efficiency and REM percentage about 1.0% and 1.6% lower for each 1°C rise",
+      "source_id": "6",
+      "url": "https://doi.org/10.1080/23744731.2020.1756664",
+      "evidence_type": "cross-sectional field study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. Abstract gives 1.036% and 1.647% per 1 K of operative temperature; rounded here. The abstract does not say whether these are percentage points or relative changes, and the article says so. Summer, Sydney. Which wrist device was used is not in the abstract."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-SLP-030",
+      "claim": "50 adults aged 65 and over, finger-worn tracker and bedroom sensors, 10,903 nights; sleep most efficient and least restless at 20 to 25°C; efficiency fell 5 to 10% from 25 to 30°C; best temperature varied substantially between people; REM not analyzed",
+      "source_id": "7",
+      "url": "https://doi.org/10.1016/j.scitotenv.2023.165623",
+      "evidence_type": "longitudinal observational",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. '50 were included in our analysis'; 'our analysis included 10903 person-nights'; inclusion 'At least 65 years old'; outcomes were sleep efficiency, restlessness and total sleep time only; '5–10% drop in sleep efficiency as the nighttime ambient temperature increases from 25°C to 30°C'. Whether 5-10% is percentage points is not stated in the passages read."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-SLP-030",
+      "claim": "In a manufacturer-funded study of a temperature-controlled mattress cover, 54 adults wore a home EEG sleep monitor for eight nights; women at cooler first-half settings averaged 9 more minutes of REM; men gained deep sleep instead; room temperature was not measured",
+      "source_id": "8",
+      "url": "https://doi.org/10.3390/bioengineering11040352",
+      "evidence_type": "within-subject intervention, manufacturer funded",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. Abstract: 54 subjects, eight nights, deep +14 min in men, REM +9 min (+25%, p = 0.033) in women. Limitations section: 'we did not measure ambient temperature and humidity'. Conflict statement: funded by the manufacturer. Participants chose their own settings; not randomized. The product is not named in the article."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-SLP-030",
+      "claim": "The stage-level experiments are small (five to seven participants each), decades old, and all in men",
+      "source_id": "2, 3, 4",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7166740/",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstracts: 5, 6 and 7 male subjects; 1982, 1981, 1999."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-DSR-027",
+    "VILO-WEA-008",
+    "VILO-DSR-001"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-WEA-008",
+      "href": "/blog/how-accurate-are-wearable-sleep-stages/",
+      "anchor": "how accurate wearable sleep stages are",
+      "placement": "body (Limits) and Keep reading",
+      "relation": "supports the caveat on tracker REM estimates; PUBLISHED"
+    },
+    {
+      "article_id": "VILO-DSR-027",
+      "href": "/blog/what-does-rem-sleep-do/",
+      "anchor": "what REM sleep does",
+      "placement": "body (practice) and Keep reading",
+      "relation": "parent explainer for the stage; scheduled 2026-12-27, before this article (2026-12-31). No draft existed when this was written, so confirm it is live before publishing."
+    },
+    {
+      "article_id": "VILO-DSR-001",
+      "href": "/blog/what-happens-during-deep-sleep/",
+      "anchor": "What Actually Happens During Deep Sleep?",
+      "placement": "Keep reading",
+      "relation": "sibling stage explainer; PUBLISHED"
+    }
+  ],
+  "parent_article_id": "VILO-DSR-027",
+  "sibling_article_ids": [
+    "VILO-SLP-099",
+    "VILO-DSR-052",
+    "VILO-DSR-001"
+  ],
+  "faq": [
+    {
+      "question": "What is the best room temperature for REM sleep?",
+      "answer": "No study has identified one. In older adults, sleep was most efficient between 20 and 25°C (68 to 77°F), with large differences between people, and that study did not measure REM. Lab studies point to heat, especially humid heat, as the condition that most reliably reduces REM."
+    },
+    {
+      "question": "Does a cold room increase REM sleep?",
+      "answer": "There is no good evidence that it does. With bedding and sleepwear, rooms between 13 and 23°C produced no significant difference in sleep stages. Without covers, cold reduced REM."
+    },
+    {
+      "question": "Why do I get less REM sleep in summer?",
+      "answer": "Heat and humidity are plausible reasons: both reduced REM in laboratory studies, and warmer bedrooms were associated with a lower REM percentage in a Sydney field study. Later sunsets, earlier sunrises and changed schedules can also shift sleep, and trackers measure REM imprecisely."
+    },
+    {
+      "question": "Does humidity matter as much as temperature?",
+      "answer": "It adds to heat stress. At 35°C, REM was lower at 75% humidity than at 50%, because sweat that cannot evaporate does not cool the body."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessed by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 21,
+        "max": 25,
+        "note": "Every figure re-checked against raw source text (PMC XML or PubMed/abstract text fetched directly, not a tool summary). Four of eight sources are abstract only, and several lab findings are reported through the 2012 review, not the primary papers."
+      },
+      "evidence_quality": {
+        "score": 14,
+        "max": 20,
+        "note": "No systematic review or trial on bedroom temperature and REM was found. Evidence is two narrative reviews, three small old lab experiments in men, two observational field studies and one manufacturer-funded intervention."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers yes/no and the direction in the first paragraph; covers heat, cold, humidity, bedding and best-temperature questions."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Separates no-covers lab findings from with-bedding findings, reports the competing interpretation (Haskell) and the review's own caveat that REM may be preserved in real-life heat. The competing page opened did none of these."
+      },
+      "geo_answer_clarity": {
+        "score": 13,
+        "max": 15,
+        "note": "Short answer block, descriptive headings, four self-contained FAQ answers, Celsius and Fahrenheit."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; terms defined on first use."
+      }
+    },
+    "total": 84,
+    "minimum_target": 85,
+    "total_note": "One point under the 85 target, because the evidence base itself is weak. Not inflated.",
+    "evidence_check": "pass",
+    "evidence_check_note": "All eight sources opened; every cited sentence matches the source text read; abstract-only access is disclosed in the article and ledger; no figure is left that I believe may be wrong.",
+    "safety_check": "pass",
+    "safety_check_note": "No diagnosis from wearable data; associations labeled as associations; no medication or supplement advice; no Vilo product capability claimed; no competitor device named; clinician referral included for night sweats and persistent poor sleep.",
+    "word_count": 1113,
+    "word_count_note": "Body from the short answer to the end of 'What this means in practice'; excludes title, dek, headings, FAQ and references. Range for evidence-brief: 800-1,200.",
+    "known_gaps": [
+      "Sources 2, 3, 4 and 6 read as abstract only.",
+      "No official guidance (CDC, AASM, NHLBI) on bedroom temperature was retrieved, so none is cited.",
+      "reddit.com blocked the fetch tool (one attempt); no community source is used.",
+      "No search volume or difficulty data.",
+      "The '13 to 23°C' and '3 to 17°C' bedding findings are taken from the 2012 review; primary studies not opened."
+    ],
+    "reviewer_priorities": [
+      "C12: the per-1°C REM figure comes from an abstract that does not say whether it is percentage points or relative.",
+      "C7: 'no covers' in the 1981 study is inferred from the abstract and the review; confirm in full text."
+    ],
+    "qa_pass": "2026-12-17: all ledger rows re-checked against raw source text; corrected the mattress-cover sentence for men, removed an unsourced definition of thermoneutrality and an unsourced dreaming claim."
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2026-12-31",
+  "content_hash": "15a86866b44935fc1ae6c23660089a1d41a4e81b57056db42ac25b2fe6fc8001",
+  "versions": [],
+  "cover_image": "/images/blog/does-room-temperature-affect-rem-sleep.jpg"
+}

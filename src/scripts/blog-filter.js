@@ -1,18 +1,26 @@
 import { onReady } from './islands/on-ready.js';
 
 /**
- * Blog index topic filter.
- * Cards carry data-pillar; chips carry the same value (or "all").
- * Chips with no matching card are hidden, and the whole bar is hidden
- * until at least two topics have articles.
+ * Blog index: date release and topic filter.
+ *
+ * Every card carries data-release (YYYY-MM-DD) and data-pillar. Cards dated after today
+ * (US Pacific time) stay hidden; the rest are shown. Chips carry the same pillar value
+ * (or "all"); a chip with no released card is hidden, and the whole bar is hidden until
+ * at least two topics have released articles.
  */
 onReady(() => {
   const filter = document.querySelector('.js-blog-filter');
   const grid = document.querySelector('.js-blog-grid');
   if (!filter || !grid) return;
 
+  const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Los_Angeles' }).format(new Date());
+  const cards = [...grid.querySelectorAll('[data-pillar]')].filter((card) => {
+    const released = !card.dataset.release || card.dataset.release <= today;
+    card.hidden = !released;
+    return released;
+  });
+
   const chips = [...filter.querySelectorAll('.js-blog-filter-chip')];
-  const cards = [...grid.querySelectorAll('[data-pillar]')];
   const used = new Set(cards.map((card) => card.dataset.pillar));
 
   chips.forEach((chip) => {

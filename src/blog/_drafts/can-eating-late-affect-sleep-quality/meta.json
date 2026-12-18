@@ -1,0 +1,468 @@
+{
+  "article_id": "VILO-SLP-022",
+  "title": "Can Eating Late Affect Sleep Quality?",
+  "slug": "can-eating-late-affect-sleep-quality",
+  "meta_title": "Can Eating Late Affect Sleep Quality? What Studies Show",
+  "meta_description": "Surveys link eating in the hour before bed to more time awake at night. Small sleep-lab trials of late dinners found little change in healthy young adults.",
+  "category": "sleep",
+  "pillar": "sleep",
+  "cluster": "Sleep Habits",
+  "format": "evidence-brief",
+  "primary_query": "Can eating late affect sleep quality?",
+  "secondary_queries": [
+    "does eating before bed affect sleep",
+    "how long before bed should you stop eating",
+    "is it bad to eat right before bed",
+    "late dinner and waking up at night",
+    "heart rate high at night after late dinner"
+  ],
+  "research_brief": "src/blog/_drafts/can-eating-late-affect-sleep-quality/brief.md",
+  "body_markdown": "src/blog/_drafts/can-eating-late-affect-sleep-quality/article.md",
+  "body_word_count": 1176,
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "title": "Associations between bedtime eating or drinking, sleep duration and wake after sleep onset: findings from the American time use survey",
+      "authors": "Iao SI, Jansen E, Shedden K, O'Brien LM, Chervin RD, Knutson KL, Dunietz GL",
+      "year": 2022,
+      "journal": "British Journal of Nutrition",
+      "url": "https://doi.org/10.1017/S0007114521003597",
+      "pmid": "34511160",
+      "evidence_type": "cross-sectional analysis of a nationally representative time-use survey",
+      "sample_size": "124,239 weekday respondents aged 15+ (ATUS 2003-2018)",
+      "access": "full text (PMC9092657 via NCBI E-utilities)"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "title": "Effects of Dinner Timing on Sleep Stage Distribution and EEG Power Spectrum in Healthy Volunteers",
+      "authors": "Duan D, Gu C, Polotsky VY, Jun JC, Pham LV",
+      "year": 2021,
+      "journal": "Nature and Science of Sleep",
+      "url": "https://doi.org/10.2147/NSS.S301113",
+      "pmid": "34017207",
+      "evidence_type": "post hoc analysis of a randomized crossover trial (polysomnography)",
+      "sample_size": "20 healthy adults (10 women), mean age 26",
+      "access": "full text (PMC8131073 via NCBI E-utilities)"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "title": "ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease",
+      "authors": "Katz PO, Dunbar KB, Schnoll-Sussman FH, Greer KB, Yadlapati R, Spechler SJ",
+      "year": 2022,
+      "journal": "The American Journal of Gastroenterology",
+      "url": "https://doi.org/10.14309/ajg.0000000000001538",
+      "pmid": "34807007",
+      "evidence_type": "clinical guideline",
+      "sample_size": null,
+      "access": "full text (author manuscript PMC8754510 via NCBI E-utilities)"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "title": "Does the Proximity of Meals to Bedtime Influence the Sleep of Young Adults? A Cross-Sectional Survey of University Students",
+      "authors": "Chung N, Bin YS, Cistulli PA, Chow CM",
+      "year": 2020,
+      "journal": "International Journal of Environmental Research and Public Health",
+      "url": "https://doi.org/10.3390/ijerph17082677",
+      "pmid": "32295235",
+      "evidence_type": "cross-sectional online survey",
+      "sample_size": "793 university students aged 18-29 (26% male)",
+      "access": "full text (PMC7215804 via NCBI E-utilities)"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "title": "Relationship between food intake and sleep pattern in healthy individuals",
+      "authors": "Crispim CA, Zimberg IZ, dos Reis BG, Diniz RM, Tufik S, de Mello MT",
+      "year": 2011,
+      "journal": "Journal of Clinical Sleep Medicine",
+      "url": "https://doi.org/10.5664/jcsm.1476",
+      "pmid": "22171206",
+      "evidence_type": "cross-sectional (polysomnography plus 3-day food diary)",
+      "sample_size": "52 healthy adults (27 women, 25 men)",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "title": "Metabolic Effects of Late Dinner in Healthy Volunteers: A Randomized Crossover Clinical Trial",
+      "authors": "Gu C, Brereton N, Schweitzer A, Cotter M, Duan D, Børsheim E, Wolfe RR, Pham LV, Polotsky VY, Jun JC",
+      "year": 2020,
+      "journal": "The Journal of Clinical Endocrinology & Metabolism",
+      "url": "https://doi.org/10.1210/clinem/dgaa354",
+      "pmid": "32525525",
+      "evidence_type": "randomized crossover trial",
+      "sample_size": "20 healthy adults (10 women), age 26.0 ± 0.6",
+      "access": "abstract only (sleep results of the same trial read in full in S2)"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "title": "Energy content of the evening meal alters nocturnal body temperature but not sleep",
+      "authors": "Driver HS, Shulman I, Baker FC, Buffenstein R",
+      "year": 1999,
+      "journal": "Physiology & Behavior",
+      "url": "https://doi.org/10.1016/S0031-9384(99)00145-6",
+      "pmid": "10627057",
+      "evidence_type": "randomized crossover laboratory trial (polysomnography)",
+      "sample_size": "7 healthy men aged 20-24",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "title": "A systematic review of the definitions, prevalence, and response to treatment of nocturnal gastroesophageal reflux disease",
+      "authors": "Gerson LB, Fass R",
+      "year": 2009,
+      "journal": "Clinical Gastroenterology and Hepatology",
+      "url": "https://doi.org/10.1016/j.cgh.2008.11.021",
+      "pmid": "19111949",
+      "evidence_type": "systematic review",
+      "sample_size": "59 studies",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "title": "Fiber and Saturated Fat Are Associated with Sleep Arousals and Slow Wave Sleep",
+      "authors": "St-Onge MP, Roberts A, Shechter A, Choudhury AR",
+      "year": 2016,
+      "journal": "Journal of Clinical Sleep Medicine",
+      "url": "https://doi.org/10.5664/jcsm.5384",
+      "pmid": "26156950",
+      "evidence_type": "secondary analysis of a randomized crossover inpatient study",
+      "sample_size": "26 normal-weight adults aged 30-45",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S10",
+      "ref_number": 10,
+      "title": "Sleep Deprivation and Deficiency: Healthy Sleep Habits",
+      "authors": "National Heart, Lung, and Blood Institute",
+      "year": 2022,
+      "journal": "NHLBI, NIH",
+      "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits",
+      "pmid": null,
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "full text (page fetched 2026-12-17; read through a fetch tool's extraction)"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-SLP-022",
+      "claim": "In US time-use diaries from more than 124,000 people, those who ate or drank in the hour before bed had about twice the odds of a long stretch awake during the night.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1017/S0007114521003597",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. n = 124,239 weekday respondents. Overall OR for WASO 2.26 (95% CI 1.93-2.64); 'long stretch' = WASO of 30 min or more as defined by the authors. Observational; article says so in the next sentence."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-SLP-022",
+      "claim": "Researchers analyzed 124,239 weekday diaries from 2003 to 2018. About 6% of people ate or drank in the hour before bed.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1017/S0007114521003597",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'weekday respondents ... (n 124 239)'; abstract: '6% of participants ate or drank <1 h prior to weekdays bedtime'. ATUS covers residents aged 15 and older."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-SLP-022",
+      "claim": "Those who did slept longer (35 minutes for women, 25 for men) but had roughly twice the odds of wake after sleep onset (WASO), defined here as 30 minutes or more of non-sleep activity in the middle of the night. The odds ratio was 2.03 for women and 2.64 for men.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1017/S0007114521003597",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Checked against abstract and results text: 35 min (95% CI 30-39), 25 min (21-29); OR 2.03 (1.66-2.49) women, 2.64 (2.08-3.36) men. WASO definition from methods: non-sleep activities of at least 30 min within the primary sleep period with sleep before and after. Weekday figures."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-SLP-022",
+      "claim": "The odds fell as the gap between the last food or drink and bedtime grew. The authors suggest that broken sleep after late eating may lead people to stay in bed longer to compensate, and they say the causal pathway is hard to discern.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1017/S0007114521003597",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: odds of short and long sleep and WASO decreased as the interval expanded; 'Causal pathways are difficult to discern, though inefficient sleep after late-night eating could increase WASO and trigger compensatory increases in sleep duration.' Authors' hypothesis, labelled as such."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-SLP-022",
+      "claim": "The time-use diaries recorded \"eating or drinking\" without saying what. Eating during the night was also one of the activities counted as time awake.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1017/S0007114521003597",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Methods: 'Participants did not record the type of food or drink consumed'. Limitations: alcohol and caffeine information not available. Eating or drinking is listed among the five most frequent non-sleep activities during the primary sleep period."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-SLP-022",
+      "claim": "When 20 healthy young adults ate the same dinner one hour before bed instead of five, their lab-measured sleep did not differ significantly. Total sleep time, sleep efficiency, time to fall asleep and the whole-night mix of sleep stages were not significantly different.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.2147/NSS.S301113",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. Dinner 18:00 vs 22:00, lights off 23:00-07:00; 20 adults, 10 women, mean age 26 (SD 2.7). 'total sleep time, sleep efficiency, sleep latency, as well as whole-night sleep stage distributions were not significantly different'. Also stated in S6 abstract ('LD did not affect sleep architecture'). Post hoc analysis; sleep was not the trial's primary outcome. Dinner was 35% of daily calories with the same composition on both visits."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-SLP-022",
+      "claim": "A closer look at the brain-wave data found slightly more delta power early in the night after the late dinner (an initial 2.5% increase), with the pattern reversing later in the night. Brief arousals were no more frequent.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.2147/NSS.S301113",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 'LD caused a 2.5% initial increase in delta power and a reciprocal 2.7% decrease in combined alpha and beta power (p<0.0001). These effects diminished ... with a reversal of these patterns in the latter part of the night.' Arousal frequency: no significant difference in any quarter of the night. The 2.5% refers to the proportion of spectral power. Table 1 also shows two per-quarter stage differences (stage 2 in the second quarter, REM in the third) that the article does not report; the whole-night statement is the authors'."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-SLP-022",
+      "claim": "The Johns Hopkins authors note that such sleepers may resist diet effects and that results in people with sleep problems are unknown.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.2147/NSS.S301113",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Discussion: healthy volunteers with high sleep efficiency 'may be resistant to effects of diet manipulation. The effects of food timing on susceptible persons remain unknown'. Limitations: small sample, single night, laboratory, no subjective sleep quality."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-SLP-022",
+      "claim": "The American College of Gastroenterology suggests avoiding meals within two to three hours of bedtime for people with gastroesophageal reflux disease (GERD), while rating the evidence as low.",
+      "source_id": "S3",
+      "url": "https://doi.org/10.14309/ajg.0000000000001538",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text (author manuscript): 'We suggest avoiding meals within 2-3 hours of bedtime. (Conditional recommendation, low level of evidence)' under GERD medical management. The guideline is about GERD, not sleep quality in general."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-SLP-022",
+      "claim": "In an online survey of 793 students aged 18 to 29, eating within three hours of bedtime was associated with waking at least once in the night (odds ratio 1.61). After adjustment for ethnicity and body mass index the figure was 1.43, and the lower limit of its confidence interval sat at about 1.0. Late eating was not linked to taking longer to fall asleep or to short sleep.",
+      "source_id": "S4",
+      "url": "https://doi.org/10.3390/ijerph17082677",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text read. OR 1.61 (95% CI 1.15-2.27); adjusted 1.43 (abstract gives 1.00-2.04, Table A1 gives 1.01-2.04); sleep onset latency 1.24 (0.89-1.73), short sleep 0.79 (0.49-1.26). The abstract defines short sleep as 6 h or less and the appendix table header says 7 h or less, so the article gives no threshold. Self-reported; no data on meal size or content. Authors call it preliminary."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-SLP-022",
+      "claim": "Fifty-two healthy adults spent a night under polysomnography and kept a three-day food diary. In women, the share of fat eaten at night correlated with several sleep measures, including sleep efficiency and time awake after sleep onset. The authors concluded that food intake near the sleep period was negatively associated with sleep quality.",
+      "source_id": "S5",
+      "url": "https://doi.org/10.5664/jcsm.1476",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. 52 volunteers (27 women, 25 men). Abstract lists the correlated variables in women (sleep efficiency, sleep latency, REM latency, stage 2, REM, WASO) without giving coefficients or direction for each; the direction is taken from the authors' stated conclusion. No numbers quoted."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-SLP-022",
+      "claim": "The late dinner produced higher blood glucose during the night and raised the stress hormone cortisol, even though sleep stages did not change.",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1210/clinem/dgaa354",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: postprandial period after late dinner 'characterized by higher glucose'; 'LD did not affect sleep architecture, but increased plasma cortisol'; 'LD induces nocturnal glucose intolerance'. No magnitudes quoted. The article does not claim these changes disturb sleep."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-SLP-022",
+      "claim": "An older trial gave seven healthy young men a very large evening meal, an average one, or no evening meal at 8 p.m., then recorded their sleep from 11 p.m. Body temperature ran higher overnight after the larger meal. No subjective or objective sleep measure differed significantly.",
+      "source_id": "S7",
+      "url": "https://doi.org/10.1016/S0031-9384(99)00145-6",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. Seven men aged 20-24; meals 11.91 MJ vs 5.74 MJ vs fast at 20:00; polysomnography 23:00-07:00; 'no significant differences in any of the subjective or objective sleep measures'; sleep began 2 to 3 h after the meal. Energy values not quoted in the article."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-SLP-022",
+      "claim": "A systematic review found that night-time reflux is associated with poor sleep quality, difficulty falling asleep and arousals from sleep. It also noted that the link between reflux and late meals is hard to separate from what the meal contained.",
+      "source_id": "S8",
+      "url": "https://doi.org/10.1016/j.cgh.2008.11.021",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: consequences of nocturnal reflux 'included poor sleep quality, daytime fatigue, difficulty initiating sleep or arousals from sleep'; association with late evening meals 'was flawed as a result of the confounding effect of the evening meal content'."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-SLP-022",
+      "claim": "In an inpatient study of 26 adults, on a day when participants chose their own food, more saturated fat and less fiber predicted less deep sleep that night, and more sugar predicted more arousals.",
+      "source_id": "S9",
+      "url": "https://doi.org/10.5664/jcsm.5384",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. 26 normal-weight adults; fiber predicted more slow-wave sleep (P = 0.0286), saturated fat less (P = 0.0422), sugar associated with arousals (P = 0.0320). One self-selected day; associations, not a test of meal timing (stated in the article)."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-SLP-022",
+      "claim": "NIH guidance advises against heavy or large meals within a few hours of bed and says a light snack is fine.",
+      "source_id": "S10",
+      "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: avoid heavy or large meals within a few hours of bedtime; a light snack is okay. Paraphrased. Read through a fetch tool's extraction, which quoted the sentences."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-SLP-022",
+      "claim": "Daytime lab studies show the heart beats faster for an hour or more after a meal.",
+      "source_id": "VILO-STR-005",
+      "url": "/blog/why-does-my-wearable-show-stress-after-eating/",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "No reference in this article: the statement points to the published Vilo article on post-meal stress readings, which cites the primary studies (peak 30 to 60 minutes after a meal, longer after larger meals). Not re-verified against those primary sources in this draft. The FAQ answer on overnight heart rate is labelled in the text as an inference. Reviewer should decide whether to add a direct reference."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-STR-005",
+    "VILO-SLP-002",
+    "VILO-HRV-013",
+    "VILO-CIR-007"
+  ],
+  "parent_article": null,
+  "sibling_article_ids": [
+    "VILO-SLP-002",
+    "VILO-SLP-010"
+  ],
+  "internal_links": [
+    {
+      "slug": "how-alcohol-affects-hrv-and-sleep",
+      "url": "/blog/how-alcohol-affects-hrv-and-sleep/",
+      "anchor": "Alcohol affects sleep on its own",
+      "placement": "body, keep reading",
+      "target_status": "PUBLISHED"
+    },
+    {
+      "slug": "when-to-stop-drinking-coffee-before-bed",
+      "url": "/blog/when-to-stop-drinking-coffee-before-bed/",
+      "anchor": "caffeine late in the day",
+      "placement": "body, keep reading",
+      "target_status": "PUBLISHED"
+    },
+    {
+      "slug": "why-does-my-wearable-show-stress-after-eating",
+      "url": "/blog/why-does-my-wearable-show-stress-after-eating/",
+      "anchor": "why a wearable shows stress after eating",
+      "placement": "body, keep reading",
+      "target_status": "PUBLISHED"
+    },
+    {
+      "slug": "why-do-i-wake-up-at-3am",
+      "url": "/blog/why-do-i-wake-up-at-3am/",
+      "anchor": "waking at 3 a.m.",
+      "placement": "body, keep reading",
+      "target_status": "PUBLISHED"
+    }
+  ],
+  "faq": [
+    {
+      "question": "How long before bed should I stop eating?",
+      "answer": "There is no tested cutoff for sleep. NIH guidance says to avoid heavy or large meals within a few hours of bedtime, and gastroenterologists suggest two to three hours for people with reflux. In one small trial, healthy young adults who ate dinner one hour before bed slept about as well as when they ate five hours before."
+    },
+    {
+      "question": "Is a small snack before bed bad for sleep?",
+      "answer": "Probably not for most people. NIH guidance says a light snack before bed is okay. The survey data linking late eating to night waking did not record how much people ate or what they drank."
+    },
+    {
+      "question": "Why is my heart rate higher at night after a late dinner?",
+      "answer": "Digestion raises heart rate for a while after any meal, and more after a large one. If the meal is close to bedtime, part of that response may fall inside your sleep; this is an inference from daytime studies, not a tested finding. Alcohol with dinner has its own documented effect. A higher reading after a late meal is not a diagnosis."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending_human_review",
+  "quality_report": {
+    "self_assessed": true,
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure was re-read in the source text (four full texts, five abstracts, one NIH page). Findings from abstract-only sources are stated without numbers beyond sample sizes."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "No systematic review of meal timing and sleep quality was found. The evidence is one large time-use survey, two small observational studies, two small crossover trials, one guideline and one review on reflux. Five of ten sources were read as abstracts only."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers the question in the first paragraph and covers the follow-ups: how long before bed, snacks, overnight heart rate."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Sets the survey associations against the crossover trials that found no change, which the two competing pages opened do not do, and notes that the survey counted drinks and night-time eating."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Short answer with figures, descriptive headings, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; terms defined on first use (WASO, odds ratio, polysomnography, sleep efficiency, delta power, GERD)."
+      }
+    },
+    "total": 88,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "evidence_check_notes": "All ten sources opened on 2026-12-17. Ledger notes record what was checked. One statement (post-meal heart rate) relies on the published Vilo article VILO-STR-005 instead of a direct reference and is flagged in ledger row C17.",
+    "safety_check_notes": "No diagnosis from wearable data; associations are labelled as such; heartburn, night-time choking or coughing, and diabetes or meal-linked medication are pointed to a clinician; no dose advice; no Vilo product claims; no competitor device claims."
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "content_hash": "64e119bf92f2b4459b0c0af2d23991d47ba1913c2903c23828fc568b2cd47498",
+  "versions": [],
+  "cover_image": "/images/blog/can-eating-late-affect-sleep-quality.jpg",
+  "scheduled_for": "2026-12-19"
+}

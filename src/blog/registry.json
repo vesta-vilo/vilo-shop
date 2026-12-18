@@ -408,12 +408,13 @@
       "primary_query": "What Is a Readiness Score, and How Is It Calculated?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 3,
       "scheduled_for": "2026-12-18",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/what-is-a-readiness-score.jpg"
     },
     {
       "article_id": "VILO-SLP-022",
@@ -425,12 +426,13 @@
       "primary_query": "Can Eating Late Affect Sleep Quality?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 3,
       "scheduled_for": "2026-12-19",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/can-eating-late-affect-sleep-quality.jpg"
     },
     {
       "article_id": "VILO-STR-023",
@@ -442,12 +444,13 @@
       "primary_query": "What Does a Wearable Stress Score Actually Measure?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 3,
       "scheduled_for": "2026-12-21",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/what-does-a-wearable-stress-score-measure.jpg"
     },
     {
       "article_id": "VILO-HRV-024",
@@ -459,12 +462,13 @@
       "primary_query": "What Is a Good HRV for Your Age?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 3,
       "scheduled_for": "2026-12-22",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/what-is-a-good-hrv-by-age.jpg"
     },
     {
       "article_id": "VILO-WH-025",
@@ -476,12 +480,13 @@
       "primary_query": "How Does Body Temperature Change Across the Menstrual Cycle?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 3,
       "scheduled_for": "2026-12-24",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/body-temperature-and-the-menstrual-cycle.jpg"
     },
     {
       "article_id": "VILO-CIR-026",
@@ -493,12 +498,13 @@
       "primary_query": "What Is a Chronotype, and Can You Change It?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 3,
       "scheduled_for": "2026-12-25",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/what-is-a-chronotype.jpg"
     },
     {
       "article_id": "VILO-DSR-027",
@@ -510,12 +516,13 @@
       "primary_query": "What Does REM Sleep Actually Do?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 3,
       "scheduled_for": "2026-12-27",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/what-does-rem-sleep-do.jpg"
     },
     {
       "article_id": "VILO-WEA-028",
@@ -527,12 +534,13 @@
       "primary_query": "How Do Wearables Measure Heart Rate?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 3,
       "scheduled_for": "2026-12-28",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/how-wearables-measure-heart-rate.jpg"
     },
     {
       "article_id": "VILO-REC-029",
@@ -544,12 +552,13 @@
       "primary_query": "Why Am I Still Sore Three Days After a Workout?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 3,
       "scheduled_for": "2026-12-30",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/why-am-i-still-sore-days-after-a-workout.jpg"
     },
     {
       "article_id": "VILO-SLP-030",
@@ -561,12 +570,13 @@
       "primary_query": "Does Room Temperature Affect REM Sleep?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 3,
       "scheduled_for": "2026-12-31",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/does-room-temperature-affect-rem-sleep.jpg"
     },
     {
       "article_id": "VILO-STR-031",

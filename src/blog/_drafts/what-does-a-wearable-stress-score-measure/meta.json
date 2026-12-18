@@ -1,0 +1,462 @@
+{
+  "article_id": "VILO-STR-023",
+  "title": "What Does a Wearable Stress Score Actually Measure?",
+  "slug": "what-does-a-wearable-stress-score-measure",
+  "meta_title": "What Does a Wearable Stress Score Actually Measure?",
+  "meta_description": "A wearable stress score estimates body arousal from heart rate and HRV, not how stressed you feel. What goes into it and what validation studies found.",
+  "category": "stress",
+  "pillar": "stress",
+  "cluster": "Stress Signals",
+  "format": "evidence-brief",
+  "primary_query": "What does a wearable stress score actually measure?",
+  "secondary_queries": [
+    "how do smartwatches measure stress",
+    "how is Garmin stress score calculated",
+    "is wearable stress tracking accurate",
+    "does a stress score measure cortisol",
+    "physiological stress vs psychological stress wearable",
+    "are stress scores comparable between brands"
+  ],
+  "research_brief": "src/blog/_drafts/what-does-a-wearable-stress-score-measure/brief.md",
+  "body_markdown": "src/blog/_drafts/what-does-a-wearable-stress-score-measure/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "authors": "Garmin",
+      "title": "Heart Rate Variability and Stress Level (Venu Sq 2 Owner's Manual)",
+      "journal": "Garmin owner's manual",
+      "year": 2025,
+      "url": "https://www8.garmin.com/manuals/webhelp/GUID-C3225F6F-DF15-4404-9E20-05C4FDCD1207/EN-US/GUID-9282196F-D969-404D-B678-F48A13D8D0CB.html",
+      "evidence_type": "manufacturer documentation",
+      "sample_size": null,
+      "access": "full page (raw HTML read)"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "authors": "Lomas E",
+      "title": "Inside the Ring: Daytime Stress",
+      "journal": "Oura Blog",
+      "year": 2025,
+      "url": "https://ouraring.com/blog/inside-the-ring-daytime-stress/",
+      "evidence_type": "manufacturer content",
+      "sample_size": null,
+      "access": "full page (raw HTML read)"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "authors": "Google",
+      "title": "Manage stress & mindfulness in Google Health",
+      "journal": "Google Health Help Center",
+      "year": 2026,
+      "url": "https://support.google.com/fitbit/answer/14237928",
+      "evidence_type": "manufacturer documentation",
+      "sample_size": null,
+      "access": "full page (raw HTML read)"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "authors": "Rosenbach H, Itzkovitch A, Gidron Y, Schonberg T",
+      "title": "Assessing Stress Level Scores Against Wearables-Driven Physiological Measurements",
+      "journal": "Stress and Health",
+      "year": 2025,
+      "url": "https://doi.org/10.1002/smi.70125",
+      "evidence_type": "preregistered laboratory experiment (within-subject)",
+      "sample_size": "60 university students (pilot: 29)",
+      "access": "full text (PMC12647429 XML via NCBI E-utilities)"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "authors": "Siepe BS, Tutunji R, Rieble CL, Proppert RKK, Fried EI",
+      "title": "Associations between ecological momentary assessment and passive sensor data in a large student sample",
+      "journal": "Journal of Psychopathology and Clinical Science",
+      "year": 2025,
+      "url": "https://doi.org/10.1037/abn0001013",
+      "evidence_type": "observational cohort",
+      "sample_size": "781 students",
+      "access": "abstract only (Europe PMC record; paper not open access)"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "authors": "Kim HG, Cheon EJ, Bai DS, Lee YH, Koo BH",
+      "title": "Stress and Heart Rate Variability: A Meta-Analysis and Review of the Literature",
+      "journal": "Psychiatry Investigation",
+      "year": 2018,
+      "url": "https://doi.org/10.30773/pi.2017.08.17",
+      "evidence_type": "literature review (no pooled estimates despite the title)",
+      "sample_size": "37 studies",
+      "access": "full text (PMC5900369 XML via NCBI E-utilities)"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "authors": "Martinez GJ, Grover T, Mattingly SM, Mark G, D'Mello S, Aledavood T, Akbar F, Robles-Granda P, Striegel A",
+      "title": "Alignment Between Heart Rate Variability From Fitness Trackers and Perceived Stress: Perspectives From a Large-Scale In Situ Longitudinal Study of Information Workers",
+      "journal": "JMIR Human Factors",
+      "year": 2022,
+      "url": "https://doi.org/10.2196/33754",
+      "evidence_type": "observational longitudinal field study",
+      "sample_size": "657 information workers; 14,695 EMAs",
+      "access": "full text (PMC9389384 XML via NCBI E-utilities)"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "authors": "Perez E, Abdel-Ghaffar S",
+      "title": "How we trained Fitbit's Body Response feature to detect stress",
+      "journal": "Google, The Keyword",
+      "year": 2023,
+      "url": "https://blog.google/products/fitbit/how-we-trained-fitbits-body-response-feature-to-detect-stress/",
+      "evidence_type": "manufacturer content",
+      "sample_size": null,
+      "access": "full page (raw HTML read)"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "authors": "National Institute of Mental Health",
+      "title": "I'm So Stressed Out! Fact Sheet (NIH Publication No. 20-MH-8125)",
+      "journal": "NIMH",
+      "year": null,
+      "url": "https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "full page (raw HTML read)"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-STR-023",
+      "claim": "It is built mainly from heart rate and heart rate variability (HRV) during moments when you are still, sometimes with skin temperature or sweat added.",
+      "source_id": "S1",
+      "url": "https://www8.garmin.com/manuals/webhelp/GUID-C3225F6F-DF15-4404-9E20-05C4FDCD1207/EN-US/GUID-9282196F-D969-404D-B678-F48A13D8D0CB.html",
+      "evidence_type": "manufacturer documentation",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Synthesis of three manufacturer descriptions (S1, S2, S3/S8). Garmin: HRV while inactive. Oura: heart rate, HRV, motion, body temperature while 'awake and moderately stationary'. Google 2023 blog (S8): sweat levels, heart rate, HRV, skin temperature. 'Mainly' is our summary, not a manufacturer statement; S4 also describes such scores as relying primarily on HRV and heart rate."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-STR-023",
+      "claim": "Garmin says its watches analyze HRV while you are inactive and report a level from 0 to 100, where 0 to 25 is a resting state and 76 to 100 is high stress. It adds that training, physical activity, sleep, nutrition and general life stress all affect the level.",
+      "source_id": "S1",
+      "url": "https://www8.garmin.com/manuals/webhelp/GUID-C3225F6F-DF15-4404-9E20-05C4FDCD1207/EN-US/GUID-9282196F-D969-404D-B678-F48A13D8D0CB.html",
+      "evidence_type": "manufacturer documentation",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Checked against raw page text; wording near-verbatim. One model's manual (Venu Sq 2); other Garmin models may differ."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-STR-023",
+      "claim": "Oura says it uses heart rate, HRV, motion and body temperature, measured while you are awake and moderately stationary and compared with your personal baselines. It describes the result as physiological stress: the sum of physical stressors such as training, alcohol or sauna, internal ones, and psychological ones.",
+      "source_id": "S2",
+      "url": "https://ouraring.com/blog/inside-the-ring-daytime-stress/",
+      "evidence_type": "manufacturer content",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Checked against raw page text (quotes from Oura staff in the post). Manufacturer self-description, not independent evidence."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-STR-023",
+      "claim": "Google says the alerts on Fitbit and Pixel Watch that it calls Body Responses mark a sudden, rapid rise in autonomic nervous system activity. Its help page states that they \"don't track overall perceived stress levels\" and that standing up quickly, a brief walk, eating, caffeine or the start of an illness can set them off.",
+      "source_id": "S3",
+      "url": "https://support.google.com/fitbit/answer/14237928",
+      "evidence_type": "manufacturer documentation",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Quotation verbatim in raw page text. Page lists compatible devices as Pixel Watch 2 and later and Fitbit Sense series. Help pages change; re-check at publish time."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-STR-023",
+      "claim": "Psychological stress reaches the body by two main routes: the sympathetic nervous system and the hypothalamic-pituitary-adrenal (HPA) axis.",
+      "source_id": "S6",
+      "url": "https://doi.org/10.30773/pi.2017.08.17",
+      "evidence_type": "literature review (no pooled estimates despite the title)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'The two main pathways by which psychological stress affects the body are the HPA axis and sympathetic nervous system'. 'Acts within seconds' and 'ends in cortisol release' are standard physiology phrased by us; the review says the ANS 'quickly promotes physiological changes' and mentions cortisol as a biological marker. Reviewer may want a physiology reference for the cortisol end-point."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-STR-023",
+      "claim": "A ring or watch reads only the first route... It does not measure cortisol.",
+      "source_id": "S1",
+      "url": "https://www8.garmin.com/manuals/webhelp/GUID-C3225F6F-DF15-4404-9E20-05C4FDCD1207/EN-US/GUID-9282196F-D969-404D-B678-F48A13D8D0CB.html",
+      "evidence_type": "manufacturer documentation",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Inference from the manufacturers' listed inputs (S1, S2, S3, S8), none of which include a hormone measurement. Not a statement made by a source."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-STR-023",
+      "claim": "A review of 37 studies found that when people were put under psychological stress, HRV changed in most studies, and the most common change was a drop in parasympathetic activity. The same review reported that the changes were inconsistent across studies, that there is no universally recognized standard for evaluating stress, and that breathing, posture, age, physical activity, smoking, drinking and some medications also alter HRV.",
+      "source_id": "S6",
+      "url": "https://doi.org/10.30773/pi.2017.08.17",
+      "evidence_type": "literature review (no pooled estimates despite the title)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "All four elements located in full text. Titled a meta-analysis but reports no pooled estimate. Consistent with how VILO-STR-019 describes the same review."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-STR-023",
+      "claim": "In a 2025 preregistered study, 60 healthy university students (40 women, aged 19 to 39) sat through 15 minutes of rest, 15 minutes of computerized mental arithmetic and 15 minutes of recovery, wearing a Garmin Vivosmart 4 and a Polar H10 chest strap.",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1002/smi.70125",
+      "evidence_type": "preregistered laboratory experiment (within-subject)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: n=60 (40/20 female/male), range 19-39, three 15-min tasks, MIST-style arithmetic, preregistered after a 29-person pilot. The third phase was relaxation with a nature video; we call it recovery as the paper does."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-STR-023",
+      "claim": "The Garmin stress score was about 10 points higher during the arithmetic than at baseline in the authors' model. It correlated strongly with heart rate (r = 0.84).",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1002/smi.70125",
+      "evidence_type": "preregistered laboratory experiment (within-subject)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: GSS during stress task beta = 10.384, p < 0.001 vs baseline (mixed model coefficient, not a raw mean difference); 'GSS was highly correlated with HR (r = 0.84)'. Authors' suggestion that HR may carry more weight than HRV is their speculation and is labelled as such."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-STR-023",
+      "claim": "Participants' own stress ratings correlated only weakly with the physiological measures and device scores (mean absolute r = 0.14). Heart rate was the only measure significantly associated with reported stress. The Garmin score showed a marginal effect that did not reach conventional significance (p = 0.053).",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1002/smi.70125",
+      "evidence_type": "preregistered laboratory experiment (within-subject)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: mean absolute r = 0.137 +/- 0.053; HR beta = 0.067, p = 0.039; GSS beta = -0.023, p = 0.053 (exploratory analysis; note the negative sign of the GSS coefficient in the joint model, which the article does not discuss). Rounded 0.137 to 0.14."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-STR-023",
+      "claim": "When 657 information workers wore a Garmin band for eight weeks and answered 14,695 short surveys, HRV features explained an average of 1% of the variance in perceived stress, and 2.2% in the best case. That study analyzed HRV, not the manufacturer's stress score.",
+      "source_id": "S7",
+      "url": "https://doi.org/10.2196/33754",
+      "evidence_type": "observational longitudinal field study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract and full text: 657 participants, 14,695 EMAs, 8 weeks, mean marginal R2 1% (SD 0.5%), 2.2% for the 8 AM-6 PM window; device Garmin vivosmart 3. Same figures as VILO-STR-019."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-STR-023",
+      "claim": "781 students wore a Garmin Vivosmart 4 for three months. Sleep measures from the device and from self-report showed robust associations, tiredness measures were more weakly related, and stress measures \"did not overlap for most individuals\".",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1037/abn0001013",
+      "evidence_type": "observational cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; quotation verbatim from the abstract. Effect sizes not available to us, so none are stated. The article says so in the text."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-STR-023",
+      "claim": "The two may be measuring different things, which is the explanation the student study's authors offer.",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1037/abn0001013",
+      "evidence_type": "observational cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 'wearable data and their corresponding self-report measures may not necessarily measure similar constructs'. 'People may not notice or report arousal accurately' is our own caveat, not from the source."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-STR-023",
+      "claim": "Google notes that the physiological signs its feature detects also occur when \"something positive or exciting is happening\".",
+      "source_id": "S8",
+      "url": "https://blog.google/products/fitbit/how-we-trained-fitbits-body-response-feature-to-detect-stress/",
+      "evidence_type": "manufacturer content",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Quotation verbatim in raw page text (2023 blog post about Fitbit Sense 2). Manufacturer statement."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-STR-023",
+      "claim": "The National Institute of Mental Health advises talking to a professional if you are struggling to cope or if symptoms of stress or anxiety will not go away.",
+      "source_id": "S9",
+      "url": "https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw page text: 'If you are struggling to cope, or the symptoms of your stress or anxiety won't go away, it may be time to talk to a professional.'"
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-STR-023",
+      "claim": "The independent studies above all used Garmin wrist devices. In our search we did not find comparable independent validation of other brands' scores.",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1002/smi.70125",
+      "evidence_type": "preregistered laboratory experiment (within-subject)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Statement about the limits of our own search (several web queries on 2026-12-17), not a claim that no such study exists. Reviewer should check for validation studies of other brands before publication."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-STR-019",
+    "VILO-STR-005",
+    "VILO-HRV-004",
+    "VILO-STR-014"
+  ],
+  "parent_article_id": null,
+  "sibling_article_ids": [
+    "VILO-STR-005",
+    "VILO-STR-014",
+    "VILO-STR-019"
+  ],
+  "internal_links": [
+    {
+      "slug": "what-is-heart-rate-variability",
+      "url": "/blog/what-is-heart-rate-variability/",
+      "anchor": "what heart rate variability actually measures",
+      "placement": "body and Keep reading",
+      "target_status": "PUBLISHED"
+    },
+    {
+      "slug": "why-does-my-wearable-show-stress-after-eating",
+      "url": "/blog/why-does-my-wearable-show-stress-after-eating/",
+      "anchor": "why a wearable shows stress after eating",
+      "placement": "body and Keep reading",
+      "target_status": "PUBLISHED"
+    },
+    {
+      "slug": "why-is-my-hrv-low-when-i-dont-feel-stressed",
+      "url": "/blog/why-is-my-hrv-low-when-i-dont-feel-stressed/",
+      "anchor": "why HRV can be low when you don't feel stressed",
+      "placement": "body and Keep reading",
+      "target_status": "PUBLISHED"
+    },
+    {
+      "slug": "slow-breathing-and-stress",
+      "url": "/blog/slow-breathing-and-stress/",
+      "anchor": "How Can Slow Breathing Influence Perceived Stress?",
+      "placement": "Keep reading",
+      "target_status": "PUBLISHED"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does a wearable stress score measure cortisol?",
+      "answer": "No. Consumer rings and watches estimate stress from heart rate, HRV and, on some models, skin temperature or sweat. Cortisol is released through a separate hormone pathway, the HPA axis, which these sensors do not read."
+    },
+    {
+      "question": "Why is my stress score high when I feel relaxed?",
+      "answer": "Because the score reflects body arousal from any cause. Manufacturers list exercise, alcohol, meals, caffeine and the start of an illness among the triggers. In a three-month study of students, device stress and felt stress did not overlap for most people."
+    },
+    {
+      "question": "Are stress scores from different brands comparable?",
+      "answer": "No. Each company uses its own inputs, scale and undisclosed formula. Garmin reports 0 to 100 from HRV at rest; Oura combines heart rate, HRV, motion and temperature against a personal baseline. Follow your own trend on one device."
+    },
+    {
+      "question": "Can a stress score tell me if I have anxiety?",
+      "answer": "No. It is not a diagnostic tool, and the studies available show weak agreement with self-reported stress. If stress or anxiety symptoms persist or interfere with daily life, talk to a clinician."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "self_assessed": true,
+    "note": "Writer's self-assessment, not a review. A human must verify the ledger.",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure re-checked in raw source text (PMC XML or page HTML). Cortisol/HPA end-point and 'acts within seconds' are standard physiology phrased by us around a review citation."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "One preregistered lab study (n=60), two large field studies (one abstract only), one narrative-style review; four of nine sources are manufacturer pages used only to describe inputs. Independent validation exists only for Garmin wrist devices."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers the question in the first paragraph; covers inputs, validity and use."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Puts manufacturer input descriptions next to independent validation; overlaps partly with VILO-STR-019 on the field studies, which it links to."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Direct answer box, descriptive headings, four self-contained FAQs."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; technical terms defined on first use."
+      }
+    },
+    "total": 86,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "evidence_check_note": "All quantitative claims confirmed against source text during the QA pass. S5 read as abstract only and stated without effect sizes. Community sources not used as evidence.",
+    "safety_check_note": "No diagnosis from wearable data; states the score is not a diagnostic tool; points to a professional for persistent stress or anxiety (NIMH) and to medical attention for chest pain, fainting, palpitations or shortness of breath. No dose advice. No Vilo product claims. Named-device statements limited to what cited sources report.",
+    "body_word_count": 1097
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2026-12-21",
+  "content_hash": "cbd9673bc493b6a67dfe216b55535f50981775034d23b9aff41f212d5a74f7ef",
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-17",
+      "reason": "Initial draft",
+      "sources_added": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ],
+      "sources_removed": [],
+      "reviewer": null,
+      "approval_status": "DRAFT_READY"
+    }
+  ],
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "cover_image": "/images/blog/what-does-a-wearable-stress-score-measure.jpg"
+}

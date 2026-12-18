@@ -55,6 +55,13 @@ export default defineConfig({
       closeBundle() {
         const origin = "https://vilo.co";
         const skip = new Set(["blog/article"]); // old duplicate of the founder essay
+        // Blog articles are uploaded ahead of their date; list only the ones already released.
+        const today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_Angeles" }).format(new Date());
+        const registry = JSON.parse(fs.readFileSync(path.resolve(__dirname, "src/blog/registry.json"), "utf8"));
+        for (const article of registry.articles) {
+          const date = article.published_at || article.scheduled_for;
+          if (!date || date > today) skip.add(`blog/${article.slug}`);
+        }
         const urls = Object.keys(pages)
           .filter((key) => !skip.has(key))
           .map((key) => (key === "index" ? "/" : `/${key}/`))

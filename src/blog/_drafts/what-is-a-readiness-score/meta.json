@@ -1,0 +1,536 @@
+{
+  "article_id": "VILO-REC-021",
+  "title": "What Is a Readiness Score, and How Is It Calculated?",
+  "slug": "what-is-a-readiness-score",
+  "meta_title": "What Is a Readiness Score? How It Is Calculated",
+  "meta_description": "A readiness score combines overnight HRV, resting heart rate and sleep, each compared with your own baseline. What goes in, and how well it has been tested.",
+  "category": "recovery",
+  "pillar": "recovery",
+  "cluster": "Recovery Scores",
+  "format": "evidence-brief",
+  "primary_query": "What Is a Readiness Score, and How Is It Calculated?",
+  "secondary_queries": [
+    "readiness score vs recovery score",
+    "what is a good readiness score",
+    "how is a recovery score calculated",
+    "can you compare readiness scores between devices",
+    "how long does a wearable take to learn your baseline",
+    "are readiness scores accurate"
+  ],
+  "research_brief": "src/blog/_drafts/what-is-a-readiness-score/brief.md",
+  "body_markdown": "src/blog/_drafts/what-is-a-readiness-score/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "title": "Readiness, recovery, and strain: an evaluation of composite health scores in consumer wearables",
+      "authors": "Doherty C, Baldwin M, Lambe R, Burke D, Altini M",
+      "year": 2025,
+      "journal": "Translational Exercise Biomedicine",
+      "citation": "2025;2(2):128-144",
+      "doi": "10.1515/teb-2025-0001",
+      "url": "https://doi.org/10.1515/teb-2025-0001",
+      "read_at": "Crossref record (abstract)",
+      "evidence_type": "systematic review of manufacturer documentation and literature",
+      "sample_size": "14 composite health scores, 10 manufacturers",
+      "access": "abstract only (publisher page returned HTTP 405; no open copy found)"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "title": "Readiness Contributors",
+      "authors": "Oura",
+      "year": 2026,
+      "journal": "Oura Help (manufacturer documentation)",
+      "citation": "updated 2026-12-15",
+      "doi": null,
+      "url": "https://support.ouraring.com/hc/en-us/articles/360057791533",
+      "read_at": "same URL",
+      "evidence_type": "manufacturer documentation, not scientific evidence",
+      "sample_size": null,
+      "access": "full page, read twice"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "title": "Training Readiness (Instinct 2 Series Owner's Manual)",
+      "authors": "Garmin",
+      "year": null,
+      "journal": "Garmin owner's manual (manufacturer documentation)",
+      "citation": "accessed 2026-12-17",
+      "doi": null,
+      "url": "https://www8.garmin.com/manuals/webhelp/GUID-31D23DBB-57C2-4DF7-A0C9-8D1A00AB4BE7/EN-US/GUID-C21BE0C8-A08E-4DA1-B6C6-2E0E2DDDB372.html",
+      "read_at": "same URL",
+      "evidence_type": "manufacturer documentation, not scientific evidence",
+      "sample_size": null,
+      "access": "full page"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "title": "Understanding your readiness score in the Google Health app",
+      "authors": "Google",
+      "year": null,
+      "journal": "Fitbit Help (manufacturer documentation)",
+      "citation": "accessed 2026-12-17",
+      "doi": null,
+      "url": "https://support.google.com/fitbit/answer/14236710?hl=en",
+      "read_at": "same URL",
+      "evidence_type": "manufacturer documentation, not scientific evidence",
+      "sample_size": null,
+      "access": "full page, read twice"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "title": "Your fitness watch score isn't a diagnosis. Don't let it dictate your decisions",
+      "authors": "Doherty C",
+      "year": 2025,
+      "journal": "The Conversation, republished by ThePrint",
+      "citation": "2025-04-13",
+      "doi": null,
+      "url": "https://theprint.in/health/your-fitness-watch-score-isnt-a-diagnosis-dont-let-it-dictate-your-decisions/2588461",
+      "read_at": "same URL",
+      "evidence_type": "expert commentary by the lead author of S1",
+      "sample_size": null,
+      "access": "full page, read twice (republication; The Conversation original not opened)"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "title": "Heart Rate Variability-Guided Training for Enhancing Cardiac-Vagal Modulation, Aerobic Fitness, and Endurance Performance: A Methodological Systematic Review with Meta-Analysis",
+      "authors": "Manresa-Rocamora A, Sarabia JM, Javaloyes A, Flatt AA, Moya-Ramon M",
+      "year": 2021,
+      "journal": "International Journal of Environmental Research and Public Health",
+      "citation": "2021;18(19):10299",
+      "doi": "10.3390/ijerph181910299",
+      "url": "https://doi.org/10.3390/ijerph181910299",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8507742/ and Europe PMC full-text XML",
+      "evidence_type": "meta-analysis",
+      "sample_size": "8 studies, 199 participants",
+      "access": "full text"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "title": "Validation of nocturnal resting heart rate and heart rate variability in consumer wearables",
+      "authors": "Dial MB, Hollander ME, Vatne EA, Emerson AM, Edwards NA, Hagen JA",
+      "year": 2025,
+      "journal": "Physiological Reports",
+      "citation": "2025;13(16):e70527",
+      "doi": "10.14814/phy2.70527",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12367097/ and Europe PMC full-text XML",
+      "evidence_type": "experimental (device validation)",
+      "sample_size": "13 adults, 536 nights",
+      "access": "full text"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "title": "Wearable-Derived Sleep and Physiological Metrics Are Associated With Performance in Professional Golfers",
+      "authors": "Grosicki GJ, von Hippel W, Fielding F, Kim J, Chapman C, Holmes KE",
+      "year": 2026,
+      "journal": "International Journal of Sports Physiology and Performance",
+      "citation": "2026;21(2):180-191",
+      "doi": "10.1123/ijspp.2025-0226",
+      "url": "https://doi.org/10.1123/ijspp.2025-0226",
+      "read_at": "Europe PMC record, PMID 41265431 (abstract)",
+      "evidence_type": "cohort (observational)",
+      "sample_size": "389 golfers, 521 events, 35,140 nights",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "title": "Disconnection Between Self-Reported Wellbeing and Heart Rate Variability from Wearables",
+      "authors": "Ungaro CT, Wolfe AS, Isaacs ZJ, De Chavez PJD, Freese EC",
+      "year": 2026,
+      "journal": "Sensors",
+      "citation": "2026;26(4):1325",
+      "doi": "10.3390/s26041325",
+      "url": "https://doi.org/10.3390/s26041325",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12944331/",
+      "evidence_type": "observational (3-month free-living study)",
+      "sample_size": "39 adults",
+      "access": "full text via fetch tool, two passes (raw text not retrievable)"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-REC-021",
+      "claim": "A 2025 review of 14 composite scores from 10 manufacturers found heart rate variability in 86% of them and resting heart rate in 79%, and reported that none of the manufacturers disclosed its exact formula",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1515/teb-2025-0001",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY. Checked against the Crossref abstract text: '14 CHS across 10 major wearable manufacturers'; 'heart rate variability (86 %), resting heart rate (79 %)'; 'None of the manufacturers disclosed their exact algorithmic formulas'. Same figures as sibling VILO-REC-003."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-REC-021",
+      "claim": "After HRV and resting heart rate, the most common inputs were physical activity and sleep duration, each in 71% of the scores",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1515/teb-2025-0001",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY. Abstract: 'physical activity (71 %), and sleep duration (71 %)'. The abstract lists strain and stress scores in the catalogue (WHOOP Strain and Stress Monitor, Coros Daily Stress), which is why the article says the percentages cover composite scores in general."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-REC-021",
+      "claim": "Oura lists ten contributors in three groups (Recovery, Sleep, Body Balance), among them HRV balance, resting heart rate, body temperature and respiratory rate",
+      "source_id": "S2",
+      "url": "https://support.ouraring.com/hc/en-us/articles/360057791533",
+      "evidence_type": "manufacturer documentation",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page read twice on 2026-12-17 (page dated December 15, 2026): 'Your Readiness Score uses data from ten contributors'; categories Recovery, Sleep, Body Balance. Manufacturer's own description; may change."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-REC-021",
+      "claim": "Garmin's Training Readiness uses six factors: last night's sleep score, recovery time, HRV status, acute training load, sleep history over three nights and stress history over three days",
+      "source_id": "S3",
+      "url": "https://www8.garmin.com/manuals/webhelp/GUID-31D23DBB-57C2-4DF7-A0C9-8D1A00AB4BE7/EN-US/GUID-C21BE0C8-A08E-4DA1-B6C6-2E0E2DDDB372.html",
+      "evidence_type": "manufacturer documentation",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Instinct 2 manual page read; factors listed as 'Sleep score (last night)', 'Recovery time', 'HRV status', 'Acute load', 'Sleep history (last 3 nights)', 'Stress history (last 3 days)'. One device manual; search results show the same list in other Garmin manuals. 'training' in 'acute training load' is the writer's gloss."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-REC-021",
+      "claim": "Google's readiness score for Fitbit and Pixel Watch devices combines HRV, recent sleep and resting heart rate",
+      "source_id": "S4",
+      "url": "https://support.google.com/fitbit/answer/14236710?hl=en",
+      "evidence_type": "manufacturer documentation",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page read twice: 'It combines insights from your heart rate variability (HRV), recent sleep, and resting heart rate (RHR).' Page covers the Google Health app and compatible Fitbit and Pixel Watch devices."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-REC-021",
+      "claim": "Google's help page says it removed the activity component and replaced it with resting heart rate",
+      "source_id": "S4",
+      "url": "https://support.google.com/fitbit/answer/14236710?hl=en",
+      "evidence_type": "manufacturer documentation",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page quote: 'we've removed the \"activity\" component of the score and replaced it with \"resting heart rate.\"'"
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-REC-021",
+      "claim": "Oura's page says three earlier contributors (previous day activity, activity balance and sleep balance) are no longer used",
+      "source_id": "S2",
+      "url": "https://support.ouraring.com/hc/en-us/articles/360057791533",
+      "evidence_type": "manufacturer documentation",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page quote: 'Previous Day Activity, Activity Balance, and Sleep Balance are no longer used as Readiness contributors.' 'A score of 80 this year may not be built the way a score of 80 was two years ago' is the writer's inference; no source dates the changes to two years."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-REC-021",
+      "claim": "Oura says its contributors are based on your personal averages and that the app can take up to two weeks to learn them; its resting heart rate contributor sets the previous night's lowest heart rate against a long-term average",
+      "source_id": "S2",
+      "url": "https://support.ouraring.com/hc/en-us/articles/360057791533",
+      "evidence_type": "manufacturer documentation",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page quotes: 'It can take up to two weeks for the Oura App to learn your average values for each contributor'; RHR 'evaluates the lowest heart rate from the previous night against the long-term average heart rate'."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-REC-021",
+      "claim": "Google says you must wear the device for seven nights of sleep to establish a baseline",
+      "source_id": "S4",
+      "url": "https://support.google.com/fitbit/answer/14236710?hl=en",
+      "evidence_type": "manufacturer documentation",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page quote: 'you must wear your device for 7 nights of sleep to establish a personalized baseline.' Sentence reworded in QA to match."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-REC-021",
+      "claim": "the review's lead author notes that some devices use seven days of data and others 28",
+      "source_id": "S5",
+      "url": "https://theprint.in/health/your-fitness-watch-score-isnt-a-diagnosis-dont-let-it-dictate-your-decisions/2588461",
+      "evidence_type": "expert commentary",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Commentary quote: 'But there's no standard for how these baselines are calculated. Some devices use seven days of data, others 28.' Not peer-reviewed; a reviewer with S1 full text should confirm it appears in the paper."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-REC-021",
+      "claim": "Which inputs count most, and how they are merged, is not published",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1515/teb-2025-0001",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY. Abstract: 'significant discrepancies ... in ... metric weighting, and proprietary scoring methodologies. None of the manufacturers disclosed their exact algorithmic formulas'. Applies to the 14 scores reviewed."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-REC-021",
+      "claim": "In trials of HRV-guided training, a reading was judged against a band built from the athlete's own earlier readings, for example their average plus or minus half a standard deviation",
+      "source_id": "S6",
+      "url": "https://doi.org/10.3390/ijerph181910299",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, checked in raw XML: 'three (37.5%) as mean ± (0.5·SD)', three as mean − 1 SD. 'morning' removed in QA (not all studies measured in the morning). 'Step 2 follows the logic of sports science research' is the writer's analogy, not a claim that any manufacturer uses these thresholds."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-REC-021",
+      "claim": "Against an ECG chest strap over 536 nights in 13 healthy adults, consumer wearables were off by roughly 2% to 3% for nocturnal resting heart rate and 6% to 16% for HRV, depending on the device. The same paper notes there is \"little transparency\" into what drives each device's readiness or recovery score",
+      "source_id": "S7",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "evidence_type": "experimental (device validation)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, checked in raw XML: 13 adults, 536 nights; RHR MAPE 1.67-3.00% (four devices), RMSSD MAPE 5.96-16.32% (five devices); 'there is little transparency into what metrics affect each device's own \"Readiness\" or \"Recovery Score\"'. Same figures as siblings VILO-REC-003 and VILO-REC-020."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-REC-021",
+      "claim": "few manufacturers provided empirical validation or peer-reviewed evidence for the accuracy or clinical relevance of their scores",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1515/teb-2025-0001",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY. Abstract: 'few provided empirical validation or peer-reviewed evidence supporting the accuracy or clinical relevance of their scores'."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-REC-021",
+      "claim": "An analysis of 389 male professional golfers across 521 events (35,140 nights) found that a 10-percentage-point higher composite recovery score went with a lower, meaning better, golf score, both between players and within the same player across seasons",
+      "source_id": "S8",
+      "url": "https://doi.org/10.1123/ijspp.2025-0226",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY (Europe PMC). Abstract: 389 male professional golfers, 521 events, 35,140 nights; recovery b = -0.476 per 10 points between athletes, b = -0.238 within athletes, P < .05. Coefficients omitted from the article because the abstract does not state the unit of 'score'. Affiliation of all six authors is WHOOP Inc in the Europe PMC record. 'Seasonal averages' is from the abstract."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-REC-021",
+      "claim": "In a three-month study of 39 adults wearing a wrist tracker, overnight HRV did not differ between days people reported feeling stressed and days they did not (63.5 vs. 63.1 ms). It was slightly higher on days they reported feeling recovered (64.5 vs. 61.7 ms)",
+      "source_id": "S9",
+      "url": "https://doi.org/10.3390/s26041325",
+      "evidence_type": "observational",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text via fetch tool, two passes; stress figures also match the Europe PMC abstract. 'Recovered HRV 64.5 ± 0.5 vs. Not Recovered 61.7 ± 0.7 ms'. The text gives p < 0.01 and Table 2 marks p < 0.05 for this row, so no p value is given. Raw text could not be retrieved for a direct check."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-REC-021",
+      "claim": "The sample was small and young, answers were yes or no, and the authors work for PepsiCo, which funded the study. They also note that readiness scores lean heavily on HRV because of its greater day-to-day variability",
+      "source_id": "S9",
+      "url": "https://doi.org/10.3390/s26041325",
+      "evidence_type": "observational",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Paper quotes via fetch tool: 'The sample size was small, lacked diversity, and skewed towards younger adults'; 'All authors are employed by PepsiCo R&D'; funder is the Gatorade Sports Science Institute, a division of PepsiCo; 'These readiness scores are heavily influenced by HRV due to the greater degree of day-to-day variability'. This last point is the authors' statement, not a measured result."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-REC-021",
+      "claim": "Each company defines the baseline differently, which the review's lead author says makes comparisons between devices impossible",
+      "source_id": "S5",
+      "url": "https://theprint.in/health/your-fitness-watch-score-isnt-a-diagnosis-dont-let-it-dictate-your-decisions/2588461",
+      "evidence_type": "expert commentary",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Commentary quote: 'Each company defines it differently, which makes comparisons between devices impossible'; re-read in QA to confirm 'it' refers to the baseline, and the sentence was corrected from 'the score' to 'the baseline'."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-REC-021",
+      "claim": "\"high\" starts at 65 on Google's scale and 75 on Garmin's, and Oura's top band starts at 85",
+      "source_id": "S2,S3,S4",
+      "url": "https://support.ouraring.com/hc/en-us/articles/360057791533",
+      "evidence_type": "manufacturer documentation",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Google: 'High Readiness (65 or above)'. Garmin: 75 to 94 'High', 95 to 100 'Prime'. Oura: 85-100 'Optimal'. Bands as shown on 2026-12-17; the Garmin bands come from one device manual."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-REC-021",
+      "claim": "A poor night is often followed by lower HRV, and many scores penalize both separately, according to the review's lead author",
+      "source_id": "S5",
+      "url": "https://theprint.in/health/your-fitness-watch-score-isnt-a-diagnosis-dont-let-it-dictate-your-decisions/2588461",
+      "evidence_type": "expert commentary",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Commentary: 'poor sleep is often followed by lower heart rate variability ... many health scores penalise you for both factors separately'. Not peer-reviewed."
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-REC-021",
+      "claim": "Small inaccuracies in heart rate or movement feed directly into the result",
+      "source_id": "S5",
+      "url": "https://theprint.in/health/your-fitness-watch-score-isnt-a-diagnosis-dont-let-it-dictate-your-decisions/2588461",
+      "evidence_type": "expert commentary",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Commentary: 'Even small inaccuracies in measuring heart rate or movement can distort the score.'"
+    }
+  ],
+  "related_article_ids": [
+    "VILO-REC-003",
+    "VILO-REC-020",
+    "VILO-HRV-004"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-HRV-004",
+      "slug": "what-is-heart-rate-variability",
+      "url": "/blog/what-is-heart-rate-variability/",
+      "anchor": "what HRV measures",
+      "placement": "body and keep-reading",
+      "relation": "related (hrv), definition"
+    },
+    {
+      "article_id": "VILO-REC-003",
+      "slug": "why-is-my-recovery-score-low-after-good-sleep",
+      "url": "/blog/why-is-my-recovery-score-low-after-good-sleep/",
+      "anchor": "Why a recovery score can be low after good sleep",
+      "placement": "body and keep-reading",
+      "relation": "sibling (recovery), causes of a low score"
+    },
+    {
+      "article_id": "VILO-REC-020",
+      "slug": "what-to-track-to-understand-recovery",
+      "url": "/blog/what-to-track-to-understand-recovery/",
+      "anchor": "What to track to understand recovery",
+      "placement": "body and keep-reading",
+      "relation": "sibling (recovery), signals beyond the score"
+    }
+  ],
+  "internal_links_note": "All three targets are PUBLISHED in registry.json on 2026-12-17.",
+  "knowledge_graph": {
+    "parent": null,
+    "role": "Definitional hub of the recovery pillar's Recovery Scores cluster",
+    "siblings": [
+      "VILO-REC-003",
+      "VILO-REC-020"
+    ],
+    "later_related": [
+      "VILO-REC-048",
+      "VILO-REC-089",
+      "VILO-STR-023"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Is a readiness score the same as a recovery score?",
+      "answer": "They are the same kind of thing under different brand names. A 2025 review grouped readiness, recovery and similar numbers together as composite health scores. The inputs differ by brand: Oura lists ten contributors, Garmin's Training Readiness six factors, and Google's readiness score three inputs."
+    },
+    {
+      "question": "What is a good readiness score?",
+      "answer": "There is no universal answer, because each brand sets its own bands. Oura labels 85 to 100 \"Optimal\" and 70 to 84 \"Good\". Garmin labels 75 to 94 \"High\" and 95 to 100 \"Prime\". Google labels 65 or above \"High\". The same number means different things on different devices."
+    },
+    {
+      "question": "How long does a wearable need before the score is personal to me?",
+      "answer": "It depends on the brand. Oura says its app can take up to two weeks to learn your average values. Google asks for seven nights of sleep to set a baseline and recommends about a month of consistent wear for a more accurate one."
+    },
+    {
+      "question": "Can I compare my readiness score with someone else's?",
+      "answer": "Not meaningfully. Scores are built against each person's own baseline, each manufacturer uses different inputs and time windows, and none publishes its exact formula."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessment by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 21,
+        "max": 25,
+        "note": "Every figure checked against source text; two sources abstract-only; manufacturer descriptions attributed to the manufacturers."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "Direct evidence on composite scores is thin: one review (abstract only), one company-authored observational study, one small industry-funded study, plus commentary. The article says so."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Defines the score and the calculation steps in the first paragraph and the first two sections."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Side-by-side inputs and bands for three brands, documented recipe changes, and three levels of evidence; no original data."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Direct answer block, descriptive headings, numbered steps, four self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; the evidence section is dense with study details."
+      }
+    },
+    "total": 86,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "Self-assessed after an evidence QA pass on 2026-12-17. Every cited source was opened. Figures from S6 and S7 were checked in raw full text; S1 and S8 against their abstract text; S2, S4, S5 and S9 in two separate reads through the fetch tool; S3 in one read. Corrections made in QA: C9 reworded to the page's wording; C12 'morning' removed; C17 wording matched to the paper; C18 corrected from 'the score' to 'the baseline'. Open for a human: full texts of S1 and S8.",
+    "safety_check": "pass",
+    "safety_check_note": "Self-assessed. No diagnosis from wearable data; the golf association is labelled observational; no medication or supplement advice; wearable estimates distinguished from ECG; symptoms directed to a clinician; no Vilo product claims; statements about named devices limited to what the cited manufacturer pages and papers say.",
+    "word_count": 1019,
+    "word_count_note": "Body from the short answer to the end of 'How to use one sensibly', counted by whitespace split of article.md (Markdown markers included). Dek, FAQ and references excluded.",
+    "known_gaps": [
+      "Doherty 2025 (S1) read as abstract only; publisher blocked the fetch tool.",
+      "Grosicki 2026 (S8) read as abstract only; the unit of the golf 'score' is not stated there, so no stroke figure is given.",
+      "Ungaro 2026 (S9) figures were read through the fetch tool twice but not checked in raw text.",
+      "WHOOP's own Recovery pages returned HTTP 403, so its recipe is not described.",
+      "reddit.com could not be opened; community context is one WHOOP Community thread, not cited in the article.",
+      "Manufacturer pages change often (Oura's was updated 2026-12-15); contributor lists and bands need a re-check at publication.",
+      "No search volume or difficulty data was available; none is stated."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "content_hash": "28cf715eb44fd2937856434fd30f79459339a06944104106c427c5234bc3b304",
+  "versions": [],
+  "cover_image": "/images/blog/what-is-a-readiness-score.jpg",
+  "scheduled_for": "2026-12-18"
+}

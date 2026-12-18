@@ -101,22 +101,29 @@ An agent may make these edits when a person has told it to; it may not decide to
 article from the schedule, set its registry status to `HOLD`.
 
 **What the script does** (`node tools/blog-sync.mjs [YYYY-MM-DD]`, default: today in
-US Pacific time):
+US Pacific time). Approved articles are uploaded ahead of time and released by date in the
+browser:
 
-1. Every `SCHEDULED` article whose `scheduled_for` has arrived becomes `PUBLISHED`, with
-   `published_at` and `updated_at` set to that date. An article is held back, with a line in
-   the output, if a draft file or its cover image is missing or if it links to a `/blog/`
-   page that is not live.
-2. The page of every `PUBLISHED` guide article, `src/blog/<slug>/index.html`, is rebuilt from
-   `_drafts/<slug>/article.html` with the registry dates filled in (visible text, `datetime`
-   attributes, Open Graph tags, JSON-LD). So the draft's `article.html` stays the source of
-   the page: edit the draft and run the script, do not edit the page.
-3. The card block in `src/blog/index.html`, between the `BLOG-CARDS:START` and
-   `BLOG-CARDS:END` comments, is rebuilt from each article's `card.html`, newest first.
+1. The page of every `PUBLISHED` or `SCHEDULED` guide article, `src/blog/<slug>/index.html`,
+   is rebuilt from `_drafts/<slug>/article.html` with its date filled in (visible text,
+   `datetime` attributes, Open Graph tags, JSON-LD). So the draft's `article.html` stays the
+   source of the page: edit the draft and run the script, do not edit the page. A page whose
+   date is still ahead gets a small inline script that sends visitors back to `/blog/` until
+   that date.
+2. The card block in `src/blog/index.html`, between the `BLOG-CARDS:START` and
+   `BLOG-CARDS:END` comments, is rebuilt from each article's `card.html`, newest first. Each
+   card carries `data-release`; a card that is not due is `hidden`, and
+   `src/scripts/blog-filter.js` shows it once its date arrives. No deploy is needed on the day.
+3. `SCHEDULED` articles whose date has passed are marked `PUBLISHED` in the registry.
 
-The script is idempotent. An article goes live when the script has run on or after its date
-and the result is on `main`: run it, commit `src/blog`, and push. The sitemap is regenerated
-on each build (section 13.4).
+An article is left out, with a `HELD` line in the output, if a draft file or its cover image
+is missing or if it links to a `/blog/` page that is released later than it is.
+
+The script is idempotent. Run it, commit and push after approving, scheduling or editing
+articles. Two things to know about releasing in the browser: the text of an unreleased
+article is in the deployed HTML, so someone with the URL can read it in the page source, and
+search engines may pick it up early; and the sitemap lists only articles already released on
+the day of the build, so it catches up at the next deploy (section 13.4).
 
 **Card markup** (`_drafts/<slug>/card.html`):
 
