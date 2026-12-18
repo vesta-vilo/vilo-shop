@@ -1,0 +1,480 @@
+{
+  "article_id": "VILO-REC-068",
+  "title": "Why Does My Recovery Drop Before I Feel Sick?",
+  "slug": "why-does-recovery-drop-before-getting-sick",
+  "meta_title": "Why Does My Recovery Drop Before I Feel Sick?",
+  "meta_description": "An infection starts before symptoms, and heart rate and HRV can shift in that gap. What wearable studies found, and why a low score is not a test.",
+  "category": "recovery",
+  "pillar": "recovery",
+  "cluster": "Illness Signals",
+  "format": "real-world-signal",
+  "primary_query": "Why does my recovery drop before I feel sick?",
+  "secondary_queries": [
+    "recovery score low before getting sick",
+    "can a wearable tell you are getting sick",
+    "HRV drops before illness",
+    "resting heart rate up before cold symptoms",
+    "readiness score dropped am I getting sick",
+    "how many days before symptoms does HRV drop"
+  ],
+  "research_brief": "src/blog/_drafts/why-does-recovery-drop-before-getting-sick/brief.md",
+  "body_markdown": "src/blog/_drafts/why-does-recovery-drop-before-getting-sick/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "authors": "Alavi A, Bogu GK, Wang M, Rangan ES, Brooks AW, Wang Q, Higgs E, Celli A, Mishra T, Metwally AA, et al., Snyder MP",
+      "title": "Real-time alerting system for COVID-19 and other stress events using wearable data",
+      "journal": "Nature Medicine",
+      "year": 2022,
+      "url": "https://doi.org/10.1038/s41591-021-01593-2",
+      "evidence_type": "prospective and retrospective cohort (smartwatch data plus surveys)",
+      "sample_size": "3,318 enrolled; 2,155 with wearable data; 84 COVID-19 cases analyzed",
+      "access": "full text (PMC8799466 XML via NCBI E-utilities)"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "authors": "Centers for Disease Control and Prevention",
+      "title": "Preventing Spread of Respiratory Viruses When You're Sick",
+      "journal": "cdc.gov (page dated August 18, 2025)",
+      "year": 2025,
+      "url": "https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "page opened with WebFetch on 2026-12-17; sentences returned as verbatim quotes by the fetch tool. Raw HTML could not be downloaded (cdc.gov returned Access Denied to curl), so the wording was not checked in the page source"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "authors": "Grzesiak E, Bent B, McClain MT, Woods CW, Tsalik EL, Nicholson BP, Veldman T, Burke TW, Gardener Z, Bergstrom E, Turner RB, Chiu C, Doraiswamy PM, Hero A, Henao R, Ginsburg GS, Dunn J",
+      "title": "Assessment of the Feasibility of Using Noninvasive Wearable Biometric Monitoring Sensors to Detect Influenza and the Common Cold Before Symptom Onset",
+      "journal": "JAMA Network Open",
+      "year": 2021,
+      "url": "https://doi.org/10.1001/jamanetworkopen.2021.28534",
+      "evidence_type": "viral challenge cohort study (experimental inoculation, no randomized control arm)",
+      "sample_size": "31 H1N1 and 18 rhinovirus participants analyzed",
+      "access": "full text (PMC8482058 XML)"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "authors": "Herlitz GN, Arlow RL, Cheung NH, Coyle SM, Griffel B, Macor MA, Lowry SF, Calvano SE, Gale SC",
+      "title": "Physiologic variability at the verge of systemic inflammation: multiscale entropy of heart rate variability is affected by very low doses of endotoxin",
+      "journal": "Shock",
+      "year": 2015,
+      "url": "https://doi.org/10.1097/SHK.0000000000000276",
+      "evidence_type": "randomized placebo-controlled laboratory experiment",
+      "sample_size": "25 healthy volunteers",
+      "access": "full text (PMC4297222 author manuscript XML)"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "authors": "Mishra T, Wang M, Metwally AA, Bogu GK, Brooks AW, Bahmani A, Alavi A, Celli A, Higgs E, Dagan-Rosenfeld O, et al., Snyder MP",
+      "title": "Pre-symptomatic detection of COVID-19 from smartwatch data",
+      "journal": "Nature Biomedical Engineering",
+      "year": 2020,
+      "url": "https://doi.org/10.1038/s41551-020-00640-6",
+      "evidence_type": "retrospective observational (smartwatch data)",
+      "sample_size": "32 COVID-19 cases; 73 healthy controls; 15 other illness events",
+      "access": "full text (PMC9020268 author manuscript XML)"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "authors": "Mason AE, Hecht FM, Davis SK, Natale JL, Hartogensis W, Damaso N, et al., Smarr BL",
+      "title": "Detection of COVID-19 using multimodal data from a wearable device: results from the first TemPredict Study",
+      "journal": "Scientific Reports",
+      "year": 2022,
+      "url": "https://doi.org/10.1038/s41598-022-07314-0",
+      "evidence_type": "prospective observational cohort (smart ring data plus surveys)",
+      "sample_size": "63,153 participants; 73 confirmed COVID-19 cases used for training",
+      "access": "full text (PMC8891385 XML)"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "authors": "Rentería LI, Greenwalt CE, Johnson S, Kviatkovsky SA, Dupuit M, Angeles E, Narayanan S, Zeleny T, Ormsbee MJ",
+      "title": "Early Detection of COVID-19 in Female Athletes Using Wearable Technology",
+      "journal": "Sports Health",
+      "year": 2024,
+      "url": "https://doi.org/10.1177/19417381231183709",
+      "evidence_type": "cohort study",
+      "sample_size": "14 athletes analyzed (of 33 who tested positive)",
+      "access": "abstract only (PMC10333556 record carries only the abstract)"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "authors": "Natarajan A, Su HW, Heneghan C",
+      "title": "Assessment of physiological signs associated with COVID-19 measured using wearable devices",
+      "journal": "NPJ Digital Medicine",
+      "year": 2020,
+      "url": "https://doi.org/10.1038/s41746-020-00363-7",
+      "evidence_type": "observational (wearable data plus survey)",
+      "sample_size": "2,745 PCR-confirmed COVID-19 cases",
+      "access": "full text (PMC7705652 XML)"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "authors": "Altini M, Plews D",
+      "title": "What Is behind Changes in Resting Heart Rate and Heart Rate Variability? A Large-Scale Analysis of Longitudinal Measurements Acquired in Free-Living",
+      "journal": "Sensors (Basel)",
+      "year": 2021,
+      "url": "https://doi.org/10.3390/s21237932",
+      "evidence_type": "observational, longitudinal (app data)",
+      "sample_size": "28,175 app users",
+      "access": "full text (PMC8659706 XML)"
+    },
+    {
+      "source_id": "S10",
+      "ref_number": 10,
+      "authors": "TrainerRoad Forum (users JoeX and Lorichka6)",
+      "title": "HRV illness-level low but not sick",
+      "journal": "trainerroad.com forum thread, October 20, 2024",
+      "year": 2024,
+      "url": "https://www.trainerroad.com/forum/t/hrv-illness-level-low-but-not-sick/97399",
+      "evidence_type": "community anecdote (not evidence)",
+      "sample_size": null,
+      "access": "raw page fetched 2026-12-17; quoted and paraphrased posts checked in the page text"
+    },
+    {
+      "source_id": "S11",
+      "ref_number": 11,
+      "authors": "Centers for Disease Control and Prevention",
+      "title": "Signs and Symptoms of Flu",
+      "journal": "cdc.gov (page dated August 26, 2024)",
+      "year": 2024,
+      "url": "https://www.cdc.gov/flu/signs-symptoms/index.html",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "page opened with WebFetch on 2026-12-17; list returned as verbatim quotes by the fetch tool. Raw HTML could not be downloaded (Access Denied to curl), so the wording was not checked in the page source"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-REC-068",
+      "claim": "In one study, a smartwatch alert system flagged 67 of 84 COVID-19 cases, a median of three days before symptoms when it fired early. / The alert study above enrolled 3,318 people. Its 80% figure includes cases without symptoms, and 50 of the 84 cases were analyzed from data recorded before enrollment.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1038/s41591-021-01593-2",
+      "evidence_type": "prospective and retrospective cohort (smartwatch data plus surveys)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'In a cohort of 3,318 participants, of whom 84 were infected ... generated alerts for pre-symptomatic and asymptomatic SARS-CoV-2 infection in 67 (80%)'; 'Pre-symptomatic signals were observed at a median of 3 days before symptom onset'; 'Fifty of these cases were retrospective, whereby individuals tested positive before enrollment'. Only 2,155 of the 3,318 had wearable data; the article says 'enrolled'. Senior author declares company interests (not device makers)."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-REC-068",
+      "claim": "Stress, alcohol and travel triggered alerts too. / In the alert study, other respiratory infections, stress, alcohol and travel also set off alerts, although less often than COVID-19 did.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1038/s41591-021-01593-2",
+      "evidence_type": "prospective and retrospective cohort (smartwatch data plus surveys)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 'other respiratory infections as well as events not associated with infection, such as stress, alcohol consumption and travel, could also trigger alerts, albeit at a much lower mean frequency (1.15 alert days per person compared to 3.42 alert days per person for coronavirus disease 2019 cases)'. FAQ 2 adds 'training' to this list and cites S9 for it (S9: training changed HRV by 4.6%)."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-REC-068",
+      "claim": "Go by your symptoms, and get emergency care for warning signs such as trouble breathing or chest pain. / The CDC advises staying home and away from others when you have respiratory virus symptoms. You can return to normal activities once, for at least 24 hours, symptoms are improving overall and you have had no fever without fever-reducing medication.",
+      "source_id": "S2",
+      "url": "https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "WebFetch quotes: 'Stay home and away from others (including people you live with who are not sick)'; 'You can go back to your normal activities when, for at least 24 hours, both are true' (symptoms improving overall; no fever without fever-reducing medication); 'If you have an emergency warning sign (like trouble breathing or chest pain), seek emergency medical care immediately.' Checked through the fetch tool's quotes only, not raw HTML. A human should confirm against the live page."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-REC-068",
+      "claim": "In a study that deliberately gave healthy adults H1N1 influenza through nasal drops, symptoms began a median of 48 hours later, with a range of 9 to 96 hours.",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2021.28534",
+      "evidence_type": "viral challenge cohort study (experimental inoculation, no randomized control arm)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'For infected participants in the H1N1 challenge, the median symptom onset after inoculation was 48 hours (range, 9-96 hours)'; inoculation 'via intranasal drops'. Applies to infected participants in an experimental setting; natural infection timing may differ."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-REC-068",
+      "claim": "In the challenge study, models built on wristband data separated infected from uninfected volunteers with up to 92% accuracy for H1N1 (31 people) and 88% for rhinovirus (18 people). Those were research models on a research wristband, in small groups.",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2021.28534",
+      "evidence_type": "viral challenge cohort study (experimental inoculation, no randomized control arm)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 'accuracies of up to 92% for H1N1 ... and 88% for rhinovirus'; 31 H1N1 and 18 rhinovirus participants analyzed. The 92% figure is for the model 'within 24 hours after inoculation' (clinically driven grouping). Device was the Empatica E4 (heart rate, skin temperature, electrodermal activity, movement); 'research wristband' is my description. Cross-validated in the same small sample, no external validation."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-REC-068",
+      "claim": "In a laboratory experiment, 25 healthy volunteers received a placebo or a small intravenous dose of endotoxin, a bacterial fragment that sets off an immune response without an infection. Body temperature, heart rate and cytokines (the immune system's signaling proteins) rose. At the two highest doses, RMSSD, a common HRV measure, fell below placebo levels in the hours after the injection.",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1097/SHK.0000000000000276",
+      "evidence_type": "randomized placebo-controlled laboratory experiment",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'Healthy human volunteers (n=25) were randomized to receive placebo ... or endotoxin ... administered intravenously'; temperature threshold 0.25 ng/kg, 'TNF-α and IL-6 were significantly responsive at ... 0.5ng/kg along with elevations in circulating leukocytes and heart rate'; 'Only the groups receiving endotoxin doses of 1 or 2 ng/kg showed post-exposure decreases in RMSSD that were significantly lower than placebo ... from 1 to 6 hours after exposure'. Rises occurred above dose thresholds, not at every dose; the article does not state this. Very small groups per dose. Laboratory inflammation model, stated in the text."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-REC-068",
+      "claim": "Among 32 people with COVID-19, 26 showed changes in heart rate, daily steps or sleep time. In 22 of the 25 with symptom dates, the change appeared at or before the first symptoms. The median rise in resting heart rate at onset was 7 beats per minute, with a broad range.",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1038/s41551-020-00640-6",
+      "evidence_type": "retrospective observational (smartwatch data)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: '26 of them (81%) had alterations in their heart rate, number of daily steps or time asleep. Of the 25 cases ... 22 were detected before (or at) symptom onset'. Results: 'The median heart rate increase in the first period of onset was 7 beats per minute, with a broad range'. Same figures as VILO-REC-003. Small retrospective sample of Fitbit users (device not named in the article)."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-REC-068",
+      "claim": "In the earlier smartwatch study, healthy participants had alarms too.",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1038/s41551-020-00640-6",
+      "evidence_type": "retrospective observational (smartwatch data)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'The healthy individuals also had alarms ... although the alarm durations and peaks were generally shorter and smaller'; authors note alarms are expected by statistical chance."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-REC-068",
+      "claim": "In 73 ring wearers with COVID-19 confirmed by a laboratory test, the largest shift in heart rate and breathing rate came on or before symptom onset in 65% of the cases with a symptom date. On average it came 2.75 days before the person sought a test, and symptoms began 1.98 days before the test. By our arithmetic, that puts the average shift less than a day ahead of symptoms.",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1038/s41598-022-07314-0",
+      "evidence_type": "prospective observational cohort (smart ring data plus surveys)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'SX occurred a mean of 1.98 days earlier than DX, whereas PX occurred a mean of 2.75 days earlier than DX. PX occurred on or before SX and DX in most cases (65% and 80%, respectively)'; PX = 'date of maximal change from average over the 21-day DX region'. 2.75 - 1.98 = 0.77 days (my arithmetic, labelled). Fig. 3 legend: PX is the average location of statistical deviations in heart rate and respiratory rate; 'SX (n = 67) relies on report, and so is missing in some cases when PX (n = 73) is present', so the 65% is taken to be of the 67 cases with a symptom date (the paper does not state the denominator in that sentence). PX is defined in hindsight within a window around diagnosis, so it is not a real-time detection time. Some authors hold related patent applications; one received loaned rings from the maker."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-REC-068",
+      "claim": "In the ring study, removing any single signal made the model worse.",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1038/s41598-022-07314-0",
+      "evidence_type": "prospective observational cohort (smart ring data plus surveys)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'Removing any one data stream reduced performance (Fig. 2 D)'. The follow-on sentence about several signals shifting together is labelled as our reading."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-REC-068",
+      "claim": "In 14 female college athletes who wore a wrist band, resting heart rate and breathing rate were higher and HRV was lower on the day before a positive COVID-19 test. The band's recovery score was significantly lower only on the day of the positive test.",
+      "source_id": "S7",
+      "url": "https://doi.org/10.1177/19417381231183709",
+      "evidence_type": "cohort study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY. Abstract: N = 14 NCAA Division I female athletes; 'RHR (P < 0.01) and RR increased (P < 0.01), while HRV decreased (P < 0.05) on day -1'; 'Differences were noted in all variables on the day of the positive COVID-19 result: decreased HRV and recovery scores (P < 0.01)'. The abstract reports recovery-score differences only for the test day; 'only' is my reading of that, and the full text may report more. Breathing rate was also higher on day -3. Timing is relative to the test, stated in the article."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-REC-068",
+      "claim": "In 2,745 tracker users with COVID-19 confirmed by a PCR test, a model using nightly breathing rate, heart rate and HRV was tuned to wrongly flag one healthy day in ten. It then caught 21% of cases on the day before symptoms and 31% on the day symptoms began. All of the authors worked for the device maker.",
+      "source_id": "S8",
+      "url": "https://doi.org/10.1038/s41746-020-00363-7",
+      "evidence_type": "observational (wearable data plus survey)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'With 90% specificity, the classifier can detect 43% of cases on day D+1. The classifier can detect 31% of cases on day D0, and 21% of cases on day D-1'; 2745 subjects, PCR; 'All authors are employed by Fitbit Inc.' Model inputs were respiration rate, heart rate, RMSSD and entropy. 'One healthy day in ten' is my rendering of 90% specificity; negative days were the same users' days -21 to -8. Consistent with VILO-HRV-051, which quotes the 95%-specificity figure from the same paper."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-REC-068",
+      "claim": "In waking measurements from 28,175 app users, RMSSD was 10% lower during sickness and 12% lower after high alcohol intake.",
+      "source_id": "S9",
+      "url": "https://doi.org/10.3390/s21237932",
+      "evidence_type": "observational, longitudinal (app data)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'rMSSD reduced by 10% when sick'; 'reduced by 12% after high alcohol intake'; 28,175 users; measurements 'upon waking'. Sickness and alcohol were self-reported tags. Consistent with VILO-HRV-038. One author develops the app."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-REC-068",
+      "claim": "One user wrote that low HRV \"is often a precursor to getting sick for me.\" Another replied that their resting heart rate rose by almost 20 bpm and their HRV fell for weeks, with no illness following.",
+      "source_id": "S10",
+      "url": "https://www.trainerroad.com/forum/t/hrv-illness-level-low-but-not-sick/97399",
+      "evidence_type": "community anecdote (not evidence)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Anecdote only, labelled as such. Raw page: 'Red Low HRV is often a precursor to getting sick for me.' (JoeX, 2024-10-20); 'Resting HR jumped almost 20 bpm and HRV tanked. Lasted weeks. Never figured out why. Never got “sick”.' (Lorichka6)."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-REC-068",
+      "claim": "For flu, the CDC lists difficulty breathing or shortness of breath, persistent pain or pressure in the chest or abdomen, persistent dizziness or confusion, and a fever or cough that improves and then returns or worsens. It says to get medical care right away for these, and to consult a medical provider about any other severe or concerning symptom.",
+      "source_id": "S11",
+      "url": "https://www.cdc.gov/flu/signs-symptoms/index.html",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "WebFetch quotes (adult list): 'Difficulty breathing or shortness of breath', 'Persistent pain or pressure in the chest or abdomen', 'Persistent dizziness, confusion, inability to arouse', 'Fever or cough that improve but then return or worsen'; 'People experiencing these warning signs should obtain medical care right away'; 'Please consult your medical provider for any other symptom that is severe or concerning.' The article gives four of the nine adult signs. Checked through the fetch tool's quotes only, not raw HTML."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-REC-021",
+    "VILO-REC-003",
+    "VILO-HRV-038",
+    "VILO-REC-048"
+  ],
+  "parent_article_id": null,
+  "sibling_article_ids": [
+    "VILO-REC-003",
+    "VILO-REC-021",
+    "VILO-HRV-051",
+    "VILO-REC-048"
+  ],
+  "internal_links": [
+    {
+      "slug": "what-is-a-readiness-score",
+      "url": "/blog/what-is-a-readiness-score/",
+      "anchor": "what a readiness score is",
+      "placement": "body and Keep reading",
+      "target_status": "SCHEDULED 2026-12-18 (earlier than this article)"
+    },
+    {
+      "slug": "why-does-my-hrv-change-every-day",
+      "url": "/blog/why-does-my-hrv-change-every-day/",
+      "anchor": "why HRV is different every day",
+      "placement": "body and Keep reading",
+      "target_status": "SCHEDULED 2027-01-12 (earlier than this article)"
+    },
+    {
+      "slug": "why-is-my-recovery-score-low-after-good-sleep",
+      "url": "/blog/why-is-my-recovery-score-low-after-good-sleep/",
+      "anchor": "why a recovery score is low after good sleep",
+      "placement": "body and Keep reading",
+      "target_status": "PUBLISHED 2026-10-22"
+    },
+    {
+      "slug": "should-you-train-with-a-low-recovery-score",
+      "url": "/blog/should-you-train-with-a-low-recovery-score/",
+      "anchor": "whether to work out when your recovery score is low",
+      "placement": "body and Keep reading",
+      "target_status": "SCHEDULED 2027-01-27 (earlier than this article)"
+    }
+  ],
+  "faq": [
+    {
+      "question": "How many days before symptoms can a wearable show a change?",
+      "answer": "It varies, and sometimes there is no early change. In one smartwatch study, alerts came a median of three days before COVID-19 symptoms. In a smart ring study, the largest shift in heart rate and breathing rate came on or before symptom onset in 65% of cases. A model built on tracker data caught only 21% of cases on the day before symptoms."
+    },
+    {
+      "question": "Can my wearable tell me I have the flu or COVID-19?",
+      "answer": "No. Wearables measure signals such as heart rate, HRV and skin temperature, and those shift with alcohol, stress, travel and training as well as with infection. A wearable cannot detect or rule out an infection. Testing and a clinician's assessment do that."
+    },
+    {
+      "question": "My recovery score dropped but I never got sick. Why?",
+      "answer": "That is common. Stress, alcohol and travel triggered alerts in a smartwatch study, and healthy participants in an earlier study had alarms too. In app data, HRV fell by a similar amount after high alcohol intake as during sickness. If your numbers stay away from your usual for no clear reason, or you have symptoms, talk to a clinician."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "self_assessed": true,
+    "note": "Writer's self-assessment, not a review. A human must verify the ledger.",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure re-checked against the papers' own text (full-text XML for 8 papers, abstract for 1). Our arithmetic and our readings are labelled in the text. The denominator of the 65% in the ring study is inferred from a figure legend and flagged."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "No study tests a consumer recovery score as an early illness signal except one 14-person cohort read as an abstract. Evidence is mostly observational COVID-19 wearable studies with self-reported symptom dates, small samples for flu and colds, and one laboratory endotoxin experiment. Two CDC pages were read through the fetch tool only."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers why the dip can come first and whether it means illness, inside the opening box."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Sets early-detection results next to their miss rates and false alarms, and separates recovery-score evidence from heart-rate evidence. Overlaps one paragraph of VILO-REC-003 by design and links to it."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Short answer box, descriptive headings, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Short sections and lists; terms defined on first use. The studies list is dense."
+      }
+    },
+    "total": 87,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "evidence_check_notes": "All 11 sources opened on 2026-12-17. Eight papers read as full-text XML from PMC and figures matched by text search; Rentería 2024 read as abstract only and marked so in the text. The forum thread was fetched as raw HTML. The two CDC pages were opened with WebFetch and its verbatim quotes used; cdc.gov refused a direct download, so the wording was not checked in the page source. reddit.com returned 403 on one attempt and was not used. The Doherty 2025 review of composite scores cited by sibling articles could not be opened (HTTP 405), so it is not cited here and the statement that most recovery scores rest on HRV and resting heart rate is carried by an internal link only.",
+    "safety_check_notes": "States that a low score cannot detect or rule out an infection and that a normal score does not mean a person is well or not contagious. Observational results are described as associations or model results with their miss rates. No medication or supplement advice. CDC guidance cited for staying home and for emergency warning signs. No Vilo product claims. No device brand is named in the body; study devices are described generically.",
+    "body_word_count": 1069,
+    "reviewer_priorities": [
+      "C3 and C15: the CDC stay-home and warning-sign wording was taken from the fetch tool's quotes, because cdc.gov refused a direct download; confirm it against the live pages.",
+      "C11: the recovery-score finding in 14 athletes was read as an abstract only; 'only on the day of the positive test' is our reading of what the abstract lists."
+    ]
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-02-26",
+  "content_hash": "eb0eb4800c764305ee8db9cb0337533848e38339e57e4cc299af1b9c12b0ec9c",
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-17",
+      "reason": "Initial draft",
+      "sources_added": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
+      ],
+      "sources_removed": [],
+      "reviewer": null,
+      "approval_status": "DRAFT_READY"
+    }
+  ],
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "cover_image": "/images/blog/why-does-recovery-drop-before-getting-sick.jpg"
+}

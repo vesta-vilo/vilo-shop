@@ -1,0 +1,498 @@
+{
+  "article_id": "VILO-SLP-069",
+  "title": "Can You Catch Up on Sleep on Weekends?",
+  "slug": "can-you-catch-up-on-sleep",
+  "meta_title": "Can You Catch Up on Sleep on Weekends? The Evidence",
+  "meta_description": "Partly. Extra weekend sleep clears sleepiness after a short week, but lab studies show attention and metabolism do not fully recover. What the evidence says.",
+  "category": "sleep",
+  "pillar": "sleep",
+  "cluster": "Sleep Duration",
+  "format": "evidence-brief",
+  "primary_query": "Can You Catch Up on Sleep on Weekends?",
+  "secondary_queries": [
+    "can you make up for lost sleep",
+    "how long does it take to recover from sleep debt",
+    "is sleeping in on weekends bad for you",
+    "does weekend catch-up sleep work",
+    "can you repay sleep debt"
+  ],
+  "research_brief": "src/blog/_drafts/can-you-catch-up-on-sleep/brief.md",
+  "body_markdown": "src/blog/_drafts/can-you-catch-up-on-sleep/article.md",
+  "source_ids": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+  ],
+  "sources": [
+    {
+      "id": "1",
+      "title": "Effects of recovery sleep after one work week of mild sleep restriction on interleukin-6 and cortisol secretion and daytime sleepiness and performance",
+      "authors": "Pejovic S, Basta M, Vgontzas AN, Kritikou I, Shaffer ML, Tsaoussoglou M, Stiffler D, Stefanakis Z, Bixler EO, Chrousos GP",
+      "year": 2013,
+      "journal": "American Journal of Physiology: Endocrinology and Metabolism",
+      "citation": "2013;305(7):E890-E896",
+      "url": "https://doi.org/10.1152/ajpendo.00301.2013",
+      "evidence_type": "experimental (within-subject laboratory study, no control group)",
+      "sample_size": "30",
+      "access": "abstract as raw text (PubMed PMID 23941878); PMC page PMC3798707 opened through a summarizing fetch tool for sex split and limitations; PMC XML was rate-limited"
+    },
+    {
+      "id": "2",
+      "title": "Neurobehavioral dynamics following chronic sleep restriction: dose-response effects of one night for recovery",
+      "authors": "Banks S, Van Dongen HPA, Maislin G, Dinges DF",
+      "year": 2010,
+      "journal": "Sleep",
+      "citation": "2010;33(8):1013-1026",
+      "url": "https://doi.org/10.1093/sleep/33.8.1013",
+      "evidence_type": "RCT (randomized laboratory experiment)",
+      "sample_size": "159 (142 restricted, 17 control)",
+      "access": "abstract only (PubMed PMID 20815182; publisher does not allow PMC XML download)"
+    },
+    {
+      "id": "3",
+      "title": "Ad libitum weekend recovery sleep fails to prevent metabolic dysregulation during a repeating pattern of insufficient sleep and weekend recovery sleep",
+      "authors": "Depner CM, Melanson EL, Eckel RH, Snell-Bergeon JK, Perreault L, Bergman BC, Higgins JA, Guerin MK, Stothard ER, Morton SJ, Wright KP Jr",
+      "year": 2019,
+      "journal": "Current Biology",
+      "citation": "2019;29(6):957-967",
+      "url": "https://doi.org/10.1016/j.cub.2019.01.069",
+      "evidence_type": "RCT (randomized laboratory experiment)",
+      "sample_size": "36 (control 8, restriction 14, weekend recovery 14)",
+      "access": "full text (author manuscript, PMC XML PMC12798825 via NCBI E-utilities; results and methods read)"
+    },
+    {
+      "id": "4",
+      "title": "Sleep duration and mortality - Does weekend sleep matter?",
+      "authors": "Akerstedt T, Ghilotti F, Grotta A, Zhao H, Adami HO, Trolle-Lagerros Y, Bellocco R",
+      "year": 2019,
+      "journal": "Journal of Sleep Research",
+      "citation": "2019;28(1):e12712",
+      "url": "https://doi.org/10.1111/jsr.12712",
+      "evidence_type": "cohort",
+      "sample_size": "38,015 analyzed; 3,234 deaths",
+      "access": "full text (PMC XML PMC7003477)"
+    },
+    {
+      "id": "5",
+      "title": "Device-measured weekend catch-up sleep, mortality, and cardiovascular disease incidence in adults",
+      "authors": "Chaput JP, Biswas RK, Ahmadi M, Cistulli PA, Rajaratnam SMW, Hamer M, Stamatakis E",
+      "year": 2024,
+      "journal": "Sleep",
+      "citation": "2024;47(11):zsae135",
+      "url": "https://doi.org/10.1093/sleep/zsae135",
+      "evidence_type": "cohort",
+      "sample_size": "73,513 (mortality); 70,518 (CVD)",
+      "access": "abstract only (PubMed PMID 38895883)"
+    },
+    {
+      "id": "6",
+      "title": "The importance of sleep regularity: a consensus statement of the National Sleep Foundation sleep timing and variability panel",
+      "authors": "Sletten TL, Weaver MD, Foster RG, Gozal D, Klerman EB, Rajaratnam SMW, Roenneberg T, Takahashi JS, Turek FW, Vitiello MV, Young MW, Czeisler CA",
+      "year": 2023,
+      "journal": "Sleep Health",
+      "citation": "2023;9(6):801-820",
+      "url": "https://doi.org/10.1016/j.sleh.2023.07.016",
+      "evidence_type": "guideline (consensus statement)",
+      "sample_size": "63 publications reviewed",
+      "access": "abstract only (PubMed PMID 37684151; journal page returned 403)"
+    },
+    {
+      "id": "7",
+      "title": "Patterns of performance degradation and restoration during sleep restriction and subsequent recovery: a sleep dose-response study",
+      "authors": "Belenky G, Wesensten NJ, Thorne DR, Thomas ML, Sing HC, Redmond DP, Russo MB, Balkin TJ",
+      "year": 2003,
+      "journal": "Journal of Sleep Research",
+      "citation": "2003;12(1):1-12",
+      "url": "https://doi.org/10.1046/j.1365-2869.2003.00337.x",
+      "evidence_type": "experimental (laboratory dose-response study)",
+      "sample_size": "66",
+      "access": "abstract only (PubMed PMID 12603781)"
+    },
+    {
+      "id": "8",
+      "title": "Estimating individual optimal sleep duration and potential sleep debt",
+      "authors": "Kitamura S, Katayose Y, Nakazaki K, Motomura Y, Oba K, Katsunuma R, Terasawa Y, Enomoto M, Moriguchi Y, Hida A, Mishima K",
+      "year": 2016,
+      "journal": "Scientific Reports",
+      "citation": "2016;6:35812",
+      "url": "https://doi.org/10.1038/srep35812",
+      "evidence_type": "experimental (laboratory sleep-extension study)",
+      "sample_size": "15",
+      "access": "full text (PMC XML PMC5075948)"
+    },
+    {
+      "id": "9",
+      "title": "Two nights of recovery sleep reverses the effects of short-term sleep restriction on diabetes risk",
+      "authors": "Broussard JL, Wroblewski K, Kilkus JM, Tasali E",
+      "year": 2016,
+      "journal": "Diabetes Care",
+      "citation": "2016;39(3):e40-e41",
+      "url": "https://doi.org/10.2337/dc15-2214",
+      "evidence_type": "RCT (randomized crossover laboratory experiment, research letter)",
+      "sample_size": "19",
+      "access": "full text (PMC XML PMC4764036)"
+    },
+    {
+      "id": "10",
+      "title": "Acute sleep rebound following sleep restriction is associated with reduced mortality risk",
+      "authors": "Li X, Zhang M, Li Z, Zhang S, Bertisch SM, Huang T, Rutter MK, Redline S",
+      "year": 2026,
+      "journal": "Nature Communications",
+      "citation": "2026;17(1):3820",
+      "url": "https://doi.org/10.1038/s41467-026-72461-1",
+      "evidence_type": "cohort",
+      "sample_size": "85,618 (UK Biobank); replication 4,586 (NHANES)",
+      "access": "full text (PMC XML PMC13121452; results and limitations read, supplementary tables not read)"
+    },
+    {
+      "id": "11",
+      "title": "Sleep Deprivation and Deficiency: Healthy Sleep Habits",
+      "authors": "National Heart, Lung, and Blood Institute",
+      "year": 2022,
+      "journal": "NHLBI (NIH)",
+      "citation": "Last updated March 24, 2022",
+      "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits",
+      "evidence_type": "guideline (official guidance)",
+      "sample_size": "n/a",
+      "access": "web page opened through a fetch tool that returned the sentence as a quotation; not checked against raw page text"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-SLP-069",
+      "claim": "two long nights brought sleepiness back to baseline in a laboratory study, but attention test scores did not recover",
+      "source_id": "1",
+      "url": "https://doi.org/10.1152/ajpendo.00301.2013",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract raw text: 'Subjective and objective sleepiness increased significantly after restriction and returned to baseline after recovery. In contrast, performance deteriorated significantly after restriction and did not improve after recovery'; assessed 'after 2 nights of recovery sleep'."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-SLP-069",
+      "claim": "Thirty healthy young adults slept six hours a night for six nights, then had 10-hour recovery nights ... so was interleukin-6, a blood marker of inflammation that had risen during the short week",
+      "source_id": "1",
+      "url": "https://doi.org/10.1152/ajpendo.00301.2013",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 30 healthy young men and women; 6 restriction nights (6 h/night), 3 recovery nights (10 h/night); 24-h IL-6 'increased significantly during sleep restriction and returned to baseline after recovery sleep'. The abstract gives hours per night without saying 'time in bed', so the article says 'slept six hours a night' and '10-hour recovery nights'; reviewer may want to confirm in the methods."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-SLP-069",
+      "claim": "One research team wrote that the long-term effects of a repeated weekly cycle of restriction and recovery \"remain unknown\"",
+      "source_id": "1",
+      "url": "https://doi.org/10.1152/ajpendo.00301.2013",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract verbatim: 'The long-term effects of a repeated sleep restriction/sleep recovery weekly cycle in humans remain unknown.' Quote checked."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-SLP-069",
+      "claim": "In a study of 159 adults, 142 were held to four hours in bed for five nights, then randomly assigned one recovery night of zero to 10 hours in bed ... attention lapses, sleepiness and fatigue had not returned to baseline even after 10 hours in bed. The authors concluded that full recovery may need a longer night or several nights",
+      "source_id": "2",
+      "url": "https://doi.org/10.1093/sleep/33.8.1013",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only, raw text: N = 159, N = 142 restricted, 17 control; 5 nights of 4 h TIB; recovery doses 0, 2, 4, 6, 8, 10 h TIB; 'recovery was incomplete at the 10 h TIB (8.96 h TST) for PVT performance, KSS sleepiness, and POMS fatigue'; 'Complete recovery ... may require a longer sleep period during 1 night, and/or multiple nights of recovery sleep'."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-SLP-069",
+      "claim": "Fourteen healthy young adults were given five hours in bed on work nights and slept as much as they liked over a weekend. Their weekend sleep exceeded their baseline need by only about 1.1 hours in total, against more than 12 hours lost during the week",
+      "source_id": "3",
+      "url": "https://doi.org/10.1016/j.cub.2019.01.069",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: WR group n = 14; 5 h/night sleep opportunity; 'WR participants only slept a total of ~1.1h more than their estimated total sleep need'; 'did not repay on an hour-by-hour basis the more than 12h of sleep lost during the workweek'. The 1.1 h covers Friday to Sunday nights."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-SLP-069",
+      "claim": "They woke more than three hours later than usual on both weekend mornings, and their body clocks were delayed when short sleep resumed",
+      "source_id": "3",
+      "url": "https://doi.org/10.1016/j.cub.2019.01.069",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: self-selected waketimes '~3.9 ± 0.3h and ~3.5 ± 0.2h later' on Saturday and Sunday versus baseline; abstract: 'during recurrent insufficient sleep following the weekend, the circadian phase was delayed'."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-SLP-069",
+      "claim": "In the days after the weekend, they ate more after dinner, gained weight, and their insulin sensitivity was 9% to 27% below baseline",
+      "source_id": "3",
+      "url": "https://doi.org/10.1016/j.cub.2019.01.069",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 'after-dinner energy intake and body weight increased versus baseline'; 'whole-body, hepatic, and muscle insulin sensitivity decreased ~9%-27% during recurrent insufficient sleep versus baseline'. Comparisons are with each participant's own baseline. Same figure as sibling VILO-CIR-046."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-SLP-069",
+      "claim": "A Swedish cohort asked 38,015 adults how long they slept on workdays and on days off, then tracked deaths for 13 years. Among people under 65, sleeping five hours or less on both was associated with a 65% higher mortality rate than sleeping six or seven hours throughout (hazard ratio 1.65, 95% confidence interval 1.22 to 2.23)",
+      "source_id": "4",
+      "url": "https://doi.org/10.1111/jsr.12712",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 43,880 returned questionnaires, final cohort 38,015; follow-up 1 Oct 1997 to 31 Dec 2010; HR 1.65 (1.22-2.23) for short-short versus 'consistently sleeping 6 or 7 hr per night', age under 65."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-SLP-069",
+      "claim": "Short weekday sleepers who slept longer on days off did not differ from the reference group. That group was small (1,438 people, 85 deaths), sleep was self-reported once, and the authors call their compensation explanation speculative",
+      "source_id": "4",
+      "url": "https://doi.org/10.1111/jsr.12712",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'The mortality rate of individuals with short sleep during weekdays, but medium or long sleep over weekends (SML), did not differ from the reference group rate' (no HR given in text; figure not read). Table 1: SML N = 1,438, deaths 85 (whole cohort, all ages). 'This interpretation ... is speculative, however.' In the multiple-imputation sensitivity analysis the SML group aged 65 and over had HR 1.38 (1.00-1.89); the article reports only the under-65 result and does not mention this."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-SLP-069",
+      "claim": "A UK study measured sleep with wrist sensors in 73,513 adults and followed them for an average of eight years. Weekend catch-up sleep was not associated with mortality (two hours or more: hazard ratio 1.17, 0.97 to 1.41) or with cardiovascular disease (1.05, 0.94 to 1.18), including among people sleeping under six hours on weekdays",
+      "source_id": "5",
+      "url": "https://doi.org/10.1093/sleep/zsae135",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only, raw text: 73,513 (mortality), 70,518 (CVD); mean follow-up 8.0 (SD 0.9) years; HRs as stated; 'analyses restricted to adults sleeping less than 6 hours on weekdays at baseline were in agreement'. The abstract attaches the CVD HR to the same 2-hours-or-more group by context."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-SLP-069",
+      "claim": "An expert panel concluded that catch-up sleep may be beneficial when weeknight sleep falls short ... A National Sleep Foundation panel that reviewed 63 publications agreed that catch-up sleep on days off may be beneficial when workday sleep is insufficient, and also that consistent sleep timing is important for health",
+      "source_id": "6",
+      "url": "https://doi.org/10.1016/j.sleh.2023.07.016",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: '63 full text publications'; 'Consistency of sleep onset and offset timing is important for health, safety, and performance. Nonetheless, when insufficient sleep is obtained during the week/work days, weekend/non-work day catch-up sleep may be beneficial.' Consistent with sibling VILO-SLP-018."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-SLP-069",
+      "claim": "66 volunteers spent seven days on three, five, seven or nine hours in bed, then had three days of eight hours. Reaction speed in the five- and seven-hour groups stayed at its reduced level through all three recovery days, \"with no evidence of recovery\"",
+      "source_id": "7",
+      "url": "https://doi.org/10.1046/j.1365-2869.2003.00337.x",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only, raw text: 'Sixty-six normal volunteers'; 3, 5, 7 or 9 h TIB for 7 days, then 3 days of 8 h TIB; 'PVT speed in the 7- and 5-h groups (and lapses in the 5-h group) remained at the stable, but reduced levels ... with no evidence of recovery'. Quote checked. The next two sentences in the article are its own reading."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-SLP-069",
+      "claim": "Fifteen healthy young men who averaged 7.4 hours of sleep at home were given 12 hours in bed for nine nights. On the first night they slept 10.6 hours. Their sleep then shortened and levelled off from the fourth night, at an estimated need of 8.4 hours",
+      "source_id": "8",
+      "url": "https://doi.org/10.1038/srep35812",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 15 healthy young men; HSD 7.37 h; E1 TST 10.59 h; 'no significant differences in TST between each of E4-E8 and E9'; 'reached standard OSD levels at E4'; OSD 8.41 h (asymptote of a fitted curve)."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-SLP-069",
+      "claim": "The authors calculated an average debt of about one hour a night and wrote that it \"takes four days to recover\"",
+      "source_id": "8",
+      "url": "https://doi.org/10.1038/srep35812",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: mean PSD 1.04 h (95% CI 0.57-1.58). Abstract verbatim: 'only 1 h of PSD takes four days to recover to their optimal level'. Quote checked."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-SLP-069",
+      "claim": "In the 12-hour study, the size of the first-night rebound tracked each person's estimated debt",
+      "source_id": "8",
+      "url": "https://doi.org/10.1038/srep35812",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'significant correlation between the TST rebound at E1 and PSD (r = 0.769, p = 0.001)'. The inference that a steady weekend surplus on a tracker signals short weeknights is the article's own and is worded as 'a reasonable sign'."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-SLP-069",
+      "claim": "In 19 lean, healthy young men, four nights of 4.5 hours in bed lowered insulin sensitivity (how well the body responds to insulin) by 23%. Two recovery nights averaging 9.7 hours of sleep brought a combined marker of diabetes risk back to the level seen after normal sleep",
+      "source_id": "9",
+      "url": "https://doi.org/10.2337/dc15-2214",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'Nineteen healthy young lean men'; 4.5 h in bed for 4 nights; 'Insulin sensitivity was reduced by 23%'; recovery sleep 9.7 ± 0.2 h; disposition index 'reverted back to normal sleep levels after recovery sleep'. Insulin sensitivity itself is reported as 'improved', so the article states full return only for the disposition index."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-SLP-069",
+      "claim": "A 2026 analysis of 85,618 UK Biobank participants ... Severe restriction that was not followed by a longer night was associated with higher mortality (hazard ratio 1.42, 1.24 to 1.63). When a longer night followed, the association was not statistically significant (1.13, 0.95 to 1.36). Sleep was recorded for three to seven days",
+      "source_id": "10",
+      "url": "https://doi.org/10.1038/s41467-026-72461-1",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: HR 1.42 (1.24-1.63) severe SR without rebound; 1.13 (0.95-1.36) severe SR with rebound, 'point estimates were above 1.0'; restriction nights defined as at least 2.5 h below individual sleep need; 'accelerometer measurement period of 3-7 days'. The paper's title says 'reduced mortality risk'; the article reports the numbers and does not repeat that framing. Milder restriction: 1.15 (1.01-1.31) without rebound, 1.12 (0.98-1.28) with."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-SLP-069",
+      "claim": "The National Heart, Lung, and Blood Institute advises keeping the same schedule on weeknights and weekends and limiting the difference \"to no more than about an hour\"",
+      "source_id": "11",
+      "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Fetch tool returned: 'Try to keep the same sleep schedule on weeknights and weekends. Limit the difference to no more than about an hour.' Not checked against raw page text; reviewer should confirm on the page."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-CIR-046",
+    "VILO-SLP-036",
+    "VILO-SLP-018",
+    "VILO-SLP-010"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-CIR-046",
+      "href": "/blog/what-is-social-jet-lag/",
+      "anchor": "social jet lag",
+      "placement": "body and Keep reading",
+      "relation": "related (timing shift caused by sleeping in); scheduled 2027-01-24"
+    },
+    {
+      "article_id": "VILO-SLP-036",
+      "href": "/blog/how-much-sleep-do-adults-need/",
+      "anchor": "how much sleep adults need",
+      "placement": "body and Keep reading",
+      "relation": "sibling (same cluster); scheduled 2027-01-09"
+    },
+    {
+      "article_id": "VILO-SLP-018",
+      "href": "/blog/sleep-regularity-and-health/",
+      "anchor": "how sleep regularity relates to health",
+      "placement": "body and Keep reading",
+      "relation": "sibling; published"
+    },
+    {
+      "article_id": "VILO-SLP-010",
+      "href": "/blog/how-to-build-a-consistent-sleep-schedule/",
+      "anchor": "How Can You Build a More Consistent Sleep Schedule?",
+      "placement": "Keep reading",
+      "relation": "sibling (action lab); published"
+    }
+  ],
+  "parent_article_id": null,
+  "sibling_article_ids": [
+    "VILO-SLP-036",
+    "VILO-SLP-018",
+    "VILO-SLP-010"
+  ],
+  "faq": [
+    {
+      "question": "How long does it take to recover from sleep debt?",
+      "answer": "Longer than one night. After five nights of four hours in bed, a single 10-hour recovery night did not return attention or sleepiness to baseline. In healthy young men carrying about one hour of nightly sleep debt, sleep duration took four nights of extended time in bed to settle at its stable level."
+    },
+    {
+      "question": "Is sleeping in on weekends bad for you?",
+      "answer": "It has not been shown to be harmful. A UK study of 73,513 adults found no association between weekend catch-up sleep and mortality or cardiovascular disease. Sleeping in does shift sleep timing, and in one experiment the body clock was delayed after a catch-up weekend. US guidance suggests keeping weekend and weeknight schedules within about an hour."
+    },
+    {
+      "question": "Does catch-up sleep undo the health effects of a short week?",
+      "answer": "For a single short week, partly. Two long nights restored a marker of diabetes risk in one small study of young men, and brought an inflammation marker back to baseline in another. When short weeks repeated, weekend recovery sleep did not prevent lower insulin sensitivity or weight gain. Long-term effects are unknown."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessed by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure and quotation re-checked against raw abstract text or PMC XML, except the NHLBI sentence and the sex split of source 1, which came through a summarizing fetch tool. Four of eleven sources were available as abstract only."
+      },
+      "evidence_quality": {
+        "score": 17,
+        "max": 20,
+        "note": "Five laboratory experiments (three randomized), three prospective cohorts, one consensus statement, one official guidance page. Experiments are small and short; cohorts are observational and disagree. The article says so."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "'Partly' is the first word of the answer; covers recovery time, whether sleeping in is harmful, and what to do after a short week."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Separates sleepiness from performance recovery and sets the conflicting cohort results side by side, including a 2026 analysis; search summaries seen did not."
+      },
+      "geo_answer_clarity": {
+        "score": 13,
+        "max": 15,
+        "note": "Short answer block, descriptive headings, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 8,
+        "max": 10,
+        "note": "The cohort list is dense with hazard ratios; terms defined on first use."
+      }
+    },
+    "total": 86,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "Self-check only. All eleven sources opened: five read in full text (3, 4, 8, 9, 10), one as abstract plus a summarized PMC page (1), four as abstract only (2, 5, 6, 7), one official web page through a summarizing tool (11). No community sources used: reddit.com was blocked and no other forum thread was opened.",
+    "safety_check": "pass",
+    "safety_check_note": "Associations are written as associations; laboratory findings are attributed to small, short studies; no diagnosis from wearable data; no medication or supplement advice; no Vilo product capability claimed and no competitor device named; clinician referral included. The one piece of advice beyond the sources (earlier bedtime over later wake time) is labeled as an inference.",
+    "word_count": 1192,
+    "word_count_note": "Body from the short answer to the end of 'What this means in practice'; excludes title, dek, FAQ and references. Range for evidence-brief: 800-1,200.",
+    "known_gaps": [
+      "Four sources read as abstract only (2, 5, 6, 7).",
+      "The NHLBI quotation [11] and details of [1] beyond its abstract were not checked against raw page text.",
+      "The Swedish cohort's hazard ratio for the short-weekday/longer-weekend group is in a figure that was not read; the article states only that it did not differ from the reference.",
+      "A sensitivity analysis in [4] found a marginal association in that group at age 65 and over (HR 1.38, 1.00-1.89); the article does not mention it.",
+      "No community sources could be read.",
+      "No search volume or difficulty data."
+    ],
+    "reviewer_priorities": [
+      "C17: the 2026 Nature Communications paper is titled as showing 'reduced mortality risk' with rebound; the article reports it as a non-significant association (HR 1.13, 0.95-1.36) next to a significant one without rebound (1.42). Check that this reading is fair.",
+      "C9: the Swedish short-weekday/longer-weekend result rests on 85 deaths, and a sensitivity analysis in older adults points the other way; decide whether the article should say so."
+    ],
+    "qa_pass": "2026-12-17: figures and quotations for C1-C17 checked against raw abstract text (NCBI E-utilities) or PMC XML; C18 checked only through a fetch tool's quotation. Corrections made after the check: Depner wake-time wording, Li exposure definition, study-length wording in the limitations."
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-02-28",
+  "content_hash": "7940c84c4f2b92920b058eb8e66dab8e4bbed1a49409f5375cb105bb08065026",
+  "versions": [],
+  "cover_image": "/images/blog/can-you-catch-up-on-sleep.jpg"
+}

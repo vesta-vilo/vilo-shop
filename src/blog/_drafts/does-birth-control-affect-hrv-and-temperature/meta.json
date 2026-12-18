@@ -1,0 +1,541 @@
+{
+  "article_id": "VILO-WH-064",
+  "title": "Why Did My Temperature and HRV Change After Starting Birth Control?",
+  "slug": "does-birth-control-affect-hrv-and-temperature",
+  "meta_title": "Birth Control, HRV and Temperature Changes",
+  "meta_description": "Hormonal birth control replaces the monthly hormone swing, so temperature and HRV curves flatten. What studies show and what a wearable cannot tell you.",
+  "category": "womens-health",
+  "pillar": "womens-health",
+  "cluster": "Cycle Physiology",
+  "format": "real-world-signal",
+  "primary_query": "why did my temperature and HRV change after starting birth control",
+  "secondary_queries": [
+    "does birth control affect HRV",
+    "does the pill raise body temperature",
+    "ring temperature trend on birth control",
+    "HRV during placebo week",
+    "does hormonal IUD affect HRV",
+    "resting heart rate higher on birth control"
+  ],
+  "research_brief": "src/blog/_drafts/does-birth-control-affect-hrv-and-temperature/brief.md",
+  "body_markdown": "src/blog/_drafts/does-birth-control-affect-hrv-and-temperature/article.md",
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Ethinyl Estradiol and Norethindrone (Oral Contraceptives): MedlinePlus Drug Information",
+      "authors": "MedlinePlus, U.S. National Library of Medicine (AHFS Patient Medication Information)",
+      "year": 2025,
+      "journal": null,
+      "url": "https://medlineplus.gov/druginfo/meds/a601050.html",
+      "read_at": null,
+      "evidence_type": "official patient drug information",
+      "sample_size": null,
+      "access": "Full page read as raw HTML text (curl) and through a fetch tool. Last revised 05/15/2025."
+    },
+    {
+      "id": 2,
+      "title": "Temperature regulation in women: Effects of the menstrual cycle",
+      "authors": "Baker FC, Siboza F, Fuller A",
+      "year": 2020,
+      "journal": "Temperature",
+      "url": "https://doi.org/10.1080/23328940.2020.1735927",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7575238/",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "PMC page read through a fetch tool that returned short verbatim clauses (three passes over the contraceptive sections); raw full-text XML is not available from NCBI or Europe PMC. Abstract figure 0.3-0.7 C as recorded for VILO-WH-025."
+    },
+    {
+      "id": 3,
+      "title": "A Novel method for quantifying fluctuations in wearable derived daily cardiovascular parameters across the menstrual cycle",
+      "authors": "Jasinski SR, Presby DM, Grosicki GJ, Capodilupo ER, Lee VH",
+      "year": 2024,
+      "journal": "npj Digital Medicine",
+      "url": "https://doi.org/10.1038/s41746-024-01394-0",
+      "read_at": "PMC11666598 via NCBI E-utilities",
+      "evidence_type": "retrospective observational (company wearable data)",
+      "sample_size": "11,590 participants; 9,968 naturally cycling, 1,661 birth control pill users; 45,811 cycles",
+      "access": "Full text read as raw XML. Authors employed by WHOOP; patent filed."
+    },
+    {
+      "id": 4,
+      "title": "Sleep and 24 hour body temperatures: a comparison in young men, naturally cycling women and women taking hormonal contraceptives",
+      "authors": "Baker FC, Waner JI, Vieira EF, Taylor SR, Driver HS, Mitchell D",
+      "year": 2001,
+      "journal": "The Journal of Physiology",
+      "url": "https://doi.org/10.1111/j.1469-7793.2001.0565k.x",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2278431/",
+      "evidence_type": "cross-sectional laboratory study",
+      "sample_size": "8 women on combined pills, 8 naturally cycling women, 8 men",
+      "access": "Abstract read as raw text. Table 3 values and methods read on the PMC page through a fetch tool, twice, with matching results; raw XML not available (scanned article)."
+    },
+    {
+      "id": 5,
+      "title": "Reflex control of cutaneous vasoconstrictor system is reset by exogenous female reproductive hormones",
+      "authors": "Charkoudian N, Johnson JM",
+      "year": 1999,
+      "journal": "Journal of Applied Physiology",
+      "url": "https://doi.org/10.1152/jappl.1999.87.1.381",
+      "read_at": "PubMed 10409598 via NCBI E-utilities",
+      "evidence_type": "within-person laboratory experiment",
+      "sample_size": "8 women",
+      "access": "Abstract only (raw text)."
+    },
+    {
+      "id": 6,
+      "title": "Menstrual cycle phases and dosage of synthetic hormonal contraceptives influence diurnal rhythm characteristics of distal skin temperature",
+      "authors": "Dittmar M, Möllgaard L, Engelhard F",
+      "year": 2024,
+      "journal": "Chronobiology International",
+      "url": "https://doi.org/10.1080/07420528.2024.2342945",
+      "read_at": "PubMed 38634452 via NCBI E-utilities",
+      "evidence_type": "observational",
+      "sample_size": "41 women: 27 monophasic pill users, 14 non-users",
+      "access": "Abstract only (raw text)."
+    },
+    {
+      "id": 7,
+      "title": "Patterns of endogenous and exogenous ovarian hormone modulation on recovery metrics across the menstrual cycle",
+      "authors": "Sims ST, Ware L, Capodilupo ER",
+      "year": 2021,
+      "journal": "BMJ Open Sport & Exercise Medicine",
+      "url": "https://doi.org/10.1136/bmjsem-2021-001047",
+      "read_at": "PMC8291316 via NCBI E-utilities",
+      "evidence_type": "retrospective observational (company wearable data)",
+      "sample_size": "4,594 respondents: 3,870 natural cycle, 455 combined contraception, 269 progestin-only",
+      "access": "Full text read as raw XML. Two authors affiliated with WHOOP. Figures not viewable as text, so no values from the figures are used."
+    },
+    {
+      "id": 8,
+      "title": "Nocturnal Heart Rate Variability in Women Discordant for Hormonal Contraceptive Use",
+      "authors": "Ahokas EK, Hanstock HG, Löfberg I, Nyman M, Wenning P, Kyröläinen H, Mikkonen RS, Ihalainen JK",
+      "year": 2023,
+      "journal": "Medicine & Science in Sports & Exercise",
+      "url": "https://doi.org/10.1249/MSS.0000000000003158",
+      "read_at": "PubMed 36893303 via NCBI E-utilities",
+      "evidence_type": "prospective observational",
+      "sample_size": "42 women: 19 naturally menstruating, 11 combined, 12 progestin-only",
+      "access": "Abstract only (raw text); not open access and the repository copy returned 404. Device and contraceptive types taken from the description of this study in source 10."
+    },
+    {
+      "id": 9,
+      "title": "The effects of oral contraceptives on resting autonomic function and the autonomic response to physiological stressors: a systematic review",
+      "authors": "Pereira TJ, Bouakkar J, Johnston H, Pakosh M, Drake JD, Edgell H",
+      "year": 2023,
+      "journal": "Clinical Autonomic Research",
+      "url": "https://doi.org/10.1007/s10286-023-00996-0",
+      "read_at": "PubMed 37971640 via NCBI E-utilities",
+      "evidence_type": "systematic review",
+      "sample_size": "40 studies",
+      "access": "Abstract only (raw text)."
+    },
+    {
+      "id": 10,
+      "title": "Wearable-Derived Heart Rate Variability Across the Menstrual Cycle, Hormonal Contraceptive Use, and Reproductive Life Stages in Females: A Living Systematic Review",
+      "authors": "de Jager E, Caulfield B, Angelidi E, MacNamee B, Holden S",
+      "year": 2026,
+      "journal": "Sports Medicine",
+      "url": "https://doi.org/10.1007/s40279-025-02388-y",
+      "read_at": "PMC13198475 via NCBI E-utilities",
+      "evidence_type": "living systematic review",
+      "sample_size": "16 studies",
+      "access": "Full text read as raw XML."
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-WH-064",
+      "claim": "Combined pills work mainly by preventing ovulation [1]",
+      "source_id": 1,
+      "url": "https://medlineplus.gov/druginfo/meds/a601050.html",
+      "evidence_type": "official patient drug information",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw page text: 'Combinations of estrogen and progestin work mainly by preventing ovulation (the release of eggs from the ovaries).' The page covers ethinyl estradiol and norethindrone pills specifically; the article generalises to combined pills."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-WH-064",
+      "claim": "so the body's own estrogen and progesterone stay low [2] ... a user has low levels of her own hormones and high levels of the synthetic ones [2]",
+      "source_id": 2,
+      "url": "https://doi.org/10.1080/23328940.2020.1735927",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Fetch-tool clause: 'Women taking oral contraceptives have low endogenous hormone levels but high levels of synthetic hormones'; also 'inhibit GnRH, thus suppressing the secretion of gonadotropins'. The 'so' linking ovulation suppression to low hormones is the article's wording."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-WH-064",
+      "claim": "Resting temperature runs slightly higher on active-pill days, most likely because of the synthetic progestin [2]",
+      "source_id": 2,
+      "url": "https://doi.org/10.1080/23328940.2020.1735927",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Fetch-tool clauses: 'elevated core body temperatures while awake at rest compared with the placebo phase'; 'most likely caused by the thermogenic action of progestins'. 'Slightly' is the article's word; the review gives no figure (sources 4 and 5 give about 0.2 C in 8 women)."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-WH-064",
+      "claim": "In one large wearable dataset, pill users showed almost no monthly swing in resting heart rate or HRV [3]",
+      "source_id": 3,
+      "url": "https://doi.org/10.1038/s41746-024-01394-0",
+      "evidence_type": "retrospective observational (company wearable data)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw XML: RHR amp 0.28 bpm, RMSSD amp -0.51 ms in 1,661 pill users vs 2.73 bpm and 4.65 ms."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-WH-064",
+      "claim": "We found no study that followed people with a wearable from before starting to after",
+      "source_id": null,
+      "url": null,
+      "evidence_type": "none (editorial statement)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Statement about the search, not a sourced finding. PubMed and web searches on 2026-12-17 found none; source 10 (search to December 2025) lists no such design among its 16 studies. Absence claim: a human should confirm."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-WH-064",
+      "claim": "In a natural cycle ... resting core temperature runs 0.3°C to 0.7°C higher until the next period approaches [2]",
+      "source_id": 2,
+      "url": "https://doi.org/10.1080/23328940.2020.1735927",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract figure as verified for VILO-WH-025 and VILO-WH-045; not re-read as raw text in this session."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-WH-064",
+      "claim": "HRV tends to be lower, and resting heart rate higher, in those same weeks [3]",
+      "source_id": 3,
+      "url": "https://doi.org/10.1038/s41746-024-01394-0",
+      "evidence_type": "retrospective observational (company wearable data)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw XML: RHR max day 26, RMSSD min day 27 in naturally cycling users."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-WH-064",
+      "claim": "A combined pill typically supplies ethinyl estradiol and a progestin for 21 days, followed by a hormone-free interval [2]",
+      "source_id": 2,
+      "url": "https://doi.org/10.1080/23328940.2020.1735927",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Fetch-tool clause: 'Combined oral contraceptives typically contain ethinyl estradiol and a synthetic progestin taken for 21 days,' (clause cut off there; the hormone-free interval is standard but the rest of the sentence was not returned)."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-WH-064",
+      "claim": "Women who had taken a combined pill for at least three months were measured on active-pill days. Average 24-hour rectal temperature 37.5°C; eight naturally cycling women 37.0°C follicular and 37.4°C luteal [4]",
+      "source_id": 4,
+      "url": "https://doi.org/10.1111/j.1469-7793.2001.0565k.x",
+      "evidence_type": "cross-sectional laboratory study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Table 3 through fetch tool, two separate passes: mean 24 h 37.0 (0.3), 37.4 (0.2), 37.5 (0.2). Eight per group in final analysis. One of the eight took ethinyl estradiol with cyproterone acetate. Abstract (raw): contraceptive users 'similar to' luteal phase. Small cross-sectional comparison between different women."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-WH-064",
+      "claim": "Oral temperature averaged 36.60°C on active-pill days and 36.37°C on hormone-free days, 8 women [5]",
+      "source_id": 5,
+      "url": "https://doi.org/10.1152/jappl.1999.87.1.381",
+      "evidence_type": "within-person laboratory experiment",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract raw text: 'Waking oral temperature (T(or)) was significantly higher on high-hormone vs. low-hormone days (36.60 +/- 0.11 vs. 36.37 +/- 0.09 degrees C ...; P < 0.02)'; 'eight women in both high- and low (placebo)-progesterone/estrogen phases of oral contraceptive use'."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-WH-064",
+      "claim": "A 2020 review reports higher resting temperatures in the active phase than in the placebo phase, and notes that two studies of 24-hour temperature found no difference in the daily average or minimum [2]",
+      "source_id": 2,
+      "url": "https://doi.org/10.1080/23328940.2020.1735927",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Fetch-tool clauses: 'elevated core body temperatures while awake at rest compared with the placebo phase'; 'did not find a difference in 24-h mean or minimum body temperatures between the active and placebo phases'. The tool reported the two studies as refs 69 and 80."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-WH-064",
+      "claim": "The review attributes the rise most likely to the progestin, outweighing the cooling effect of the pill's estrogen, and adds that newer, lower-dose pills may not behave like older ones [2]",
+      "source_id": 2,
+      "url": "https://doi.org/10.1080/23328940.2020.1735927",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Fetch-tool clauses: 'most likely caused by the thermogenic action of progestins' / 'dominating the temperature-lowering effect of ethinyl estradiol'; 'their effects on core body temperature ... may differ from those of older formulations'."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-WH-064",
+      "claim": "In 27 women on monophasic pills, timing and size of the daily wrist skin temperature rhythm did not differ between pack phases; in 14 non-users both changed between follicular and luteal phases [6]",
+      "source_id": 6,
+      "url": "https://doi.org/10.1080/07420528.2024.2342945",
+      "evidence_type": "observational",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract raw text: 27 OC users, 14 non-OC users; non-users 'earlier diurnal DST maximum (acrophase, p = 0.019) and larger amplitude (p = 0.016) during the luteal phase'; 'OC users showed no differences in acrophase or amplitude between pseudoluteal and pseudofollicular phases'. This is about the 24-hour rhythm, not the night-time level a ring reports. In non-users the change appeared in 71.4%, not all."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-WH-064",
+      "claim": "A reasonable inference is that a trend that used to rise and fall becomes flatter and sits nearer the former post-ovulation level, with a possible small dip in the hormone-free week. No study has tested that with a ring.",
+      "source_id": null,
+      "url": null,
+      "evidence_type": "none (editorial statement)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Labelled in the text as inference from sources 2, 4, 5 and 6. Not a finding."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-WH-064",
+      "claim": "In 9,968 naturally cycling users, resting heart rate was 2.73 bpm higher in the final seven days than in days 2 to 8 and RMSSD 4.65 ms lower; in 1,661 pill users, 0.28 bpm and -0.51 ms [3]",
+      "source_id": 3,
+      "url": "https://doi.org/10.1038/s41746-024-01394-0",
+      "evidence_type": "retrospective observational (company wearable data)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw XML text. Two inconsistencies inside the source: Table 4 prints the naturally cycling RHR amplitude as '2.3 bpm' while the text gives 2.73 twice (and the offsets -1.36 and 1.37 sum to 2.73); the Table 4 caption says days two through five while the methods define days 2-8. Text values used, as in VILO-WH-006. Sign: for pill users RMSSD was 0.51 ms higher late in the cycle."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-WH-064",
+      "claim": "455 users of combined contraception: HRV highest at the start of the hormone-free week, dropped quickly, then rose through active weeks; resting heart rate lowest at the start of that week. 269 progestin-only pill users had a pattern closer to a natural cycle [7]",
+      "source_id": 7,
+      "url": "https://doi.org/10.1136/bmjsem-2021-001047",
+      "evidence_type": "retrospective observational (company wearable data)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw XML: 'HRV and recovery start elevated and drop off quickly during the withdrawal bleed (inactive pill week), rising through the active pill weeks'; 'Resting HR starts low during the first few days of the withdrawal bleed'; 'Progestin-only users had similar patterning as the MC'. The results section also says the progestin-only pattern was statistically distinct from natural cycles. Phases were assigned as quarters of the cycle from self-reported bleeding."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-WH-064",
+      "claim": "11 users of combined contraception, chest monitor during sleep: HRV higher and heart rate lower in the hormone-free phase than in the first active week [8]",
+      "source_id": 8,
+      "url": "https://doi.org/10.1249/MSS.0000000000003158",
+      "evidence_type": "prospective observational",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract raw text: 'In the CU group, HRV values (P = 0.014-0.038) were higher, and HR was lower (P = 0.038) in the inactive phase compared with the first week of the active phase.' Device placement (ECG electrodes under collarbone and on rib, overnight 4-h period) from source 10 Table 3. Participants were physically active women."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-WH-064",
+      "claim": "Pill users averaged 63.46 ms and naturally cycling users 59.93 ms, but the pill users were about five years younger on average [3]",
+      "source_id": 3,
+      "url": "https://doi.org/10.1038/s41746-024-01394-0",
+      "evidence_type": "retrospective observational (company wearable data)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw XML Table 1: RMSSD 59.93 (±27.05) vs 63.46 (±27.79); age 35.53 vs 30.88 years (difference 4.65)."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-WH-064",
+      "claim": "A systematic review of 40 studies comparing pill users with non-users found the HRV results inconsistent and suggested estrogen dose as one possible reason [9]",
+      "source_id": 9,
+      "url": "https://doi.org/10.1007/s10286-023-00996-0",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract raw text: 'only 40 studies met eligibility requirements'; 'more inconsistencies within the OC literature, which may be due to estrogen dosage within the OC formulation (i.e., heart rate variability)'. The 40 studies cover all autonomic outcomes, not HRV alone."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-WH-064",
+      "claim": "A 2026 review of 16 wearable studies could not pool the results because methods varied too much [10]",
+      "source_id": 10,
+      "url": "https://doi.org/10.1007/s40279-025-02388-y",
+      "evidence_type": "living systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw XML: '16 studies were included'; 'Methodological heterogeneity ... precludes meta-analysis'. Note for reviewer: this review's abstract says contraceptive users 'exhibited lower HRV'; the figure it cites from source 3 is the cycle amplitude, not the average level, so the article does not repeat that wording."
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-WH-064",
+      "claim": "MedlinePlus tells readers not to stop taking oral contraceptives without talking to their doctor [1]",
+      "source_id": 1,
+      "url": "https://medlineplus.gov/druginfo/meds/a601050.html",
+      "evidence_type": "official patient drug information",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw page text: 'Do not stop taking oral contraceptives without talking to your doctor.'"
+    },
+    {
+      "claim_id": "C22",
+      "article_id": "VILO-WH-064",
+      "claim": "Both WHOOP analyses had company employees among their authors and relied on self-reported contraceptive use [3][7]",
+      "source_id": 3,
+      "url": "https://doi.org/10.1038/s41746-024-01394-0",
+      "evidence_type": "retrospective observational (company wearable data)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Source 3 raw XML: five authors 'employed by the commercial company WHOOP Inc.'; 'we relied on self-reported data concerning menstruation status and birth control methods'. Source 7 raw XML: two of three authors affiliated with WHOOP; contraceptive type from an optional in-app survey."
+    },
+    {
+      "claim_id": "C23",
+      "article_id": "VILO-WH-064",
+      "claim": "The one study here that took blood samples included 12 users of progestin-only contraception [8]; blood hormone levels still varied across four weeks; hormonal IUDs according to a later review [10]",
+      "source_id": 8,
+      "url": "https://doi.org/10.1249/MSS.0000000000003158",
+      "evidence_type": "prospective observational",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: PU n = 12; 'Hormonal concentrations differed (P < 0.05) between MC phases in the NM and PU groups'. Source 10 Table 1: 'PU = hormonal IUD, CU = BC pill/rings'."
+    },
+    {
+      "claim_id": "C24",
+      "article_id": "VILO-WH-064",
+      "claim": "For a widely used combined pill, MedlinePlus says to call your doctor immediately or get emergency treatment for shortness of breath, leg pain, sudden chest pain, a sudden severe headache, sudden changes in vision, weakness or numbness in an arm or leg, or trouble speaking [1]",
+      "source_id": 1,
+      "url": "https://medlineplus.gov/druginfo/meds/a601050.html",
+      "evidence_type": "official patient drug information",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw page text, IMPORTANT WARNING section, list matches word for word. The page has a second list of serious symptoms (jaundice, abdominal pain, breast lump, unusual bleeding) that the article does not reproduce."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-WH-025",
+    "VILO-WH-006",
+    "VILO-HRV-038"
+  ],
+  "internal_links": [
+    {
+      "slug": "body-temperature-and-the-menstrual-cycle",
+      "article_id": "VILO-WH-025",
+      "url": "/blog/body-temperature-and-the-menstrual-cycle/",
+      "anchor": "body temperature across the menstrual cycle",
+      "status_when_drafted": "SCHEDULED 2026-12-24"
+    },
+    {
+      "slug": "how-hrv-changes-during-the-menstrual-cycle",
+      "article_id": "VILO-WH-006",
+      "url": "/blog/how-hrv-changes-during-the-menstrual-cycle/",
+      "anchor": "how HRV changes during the menstrual cycle",
+      "status_when_drafted": "PUBLISHED 2026-11-01"
+    },
+    {
+      "slug": "why-does-my-hrv-change-every-day",
+      "article_id": "VILO-HRV-038",
+      "url": "/blog/why-does-my-hrv-change-every-day/",
+      "anchor": "why HRV is different every day",
+      "status_when_drafted": "SCHEDULED 2027-01-12"
+    }
+  ],
+  "knowledge_graph": {
+    "parent": "Women's Health pillar / Cycle Physiology cluster",
+    "siblings": [
+      "VILO-WH-006",
+      "VILO-WH-025",
+      "VILO-WH-016"
+    ],
+    "later_related": [
+      "VILO-WH-084",
+      "VILO-WH-094"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Does birth control lower HRV?",
+      "answer": "It is not established. In one wearable dataset, pill users' average HRV was slightly higher than naturally cycling users', but they were also about five years younger [3]. A systematic review of 40 studies found inconsistent results [9]. The clearer finding is that the monthly swing in HRV nearly disappears on the pill [3]."
+    },
+    {
+      "question": "Why is my temperature higher on the pill?",
+      "answer": "Small lab studies found resting temperature higher on active-pill days than on hormone-free days [2][5], and close to the level seen after ovulation in a natural cycle [4]. A 2020 review attributes this most likely to the progestin in the pill [2]. A raised temperature with symptoms of illness is a reason to see a clinician."
+    },
+    {
+      "question": "Can my ring tell me whether I am ovulating on birth control?",
+      "answer": "No. Combined pills work mainly by preventing ovulation [1], and a temperature trend on hormonal contraception cannot confirm that ovulation has or has not happened. Wearable data should not be used to judge pregnancy risk or as a backup for a missed pill. Ask a clinician or pharmacist what to do after a missed pill."
+    },
+    {
+      "question": "Do hormonal IUDs and progestin-only pills change the pattern in the same way?",
+      "answer": "Possibly not. In 269 users of progestin-only pills, HRV and resting heart rate followed a pattern closer to a natural cycle [7]. In a study of 12 users of progestin-only contraception (hormonal IUDs, according to a later review [10]), blood hormone levels still varied across four weeks [8]. These groups are small, and the studies cited here did not include implants or injections."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "Agent-checked on 2026-12-17; all claims pending human verification. 10 sources: 3 read in full text as raw XML (3, 7, 10); 1 official page as raw text (1); 2 read on PMC pages through a fetch tool, with the abstract of 4 also as raw text (2, 4); 4 primary studies or reviews as abstracts only (5, 6, 8, 9). Reddit not accessible (one attempt); no forum post is used or cited.",
+  "quality_report": {
+    "label": "Self-assessment by the drafting agent; not a review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 21,
+        "max": 25,
+        "note": "Every figure re-read in raw source text or, for sources 2 and 4, in clauses and a table returned by a fetch tool. The expected look of a ring trend is labelled as inference."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "No study follows wearable users from before to after starting contraception. Temperature evidence is 8-woman lab studies from 1999-2001 on older pills; wearable HRV evidence is two company datasets and one 11-woman study read as an abstract."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Scenario and direct answer in the first 100 words, including the limit of the evidence."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Separates the loss of the monthly swing (supported) from a change in average HRV level (not established), and notes the age gap that confounds the group averages. No original data."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Short answer block, descriptive headings, defined terms, four self-contained FAQs."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; body near the top of the range."
+      }
+    },
+    "total": 86,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "QA pass 2026-12-17: figures, units and sample sizes re-read against raw XML (3, 7, 10), raw abstract text (4, 5, 6, 8, 9), raw page text (1) and fetch-tool output (2; Table 3 of 4, fetched twice with identical values). Changes made during QA: the comparison window in source 3 corrected from days 2-5 to days 2-8; '40 lab studies' changed to '40 studies comparing pill users with non-users'; the skin-temperature finding reworded to the rhythm's timing and size; the MedlinePlus warning attributed to the specific pill the page covers; the claim that implants and injections are 'barely represented' in research narrowed to the studies cited here; a Reinberg 1996 heart-rate figure dropped because its abstract and summary disagree on group sizes. Limits for a human: source 2 could only be read through a fetch tool; sources 5, 6, 8 and 9 are abstract-only; source 3 has an internal inconsistency (2.3 vs 2.73 bpm) noted in the ledger.",
+    "safety_check": "pass",
+    "safety_check_note": "No diagnosis from wearable data. States that a temperature or HRV trend cannot show whether a contraceptive is working, says nothing about ovulation or when pregnancy is possible, must not be used for that decision or as backup for a missed pill, and is not a reason to start, stop or switch a method; directs those decisions to a clinician. Urgent warning symptoms quoted from MedlinePlus; milder concerns directed to the prescriber. Group differences described as associations, with the age confound stated; the progestin mechanism attributed to the review with its hedge. No Vilo product or feature mentioned. WHOOP named only as the source of two datasets, with the conflict of interest stated; no other device named in the body.",
+    "word_count": 1058,
+    "word_count_note": "Body only, scenario through the last section before Related questions, headings excluded; FAQ, references and disclaimer excluded. Range for real-world-signal: 700-1,100."
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-02-20",
+  "content_hash": "f3f595cf8ce633920fb82e1db388fc32303cfcd4f5409f6f6ef9ce809b521141",
+  "versions": [],
+  "cover_image": "/images/blog/does-birth-control-affect-hrv-and-temperature.jpg"
+}

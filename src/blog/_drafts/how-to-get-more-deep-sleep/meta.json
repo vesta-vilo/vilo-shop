@@ -1,0 +1,535 @@
+{
+  "article_id": "VILO-DSR-066",
+  "title": "Can You Get More Deep Sleep?",
+  "slug": "how-to-get-more-deep-sleep",
+  "meta_title": "Can You Get More Deep Sleep? What Has Been Tested",
+  "meta_description": "Exercise adds a little deep sleep; late naps and caffeine take some away. What sleep-lab studies show, how to apply it, and what a wearable can track.",
+  "category": "deep-sleep-rem",
+  "pillar": "deep-sleep-rem",
+  "cluster": "Sleep Stages",
+  "format": "action-lab",
+  "primary_query": "Can You Get More Deep Sleep?",
+  "secondary_queries": [
+    "how to get more deep sleep",
+    "how to increase deep sleep",
+    "does exercise increase deep sleep",
+    "does a hot bath increase deep sleep",
+    "does caffeine reduce deep sleep",
+    "can a wearable show more deep sleep"
+  ],
+  "research_brief": "src/blog/_drafts/how-to-get-more-deep-sleep/brief.md",
+  "body_markdown": "src/blog/_drafts/how-to-get-more-deep-sleep/article.md",
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "sources": [
+    {
+      "source_id": 1,
+      "title": "The effects of physical activity on sleep: a meta-analytic review",
+      "authors": "Kredlow MA, Capozzoli MC, Hearon BA, Calkins AW, Otto MW",
+      "year": 2015,
+      "journal": "Journal of Behavioral Medicine 38(3):427-449",
+      "url": "https://doi.org/10.1007/s10865-015-9617-6",
+      "evidence_type": "meta-analysis",
+      "sample": "66 studies",
+      "access": "abstract only (PubMed via NCBI E-utilities)"
+    },
+    {
+      "source_id": 2,
+      "title": "Regulation and functional correlates of slow wave sleep",
+      "authors": "Dijk DJ",
+      "year": 2009,
+      "journal": "Journal of Clinical Sleep Medicine 5(2 Suppl):S6-S15",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2824213/",
+      "evidence_type": "narrative review",
+      "sample": null,
+      "access": "full text read (PMC page)"
+    },
+    {
+      "source_id": 3,
+      "title": "The effect of caffeine on subsequent sleep: a systematic review and meta-analysis",
+      "authors": "Gardiner C, Weakley J, Burke LM, Roach GD, Sargent C, Maniar N, Townshend A, Halson SL",
+      "year": 2023,
+      "journal": "Sleep Medicine Reviews 69:101764",
+      "url": "https://doi.org/10.1016/j.smrv.2023.101764",
+      "evidence_type": "meta-analysis",
+      "sample": "24 studies",
+      "access": "abstract only (Europe PMC)"
+    },
+    {
+      "source_id": 4,
+      "title": "Effects of evening exercise on sleep in healthy participants: a systematic review and meta-analysis",
+      "authors": "Stutz J, Eiholzer R, Spengler CM",
+      "year": 2019,
+      "journal": "Sports Medicine 49(2):269-287",
+      "url": "https://doi.org/10.1007/s40279-018-1015-0",
+      "evidence_type": "meta-analysis",
+      "sample": "23 studies",
+      "access": "abstract only (PubMed via NCBI E-utilities)"
+    },
+    {
+      "source_id": 5,
+      "title": "Exercise improves the quality of slow-wave sleep by increasing slow-wave stability",
+      "authors": "Park I, Díaz J, Matsumoto S, Iwayama K, Nabekura Y, Ogata H, Kayaba M, Aoyagi A, Yajima K, Satoh M, Tokuyama K, Vogt KE",
+      "year": 2021,
+      "journal": "Scientific Reports 11:4410",
+      "url": "https://doi.org/10.1038/s41598-021-83817-6",
+      "evidence_type": "experimental (crossover)",
+      "sample": "9 men aged 20 to 30",
+      "access": "full text read (PMC7904822 XML), including Table 2"
+    },
+    {
+      "source_id": 6,
+      "title": "The effect of alcohol on subsequent sleep in healthy adults: a systematic review and meta-analysis",
+      "authors": "Gardiner C, Weakley J, Burke LM, Roach GD, Sargent C, Maniar N, Huynh M, Miller DJ, Townshend A, Halson SL",
+      "year": 2025,
+      "journal": "Sleep Medicine Reviews 80:102030",
+      "url": "https://doi.org/10.1016/j.smrv.2024.102030",
+      "evidence_type": "meta-analysis",
+      "sample": "27 studies",
+      "access": "abstract only (Europe PMC)"
+    },
+    {
+      "source_id": 7,
+      "title": "Before-bedtime passive body heating by warm shower or bath to improve sleep: a systematic review and meta-analysis",
+      "authors": "Haghayegh S, Khoshnevis S, Smolensky MH, Diller KR, Castriotta RJ",
+      "year": 2019,
+      "journal": "Sleep Medicine Reviews 46:124-135",
+      "url": "https://doi.org/10.1016/j.smrv.2019.04.008",
+      "evidence_type": "systematic review and meta-analysis",
+      "sample": "17 studies, 13 pooled",
+      "access": "abstract only (PubMed via NCBI E-utilities)"
+    },
+    {
+      "source_id": 8,
+      "title": "Passive body heating and sleep: influence of proximity to sleep",
+      "authors": "Bunnell DE, Agnew JA, Horvath SM, Jopson L, Wills M",
+      "year": 1988,
+      "journal": "Sleep 11(2):210-219",
+      "url": "https://doi.org/10.1093/sleep/11.2.210",
+      "evidence_type": "experimental",
+      "sample": "not stated in abstract",
+      "access": "abstract only (PubMed via NCBI E-utilities)"
+    },
+    {
+      "source_id": 9,
+      "title": "Fiber and saturated fat are associated with sleep arousals and slow wave sleep",
+      "authors": "St-Onge MP, Roberts A, Shechter A, Choudhury AR",
+      "year": 2016,
+      "journal": "Journal of Clinical Sleep Medicine 12(1):19-24",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4702189/",
+      "evidence_type": "secondary analysis of a randomized crossover inpatient study (association)",
+      "sample": "26 adults aged 30 to 45",
+      "access": "full text read (PMC page); tables not legible in the text extract"
+    },
+    {
+      "source_id": 10,
+      "title": "Memory retention following acoustic stimulation in slow-wave sleep: a meta-analytic review of replicability and measurement quality",
+      "authors": "Harlow TJ, Jané MB, Read HL, Chrobak JJ",
+      "year": 2023,
+      "journal": "Frontiers in Sleep 2:1082253",
+      "url": "https://doi.org/10.3389/frsle.2023.1082253",
+      "evidence_type": "meta-analysis",
+      "sample": "14 effect sizes from 12 studies, 206 participants",
+      "access": "full text read (PMC12713896 XML): abstract, introduction, results summary, conclusions"
+    },
+    {
+      "source_id": 11,
+      "title": "Recommended amount of sleep for a healthy adult: a joint consensus statement of the American Academy of Sleep Medicine and Sleep Research Society",
+      "authors": "Watson NF, Badr MS, Belenky G, Bliwise DL, Buxton OM, Buysse D, Dinges DF, Gangwisch J, Grandner MA, Kushida C, Malhotra RK, Martin JL, Patel SR, Quan SF, Tasali E",
+      "year": 2015,
+      "journal": "Journal of Clinical Sleep Medicine 11(6):591-592",
+      "url": "https://doi.org/10.5664/jcsm.4758",
+      "evidence_type": "guideline (consensus statement)",
+      "sample": null,
+      "access": "full text read (PDF from aasm.org)"
+    },
+    {
+      "source_id": 12,
+      "title": "Accuracy of three commercial wearable devices for sleep tracking in healthy adults",
+      "authors": "Robbins R, Weaver MD, Sullivan JP, Quan SF, Gilmore K, Shaw S, Benz A, Qadri S, Barger LK, Czeisler CA, Duffy JF",
+      "year": 2024,
+      "journal": "Sensors 24(20):6532",
+      "url": "https://doi.org/10.3390/s24206532",
+      "evidence_type": "experimental (device validation against polysomnography)",
+      "sample": "35 adults aged 20 to 50",
+      "access": "full text read (PMC11511193 XML), Tables 4 and 5"
+    },
+    {
+      "source_id": 13,
+      "title": "Sleep Apnea: Symptoms",
+      "authors": "National Heart, Lung, and Blood Institute",
+      "year": 2025,
+      "journal": "NHLBI web page, last updated January 9, 2025",
+      "url": "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms",
+      "evidence_type": "guideline (official health information)",
+      "sample": null,
+      "access": "page opened through the fetch tool"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-DSR-066",
+      "claim": "a meta-analysis of 66 studies found that a bout of exercise has a small beneficial effect on slow-wave sleep",
+      "source_id": 1,
+      "url": "https://doi.org/10.1007/s10865-015-9617-6",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. '66 studies' and 'acute exercise has small beneficial effects on ... slow wave sleep' match the abstract. No effect size is given there."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-DSR-066",
+      "claim": "the slow brain waves of deep sleep build with time spent awake, so a late nap takes some from the night that follows",
+      "source_id": 2,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2824213/",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Narrative review (evidence_type approximated). QA: re-read 'SWA is primarily determined by time awake' and 'naps in the late afternoon or early evening led to a reduction in the level of SWS or SWA in the initial part of subsequent nocturnal sleep'."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-DSR-066",
+      "claim": "Caffeine cut deep sleep by about 11 minutes in pooled trials",
+      "source_id": 3,
+      "url": "https://doi.org/10.1016/j.smrv.2023.101764",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; -11.4 min for deep sleep (N3 and N4). Consistent with VILO-CIR-007 and VILO-DSR-011."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-DSR-066",
+      "claim": "When researchers suppressed slow-wave sleep with sounds, it rebounded during the undisturbed sleep that followed. People also differ markedly in how much they get, even within a narrow age range, and those differences persist after sleep deprivation, which makes them look like a stable trait",
+      "source_id": 2,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2824213/",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Narrative review. QA: 'SWS deprivation results in a SWS rebound during undisturbed subsequent sleep'; 'differ markedly ... even within a narrow age range and within one gender ... robust against ... sleep deprivation, and can be considered trait-like'."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-DSR-066",
+      "claim": "The same review calls age a very strong predictor",
+      "source_id": 2,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2824213/",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: 'aging is indeed a very strong predictor of individual differences'. Sibling articles note two meta-analyses that disagree on the size of the adult decline; this article points to VILO-DSR-039 for that."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-DSR-066",
+      "claim": "For regular exercise, its abstract lists benefits for other sleep measures but not slow-wave sleep (we read the abstract only)",
+      "source_id": 1,
+      "url": "https://doi.org/10.1007/s10865-015-9617-6",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. Regular exercise: total sleep time, sleep efficiency, sleep onset latency, sleep quality. The full text may report a regular-exercise SWS estimate; reviewer with full text should check."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-DSR-066",
+      "claim": "A second meta-analysis, of 23 studies of one evening session in healthy adults, found slow-wave sleep 1.3 percentage points higher than with no exercise. On a seven-hour night that is roughly five minutes, by our arithmetic.",
+      "source_id": 4,
+      "url": "https://doi.org/10.1007/s40279-018-1015-0",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: 23 included, single session of evening exercise vs no-exercise control in healthy adults, SWS +1.3 pp (p = 0.041). The minutes figure is the drafting agent's arithmetic (1.3% of 420 min = 5.5) and assumes the percentage is of total sleep time; labelled in the text."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-DSR-066",
+      "claim": "vigorous exercise ending an hour or less before bedtime might impair sleep onset, total sleep time and sleep efficiency",
+      "source_id": 4,
+      "url": "https://doi.org/10.1007/s40279-018-1015-0",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; matches the conclusion sentence."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-DSR-066",
+      "claim": "In a crossover experiment, nine young men ran for 60 minutes at a vigorous intensity about six hours before bed. Scored slow-wave sleep fell from 101.6 to 90.8 minutes, while the slow-wave (delta) power within it rose and the stage was more stable early in the night",
+      "source_id": 5,
+      "url": "https://doi.org/10.1038/s41598-021-83817-6",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA against full text: nine men aged 20 to 30; treadmill, 60 min at 60% VO2max 'beginning at 6 h before bedtime'; Table 2 SWS 101.6 ± 7.2 (control) vs 90.8 ± 6.9 (exercise), p = 0.01; abstract: increased delta power in N3 and increased SWS stability in early sleep phases. The paper calls 60% VO2max 'vigorous'."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-DSR-066",
+      "claim": "Across 24 studies, caffeine reduced deep sleep by 11.4 minutes and total sleep time by 45 minutes",
+      "source_id": 3,
+      "url": "https://doi.org/10.1016/j.smrv.2023.101764",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; both figures match."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-DSR-066",
+      "claim": "Alcohol is among the compounds that can enhance slow-wave sleep",
+      "source_id": 2,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2824213/",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Narrative review: 'a number of compounds that have hypnotic properties can enhance SWS; these include ethanol'. Reviewer: the 2025 meta-analysis abstract [6] reports no SWS duration result; check this sentence is not read as encouragement (the next sentence says it is not a reason to drink)."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-DSR-066",
+      "claim": "A meta-analysis of 27 studies found REM sleep delayed and shortened from about two standard drinks",
+      "source_id": 6,
+      "url": "https://doi.org/10.1016/j.smrv.2024.102030",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; 27 studies, low dose (0.50 g/kg or less, approximately two standard drinks)."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-DSR-066",
+      "claim": "A review of 17 studies found that bathing in water of 40 to 42.5 °C (104 to 108.5 °F) was associated with better self-rated sleep quality and sleep efficiency, and, when scheduled one to two hours before bedtime, with falling asleep faster. Slow-wave sleep was one of the outcomes examined, but the abstract reports no result for it",
+      "source_id": 7,
+      "url": "https://doi.org/10.1016/j.smrv.2019.04.008",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. 17 met inclusion, 13 pooled. Fahrenheit values are the agent's conversion. The full text may contain an SWS result."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-DSR-066",
+      "claim": "An older lab experiment found more whole-night delta sleep after an hour in 41 °C water in the evening",
+      "source_id": 8,
+      "url": "https://doi.org/10.1093/sleep/11.2.210",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; sample size not stated there. 'Relative to baseline nights, whole-night delta sleep was increased by the two evening heating sessions only'."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-DSR-066",
+      "claim": "In 26 adults studied in a lab, more fiber in the day's food was associated with more slow-wave sleep that night and more saturated fat with less. This was one day of self-selected eating, and the authors say causality still needs testing",
+      "source_id": 9,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4702189/",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Association within a randomized crossover inpatient study (evidence_type approximated). QA: 26 normal-weight adults aged 30 to 45; fiber and SWS p = 0.029 (% of sleep), saturated fat p = 0.042; 'further testing is needed to determine causality'."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-DSR-066",
+      "claim": "A 2023 meta-analysis (206 participants) tracked memory, not deep sleep minutes; it found the reported memory benefit shrinking year by year and estimated that 34% of participants could hear the sounds",
+      "source_id": 10,
+      "url": "https://doi.org/10.3389/frsle.2023.1082253",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: n = 206; outcome is overnight word-pair retention; yearly decline accounts for 91.8% of heterogeneity; 34% (27 of 80 participants in 5 studies) reported hearing the stimuli. An earlier meta-analysis on this topic (Stanyer 2022) is retracted and was not used."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-DSR-066",
+      "claim": "Adults should sleep 7 or more hours a night on a regular basis",
+      "source_id": 11,
+      "url": "https://doi.org/10.5664/jcsm.4758",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: wording checked against the statement PDF ('7 or more hours per night on a regular basis'); applies to adults aged 18 to 60."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-DSR-066",
+      "claim": "To avoid losing total sleep time, the meta-analysis estimated at least 8.8 hours before bedtime for a cup of coffee (107 mg of caffeine)",
+      "source_id": 3,
+      "url": "https://doi.org/10.1016/j.smrv.2023.101764",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; 'coffee (107 mg per 250 mL) should be consumed at least 8.8 h prior to bedtime'. A model estimate, as VILO-CIR-007 explains."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-DSR-066",
+      "claim": "In a lab comparison of three consumer devices in 35 healthy adults, average deep sleep ran 0, 15 and 43 minutes below the lab measurement. One of the manufacturers funded the study",
+      "source_id": 12,
+      "url": "https://doi.org/10.3390/s24206532",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: Table 4 deep sleep 95 vs 95, 79 vs 94, 51 vs 94 min; funding statement names one of the device makers. Devices are not named in the article. The sentence that follows (a five or ten minute change is below what a wearable resolves in one night) is labelled as the article's inference."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-DSR-066",
+      "claim": "Most hypnotic sleep medicines reduce slow-wave sleep",
+      "source_id": 2,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2824213/",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Narrative review: 'Most hypnotics, in particular the benzodiazepines and the Z-drugs such as zolpidem and zopiclone, reduce SWS and SWA'. Followed by advice not to stop a prescribed medicine."
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-DSR-066",
+      "claim": "Frequent loud snoring, breathing that starts and stops, gasping during sleep, or daytime sleepiness are listed symptoms of sleep apnea",
+      "source_id": 13,
+      "url": "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Symptom wording as returned by the fetch tool from the NHLBI page (last updated January 9, 2025). Reviewer: confirm on the live page."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-DSR-039",
+    "VILO-DSR-011",
+    "VILO-SLP-060",
+    "VILO-CIR-007"
+  ],
+  "parent_article": "VILO-DSR-001",
+  "sibling_article_ids": [
+    "VILO-DSR-011",
+    "VILO-DSR-039",
+    "VILO-DSR-052"
+  ],
+  "internal_links": [
+    {
+      "slug": "how-much-deep-sleep-do-you-need",
+      "url": "/blog/how-much-deep-sleep-do-you-need/",
+      "anchor": "how much deep sleep you need",
+      "placement": "body and Keep reading"
+    },
+    {
+      "slug": "how-long-should-a-nap-be",
+      "url": "/blog/how-long-should-a-nap-be/",
+      "anchor": "how long a nap should be",
+      "placement": "body and Keep reading"
+    },
+    {
+      "slug": "when-to-stop-drinking-coffee-before-bed",
+      "url": "/blog/when-to-stop-drinking-coffee-before-bed/",
+      "anchor": "when to stop drinking coffee before bed",
+      "placement": "body and Keep reading"
+    },
+    {
+      "slug": "why-is-my-deep-sleep-low-after-8-hours",
+      "url": "/blog/why-is-my-deep-sleep-low-after-8-hours/",
+      "anchor": "why deep sleep can be low after eight hours",
+      "placement": "body and Keep reading"
+    }
+  ],
+  "internal_links_note": "All four targets are PUBLISHED or scheduled before 2027-02-23 (how-much-deep-sleep-do-you-need: 2027-01-14; how-long-should-a-nap-be: 2027-02-14).",
+  "faq": [
+    {
+      "question": "Does exercise increase deep sleep?",
+      "answer": "Slightly. A meta-analysis of 66 studies found that a single bout of exercise has a small beneficial effect on slow-wave sleep. In 23 studies of evening exercise, slow-wave sleep was 1.3 percentage points higher than on nights without exercise."
+    },
+    {
+      "question": "Does a hot bath before bed increase deep sleep?",
+      "answer": "It is not established. A review of 17 studies linked a warm bath or shower one to two hours before bedtime to falling asleep faster, and its abstract reports no slow-wave sleep result. One older lab experiment found more delta sleep after evening heating."
+    },
+    {
+      "question": "Can a wearable show whether my deep sleep improved?",
+      "answer": "Only roughly. In a lab comparison in 35 healthy adults, three devices averaged 0, 15 and 43 minutes less deep sleep than the sleep-lab measurement. Look at a trend over weeks on one device, not at single nights."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "scheduled_for": "2027-02-23",
+  "quality_report": {
+    "label": "Self-assessment by the drafting agent; not a review.",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure re-checked against the source text: full text for sources 2, 5, 9, 10, 11, 12 and abstracts for 1, 3, 4, 6, 7, 8. Arithmetic and inference are labelled in the text."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "Meta-analyses carry the exercise and caffeine claims, but six sources were read as abstracts only, the heat and diet evidence is thin, and one experiment has nine participants."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers whether and how in the first paragraph, then ranks the levers and gives steps."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Gives effect sizes, says the stage is regulated and trait-like, and sets likely gains against wearable error; none of this appeared in the search summaries seen. The topic itself is heavily covered."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Direct answer in the first 100 words, descriptive headings, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; slow-wave sleep defined on first use; one percentage-point figure translated into minutes."
+      }
+    },
+    "total": 86,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "Every cited source was opened (full text or abstract, as labelled) and each citation supports its sentence as far as the agent could verify. QA pass 2026-12-17: a 2022 meta-analysis on acoustic stimulation was dropped after its PubMed record showed a retraction; the regular-exercise sentence was limited to what the abstract states; a general statement about how wearables stage sleep was removed from the FAQ because no cited source was checked for it. Caveats: sources 1, 3, 4, 6, 7 and 8 abstract only; NHLBI wording seen through the fetch tool only.",
+    "safety_check": "pass",
+    "safety_check_note": "No diagnosis from wearable data; associations labelled as such; alcohol's slow-wave effect stated with an explicit line that it is not a reason to drink; no supplement or dose advice (caffeine timing is quoted from the meta-analysis); explicit line not to stop prescribed medicine; sleep apnea symptom list with clinician referral; no Vilo product claims; no competitor device named.",
+    "word_count": 955,
+    "word_count_note": "Article body from the short answer through the limits section, excluding headings, citation markers, FAQ and references. Format range 600 to 1,000.",
+    "known_gaps": [
+      "reddit.com could not be fetched; a Fitbit community thread redirected away; one Garmin forum thread was read and is noted in the brief only.",
+      "Sources 1, 3, 4, 6, 7 and 8 read as abstracts only; the full texts may hold slow-wave results for regular exercise and for warm bathing that the abstracts omit.",
+      "Supplements, meditation, bedroom temperature and sleep extension were not reviewed; the article makes no claim about them.",
+      "No source reviewed tested long-term change in deep sleep from any habit.",
+      "Competing pages were assessed from search summaries, not opened in full."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "content_hash": "c6ca4afe3890ba5c95e62a04f16c513c249134b6dfd83d9be214e6fa613375c6",
+  "versions": []
+}

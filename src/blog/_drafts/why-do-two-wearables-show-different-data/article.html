@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Why Do My Ring and My Watch Show Different Numbers? | Vilo</title>
+  <meta name="description" content="Two wearables can disagree without either being broken: different body sites, HRV formulas, time windows and algorithms. What same-night studies found.">
+  <link rel="canonical" href="https://vilo.co/blog/why-do-two-wearables-show-different-data/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Why Do My Ring and My Watch Show Different Numbers?">
+  <meta property="og:description" content="Two wearables can disagree without either being broken: different body sites, HRV formulas, time windows and algorithms. What same-night studies found.">
+  <meta property="og:url" content="https://vilo.co/blog/why-do-two-wearables-show-different-data/">
+  <meta property="og:image" content="https://vilo.co/images/blog/why-do-two-wearables-show-different-data.jpg">
+  <meta property="article:published_time" content="{{PUBLISHED_ISO}}">
+  <meta property="article:modified_time" content="{{UPDATED_ISO}}">
+  <link rel="icon" type="image/png" href="/images/favicon.png">
+  <link rel="stylesheet" href="/styles/index.css">
+  <load src="/_page-components/tags-and-pixels-head.html" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Why Do My Ring and My Watch Show Different Numbers?",
+    "description": "Two wearables can disagree without either being broken: different body sites, HRV formulas, time windows and algorithms. What same-night studies found.",
+    "image": "https://vilo.co/images/blog/why-do-two-wearables-show-different-data.jpg",
+    "datePublished": "{{PUBLISHED_ISO}}",
+    "dateModified": "{{UPDATED_ISO}}",
+    "mainEntityOfPage": "https://vilo.co/blog/why-do-two-wearables-show-different-data/",
+    "articleSection": "Wearables & Health Intelligence",
+    "author": { "@type": "Organization", "name": "Vilo", "url": "https://vilo.co/" },
+    "publisher": { "@type": "Organization", "name": "Vilo", "url": "https://vilo.co/" }
+  }
+  </script>
+</head>
+
+<body>
+  <load src="/_page-components/tags-and-pixels-body.html" />
+  <load src="/_page-components/mobile-menu.html" />
+  <header>
+    <load src="/_page-components/desktop-menu.html" />
+    <load src="/_page-components/header-content.html" />
+  </header>
+
+  <main class="article-main">
+    <article class="article-content article-content--guide">
+      <div class="article-header-content">
+        <div class="article-meta">
+          <a href="/blog/" class="article-back-link">← Back to Blog</a>
+        </div>
+        <p class="article-kicker">
+          <span class="blog-tag">Wearables &amp; Health Intelligence</span>
+          <span class="blog-tag blog-tag--format">Real-world Signal</span>
+        </p>
+        <h1 class="article-title">Why Do My Ring and My Watch Show Different Numbers?</h1>
+        <p class="article-dek">Two devices on the same body can disagree without either being broken. They read different places, different stretches of the night and, sometimes, different formulas.</p>
+        <p class="article-byline">
+          <span>By the Vilo Editorial Team</span>
+          <span>Published <time datetime="{{PUBLISHED_DATE}}">{{PUBLISHED_HUMAN}}</time></span>
+          <span>Updated <time datetime="{{UPDATED_DATE}}">{{UPDATED_HUMAN}}</time></span>
+        </p>
+      </div>
+
+      <img class="article-cover" src="/images/blog/why-do-two-wearables-show-different-data.jpg" alt="" width="1200" height="750" fetchpriority="high" decoding="async">
+
+      <div class="article-body">
+        <p>You wore a ring and a watch to bed. In the morning one app shows a much lower HRV than the other, and they disagree about how much deep sleep you got.</p>
+        <div class="article-answer">
+          <span class="article-answer__label">Short answer</span>
+          <p>Usually neither device is faulty. Two wearables rarely measure the same thing in the same way. They sit on different parts of the body <sup class="article-cite"><a href="#ref-1">[1]</a></sup>, can use different formulas under the same label <sup class="article-cite"><a href="#ref-2">[2]</a><a href="#ref-3">[3]</a></sup>, average different parts of the night, and run their own undisclosed software <sup class="article-cite"><a href="#ref-3">[3]</a></sup>. When 35 adults wore a ring and two watches on the same lab night, the three devices reported average deep sleep of 95, 79 and 51 minutes <sup class="article-cite"><a href="#ref-4">[4]</a></sup>. Compare each device with its own history, not with the other device.</p>
+        </div>
+        <h2 id="four-reasons-the-numbers-part-ways">Four reasons the numbers part ways</h2>
+        <h3>1. The same label can hide a different formula</h3>
+        <p>Heart rate variability (HRV) is the variation in time between heartbeats, and there are several ways to calculate it. Apple's developer documentation says HealthKit "uses SDNN heart rate variability," the standard deviation of the intervals between beats <sup class="article-cite"><a href="#ref-2">[2]</a></sup>. A 2025 validation study of five other wearables (Garmin Fenix 6, Oura Gen 3 and Gen 4, Polar Grit X Pro, WHOOP 4.0) notes that all of them report HRV as RMSSD, a formula based on the difference between each interval and the next <sup class="article-cite"><a href="#ref-3">[3]</a></sup>. Both come out in milliseconds, but they are different quantities. Our explainer on <a href="/blog/rmssd-vs-sdnn/">RMSSD vs SDNN</a> covers why one cannot be read as the other.</p>
+        <h3>2. Each device picks its own slice of the night</h3>
+        <p>The same study lists the makers' published rules. The two rings split the night into five-minute samples and average them all. One watch uses only a four-hour window after sleep onset. One band weights its value toward the last period of deep sleep. One watch defines resting heart rate as the lowest 30-minute average in a 24-hour period; the researchers could not tell which 30 minutes it had used and left it out of that comparison <sup class="article-cite"><a href="#ref-3">[3]</a></sup>. Two devices that each follow their own rule correctly can therefore report different values for the same night.</p>
+        <h3>3. A finger and a wrist give the sensor different raw material</h3>
+        <p>Rings and watches both use photoplethysmography (PPG), a light sensor that detects each pulse of blood under the skin. In 36 healthy adults lying still, researchers moved one lab sensor between six body sites. With normal breathing, 95% of finger recordings were fully analyzable, compared with 86% from the underside of the wrist and 67% from the top of the wrist, and the pulse signal was significantly larger at the finger than at any other site <sup class="article-cite"><a href="#ref-1">[1]</a></sup>.</p>
+        <p>That experiment used an infrared lab sensor clipped to the finger for one minute at a time, not a consumer ring or watch. It shows that location changes the raw signal, not which product gives the better number.</p>
+        <h3>4. The software is different, and mostly undisclosed</h3>
+        <p>The raw signal still has to be cleaned and interpreted. According to the 2025 study, manufacturers do not describe how they filter out noise, judge signal quality or fill in missing data <sup class="article-cite"><a href="#ref-3">[3]</a></sup>. A 2025 review of 14 composite scores from 10 manufacturers found "significant discrepancies" in data collection timeframes and metric weighting, and reported that none of the manufacturers disclosed its exact formula <sup class="article-cite"><a href="#ref-5">[5]</a></sup>. If one device gives you a readiness score of 80 and another gives you 65, they are answering two different sums; see <a href="/blog/what-is-a-readiness-score/">what a readiness score is</a>.</p>
+        <h2 id="what-happens-when-researchers-put-several-devices-on-one-person">What happens when researchers put several devices on one person</h2>
+        <p><strong>Sleep stages.</strong> In a Boston hospital study, 35 adults aged 20 to 50 without sleep disorders wore an Oura Ring Gen3 on the index finger, a Fitbit Sense 2 on one wrist and an Apple Watch Series 8 on the other, while polysomnography (PSG, the lab sleep test) recorded the same night <sup class="article-cite"><a href="#ref-4">[4]</a></sup>.</p>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Average for the night</th>
+              <th scope="col">Oura Ring Gen3</th>
+              <th scope="col">Fitbit Sense 2</th>
+              <th scope="col">Apple Watch Series 8</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Total sleep</th>
+              <td>421 min</td>
+              <td>428 min</td>
+              <td>442 min</td>
+            </tr>
+            <tr>
+              <th scope="row">Deep sleep</th>
+              <td>95 min</td>
+              <td>79 min</td>
+              <td>51 min</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>These are group averages; the paper reports them for 35, 33 and 29 participants respectively. PSG measured about 95 minutes of deep sleep <sup class="article-cite"><a href="#ref-4">[4]</a></sup>. The three averages for total sleep sit within 21 minutes of each other, while those for deep sleep span 44 minutes. The two watches were both on wrists and still disagreed with each other, so body site cannot be the whole explanation; that is our reading of the table, not a conclusion the authors draw. The lead author sits on Oura's medical advisory board and reports consulting fees from the company <sup class="article-cite"><a href="#ref-4">[4]</a></sup>. For more on stage estimates, see <a href="/blog/how-accurate-are-wearable-sleep-stages/">how accurate wearable sleep stages are</a>.</p>
+        <p><strong>Sleep time and HRV.</strong> In an Australian sleep lab, 53 young adults wore six devices at once for one night. Against PSG, average error in total sleep time ranged from a 12-minute underestimate to a 44-minute overestimate, depending on the device. For HRV, one app's value came from a three-minute test before lights out, another's from a four-hour period within sleep, and for two others the sampling period was not specified <sup class="article-cite"><a href="#ref-6">[6]</a></sup>. That research group receives funding and equipment from WHOOP.</p>
+        <p><strong>Steps.</strong> Over 14 days of normal life in 30 adults, an Oura ring averaged 13,446 steps a day while a pedometer on the hip averaged 11,322, a gap of about 2,100 steps. The two counts were still strongly correlated (r = 0.77) <sup class="article-cite"><a href="#ref-7">[7]</a></sup>.</p>
+        <h2 id="what-two-devices-can-and-cannot-tell-you">What two devices can and cannot tell you</h2>
+        <ul>
+          <li><strong>They can show direction.</strong> Both saying last night was worse than usual is more informative than either number alone (our reasoning, not a tested finding).</li>
+          <li><strong>They cannot referee each other.</strong> Neither is the reference. In research that role belongs to PSG for sleep and an electrocardiogram (ECG) for heart rhythm <sup class="article-cite"><a href="#ref-3">[3]</a><a href="#ref-4">[4]</a></sup>.</li>
+          <li><strong>They cannot be converted.</strong> We found no published way to translate one brand's value into another's.</li>
+          <li><strong>They cannot diagnose.</strong> A gap between two consumer devices is not a sign of a health problem, and matching numbers do not rule one out.</li>
+        </ul>
+        <h2 id="what-to-observe">What to observe</h2>
+        <ul>
+          <li><strong>One device per metric.</strong> Follow your own trend on that device over weeks.</li>
+          <li><strong>Check the definition.</strong> Look up which HRV formula and which time window each app uses.</li>
+          <li><strong>Wear it the same way.</strong> The 2025 study stresses wearing devices as the manufacturer recommends, because PPG is sensitive to noise <sup class="article-cite"><a href="#ref-3">[3]</a></sup>. Keep the same finger or wrist.</li>
+          <li><strong>Symptoms outrank numbers.</strong> See a clinician about palpitations, fainting, chest pain, shortness of breath, or persistent poor sleep or daytime sleepiness, whatever either device shows.</li>
+        </ul>
+
+        <h2 id="faq">Related questions</h2>
+        <div class="article-faq">
+          <details>
+            <summary>Which is more accurate, a ring or a watch?</summary>
+            <p>There is no general answer. Validation studies test specific models and software versions, and results differ by metric: devices that agree closely on total sleep time can disagree widely on deep sleep <sup class="article-cite"><a href="#ref-4">[4]</a></sup>. How close nightly HRV sits to ECG is covered in <a href="/blog/how-accurate-is-wearable-hrv/">how accurate wearable HRV is</a>.</p>
+          </details>
+          <details>
+            <summary>Why is the HRV gap between my two devices so large?</summary>
+            <p>The two most likely reasons are the formula and the time window. Apple's HealthKit stores HRV as SDNN <sup class="article-cite"><a href="#ref-2">[2]</a></sup>, while the five other devices in one validation study report RMSSD <sup class="article-cite"><a href="#ref-3">[3]</a></sup>, and devices average different parts of the night <sup class="article-cite"><a href="#ref-3">[3]</a></sup>.</p>
+          </details>
+          <details>
+            <summary>Should I average the numbers from my two devices?</summary>
+            <p>No. The values can come from different formulas, time windows and body sites, so an average describes neither. Pick one device for each metric and follow its trend.</p>
+          </details>
+          <details>
+            <summary>Is it normal for step counts to differ by a couple of thousand?</summary>
+            <p>It can be. In one 14-day study, a ring counted about 2,100 more steps a day on average than a hip-worn pedometer, although the two counts were strongly correlated <sup class="article-cite"><a href="#ref-7">[7]</a></sup>.</p>
+          </details>
+        </div>
+
+        <h2 id="references">References</h2>
+        <div class="article-references">
+          <ol>
+            <li id="ref-1">Hartmann V, Liu H, Chen F, Qiu Q, Hughes S, Zheng D. Quantitative Comparison of Photoplethysmographic Waveform Characteristics: Effect of Measurement Site. <em>Frontiers in Physiology</em>. 2019;10:198. <a href="https://doi.org/10.3389/fphys.2019.00198" rel="noopener" target="_blank">https://doi.org/10.3389/fphys.2019.00198</a></li>
+            <li id="ref-2">Apple Inc. heartRateVariabilitySDNN. <em>Apple Developer Documentation, HealthKit</em> (manufacturer documentation). Accessed December 17, 2026. <a href="https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier/heartratevariabilitysdnn" rel="noopener" target="_blank">https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier/heartratevariabilitysdnn</a></li>
+            <li id="ref-3">Dial MB, Hollander ME, Vatne EA, Emerson AM, Edwards NA, Hagen JA. Validation of nocturnal resting heart rate and heart rate variability in consumer wearables. <em>Physiological Reports</em>. 2025;13(16):e70527. <a href="https://doi.org/10.14814/phy2.70527" rel="noopener" target="_blank">https://doi.org/10.14814/phy2.70527</a></li>
+            <li id="ref-4">Robbins R, Weaver MD, Sullivan JP, Quan SF, Gilmore K, Shaw S, Benz A, Qadri S, Barger LK, Czeisler CA, Duffy JF. Accuracy of Three Commercial Wearable Devices for Sleep Tracking in Healthy Adults. <em>Sensors (Basel)</em>. 2024;24(20):6532. <a href="https://doi.org/10.3390/s24206532" rel="noopener" target="_blank">https://doi.org/10.3390/s24206532</a></li>
+            <li id="ref-5">Doherty C, Baldwin M, Lambe R, Burke D, Altini M. Readiness, recovery, and strain: an evaluation of composite health scores in consumer wearables. <em>Translational Exercise Biomedicine</em>. 2025;2(2):128–144. <a href="https://doi.org/10.1515/teb-2025-0001" rel="noopener" target="_blank">https://doi.org/10.1515/teb-2025-0001</a></li>
+            <li id="ref-6">Miller DJ, Sargent C, Roach GD. A Validation of Six Wearable Devices for Estimating Sleep, Heart Rate and Heart Rate Variability in Healthy Adults. <em>Sensors (Basel)</em>. 2022;22(16):6317. <a href="https://doi.org/10.3390/s22166317" rel="noopener" target="_blank">https://doi.org/10.3390/s22166317</a></li>
+            <li id="ref-7">Kristiansson E, Fridolfsson J, Arvidsson D, Holmäng A, Börjesson M, Andersson-Hall U. Validation of Oura ring energy expenditure and steps in laboratory and free-living. <em>BMC Medical Research Methodology</em>. 2023;23:50. <a href="https://doi.org/10.1186/s12874-023-01868-x" rel="noopener" target="_blank">https://doi.org/10.1186/s12874-023-01868-x</a></li>
+          </ol>
+        </div>
+
+        <p class="article-disclaimer">This article is for general education and is not medical advice. Consumer wearables estimate signals such as sleep stages and HRV; they do not diagnose medical conditions. Talk to a qualified clinician about symptoms, and before changing any prescribed treatment.</p>
+      </div>
+
+      <nav class="article-related" aria-labelledby="related-title">
+        <h2 class="article-related__title" id="related-title">Keep reading</h2>
+        <ul class="article-related__list">
+          <li><a href="/blog/rmssd-vs-sdnn/"><small>HRV &amp; Cardiovascular Health</small>RMSSD vs SDNN: Which HRV Number Is Your Wearable Showing?</a></li>
+          <li><a href="/blog/how-accurate-are-wearable-sleep-stages/"><small>Wearables &amp; Health Intelligence</small>How Accurate Are Wearable Sleep Stages?</a></li>
+          <li><a href="/blog/how-accurate-is-wearable-hrv/"><small>Wearables &amp; Health Intelligence</small>How Accurate Is Wearable HRV?</a></li>
+          <li><a href="/blog/what-is-a-readiness-score/"><small>Recovery &amp; Readiness</small>What Is a Readiness Score, and How Is It Calculated?</a></li>
+        </ul>
+      </nav>
+    </article>
+  </main>
+  <load src="/_page-components/footer.html" />
+  <load src="/_page-components/email-subscribe-dialog.html" />
+  <script type="module" src="/scripts/index.js"></script>
+</body>
+
+</html>

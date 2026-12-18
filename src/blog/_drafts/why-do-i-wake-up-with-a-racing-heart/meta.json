@@ -1,0 +1,563 @@
+{
+  "article_id": "VILO-STR-070",
+  "title": "Why Do I Wake Up with a Racing Heart?",
+  "slug": "why-do-i-wake-up-with-a-racing-heart",
+  "meta_title": "Why Do I Wake Up with a Racing Heart?",
+  "meta_description": "Waking up normally speeds the heart for a few seconds. What studies measured, what makes the jump bigger, and when a racing heart on waking needs a clinician.",
+  "category": "stress",
+  "pillar": "stress",
+  "cluster": "Stress and Sleep",
+  "format": "real-world-signal",
+  "primary_query": "Why do I wake up with a racing heart?",
+  "secondary_queries": [
+    "waking up with heart pounding",
+    "heart racing when I wake up in the morning",
+    "why does my heart race when I wake up suddenly",
+    "woke up from sleep with heart racing anxiety",
+    "nocturnal panic attack racing heart",
+    "heart racing after nightmare",
+    "when to see a doctor for heart racing on waking"
+  ],
+  "research_brief": "src/blog/_drafts/why-do-i-wake-up-with-a-racing-heart/brief.md",
+  "body_markdown": "src/blog/_drafts/why-do-i-wake-up-with-a-racing-heart/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "authors": "Azarbarzin A, Ostrowski M, Hanly P, Younes M",
+      "title": "Relationship between arousal intensity and heart rate response to arousal",
+      "journal": "Sleep",
+      "year": 2014,
+      "url": "https://doi.org/10.5665/sleep.3560",
+      "evidence_type": "post hoc analysis of polysomnography recordings",
+      "sample_size": "20 recordings from sleep-clinic patients, 2,695 arousals",
+      "access": "full text (PMC4044744 HTML)"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "authors": "MedlinePlus, National Library of Medicine",
+      "title": "Heart palpitations",
+      "journal": "MedlinePlus Medical Encyclopedia (review date June 4, 2026)",
+      "year": 2026,
+      "url": "https://medlineplus.gov/ency/article/003081.htm",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "full page (raw HTML fetched 2026-12-17; sentences checked in page text)"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "authors": "Trinder J, Allen N, Kleiman J, Kralevski V, Kleverlaan D, Anson K, Kim Y",
+      "title": "On the nature of cardiovascular activation at an arousal from sleep",
+      "journal": "Sleep",
+      "year": 2003,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12938806/",
+      "evidence_type": "laboratory experiments",
+      "sample_size": "42 healthy adults aged 18 to 24",
+      "access": "abstract only (PubMed via NCBI E-utilities)"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "authors": "Goff EA, Nicholas CL, Simonds AK, Trinder J, Morrell MJ",
+      "title": "Differential effects of waking from non-rapid eye movement versus rapid eye movement sleep on cardiovascular activity",
+      "journal": "Journal of Sleep Research",
+      "year": 2010,
+      "url": "https://doi.org/10.1111/j.1365-2869.2009.00783.x",
+      "evidence_type": "laboratory observational study (polysomnography)",
+      "sample_size": "20 healthy young adults",
+      "access": "abstract only (PubMed via NCBI E-utilities)"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "authors": "Boudreau P, Yeh WH, Dumont GA, Boivin DB",
+      "title": "A circadian rhythm in heart rate variability contributes to the increased cardiac sympathovagal response to awakening in the morning",
+      "journal": "Chronobiology International",
+      "year": 2012,
+      "url": "https://doi.org/10.3109/07420528.2012.674592",
+      "evidence_type": "laboratory experiment (72-hour ultradian sleep-wake protocol)",
+      "sample_size": "15 healthy young adults",
+      "access": "abstract only (PubMed via NCBI E-utilities)"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "authors": "Paul F, Alpers GW, Reinhard I, Schredl M",
+      "title": "Nightmares do result in psychophysiological arousal: A multimeasure ambulatory assessment study",
+      "journal": "Psychophysiology",
+      "year": 2019,
+      "url": "https://doi.org/10.1111/psyp.13366",
+      "evidence_type": "observational, ambulatory polysomnography with controls",
+      "sample_size": "19 people with frequent nightmares, 19 controls",
+      "access": "abstract only (PubMed via NCBI E-utilities)"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "authors": "National Institute of Mental Health",
+      "title": "Panic Disorder: When Fear Overwhelms",
+      "journal": "nimh.nih.gov (revised 2025)",
+      "year": 2025,
+      "url": "https://www.nimh.nih.gov/health/publications/panic-disorder-when-fear-overwhelms",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "full page (raw HTML fetched 2026-12-17; sentences checked in page text)"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "authors": "Craske MG, Tsao JC",
+      "title": "Assessment and treatment of nocturnal panic attacks",
+      "journal": "Sleep Medicine Reviews",
+      "year": 2005,
+      "url": "https://doi.org/10.1016/j.smrv.2004.11.003",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "abstract only (PubMed via NCBI E-utilities)"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "authors": "Nakamura M, Sugiura T, Nishida S, Komada Y, Inoue Y",
+      "title": "Is nocturnal panic a distinct disease category? Comparison of clinical characteristics among patients with primary nocturnal panic, daytime panic, and coexistence of nocturnal and daytime panic",
+      "journal": "Journal of Clinical Sleep Medicine",
+      "year": 2013,
+      "url": "https://doi.org/10.5664/jcsm.2666",
+      "evidence_type": "clinical observational study",
+      "sample_size": "101 untreated patients with panic disorder (40 primary nocturnal panic)",
+      "access": "full text (PMC3629320 HTML)"
+    },
+    {
+      "source_id": "S10",
+      "ref_number": 10,
+      "authors": "HealthUnlocked, Anxiety Support community (anonymous users)",
+      "title": "Waking up every morning with heart racing like crazy.. extremely worried",
+      "journal": "healthunlocked.com forum thread",
+      "year": null,
+      "url": "https://healthunlocked.com/anxietysupport/posts/140043406/waking-up-every-morning-with-heart-racing-like-crazy..-extremely-worried",
+      "evidence_type": "community anecdote (not evidence)",
+      "sample_size": null,
+      "access": "raw page fetched 2026-12-17; quoted words checked in page text"
+    },
+    {
+      "source_id": "S11",
+      "ref_number": 11,
+      "authors": "Pietilä J, Helander E, Korhonen I, Myllymäki T, Kujala UM, Lindholm H",
+      "title": "Acute Effect of Alcohol Intake on Cardiovascular Autonomic Regulation During the First Hours of Sleep in a Large Real-World Sample of Finnish Employees: Observational Study",
+      "journal": "JMIR Mental Health",
+      "year": 2018,
+      "url": "https://doi.org/10.2196/mental.9519",
+      "evidence_type": "observational, within-subject",
+      "sample_size": "4,098 employees",
+      "access": "full text (PMC5878366 XML via NCBI E-utilities)"
+    },
+    {
+      "source_id": "S12",
+      "ref_number": 12,
+      "authors": "American Heart Association",
+      "title": "All About Heart Rate",
+      "journal": "heart.org (last reviewed May 13, 2024)",
+      "year": 2024,
+      "url": "https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "full page (raw HTML fetched 2026-12-17; sentences checked in page text)"
+    },
+    {
+      "source_id": "S13",
+      "ref_number": 13,
+      "authors": "National Heart, Lung, and Blood Institute",
+      "title": "Sleep Apnea: Symptoms",
+      "journal": "nhlbi.nih.gov (last updated January 9, 2025)",
+      "year": 2025,
+      "url": "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "full page (raw HTML fetched 2026-12-17; sentences checked in page text)"
+    },
+    {
+      "source_id": "S14",
+      "ref_number": 14,
+      "authors": "National Institute of Diabetes and Digestive and Kidney Diseases",
+      "title": "Low Blood Glucose (Hypoglycemia)",
+      "journal": "niddk.nih.gov (last reviewed July 2021)",
+      "year": 2021,
+      "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "full page (raw HTML fetched 2026-12-17; sentences checked in page text)"
+    },
+    {
+      "source_id": "S15",
+      "ref_number": 15,
+      "authors": "National Heart, Lung, and Blood Institute",
+      "title": "Arrhythmias: Diagnosis",
+      "journal": "nhlbi.nih.gov (last updated March 24, 2022)",
+      "year": 2022,
+      "url": "https://www.nhlbi.nih.gov/health/arrhythmias/diagnosis",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "full page (raw HTML fetched 2026-12-17; sentences checked in page text)"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-STR-070",
+      "claim": "In sleep-lab recordings, heart rate peaked about seven seconds after a brief arousal began. / Canadian researchers analyzed 2,695 arousals in 20 overnight recordings from sleep-clinic patients, about half with sleep apnea. Heart rate peaked on average 7.1 seconds after an arousal began. The more intense the arousal, the bigger the rise. For a mid-strength arousal, the average rise ranged from 3.1 to 11.7 bpm depending on the person.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.5665/sleep.3560",
+      "evidence_type": "post hoc analysis of polysomnography recordings",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'There were 2,695 arousals in 20 PSGs'; 'peak HR occurred on average 7.1 ± 0.9 sec after arousal onset'; 'For a midintensity arousal (scale 5), average increase in HR ranged 3.1-11.7 min'; within-subject correlation of arousal scale and HR rise averaged r 0.95. Sample: 9 recordings without OSA, 11 with OSA (3 diagnostic, 7 split-night, 1 on CPAP), so 'about half' is my count. Files with arrhythmias were excluded. Patients, not healthy volunteers; brief EEG arousals, not full awakenings. HR rise was measured peak-to-peak (highest HR after arousal minus highest HR in the 2 to 12 s before). 'A full awakening may raise it more' is labelled in the text as our inference. Two authors are affiliated with YRT Ltd, which develops sleep-scoring software; not stated in the article."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-STR-070",
+      "claim": "Anxiety, stress, panic attacks, alcohol, caffeine and fever are all recognized causes of a pounding heart. / MedlinePlus lists anxiety, stress, panic attack and fear first among the causes of palpitations; it also lists caffeine, nicotine, excessive alcohol, fever, decongestants, diet pills and stimulant drugs.",
+      "source_id": "S2",
+      "url": "https://medlineplus.gov/ency/article/003081.htm",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text, Causes: 'Anxiety, stress, panic attack, or fear; Caffeine intake; Cocaine, methamphetamine or other stimulant drugs; Decongestant medicines, such as phenylephrine or pseudoephedrine; Diet pills; Exercise; Fever; Nicotine intake; Excessive alcohol consumption'. Definition: 'feelings or sensations that your heart is pounding or racing'. The page is about palpitations in general, not specifically on waking."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-STR-070",
+      "claim": "Some palpitations come from an abnormal rhythm, which heart disease, an abnormal heart valve, abnormal potassium levels, an overactive thyroid or certain medicines can cause.",
+      "source_id": "S2",
+      "url": "https://medlineplus.gov/ency/article/003081.htm",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'some palpitations are due to an abnormal heart rhythm, which may be caused by: Heart disease; Abnormal heart valve ...; Abnormal blood level of potassium; Certain medicines, including those used to treat asthma, high blood pressure, or heart problems; Overactive thyroid; Low level of oxygen in your blood'. Low oxygen is omitted from the article's list."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-STR-070",
+      "claim": "See a provider if you have never had palpitations before; contact one right away if they are new or different, if your pulse is over 100 bpm without exercise, anxiety or fever, or if you have heart disease or risk factors for it. Call 911 for chest pain, shortness of breath, unusual sweating, dizziness or loss of consciousness. A clinician will ask whether it began and ended suddenly and whether the beat felt regular or irregular.",
+      "source_id": "S2",
+      "url": "https://medlineplus.gov/ency/article/003081.htm",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'If you have never had heart palpitations before, see your provider'; 'Call 911 ... if you have: Loss of alertness (consciousness), Chest pain, Shortness of breath, Unusual sweating, Dizziness or lightheadedness'; 'Contact your provider right away if: ... You have heart disease or risk factors ...; You have new or different heart palpitations; Your pulse is more than 100 beats per minute (without exercise, anxiety, or fever)'. Questions listed: 'Is there a regular or irregular pattern ...? Did the palpitations begin or end suddenly?'. The short answer's 'if this is new or keeps happening' is my paraphrase; 'keeps happening' is not a MedlinePlus criterion in those words. The short answer says 'fainting' for 'loss of alertness (consciousness)'."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-STR-070",
+      "claim": "In experiments with 42 healthy adults aged 18 to 24, the size of this response was unrelated to how fearful the person was or how threatening the waking stimulus was. The authors call it a transient, reflex-like activation.",
+      "source_id": "S3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12938806/",
+      "evidence_type": "laboratory experiments",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY. Abstract: 'A total of 42 (24 women and 18 men) healthy individuals between the ages of 18 and 24'; 'the magnitude of the cardiovascular response at an arousal was unrelated to either individual differences in fearfulness or differences in the threat value of arousing stimuli'; 'a transient, reflex-like response'. The 42 were spread over four experiments; the abstract gives no bpm figures."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-STR-070",
+      "claim": "In 20 healthy young adults, waking spontaneously from stage 2 sleep was followed by significantly higher heart rate and blood pressure. After waking from REM sleep, the measurements were similar to those during sleep.",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1111/j.1365-2869.2009.00783.x",
+      "evidence_type": "laboratory observational study (polysomnography)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY. Abstract: 'Twenty healthy young adults'; 'waking from Stage 2 sleep was associated with significant increases in HR (P = 0.002) and BP (P < 0.001) ... whereas measurements during REM sleep and subsequent wakefulness were similar (P > 0.05)'. Compared 2-minute blocks from the last 30 min of sleep with 30 min of supine resting wakefulness, so this is a sustained difference, not the momentary jolt. No bpm values in the abstract. 'Light non-REM' and 'stage most associated with dreaming' are my glosses."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-STR-070",
+      "claim": "In 15 healthy young adults on a schedule of alternating hour-long naps and wake periods, waking in the morning produced the largest shift toward sympathetic activity in heart rhythm, coinciding with the daily peak in cortisol.",
+      "source_id": "S5",
+      "url": "https://doi.org/10.3109/07420528.2012.674592",
+      "evidence_type": "laboratory experiment (72-hour ultradian sleep-wake protocol)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY. Abstract: 'Fifteen diurnally active healthy young adults underwent a 72-h ultradian sleep-wake cycle procedure (alternating 60-min wake episodes ... and 60-min nap opportunities)'; 'Sleep-to-wake transitions occurring in the morning were associated with maximal shifts towards sympathetic autonomic activation ... peak LF:HF ratio was observed in the morning, coincidental with peak salivary cortisol levels'. Outcome is the LF:HF ratio of HRV, a contested index of sympathetic activity; the article says it measured heart rhythm patterns, not heart rate, and that coinciding is not causing."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-STR-070",
+      "claim": "Researchers recorded 19 people with frequent nightmares for three nights with portable equipment. In the last five minutes of REM sleep before they woke from a nightmare, signs of activation in the autonomic nervous system were markedly higher than before they woke from their other dreams. Heart rate was among the measures that differed.",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1111/psyp.13366",
+      "evidence_type": "observational, ambulatory polysomnography with controls",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY. Abstract: '19 individuals with frequent nightmares (≥1 nightmare/week) and 19 healthy control participants'; 'ambulatory polysomnographic assessment during 3 consecutive nights'; 'we analyzed the last 5 min of REM sleep before awakening'; 'autonomic activation was markedly increased compared to their own non-nightmares'; 'Significant intraindividual differences were found for all autonomic measures except in participant's EEG arousals and cortisol levels' (heart rate is one of the listed measures). No bpm values in the abstract. 'The racing may start before you wake' is labelled as our reading. 'Portable equipment' is my wording for 'ambulatory'."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-STR-070",
+      "claim": "NIMH says panic attacks can occur at any time, sometimes during sleep, and lists a pounding or racing heart among the physical symptoms. NIMH advises talking to a healthcare provider and describes psychotherapy and medication as the usual treatments for panic disorder.",
+      "source_id": "S7",
+      "url": "https://www.nimh.nih.gov/health/publications/panic-disorder-when-fear-overwhelms",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'Panic attacks can occur at any time, sometimes even during sleep'; symptoms list includes 'Pounding or racing heart'; 'If you think you're experiencing symptoms of panic disorder, talk to a health care provider'; 'Treatment for panic disorder typically involves psychotherapy, medication, or both'. No medication names or doses are given in the article."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-STR-070",
+      "claim": "A review reports that 44% to 71% of people with panic disorder have had at least one nocturnal panic attack, and that these arise from non-REM sleep and are distinct from nightmares.",
+      "source_id": "S8",
+      "url": "https://doi.org/10.1016/j.smrv.2004.11.003",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY. Abstract: 'a common occurrence among patients with panic disorder, with 44-71% reporting at least one such attack. NP is a non-REM event that is distinct from sleep terrors, sleep apnea, nightmares or dream-induced arousals'. Clinical samples; the primary studies behind the range were not opened (one, Mellman and Uhde 1989, abstract seen: 69% of 45 patients). The article attributes the figure to the review."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-STR-070",
+      "claim": "In a study at a Tokyo sleep center, 32 of 40 patients whose attacks were mainly nocturnal said they came mostly in the first third of the night.",
+      "source_id": "S9",
+      "url": "https://doi.org/10.5664/jcsm.2666",
+      "evidence_type": "clinical observational study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'NP attacks were reported to occur predominantly in the first tertile of nocturnal sleep in both the NP group (32/40, 80%) and the DP/NP group (14/20, 70%)'. NP group = nocturnal attacks at least 75% of all attacks. Self-report by patients or bed partners, no polysomnography. Authors' affiliation: Japan Somnology Center, Tokyo."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-STR-070",
+      "claim": "On an anxiety forum, one poster wrote of a hard, fast heartbeat each morning: \"It starts as soon as I open my eyes\".",
+      "source_id": "S10",
+      "url": "https://healthunlocked.com/anxietysupport/posts/140043406/waking-up-every-morning-with-heart-racing-like-crazy..-extremely-worried",
+      "evidence_type": "community anecdote (not evidence)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Anecdote only, labelled as such. Page text: 'A couple of weeks ago I started waking up in the morning with my heart beating very fast and hard. It starts as soon as I open my eyes, but sometimes I even get awaken by this.' The poster also reports health anxiety and normal cardiac tests; not used as evidence. reddit.com not used (known block)."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-STR-070",
+      "claim": "In 4,098 Finnish employees, heart rate during the first three hours of sleep was 1.4 to 8.7 bpm higher on drinking nights, depending on the amount.",
+      "source_id": "S11",
+      "url": "https://doi.org/10.2196/mental.9519",
+      "evidence_type": "observational, within-subject",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'HR was increased by 1.4 bpm with low, 4.0 bpm with moderate, and 8.7 bpm with high alcohol intake'; '4098 subjects'; outcomes from 'a 3-hour period starting 30 min after the self-reported bedtime onset'. Same figures as VILO-HRV-051 and VILO-HRV-013. The article states this is heart rate during sleep, not on waking."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-STR-070",
+      "claim": "The American Heart Association says heart rate may go up a little when you first stand and should return to normal after a few minutes.",
+      "source_id": "S12",
+      "url": "https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'Your heart rate may go up a little bit when you first stand up. Your heart rate should go back to normal after a few minutes.'"
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-STR-070",
+      "claim": "Gasping for air, breathing that starts and stops and frequent loud snoring are symptoms of sleep apnea. NHLBI advises talking to a healthcare provider.",
+      "source_id": "S13",
+      "url": "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'Breathing that starts and stops', 'Frequent loud snoring', 'Gasping for air'; 'Talk to your healthcare provider about your symptoms.' The page does not list a racing heart on waking as a symptom, and the article does not claim it does."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-STR-070",
+      "claim": "Low blood glucose can make the heart beat too fast and can occur during sleep. It is common in people with diabetes who take insulin or some other diabetes medicines.",
+      "source_id": "S14",
+      "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'your heart is beating too fast or not steadily'; 'Your blood glucose level can drop while you sleep and stay low for several hours'; 'Low blood glucose is common among people with type 1 diabetes and among people with type 2 diabetes who take insulin or some other diabetes medicines'. The page's list of symptoms during sleep (nightmares, sweating, confusion on waking) does not itself include a fast heartbeat; the article joins two statements from the page."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-STR-070",
+      "claim": "An electrocardiogram, which records the heart's electrical activity, is the most common test for diagnosing arrhythmias, and longer-term monitors can help explain palpitations that do not happen often. A wearable's heart rate graph shows rate, not rhythm.",
+      "source_id": "S15",
+      "url": "https://www.nhlbi.nih.gov/health/arrhythmias/diagnosis",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'An electrocardiogram (EKG or ECG) is the most common test for diagnosing arrhythmias. An EKG records your heart's electrical activity'; implantable loop recorders 'may help your doctor figure out why you are having palpitations or fainting spells, especially if these symptoms do not happen very often'. The statement that a heart rate graph shows rate and not rhythm, and cannot rule out an arrhythmia, is our own framing, not a sentence from the page. The article does not discuss wearables with ECG features."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-HRV-051",
+    "VILO-STR-037",
+    "VILO-HRV-013",
+    "VILO-WEA-028"
+  ],
+  "parent_article_id": "VILO-STR-037",
+  "sibling_article_ids": [
+    "VILO-HRV-051",
+    "VILO-SLP-002",
+    "VILO-STR-043",
+    "VILO-STR-050"
+  ],
+  "internal_links": [
+    {
+      "slug": "how-stress-affects-sleep",
+      "url": "/blog/how-stress-affects-sleep/",
+      "anchor": "how stress affects sleep",
+      "placement": "body and Keep reading",
+      "target_status": "SCHEDULED 2027-01-11 (earlier than this article)"
+    },
+    {
+      "slug": "how-alcohol-affects-hrv-and-sleep",
+      "url": "/blog/how-alcohol-affects-hrv-and-sleep/",
+      "anchor": "how alcohol affects HRV and sleep",
+      "placement": "body and Keep reading",
+      "target_status": "PUBLISHED 2026-11-23"
+    },
+    {
+      "slug": "how-wearables-measure-heart-rate",
+      "url": "/blog/how-wearables-measure-heart-rate/",
+      "anchor": "how wearables measure heart rate",
+      "placement": "body and Keep reading",
+      "target_status": "SCHEDULED 2026-12-28 (earlier than this article)"
+    },
+    {
+      "slug": "why-is-my-sleeping-heart-rate-high",
+      "url": "/blog/why-is-my-sleeping-heart-rate-high/",
+      "anchor": "why your sleeping heart rate is higher than usual",
+      "placement": "body and Keep reading",
+      "target_status": "SCHEDULED 2027-02-01 (earlier than this article)"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is it normal for your heart to race when you wake up?",
+      "answer": "A brief rise is expected. In sleep-lab recordings, heart rate peaked about seven seconds after an arousal began, and a mid-strength arousal raised it by about 3 to 12 bpm on average, depending on the person. A pounding heart that is new, lasts, keeps returning or comes with other symptoms should be checked by a clinician."
+    },
+    {
+      "question": "Can anxiety make you wake up with a pounding heart?",
+      "answer": "Yes. Anxiety, stress and panic attacks are listed causes of palpitations, and NIMH says panic attacks can occur during sleep. Anxiety is not the only cause, so a clinician should check palpitations that are new or frequent."
+    },
+    {
+      "question": "Can a smart ring or watch tell me if a racing heart on waking is dangerous?",
+      "answer": "No. A heart rate graph shows how fast the pulse was, not whether the rhythm was normal. Arrhythmias are diagnosed with an electrocardiogram or a longer-term heart monitor. Symptoms such as chest pain, shortness of breath or fainting need urgent care whatever the device shows."
+    },
+    {
+      "question": "When should I see a doctor about waking up with a racing heart?",
+      "answer": "See a provider if you have never had palpitations before. Contact one right away if they are new or different, if your pulse is over 100 bpm without exercise, anxiety or fever, or if you have heart disease or risk factors for it. Call 911 for chest pain, shortness of breath, unusual sweating, dizziness or loss of consciousness."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "self_assessed": true,
+    "note": "Writer's self-assessment, not a review. A human must verify the ledger.",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 21,
+        "max": 25,
+        "note": "Every figure re-checked against source text (full text for 3 papers, PubMed abstracts for 5, raw page text for 6 official pages). Inferences are labelled. The link from brief-arousal data to a felt racing heart on full awakening is an inference, stated as such."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "No study measures the reader's exact experience. The arousal data are from sleep-clinic patients and brief arousals; four lab studies are small (15 to 42 people) and five papers were read as abstracts only. Cause lists and care thresholds rest on official guidance (MedlinePlus, NIMH, NHLBI, NIDDK, AHA)."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers 'why' and 'should I worry' in the first 100 words; when-to-seek-care guidance appears in the short answer, the body and the FAQ."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Leads with the measured heart rate response to arousal itself, which the search-result summaries of competing pages did not mention, and separates ordinary amplifiers from causes that need a clinician."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Short answer box, descriptive headings, four self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Short sections; arousal, palpitations, autonomic and electrocardiogram defined on first use."
+      }
+    },
+    "total": 86,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "evidence_check_notes": "All 15 sources opened on 2026-12-17. Full text read for Azarbarzin 2014, Nakamura 2013 (PMC HTML) and Pietilä 2018 (PMC XML). Abstract only for Trinder 2003, Goff 2010, Boudreau 2012, Paul 2019 and Craske and Tsao 2005; the article says so where a figure or inference depends on it. Official pages and the forum thread fetched as raw HTML and the cited sentences found in the page text. reddit.com not used (known block); a HealthUnlocked thread is the only anecdote.",
+    "safety_check_notes": "No diagnosis from wearable data; the article says a heart rate graph cannot rule out an arrhythmia and that a normal graph does not clear the reader. Urgent-care and see-a-clinician thresholds quoted from MedlinePlus appear in the short answer, the body and the FAQ. Panic and anxiety are presented as possibilities, not as the default explanation. No medication or supplement names or doses as advice. No Vilo product claims; no named competitor devices.",
+    "body_word_count": 1100,
+    "reviewer_priorities": [
+      "C1: the 7.1 s and 3.1 to 11.7 bpm figures come from brief EEG arousals in 20 sleep-clinic patients (11 with sleep apnea), measured peak-to-peak. Check that using them to describe ordinary waking, and the labelled inference that a full awakening may raise heart rate more, is acceptable.",
+      "C4 (short answer and 'When to act'): confirm the care thresholds are a faithful rendering of MedlinePlus, in particular 'new or keeps happening' and 'fainting' for 'loss of alertness (consciousness)'."
+    ]
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-03-01",
+  "content_hash": "3a0aa53d22bb8a86af90aeb37645c5c5af86d5ddfc1c34699237d0476af69d3c",
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-17",
+      "reason": "Initial draft",
+      "sources_added": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15"
+      ],
+      "sources_removed": [],
+      "reviewer": null,
+      "approval_status": "DRAFT_READY"
+    }
+  ],
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "cover_image": "/images/blog/why-do-i-wake-up-with-a-racing-heart.jpg"
+}

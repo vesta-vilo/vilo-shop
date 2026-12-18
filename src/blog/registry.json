@@ -1128,12 +1128,13 @@
       "primary_query": "Do Cold Plunges Help Recovery?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 7,
       "scheduled_for": "2027-02-16",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/do-cold-plunges-help-recovery.jpg"
     },
     {
       "article_id": "VILO-STR-062",
@@ -1145,12 +1146,13 @@
       "primary_query": "Does Meditation Change HRV?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 7,
       "scheduled_for": "2027-02-17",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/does-meditation-change-hrv.jpg"
     },
     {
       "article_id": "VILO-HRV-063",
@@ -1162,12 +1164,13 @@
       "primary_query": "Why Is My HRV Lower After a Hard Workout?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 7,
       "scheduled_for": "2027-02-19",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/why-is-my-hrv-low-after-a-hard-workout.jpg"
     },
     {
       "article_id": "VILO-WH-064",
@@ -1179,12 +1182,13 @@
       "primary_query": "Why Did My Temperature and HRV Change After Starting Birth Control?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 7,
       "scheduled_for": "2027-02-20",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/does-birth-control-affect-hrv-and-temperature.jpg"
     },
     {
       "article_id": "VILO-CIR-065",
@@ -1196,12 +1200,13 @@
       "primary_query": "Why Do I Get Sleepy in the Afternoon?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 7,
       "scheduled_for": "2027-02-22",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/why-do-i-get-sleepy-in-the-afternoon.jpg"
     },
     {
       "article_id": "VILO-DSR-066",
@@ -1213,12 +1218,13 @@
       "primary_query": "Can You Get More Deep Sleep?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 7,
       "scheduled_for": "2027-02-23",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/how-to-get-more-deep-sleep.jpg"
     },
     {
       "article_id": "VILO-WEA-067",
@@ -1230,12 +1236,13 @@
       "primary_query": "Why Do My Ring and My Watch Show Different Numbers?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 7,
       "scheduled_for": "2027-02-25",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/why-do-two-wearables-show-different-data.jpg"
     },
     {
       "article_id": "VILO-REC-068",
@@ -1247,12 +1254,13 @@
       "primary_query": "Why Does My Recovery Drop Before I Feel Sick?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 7,
       "scheduled_for": "2027-02-26",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/why-does-recovery-drop-before-getting-sick.jpg"
     },
     {
       "article_id": "VILO-SLP-069",
@@ -1264,12 +1272,13 @@
       "primary_query": "Can You Catch Up on Sleep on Weekends?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 7,
       "scheduled_for": "2027-02-28",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/can-you-catch-up-on-sleep.jpg"
     },
     {
       "article_id": "VILO-STR-070",
@@ -1281,12 +1290,13 @@
       "primary_query": "Why Do I Wake Up with a Racing Heart?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 7,
       "scheduled_for": "2027-03-01",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/why-do-i-wake-up-with-a-racing-heart.jpg"
     },
     {
       "article_id": "VILO-HRV-071",

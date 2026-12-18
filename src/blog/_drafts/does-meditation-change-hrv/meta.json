@@ -1,0 +1,502 @@
+{
+  "article_id": "VILO-STR-062",
+  "title": "Does Meditation Change HRV?",
+  "slug": "does-meditation-change-hrv",
+  "meta_title": "Does Meditation Change HRV? What Trials Show",
+  "meta_description": "Meditation can raise HRV during a session, but randomized trials have not shown a lasting rise in resting HRV. What the evidence says and how to read your data.",
+  "category": "stress",
+  "pillar": "stress",
+  "cluster": "Stress Regulation",
+  "format": "evidence-brief",
+  "primary_query": "Does Meditation Change HRV?",
+  "secondary_queries": [
+    "does meditation increase HRV",
+    "does meditation improve heart rate variability",
+    "why does my HRV go up when I meditate",
+    "does mindfulness raise HRV overnight",
+    "how long does it take meditation to improve HRV",
+    "meditation vs exercise for HRV"
+  ],
+  "research_brief": "src/blog/_drafts/does-meditation-change-hrv/brief.md",
+  "body_markdown": "src/blog/_drafts/does-meditation-change-hrv/article.md",
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "sources": [
+    {
+      "source_id": 1,
+      "title": "The Effects of Mindfulness and Meditation on Vagally Mediated Heart Rate Variability: A Meta-Analysis",
+      "authors": "Brown L, Rando AA, Eichel K, Van Dam NT, Celano CM, Huffman JC, Morris ME",
+      "year": 2021,
+      "journal": "Psychosomatic Medicine 83(6):631-640",
+      "url": "https://doi.org/10.1097/PSY.0000000000000900",
+      "evidence_type": "meta-analysis of RCTs",
+      "sample": "19 RCTs, 1,465 participants analyzed (606 in mindfulness arms); primary comparison 16 RCTs",
+      "access": "full text read (author manuscript, PMC8243562 XML): abstract, methods, results, discussion, Table 1; forest plots and supplement not readable"
+    },
+    {
+      "source_id": 2,
+      "title": "Daily Stress and Heart Rate Variability Among Mindfulness Meditation Practitioners: mHealth Observational Study",
+      "authors": "Takezawa J, Geng S, Fujino M, Miyake M, Sasahara K, Yatani K, Niida A",
+      "year": 2026,
+      "journal": "Journal of Medical Internet Research 28:e78244",
+      "url": "https://doi.org/10.2196/78244",
+      "evidence_type": "observational (cross-sectional group comparison plus within-person session analysis)",
+      "sample": "90 adults: 19 meditators, 32 runners, 39 controls; 632 logged sessions; 3 weeks",
+      "access": "full text read (PMC13263660 XML): abstract, methods, results, limitations, conflicts of interest; figures and appendices not viewed"
+    },
+    {
+      "source_id": 3,
+      "title": "Effects of voluntary slow breathing on heart rate and heart rate variability: A systematic review and a meta-analysis",
+      "authors": "Laborde S, Allen MS, Borges U, Dosseville F, Hosang TJ, Iskra M, Mosley E, Salvotti C, Spolverato L, Zammit N, Javelle F",
+      "year": 2022,
+      "journal": "Neuroscience & Biobehavioral Reviews 138:104711",
+      "url": "https://doi.org/10.1016/j.neubiorev.2022.104711",
+      "evidence_type": "systematic review and meta-analysis",
+      "sample": "223 studies (172 measured HRV during breathing)",
+      "access": "abstract only (PubMed 35623448)"
+    },
+    {
+      "source_id": 4,
+      "title": "A Systematic Review and Meta-Analysis of the Impact of Mindfulness Based Interventions on Heart Rate Variability and Inflammatory Markers",
+      "authors": "Rådmark L, Sidorchuk A, Osika W, Niemi M",
+      "year": 2019,
+      "journal": "Journal of Clinical Medicine 8(10):1638",
+      "url": "https://doi.org/10.3390/jcm8101638",
+      "evidence_type": "systematic review and meta-analysis of randomized and non-randomized controlled trials",
+      "sample": "10 studies, 607 participants; 4 studies with an HRV outcome",
+      "access": "full text read (PMC6833066 XML): abstract, methods, study description, discussion, limitations; pooled HRV estimates not extracted"
+    },
+    {
+      "source_id": 5,
+      "title": "Brief structured respiration practices enhance mood and reduce physiological arousal",
+      "authors": "Balban MY, Neri E, Kogon MM, Weed L, Nouriani B, Jo B, Holl G, Zeitzer JM, Spiegel D, Huberman AD",
+      "year": 2023,
+      "journal": "Cell Reports Medicine 4(1):100895",
+      "url": "https://doi.org/10.1016/j.xcrm.2022.100895",
+      "evidence_type": "RCT (remote; mindfulness meditation as the comparison arm)",
+      "sample": "108 enrolled; 24 randomized to mindfulness meditation, 84 to breathwork; 22 and 78 in the physiological analysis",
+      "access": "full text read (PMC9873947 XML): summary, results, methods"
+    },
+    {
+      "source_id": 6,
+      "title": "Heart rate variability during mindful breathing meditation",
+      "authors": "Natarajan A",
+      "year": 2023,
+      "journal": "Frontiers in Physiology 13:1017350 (published January 2023 in the 2022 volume)",
+      "url": "https://doi.org/10.3389/fphys.2022.1017350",
+      "evidence_type": "analytical/methods paper with secondary analysis of a public dataset",
+      "sample": "8 Chi meditators and 4 Kundalini yoga meditators, plus non-meditating comparison cohorts",
+      "access": "full text read (PMC9899909 XML): abstract, introduction, data description, discussion; the Fourier derivation itself was not checked"
+    },
+    {
+      "source_id": 7,
+      "title": "Mindfulness mediates the physiological markers of stress: Systematic review and meta-analysis",
+      "authors": "Pascoe MC, Thompson DR, Jenkins ZM, Ski CF",
+      "year": 2017,
+      "journal": "Journal of Psychiatric Research 95:156-178",
+      "url": "https://doi.org/10.1016/j.jpsychires.2017.08.004",
+      "evidence_type": "meta-analysis of RCTs with active controls",
+      "sample": "45 studies",
+      "access": "abstract only (PubMed 28863392)"
+    },
+    {
+      "source_id": 8,
+      "title": "Meditation and Mindfulness: Effectiveness and Safety",
+      "authors": "National Center for Complementary and Integrative Health",
+      "year": 2022,
+      "journal": "NCCIH (NIH) web page, last updated June 2022",
+      "url": "https://www.nccih.nih.gov/health/meditation-and-mindfulness-effectiveness-and-safety",
+      "evidence_type": "guideline (official consumer guidance)",
+      "sample": null,
+      "access": "page downloaded and the safety and tips sections read directly"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-STR-062",
+      "claim": "A 2021 meta-analysis of 19 randomized trials found that mindfulness and meditation programs did not significantly increase resting HRV compared with control groups.",
+      "source_id": 1,
+      "url": "https://doi.org/10.1097/PSY.0000000000000900",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: abstract and results re-read: 'not efficacious in increasing vagally-mediated resting-state HRV relative to control conditions'. 19 RCTs met inclusion; the primary pooled comparison used 16."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-STR-062",
+      "claim": "In a 2026 smartwatch study, experienced meditators' HRV rose by about 5 milliseconds during their sessions, yet their average HRV over three weeks was no higher than that of people who did not meditate.",
+      "source_id": 2,
+      "url": "https://doi.org/10.2196/78244",
+      "evidence_type": "observational",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: 4.675 ms (95% credible interval 2.962 to 6.380) rounded to 'about 5' here and given as 4.7 in the body. Group medians 40.8 vs 42.0 ms, no significant difference. Observational; 19 meditators."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-STR-062",
+      "claim": "A meta-analysis of 223 studies found that vagally mediated HRV, meaning the part driven by the vagus nerve, increased during voluntary slow breathing.",
+      "source_id": 3,
+      "url": "https://doi.org/10.1016/j.neubiorev.2022.104711",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; 223 studies and the 'DURING' result match the abstract. No effect size quoted. Consistent with VILO-STR-014 and VILO-HRV-059. The preceding sentence on larger heart rate swings at slower breathing is general physiology as stated in VILO-STR-014 (Lehrer and Gevirtz), not taken from this abstract."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-STR-062",
+      "claim": "Slow, regular breathing is common during meditation, even when nobody instructs it.",
+      "source_id": 2,
+      "url": "https://doi.org/10.2196/78244",
+      "evidence_type": "observational",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Source wording: 'slow and regular breathing, which commonly occurs during meditation'. 'Even when nobody instructs it' is the drafting agent's gloss; the study did not measure breathing. Reviewer may prefer to cut the gloss."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-STR-062",
+      "claim": "The authors of the 2021 meta-analysis make this point directly: changes in breathing rate can move HRV metrics without any change in underlying vagal activity, and only three of the 19 trials they reviewed controlled for breathing rate.",
+      "source_id": 1,
+      "url": "https://doi.org/10.1097/PSY.0000000000000900",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: discussion re-read: 'respiration rate changes can influence HRV metrics without affecting vagal tone'; 'only three of the 19 studies ... controlled for respiration rate'."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-STR-062",
+      "claim": "Brown and colleagues combined 19 randomized trials of mostly seated mindfulness and meditation programs (1,465 participants analyzed). Programs involved 4 to 28 hours of instruction, and most assigned home practice. In the main comparison of 16 trials, resting HRV after the program was not significantly higher than in control groups (Hedges' g = 0.38, 95% CI −0.014 to 0.77). Hedges' g expresses a difference in standard deviations. With one outlying trial removed, the estimate shrank to 0.19 and stayed non-significant.",
+      "source_id": 1,
+      "url": "https://doi.org/10.1097/PSY.0000000000000900",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: all figures re-read in results text: combined n analysed = 1465; duration 'ranged from 4 to 28 hours, with a mean of 14 hours'; 17 of 19 encouraged or assigned home practice; 16 RCTs in the resting-state comparison; g = 0.38 (-0.014, 0.77), p = .059; outlier removed g = 0.19 (-0.02, 0.39). Note: Table 1 lists one trial with 2 contact hours, which conflicts with the text's 4-hour minimum; the article follows the text. The source text is also inconsistent on 17 vs 16 control-comparison trials; 16 is the number given for the primary analysis."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-STR-062",
+      "claim": "Against passive control groups, which were given no comparison program, the meditation groups had higher HRV (g = 0.52). Against active controls, there was no difference (g = −0.03).",
+      "source_id": 1,
+      "url": "https://doi.org/10.1097/PSY.0000000000000900",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: passive g = 0.52 (0.07, 0.96); active g = -0.03 (-0.78, 0.73). The overall moderator test for control type was not significant (p = 0.076); the article reports the subgroup estimates only. 'Given no comparison program' is the drafting agent's plain-language description of 'passive control'."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-STR-062",
+      "claim": "Trials rated at low risk of bias showed no effect (g = 0.04). Trials at unclear or high risk showed a medium-to-large one (g = 0.64).",
+      "source_id": 1,
+      "url": "https://doi.org/10.1097/PSY.0000000000000900",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: low risk g = 0.044 (-0.51, 0.60); unclear or high g = 0.64 (0.14, 1.14), described by the authors as 'medium to large'. Moderator test p = 0.041."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-STR-062",
+      "claim": "Longer programs did not produce larger changes, and in the four trials with follow-up measurements, taken an average of 23.5 weeks later, there was no difference between groups.",
+      "source_id": 1,
+      "url": "https://doi.org/10.1097/PSY.0000000000000900",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: duration moderator QM(1) = 0.041, p = 0.84; follow-up k = 4, mean 23.5 weeks, g = -0.18 (-0.62, 0.26)."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-STR-062",
+      "claim": "The authors concluded there is \"insufficient evidence\" that these programs improve vagally mediated HRV over control conditions.",
+      "source_id": 1,
+      "url": "https://doi.org/10.1097/PSY.0000000000000900",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: quotation checked against the abstract conclusion. The authors also say the pattern suggests 'a small, but potentially meaningful effect that warrants further investigation'; the article does not claim meditation has no effect, only that one has not been shown."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-STR-062",
+      "claim": "A 2019 systematic review of standardized mindfulness programs lasting six to eight weeks found only four controlled studies that measured HRV, and described its pooled results as \"mixed and inconclusive\".",
+      "source_id": 4,
+      "url": "https://doi.org/10.3390/jcm8101638",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: 'At least one HRV outcome was assessed in four studies'; interventions were 8-week MBSR in 8 studies and 6-week programs in 2; 'mixed and inconclusive results' quoted from abstract. That phrase covers inflammatory markers as well as HRV."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-STR-062",
+      "claim": "In a month-long randomized study of 108 adults, one group did five minutes of mindfulness meditation a day and three groups did five minutes of breathing exercises. Sleep-time HRV and resting heart rate recorded by a wrist-worn tracker did not change significantly in either the meditation or the breathing groups.",
+      "source_id": 5,
+      "url": "https://doi.org/10.1016/j.xcrm.2022.100895",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: 'No significant changes were found in heart rate variability or resting heart rate over the course of the study in either of the groups'. Methods state the device computes HRV during deep sleep. Meditation arm: 24 randomized, 22 analyzed. Five minutes a day is a small dose. The device brand is named in the source and deliberately not in the article. Consistent with VILO-STR-014."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-STR-062",
+      "claim": "Nineteen practitioners with at least a year of experience, who meditated at least 20 minutes a day on five days a week, wore a smartwatch for three weeks and logged 632 sessions. Compared with the 10 minutes before each session, RMSSD was about 4.7 ms higher during meditation (95% credible interval 3.0 to 6.4), and took more than 30 minutes to return to baseline afterward.",
+      "source_id": 2,
+      "url": "https://doi.org/10.2196/78244",
+      "evidence_type": "observational",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: inclusion criteria, 632 sessions, 4.675 (2.962 to 6.380), 'required more than 30 minutes to return to baseline' all re-read in methods and results; the appendix caption confirms the reference is the before-meditation phase. Wrist PPG, no respiration data. One co-author is an employee of the smartwatch maker (recruitment only, per the disclosure)."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-STR-062",
+      "claim": "Averaged across the three weeks, the meditators' RMSSD (median 40.8 ms) was not significantly different from that of 39 people who neither meditated nor exercised regularly (median 42.0 ms). A third group, 32 recreational runners, was higher (median 47.0 ms). The meditators did report lower perceived stress than the control group on a questionnaire.",
+      "source_id": 2,
+      "url": "https://doi.org/10.2196/78244",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: medians and group sizes match abstract and results. PSS medians 21 vs 25, adjusted P = .05, which the authors describe as significantly lower; this is borderline. Groups were self-selected and differ in other ways."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-STR-062",
+      "claim": "The study did not measure breathing, and its authors say the in-session increase may be partly due to changes in breathing pace.",
+      "source_id": 2,
+      "url": "https://doi.org/10.2196/78244",
+      "evidence_type": "observational",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: discussion and limitations re-read."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-STR-062",
+      "claim": "Results in the meta-analysis varied widely between trials, and only seven of the 19 were rated at low risk of bias.",
+      "source_id": 1,
+      "url": "https://doi.org/10.1097/PSY.0000000000000900",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: I2 = 89.12%; seven low, six high, six unclear."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-STR-062",
+      "claim": "The authors note they say nothing about people with years of practice.",
+      "source_id": 1,
+      "url": "https://doi.org/10.1097/PSY.0000000000000900",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: 'this review of RCTs does not include coverage of expert or longer-term meditators'."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-STR-062",
+      "claim": "An analysis by a Google researcher showed mathematically that RMSSD gives more weight to fast fluctuations, so it understates total variability when breathing is slow, and argued it should be read as a parasympathetic marker only at about 12 breaths a minute or more. Its meditation data came from just 12 volunteers.",
+      "source_id": 6,
+      "url": "https://doi.org/10.3389/fphys.2022.1017350",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: 'RMSSD greatly underestimates the HRV when the respiratory rate is low'; 'when the respiratory rate is >~ 12 per min'; 8 + 4 meditators; conflict-of-interest statement says the author is employed by Google LLC and the study was funded by Google. The derivation was not independently checked. A single-author methods paper."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-STR-062",
+      "claim": "All but three of the 19 used resting recordings of 2 to 30 minutes rather than overnight wearable data.",
+      "source_id": 1,
+      "url": "https://doi.org/10.1097/PSY.0000000000000900",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: 'Three studies measured HRV using 24-hour Holter recordings, and the remaining studies used short-term recordings ranging from 2 - 30 minutes'. 'Rather than overnight wearable data' is the drafting agent's reading of that description."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-STR-062",
+      "claim": "A meta-analysis of 45 randomized trials with active control groups found that meditation reduced other physiological markers of stress, including blood pressure, heart rate and cortisol.",
+      "source_id": 7,
+      "url": "https://doi.org/10.1016/j.jpsychires.2017.08.004",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: 45 studies; 'when all meditation forms were analysed together, meditation reduced cortisol, C-reactive protein, blood pressure, heart rate, triglycerides and tumour necrosis factor-alpha'. Effect sizes and trial quality not seen. HRV was not among the listed outcomes."
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-STR-062",
+      "claim": "The U.S. National Center for Complementary and Integrative Health says meditation is usually considered to have few risks. It cites a 2020 review in which about 8 percent of participants reported a negative effect, most commonly anxiety or depression, and advises against using meditation to replace conventional care or to postpone seeing a health care provider about a medical problem.",
+      "source_id": 8,
+      "url": "https://www.nccih.nih.gov/health/meditation-and-mindfulness-effectiveness-and-safety",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: wording checked against the downloaded page text (safety section and 'Tips To Consider'); page says 'had a negative effect'. The 2020 review itself was not opened; the figure is attributed to NCCIH."
+    },
+    {
+      "claim_id": "C22",
+      "article_id": "VILO-STR-062",
+      "claim": "In the one wearable study that tracked it, RMSSD took more than 30 minutes to return to baseline after a session.",
+      "source_id": 2,
+      "url": "https://doi.org/10.2196/78244",
+      "evidence_type": "observational",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "FAQ. Same finding as C13. 'The one wearable study' means the one found in this research, not a claim that no other exists."
+    },
+    {
+      "claim_id": "C23",
+      "article_id": "VILO-STR-062",
+      "claim": "Pooled trials of meditation programs did not find a significant increase over control groups, and in one smartwatch study regular runners had higher average RMSSD than non-exercising controls, while meditators did not.",
+      "source_id": 2,
+      "url": "https://doi.org/10.2196/78244",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "FAQ. Runners vs controls P<.001 and meditators vs controls not significant, both as reported in the source. QA: an earlier wording that said runners were higher than meditators was replaced because the pairwise runner-meditator test was not verified. First half of the sentence is source 1."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-HRV-004",
+    "VILO-STR-014",
+    "VILO-HRV-059",
+    "VILO-HRV-032"
+  ],
+  "parent_article": "VILO-STR-014",
+  "sibling_article_ids": [
+    "VILO-HRV-059",
+    "VILO-STR-023",
+    "VILO-STR-019"
+  ],
+  "internal_links": [
+    {
+      "slug": "what-is-heart-rate-variability",
+      "url": "/blog/what-is-heart-rate-variability/",
+      "anchor": "what heart rate variability measures",
+      "placement": "body and Keep reading"
+    },
+    {
+      "slug": "slow-breathing-and-stress",
+      "url": "/blog/slow-breathing-and-stress/",
+      "anchor": "slow breathing and stress",
+      "placement": "body and Keep reading"
+    },
+    {
+      "slug": "rmssd-vs-sdnn",
+      "url": "/blog/rmssd-vs-sdnn/",
+      "anchor": "RMSSD vs SDNN",
+      "placement": "body and Keep reading"
+    },
+    {
+      "slug": "how-to-improve-hrv",
+      "url": "/blog/how-to-improve-hrv/",
+      "anchor": "whether you can raise your HRV",
+      "placement": "body and Keep reading"
+    }
+  ],
+  "internal_links_note": "All four targets are PUBLISHED or scheduled before 2027-02-17 (rmssd-vs-sdnn 2027-01-03; how-to-improve-hrv 2027-02-13).",
+  "faq": [
+    {
+      "question": "Does meditation increase HRV overnight?",
+      "answer": "Trials have not shown that it does. A meta-analysis of 19 randomized trials found no significant increase in resting HRV from mindfulness and meditation programs compared with controls. In a month-long trial of five minutes a day, sleep-time HRV recorded by a wearable did not change significantly."
+    },
+    {
+      "question": "Why does my HRV go up while I meditate?",
+      "answer": "Slower, steadier breathing is a likely contributor. Heart rate rises on each inhale and falls on each exhale, and those swings grow as breathing slows. In a smartwatch study of 19 experienced meditators, RMSSD was about 4.7 ms higher during sessions than just before them, and the authors could not separate that from breathing effects."
+    },
+    {
+      "question": "How long does the HRV change from meditation last?",
+      "answer": "In the one wearable study that tracked it, RMSSD took more than 30 minutes to return to baseline after a session. That study was small and observational. Across three weeks, the same meditators' average HRV was no higher than that of non-meditators."
+    },
+    {
+      "question": "Is meditation or exercise better for HRV?",
+      "answer": "For resting HRV, exercise has the stronger evidence. Pooled trials of meditation programs did not find a significant increase over control groups, and in one smartwatch study regular runners had higher average RMSSD than non-exercising controls, while meditators did not. That comparison was observational, so it does not prove running caused the difference."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "scheduled_for": "2027-02-17",
+  "quality_report": {
+    "label": "Self-assessment by the drafting agent; not a review.",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure re-checked against full text for sources 1, 2, 4, 5 and 6, against the abstract for 3 and 7, and against the page text for 8. The article says an effect 'has not been shown', not that there is none."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "One meta-analysis of 19 RCTs carries the main claim; a second review and one small RCT arm agree. The in-session finding rests on one observational study of 19 people. Two sources are abstract only. No RCT of meditation used overnight wearable HRV as its main outcome."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers during-session and baseline separately in the first paragraph."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Separates state from baseline, reports the active-control and risk-of-bias subgroups, and uses a 2026 wearable study; search summaries seen mostly said meditation raises HRV without these qualifications."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Direct answer in the first 100 words, descriptive headings, four self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 8,
+        "max": 10,
+        "note": "Plain language; RMSSD, vagally mediated and Hedges' g defined. The trial section is dense with effect sizes, and the body is at the top of the length range."
+      }
+    },
+    "total": 87,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "Every cited source was opened (full text or abstract, as labelled) and each citation supports its sentence as far as the agent could verify. QA pass 2026-12-17: passive-control wording changed from 'waiting lists' (not verified) to a neutral description; 'medium' corrected to 'medium-to-large'; follow-up interval given as 23.5 weeks; Rådmark programs described as six to eight weeks; practice-frequency criterion completed; 'systolic' removed from the Pascoe sentence to match the all-forms result; a claim that in-session evidence is 'reasonably consistent' was deleted. Lumma et al. 2015 was found but not cited because its 2017 corrigendum could not be opened. FAQ comparison of runners and meditators reworded to the two comparisons the source tests.",
+    "safety_check": "pass",
+    "safety_check_note": "No diagnosis from wearable data; observational findings labelled as such and not presented as causal; no medication or supplement advice; NCCIH guidance quoted on risks and on not replacing or postponing care; symptom list with clinician referral; no Vilo product claims; no competitor device named in the article (device brands appearing in sources are described generically).",
+    "word_count": 1192,
+    "word_count_note": "Article body from the short answer through the last section before the FAQ, excluding headings, citation markers, FAQ and references. Format range 800 to 1,200.",
+    "known_gaps": [
+      "Reddit could not be searched (reddit.com blocked for the tools); no forum anecdote is used or cited.",
+      "Sources 3 and 7 read as abstracts only.",
+      "Forest plots, figures and supplements of sources 1, 2 and 4 were not readable; pooled HRV estimates from source 4 are not quoted.",
+      "No study of long-term meditators with a randomized design exists in what was found; none is claimed.",
+      "Other practices (yoga, tai chi, HRV biofeedback, transcendental meditation specifically) are outside the scope and not assessed.",
+      "Competing pages were assessed from search summaries, not opened in full."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "content_hash": "df261e21fda8e2f3b00ec08f25f85804075b278ff28dbbe203992d8cd6b3012a",
+  "versions": []
+}

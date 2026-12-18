@@ -1,0 +1,549 @@
+{
+  "article_id": "VILO-REC-061",
+  "title": "Do Cold Plunges Help Recovery?",
+  "slug": "do-cold-plunges-help-recovery",
+  "meta_title": "Do Cold Plunges Help Recovery? What Studies Show",
+  "meta_description": "Cold plunges reduce soreness for a day or two but do little for strength, and right after lifting they may blunt muscle gains. What the evidence shows.",
+  "category": "recovery",
+  "pillar": "recovery",
+  "cluster": "Heat and Cold",
+  "format": "evidence-brief",
+  "primary_query": "Do Cold Plunges Help Recovery?",
+  "secondary_queries": [
+    "do ice baths help muscle recovery",
+    "cold plunge after workout muscle growth",
+    "cold plunge before or after lifting",
+    "does cold plunge reduce soreness",
+    "does cold plunge raise HRV",
+    "is cold plunge recovery a placebo"
+  ],
+  "research_brief": "src/blog/_drafts/do-cold-plunges-help-recovery/brief.md",
+  "body_markdown": "src/blog/_drafts/do-cold-plunges-help-recovery/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "title": "Impact of Cold-Water Immersion Compared with Passive Recovery Following a Single Bout of Strenuous Exercise on Athletic Performance in Physically Active Participants: A Systematic Review with Meta-analysis and Meta-regression",
+      "authors": "Moore E, Fuller JT, Buckley JD, Saunders S, Halson SL, Broatch JR, Bellenger CR",
+      "year": 2022,
+      "journal": "Sports Medicine",
+      "citation": "2022;52(7):1667-1688",
+      "doi": "10.1007/s40279-022-01644-9",
+      "url": "https://doi.org/10.1007/s40279-022-01644-9",
+      "read_at": "NCBI E-utilities efetch (PMC9213381 full-text XML), text and Table 2 extracted locally; also read through the fetch tool",
+      "evidence_type": "systematic review with meta-analysis and meta-regression",
+      "sample_size": "52 studies",
+      "access": "full text"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "title": "Postexercise cold water immersion benefits are not greater than the placebo effect",
+      "authors": "Broatch JR, Petersen A, Bishop DJ",
+      "year": 2014,
+      "journal": "Medicine & Science in Sports & Exercise",
+      "citation": "2014;46(11):2139-2147",
+      "doi": "10.1249/MSS.0000000000000348",
+      "url": "https://doi.org/10.1249/MSS.0000000000000348",
+      "read_at": "NCBI E-utilities efetch (PubMed 24674975 abstract)",
+      "evidence_type": "randomised controlled trial (three parallel groups)",
+      "sample_size": "30 men",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "title": "Throwing cold water on muscle growth: A systematic review with meta-analysis of the effects of postexercise cold water immersion on resistance training-induced hypertrophy",
+      "authors": "Piñero A, Burke R, Augustin F, Mohan AE, DeJesus K, Sapuppo M, Weisenthal M, Coleman M, Androulakis-Korakakis P, Grgic J, Swinton PA, Schoenfeld BJ",
+      "year": 2024,
+      "journal": "European Journal of Sport Science",
+      "citation": "2024;24(2):177-189",
+      "doi": "10.1002/ejsc.12074",
+      "url": "https://doi.org/10.1002/ejsc.12074",
+      "read_at": "Europe PMC fullTextXML (PMC11235606), text and Table 1 extracted locally",
+      "evidence_type": "systematic review with Bayesian meta-analysis",
+      "sample_size": "8 studies",
+      "access": "full text"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "title": "The Effects of Regular Cold-Water Immersion Use on Training-Induced Changes in Strength and Endurance Performance: A Systematic Review with Meta-Analysis",
+      "authors": "Malta ES, Dutra YM, Broatch JR, Bishop DJ, Zagatto AM",
+      "year": 2021,
+      "journal": "Sports Medicine",
+      "citation": "2021;51(1):161-174",
+      "doi": "10.1007/s40279-020-01362-0",
+      "url": "https://doi.org/10.1007/s40279-020-01362-0",
+      "read_at": "NCBI E-utilities efetch (PubMed 33146851 abstract)",
+      "evidence_type": "systematic review with meta-analysis",
+      "sample_size": "8 articles",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "title": "You're not a polar bear: The plunge into cold water comes with risks",
+      "authors": "Williamson L, American Heart Association News",
+      "year": 2022,
+      "journal": null,
+      "citation": "December 9, 2022; accessed 2026-12-17",
+      "doi": null,
+      "url": "https://www.heart.org/en/news/2022/12/09/youre-not-a-polar-bear-the-plunge-into-cold-water-comes-with-risks",
+      "read_at": "heart.org page read through the fetch tool, which returned quotations",
+      "evidence_type": "news article from an official medical organization, quoting named experts",
+      "sample_size": null,
+      "access": "full page (through the fetch tool, quotations not raw text)"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "title": "Post-exercise cold water immersion attenuates acute anabolic signalling and long-term adaptations in muscle to strength training",
+      "authors": "Roberts LA, Raastad T, Markworth JF, Figueiredo VC, Egner IM, Shield A, Cameron-Smith D, Coombes JS, Peake JM",
+      "year": 2015,
+      "journal": "The Journal of Physiology",
+      "citation": "2015;593(18):4285-4301",
+      "doi": "10.1113/JP270570",
+      "url": "https://doi.org/10.1113/JP270570",
+      "read_at": "NCBI E-utilities efetch (PubMed 26174323 abstract); PMC4594298 full text was not served by either API. Protocol details (10°C, 10 min, 5 min after training, 12 weeks) cross-checked in Table 1 of S3",
+      "evidence_type": "randomised controlled trial (parallel groups), plus a separate acute crossover study",
+      "sample_size": "21 physically active men (training study); 9 men (acute study, not used)",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "title": "Cold Water Immersion, Heart Rate Variability and Post-Exercise Recovery: A Systematic Review",
+      "authors": "Galvez-Rodriguez C, Valenzuela-Reyes P, Fuentealba-Sepúlveda S, Farias-Valenzuela C, Salinas AE",
+      "year": 2025,
+      "journal": "Physiotherapy Research International",
+      "citation": "2025;30(2):e70033",
+      "doi": "10.1002/pri.70033",
+      "url": "https://doi.org/10.1002/pri.70033",
+      "read_at": "NCBI E-utilities efetch (PubMed 39918163 abstract)",
+      "evidence_type": "systematic review of randomised trials (no meta-analysis)",
+      "sample_size": "12 trials",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "title": "Effect of the Depth of Cold Water Immersion on Sleep Architecture and Recovery Among Well-Trained Male Endurance Runners",
+      "authors": "Chauvineau M, Pasquier F, Guyot V, Aloulou A, Nedelec M",
+      "year": 2021,
+      "journal": "Frontiers in Sports and Active Living",
+      "citation": "2021;3:659990",
+      "doi": "10.3389/fspor.2021.659990",
+      "url": "https://doi.org/10.3389/fspor.2021.659990",
+      "read_at": "NCBI E-utilities efetch (PubMed 33870188 abstract). Open access (PMC8044518) but the full text was not opened",
+      "evidence_type": "randomised counterbalanced crossover with polysomnography",
+      "sample_size": "12 well-trained male runners (control condition n = 10)",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "title": "Effects of cold-water immersion on health and wellbeing: A systematic review and meta-analysis",
+      "authors": "Cain T, Brinsley J, Bennett H, Nelson M, Maher C, Singh B",
+      "year": 2025,
+      "journal": "PLoS One",
+      "citation": "2025;20(1):e0317615",
+      "doi": "10.1371/journal.pone.0317615",
+      "url": "https://doi.org/10.1371/journal.pone.0317615",
+      "read_at": "NCBI E-utilities efetch (PMC11778651 full-text XML), text extracted locally",
+      "evidence_type": "systematic review with meta-analysis of randomised trials",
+      "sample_size": "11 studies, 3,177 participants",
+      "access": "full text"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-REC-061",
+      "claim": "In a meta-analysis of 52 studies it did not speed the recovery of strength",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1007/s40279-022-01644-9",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract: \"Fifty-two studies were included in the meta-analyses\" and \"There was no significant influence on the recovery of strength performance following either eccentric or high-intensity exercise\". Table 2 strength rows all have CIs crossing zero."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-REC-061",
+      "claim": "A cold plunge after hard exercise reduces how sore you feel over the next day or two and modestly speeds the return of jumping and sprinting power",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1007/s40279-022-01644-9",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: summary of Table 2 DOMS and power rows (see C5, C6). Power outcomes pooled jump, sprint and anaerobic power under 10 s (Methods)."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-REC-061",
+      "claim": "immersing the torso and limbs, or single limbs, in water below 15°C (59°F) for 10 to 20 minutes after exercise",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1002/ejsc.12074",
+      "evidence_type": "narrative statement in a systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Introduction: \"generally practiced by immersing the torso and limbs or individual limbs in water of <15°C for 10–20 min following an exercise bout (Broatch et al., 2018)\". Attributed to the review; Broatch 2018 not opened. 59°F is our conversion."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-REC-061",
+      "claim": "The proposed mechanism is water pressure plus a drop in tissue temperature, which are thought to reduce swelling, inflammation and pain",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1007/s40279-022-01644-9",
+      "evidence_type": "hypothesis stated in a review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Introduction: \"thought to be largely mediated by increased hydrostatic pressure and/or a reduction in body/tissue temperature ... reduction of muscle damage, swelling and inflammation, muscle spasm, pain, and thermal strain\". Worded in the article as proposed, not established."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-REC-061",
+      "claim": "After high-intensity exercise, people who used CWI were less sore at 1, 24 and 48 hours (SMD −0.89 at 24 hours), which the authors rate as a moderate effect. After eccentric exercise the difference was not significant at 24 hours but was at 48, 72 and 96 hours (SMD −0.48 at 48 hours, a small effect)",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1007/s40279-022-01644-9",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Table 2: DOMS hit 1 h −1.10 (−1.81 to −0.40), 24 h −0.89 (−1.48 to −0.29), 48 h −0.82 (−1.57 to −0.07), 72 h 0.09 (ns). DOMS ecc 24 h −0.51 (−1.10 to 0.09) p = 0.094, 48 h −0.48 (−0.79 to −0.16), 72 h −0.55, 96 h −0.41. Results text: \"moderate effect\" for hit at 24 h, \"all small effects\" for ecc at 48-96 h. The Discussion separately says \"moderate to large\"; the article uses the Results wording."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-REC-061",
+      "claim": "Jumping and sprinting power came back slightly faster at 24 hours (SMD 0.34 after eccentric exercise, 0.22 after high-intensity exercise)",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1007/s40279-022-01644-9",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Table 2: Power 24 h ecc 0.34 (0.06 to 0.62); hit 0.22 (0.004 to 0.43). Both \"small effects\". The high-intensity lower bound is close to zero."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-REC-061",
+      "claim": "Creatine kinase ... was lower 24 and 48 hours after high-intensity exercise, but not in the first four days after eccentric exercise",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1007/s40279-022-01644-9",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Table 2: CK hit 24 h −0.85 (−1.61 to −0.08), 48 h −1.36 (−2.51 to −0.20). CK ecc 24, 48, 72, 96 h all non-significant; 168 h −0.62 (−1.05 to −0.18) significant, which the article does not mention (it says \"first four days\"). The description of CK as an enzyme that leaks from stressed muscle paraphrases the review (\"indirectly implies muscle damage\")."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-REC-061",
+      "claim": "participants cannot be blinded to cold water, so placebo effects on ratings such as soreness cannot be ruled out",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1007/s40279-022-01644-9",
+      "evidence_type": "limitation stated by review authors",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: \"It is not possible to discount possible placebo effects influencing study results as it is not possible to blind participants to the treatment\" (DOMS and perceived recovery section)."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-REC-061",
+      "claim": "Thirty men did four 30-second sprints, then spent 15 minutes in cold water (about 10°C, 50°F), in lukewarm water (about 35°C, 94°F) presented as a placebo recovery treatment, or in the same lukewarm water as a plain control. Leg strength and ratings of readiness, pain and vigor were worse in the control group than in the other two, which were similar to each other. ... \"at least partly placebo related\"",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1249/MSS.0000000000000348",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract: 30 males; 4 × 30-s sprints; 15-min CWI (10.3°C), thermoneutral water immersion placebo (34.7°C) or thermoneutral control (34.7°C); \"Leg strength after the MVC and ratings of readiness for exercise, pain, and vigor were significantly impaired in TWI compared with those in CWI and TWP which were similar to each other\"; quotation verbatim from the Conclusions. Abstract only: how the placebo was presented to participants is not described there, so the article says only \"presented as a placebo recovery treatment\". Fahrenheit values are our conversions."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-REC-061",
+      "claim": "In a 12-week trial, 21 physically active men strength trained twice a week and followed each session with either 10 minutes of CWI or active recovery. Strength and muscle mass increased more in the active recovery group. The cross-sectional area of type II (fast-twitch) muscle fibers rose 17% with active recovery and did not rise significantly with CWI",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1113/JP270570",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract: \"21 physically active men strength trained for 12 weeks (2 days per week), with either 10 min of CWI or active recovery\"; \"Strength and muscle mass increased more in the ACT group than in the CWI group (P < 0.05)\"; \"type II muscle fibre cross-sectional area (17%) ... increased in the ACT group (all P < 0.05), but not the CWI group\". Abstract only. \"Fast-twitch\" is our gloss for type II."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-REC-061",
+      "claim": "A 2024 meta-analysis pooled eight such trials, lasting 4 to 12 weeks, in adults aged 20 to 26; all but one enrolled only men",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1002/ejsc.12074",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Results: \"eight interventions met the inclusion criteria\"; \"duration of the included studies ranged from 4 to 12 weeks. All studies included young adults (aged 20–26 years) of which 7 studies included only male participants ... and 1 study included both\"."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-REC-061",
+      "claim": "Muscle growth was smaller with CWI than with training alone (comparative SMD −0.22, 95% credible interval −0.47 to 0.04) ... study quality as fair to poor ... \"may modestly attenuate\"",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1002/ejsc.12074",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract: \"cSMD0.5 = −0.22 [95% CrI: −0.47 to 0.04]\", p(<0) = 0.957; \"overall relatively fair to poor quality\". Conclusion: \"may modestly attenuate gains in muscle hypertrophy\". Bayesian analysis: the interval is a credible interval and includes zero; the article says so."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-REC-061",
+      "claim": "The result applies to cold water used within 15 minutes of training; a plunge hours later, or only now and then, was not tested",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1002/ejsc.12074",
+      "evidence_type": "limitation stated by review authors",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Conclusion: \"results of this analysis apply solely to CWI application within 15 min of exercise cessation ... It is unknown as to whether, or the degree to which, intermittent use of CWI or more time...\" alters the effect."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-REC-061",
+      "claim": "An earlier meta-analysis of eight studies ... found that regular CWI reduced strength gains from resistance training (SMD −0.60) and had no effect on endurance performance",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1007/s40279-020-01362-0",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract: \"Eight articles were included\"; resistance training strength outcomes \"overall SMD = −0.60; CI95% = −0.87, −0.33\"; endurance: no effect (SMD −0.07 and 0.00, ns). Abstract only."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-REC-061",
+      "claim": "A 2025 systematic review of 12 randomized trials in athletes reported that all 12 found parasympathetic reactivation with CWI after exertion, and six found a statistically significant difference from passive recovery",
+      "source_id": "S7",
+      "url": "https://doi.org/10.1002/pri.70033",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract: \"Twelve articles were included. All studies reported parasympathetic reactivation with CWI after physical exertion. Six studies demonstrated statistically significant results (p < 0.05) compared to a passive recovery\". Abstract only; no pooled estimate; journal is lower-tier than S1."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-REC-061",
+      "claim": "In 12 well-trained male runners, a 10-minute immersion at about 13°C (56°F) after an evening run reduced arousals during the night compared with no immersion. Immersion that included the head also increased the share of deep sleep in the first three hours compared with immersion to the hips. Yet strength, jump height, creatine kinase and subjective ratings over the next 48 hours did not differ between conditions",
+      "source_id": "S8",
+      "url": "https://doi.org/10.3389/fspor.2021.659990",
+      "evidence_type": "randomised crossover",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract: 12 runners; simulated trail at about 18:00; CWI 13.3°C for 10 min; \"WHOLE and PARTIAL induced a significant decrease in arousal for the duration of the night compared with CONT\"; SWS proportion higher in the first 180 min in WHOLE compared with PARTIAL (not compared with control); \"No differences between conditions were observed for any markers of fatigue and muscle damage\". The abstract also reports lower RMSSD in WHOLE during the first SWS sequence, which the article does not use. Control condition n = 10. Abstract only."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-REC-061",
+      "claim": "The recovery review counted 44 male-only cohorts and four female-only cohorts",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1007/s40279-022-01644-9",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: \"only four studies that used female-only cohorts, compared with 44 studies that used male-only cohorts and six studies that used a mixed cohort\". These sum to 54, not 52 (some studies contribute more than one cohort, presumably); the article says \"cohorts\" and does not relate the figure to 52."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-REC-061",
+      "claim": "Only one of the eight muscle-growth trials ran longer than eight weeks",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1002/ejsc.12074",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Limitations: \"the majority of studies included in this analysis lasted between 4 and 8 weeks with only one intervention exceeding 8 weeks (Roberts et al., 2015)\"."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-REC-061",
+      "claim": "Recovery studies included 3 minutes at 8°C and 20 minutes at 5°C. Temperature and duration did not significantly change the pooled soreness result",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1007/s40279-022-01644-9",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Table 1: Adamczyk 2016 \"8 ℃ 3 min\"; Crystal 2013 \"5 ℃ 20 min\". DOMS results: \"Water temperature and exposure duration did not have significant moderating effects at any timepoint\" (both exercise types). Dose effects were found only for CK and endurance performance."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-REC-061",
+      "claim": "sudden immersion in cold water triggers a rapid rise in breathing, heart rate and blood pressure, known as the cold shock response. A cardiologist it quotes cautions against cold plunging for anyone with a cardiac history; an exercise scientist advises acclimating gradually and never swimming in cold water alone",
+      "source_id": "S5",
+      "url": "https://www.heart.org/en/news/2022/12/09/youre-not-a-polar-bear-the-plunge-into-cold-water-comes-with-risks",
+      "evidence_type": "official organization news article quoting experts",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: read through the fetch tool: \"Plunging the body into cold water triggers a sudden, rapid increase in breathing, heart rate and blood pressure\"; Dr. Jorge Plutzky: \"I would caution against it for anyone with a cardiac history\"; Lee Hill: \"Never, ever do a cold water swim on your own\". The page was not read as raw text; a reviewer should open it. The sentence advising people on heart or blood pressure medication to ask a clinician is our safety wording, prompted by the article's remark about beta blockers."
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-REC-061",
+      "claim": "A 2025 systematic review of 11 randomized trials in healthy adults found lower stress 12 hours after cold-water immersion but not immediately, or at 1, 24 or 48 hours. Of its 3,177 participants, 3,018 came from a single cold-shower trial",
+      "source_id": "S9",
+      "url": "https://doi.org/10.1371/journal.pone.0317615",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract: \"Eleven studies were included, comprising 3177 total participants\"; stress 12 h SMD −1.00 (−1.40, −0.61), not significant immediately, 1 h, 24 h, 48 h. Full text: one study \"comprised of 3018 participants\" (Buijze 2016, cold showers). Conclusion: \"constrained by few RCTs, small sample sizes\"."
+    },
+    {
+      "claim_id": "C22",
+      "article_id": "VILO-REC-061",
+      "claim": "a better HRV reading after a plunge is not evidence that your muscles recovered faster",
+      "source_id": "S8",
+      "url": "https://doi.org/10.3389/fspor.2021.659990",
+      "evidence_type": "editorial inference",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: labelled in the article as \"Our inference\". Rests on S8 (sleep changed, recovery markers did not) and S7 (HRV response is acute). No study directly tested wearable readiness scores after cold plunges."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-REC-029",
+    "VILO-HRV-004",
+    "VILO-REC-020",
+    "VILO-REC-057"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-REC-029",
+      "slug": "why-am-i-still-sore-days-after-a-workout",
+      "url": "/blog/why-am-i-still-sore-days-after-a-workout/",
+      "anchor": "why you can still be sore three days after a workout",
+      "placement": "body and keep-reading",
+      "relation": "sibling (recovery)",
+      "target_status": "SCHEDULED 2026-12-30"
+    },
+    {
+      "article_id": "VILO-HRV-004",
+      "slug": "what-is-heart-rate-variability",
+      "url": "/blog/what-is-heart-rate-variability/",
+      "anchor": "Heart rate variability",
+      "placement": "body and keep-reading",
+      "relation": "definition (hrv pillar)",
+      "target_status": "PUBLISHED 2026-10-25"
+    },
+    {
+      "article_id": "VILO-REC-020",
+      "slug": "what-to-track-to-understand-recovery",
+      "url": "/blog/what-to-track-to-understand-recovery/",
+      "anchor": "what to track to understand recovery",
+      "placement": "body and keep-reading",
+      "relation": "sibling (recovery)",
+      "target_status": "PUBLISHED 2026-12-15"
+    },
+    {
+      "article_id": "VILO-REC-057",
+      "slug": "why-is-my-heart-rate-high-after-sauna",
+      "url": "/blog/why-is-my-heart-rate-high-after-sauna/",
+      "anchor": "why heart rate stays high after a sauna",
+      "placement": "body and keep-reading",
+      "relation": "sibling (Heat and Cold cluster)",
+      "target_status": "SCHEDULED 2027-02-10"
+    }
+  ],
+  "internal_links_note": "All four targets are PUBLISHED or scheduled before 2027-02-16 in registry.json on 2026-12-17. Later articles that would fit once live: VILO-HRV-063 (HRV low after a hard workout), VILO-REC-081 (active recovery), VILO-HRV-098 (does heat affect HRV). VILO-REC-033 (how sleep affects muscle recovery, 2027-01-05) is eligible but was not linked to stay within four links.",
+  "knowledge_graph": {
+    "parent": null,
+    "role": "Evidence brief in the recovery pillar, Heat and Cold cluster",
+    "siblings": [
+      "VILO-REC-057",
+      "VILO-REC-029",
+      "VILO-REC-081",
+      "VILO-HRV-098"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Should you cold plunge before or after lifting weights?",
+      "answer": "The trials only tested plunging after lifting. Cold water within 15 minutes of resistance training was associated with smaller muscle gains, and the authors say it is unknown whether waiting several hours, or plunging only occasionally, changes that. If muscle or strength is the goal, the cautious reading is to keep plunges away from the end of lifting sessions."
+    },
+    {
+      "question": "Does a cold plunge raise HRV?",
+      "answer": "Often, in the short term. A systematic review of 12 randomized trials in athletes found parasympathetic reactivation after post-exercise cold-water immersion in every study, with a significant difference from passive rest in six. That reflects the nervous system's response to cold. It is not proof of faster muscle recovery."
+    },
+    {
+      "question": "Do cold plunges help people who are not athletes?",
+      "answer": "The evidence is limited. A 2025 systematic review of 11 randomized trials in healthy adults found lower stress 12 hours after cold-water immersion but not immediately, or at 1, 24 or 48 hours. Of its 3,177 participants, 3,018 came from a single cold-shower trial, and the authors say the evidence is constrained by few trials and small samples."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessment by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure was checked against source text or tables. Five of eight scientific sources were read as abstracts only. Bayesian credible interval that includes zero is reported as such."
+      },
+      "evidence_quality": {
+        "score": 17,
+        "max": 20,
+        "note": "Four systematic reviews or meta-analyses carry the main claims. The underlying trials are small, unblinded and mostly in young men; the placebo and sleep findings each rest on one small study."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers yes-for-soreness, no-for-strength and the lifting trade-off in the first 100 words."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Separates next-day relief from long-term adaptation, reports the placebo trial, and says what a wearable reading after a plunge does and does not show."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Short answer box, descriptive headings, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 8,
+        "max": 10,
+        "note": "SMD values are needed for accuracy but make the results section denser than the rest."
+      }
+    },
+    "total": 87,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "evidence_check_note": "All 22 ledger rows traced to source text on 2026-12-17. S1, S3 and S9 were checked in locally extracted full text; S2, S4, S6, S7 and S8 in PubMed abstracts; S5 through a fetch tool that returns quotations, not raw page text.",
+    "safety_check_note": "No diagnosis from wearable data. Cold shock risk and the caution for people with a cardiac history are attributed to the American Heart Association article; readers with a heart condition or on heart or blood pressure medication are told to ask a clinician. No temperature or duration is prescribed; study protocols are described only. No medication or supplement advice. No Vilo product claims and no named competitor devices.",
+    "body_word_count": 1197,
+    "known_weaknesses": [
+      "Body is at the upper limit of the 800 to 1,200 word range.",
+      "Roberts 2015 and Chauvineau 2021 are open access but were read in abstract only (the PMC full text of Roberts was not served by the APIs).",
+      "The AHA page was read through a fetch tool, not as raw text.",
+      "No community source: reddit.com blocked the fetch tool and web search returned vendor blogs, not forum threads.",
+      "The female evidence base is very small; the article says so but cannot say whether results differ for women."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-02-16",
+  "content_hash": "c82ecd6fa817082d4ddf95f15b74fc6e42ffc28a4a875c29a335ca568dd6a155",
+  "versions": [],
+  "cover_image": "/images/blog/do-cold-plunges-help-recovery.jpg"
+}

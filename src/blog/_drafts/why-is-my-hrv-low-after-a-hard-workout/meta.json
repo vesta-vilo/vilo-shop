@@ -1,0 +1,618 @@
+{
+  "article_id": "VILO-HRV-063",
+  "title": "Why Is My HRV Lower After a Hard Workout?",
+  "slug": "why-is-my-hrv-low-after-a-hard-workout",
+  "meta_title": "HRV Lower After a Hard Workout? Why, and for How Long",
+  "meta_description": "A lower HRV after a hard workout is an expected, temporary response. How big the dip usually is, how long it lasts, what else causes it, and when to get help.",
+  "category": "hrv",
+  "pillar": "hrv",
+  "cluster": "HRV Trends",
+  "format": "real-world-signal",
+  "primary_query": "Why Is My HRV Lower After a Hard Workout?",
+  "secondary_queries": [
+    "hrv low after hard workout",
+    "how long does hrv stay low after exercise",
+    "hrv dropped after intense workout normal",
+    "hrv low after strength training",
+    "hrv low after evening workout",
+    "hrv not recovering after workout"
+  ],
+  "research_brief": "src/blog/_drafts/why-is-my-hrv-low-after-a-hard-workout/brief.md",
+  "body_markdown": "src/blog/_drafts/why-is-my-hrv-low-after-a-hard-workout/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11",
+    "S12",
+    "S13"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "title": "Cardiac parasympathetic reactivation following exercise: implications for training prescription",
+      "authors": "Stanley J, Peake JM, Buchheit M",
+      "year": 2013,
+      "journal": "Sports Medicine",
+      "citation": "2013;43(12):1259-1277",
+      "doi": "10.1007/s40279-013-0083-4",
+      "url": "https://doi.org/10.1007/s40279-013-0083-4",
+      "read_at": "NCBI E-utilities efetch (PubMed 23912805 abstract)",
+      "evidence_type": "quantitative review",
+      "sample_size": null,
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "title": "What Is behind Changes in Resting Heart Rate and Heart Rate Variability? A Large-Scale Analysis of Longitudinal Measurements Acquired in Free-Living",
+      "authors": "Altini M, Plews D",
+      "year": 2021,
+      "journal": "Sensors (Basel)",
+      "citation": "2021;21(23):7932",
+      "doi": "10.3390/s21237932",
+      "url": "https://doi.org/10.3390/s21237932",
+      "read_at": "NCBI E-utilities efetch (PMC8659706 full-text XML)",
+      "evidence_type": "large observational analysis of app data",
+      "sample_size": "28,175 users; 9,032,749 measurements",
+      "access": "full text"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "title": "Cardiac Autonomic Responses during Exercise and Post-exercise Recovery Using Heart Rate Variability and Systolic Time Intervals—A Review",
+      "authors": "Michael S, Graham KS, Davis GM",
+      "year": 2017,
+      "journal": "Frontiers in Physiology",
+      "citation": "2017;8:301",
+      "doi": "10.3389/fphys.2017.00301",
+      "url": "https://doi.org/10.3389/fphys.2017.00301",
+      "read_at": "NCBI E-utilities efetch (PMC5447093 full-text XML)",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "full text"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "title": "Effects of moderate and heavy endurance exercise on nocturnal HRV",
+      "authors": "Hynynen E, Vesterinen V, Rusko H, Nummela A",
+      "year": 2010,
+      "journal": "International Journal of Sports Medicine",
+      "citation": "2010;31(6):428-432",
+      "doi": "10.1055/s-0030-1249625",
+      "url": "https://doi.org/10.1055/s-0030-1249625",
+      "read_at": "NCBI E-utilities efetch (PubMed 20419617 abstract)",
+      "evidence_type": "experimental (within-subject)",
+      "sample_size": "10 healthy, physically active men",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "title": "Effects of exercise intensity and duration on nocturnal heart rate variability and sleep quality",
+      "authors": "Myllymäki T, Rusko H, Syväoja H, Juuti T, Kinnunen ML, Kyröläinen H",
+      "year": 2012,
+      "journal": "European Journal of Applied Physiology",
+      "citation": "2012;112(3):801-809",
+      "doi": "10.1007/s00421-011-2034-9",
+      "url": "https://doi.org/10.1007/s00421-011-2034-9",
+      "read_at": "NCBI E-utilities efetch (PubMed 21667290 abstract)",
+      "evidence_type": "experimental (within-subject)",
+      "sample_size": "14 healthy men",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "title": "Dose-response relationship between evening exercise and sleep",
+      "authors": "Leota J, Presby DM, Le F, Czeisler MÉ, Mascaro L, Capodilupo ER, Wiley JF, Drummond SPA, Rajaratnam SMW, Facer-Childs ER",
+      "year": 2025,
+      "journal": "Nature Communications",
+      "citation": "2025;16:3297",
+      "doi": "10.1038/s41467-025-58271-x",
+      "url": "https://doi.org/10.1038/s41467-025-58271-x",
+      "read_at": "NCBI E-utilities efetch (PMC12000559 full-text XML)",
+      "evidence_type": "large observational study (wearable data)",
+      "sample_size": "14,689 participants; 4,084,354 person-nights",
+      "access": "full text (main text and Table 5; supplementary tables not read)"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "title": "Factors that affect heart rate variability following acute resistance exercise: A systematic review and meta-analysis",
+      "authors": "Marasingha-Arachchige SU, Rubio-Arias JÁ, Alcaraz PE, Chung LH",
+      "year": 2022,
+      "journal": "Journal of Sport and Health Science",
+      "citation": "2022;11(3):376-392 (online November 2020)",
+      "doi": "10.1016/j.jshs.2020.11.008",
+      "url": "https://doi.org/10.1016/j.jshs.2020.11.008",
+      "read_at": "NCBI E-utilities efetch (PubMed 33246163 abstract and PMC9189698 full-text XML)",
+      "evidence_type": "systematic review with meta-analysis",
+      "sample_size": "26 studies; 412 participants",
+      "access": "full text"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "title": "HRV Drop After High Intensity",
+      "authors": "TrainerRoad Forum users",
+      "year": 2024,
+      "journal": null,
+      "citation": "Forum thread started March 26, 2024",
+      "doi": null,
+      "url": "https://www.trainerroad.com/forum/t/hrv-drop-after-high-intensity/92130",
+      "read_at": "trainerroad.com (thread, 7 posts, Markdown view downloaded)",
+      "evidence_type": "community anecdote",
+      "sample_size": null,
+      "access": "full thread; anecdote only"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "title": "Monitoring training status with HR measures: do all roads lead to Rome?",
+      "authors": "Buchheit M",
+      "year": 2014,
+      "journal": "Frontiers in Physiology",
+      "citation": "2014;5:73",
+      "doi": "10.3389/fphys.2014.00073",
+      "url": "https://doi.org/10.3389/fphys.2014.00073",
+      "read_at": "NCBI E-utilities efetch (PMC3936188 full-text XML)",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "full text"
+    },
+    {
+      "source_id": "S10",
+      "ref_number": 10,
+      "title": "Parasympathetic nervous activity mirrors recovery status in weightlifting performance after training",
+      "authors": "Chen JL, Yeh DP, Lee JP, Chen CY, Huang CY, Lee SD, Chen CC, Kuo TB, Kao CL, Kuo CH",
+      "year": 2011,
+      "journal": "Journal of Strength and Conditioning Research",
+      "citation": "2011;25(6):1546-1552",
+      "doi": "10.1519/JSC.0b013e3181da7858",
+      "url": "https://doi.org/10.1519/JSC.0b013e3181da7858",
+      "read_at": "NCBI E-utilities efetch (PubMed 21273908 abstract)",
+      "evidence_type": "experimental (single group, repeated measures)",
+      "sample_size": "7 weightlifters",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S11",
+      "ref_number": 11,
+      "title": "Monitoring athletic training status through autonomic heart rate regulation: a systematic review and meta-analysis",
+      "authors": "Bellenger CR, Fuller JT, Thomson RL, Davison K, Robertson EY, Buckley JD",
+      "year": 2016,
+      "journal": "Sports Medicine",
+      "citation": "2016;46(10):1461-1486",
+      "doi": "10.1007/s40279-016-0484-2",
+      "url": "https://doi.org/10.1007/s40279-016-0484-2",
+      "read_at": "NCBI E-utilities efetch (PubMed 26888648 abstract)",
+      "evidence_type": "systematic review with meta-analysis",
+      "sample_size": "27 studies in the review; 24 in the meta-analysis",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S12",
+      "ref_number": 12,
+      "title": "Validation of nocturnal resting heart rate and heart rate variability in consumer wearables",
+      "authors": "Dial MB, Hollander ME, Vatne EA, Emerson AM, Edwards NA, Hagen JA",
+      "year": 2025,
+      "journal": "Physiological Reports",
+      "citation": "2025;13(16):e70527",
+      "doi": "10.14814/phy2.70527",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "read_at": "NCBI E-utilities efetch (PubMed 40834291 abstract)",
+      "evidence_type": "validation study",
+      "sample_size": "13 healthy adults; 536 nights",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S13",
+      "ref_number": 13,
+      "title": "Heart Rate Variability (HRV)",
+      "authors": "Cleveland Clinic",
+      "year": 2026,
+      "journal": null,
+      "citation": "Last updated September 2, 2026; accessed 2026-12-17",
+      "doi": null,
+      "url": "https://my.clevelandclinic.org/health/symptoms/21773-heart-rate-variability-hrv",
+      "read_at": "my.clevelandclinic.org (page HTML downloaded and read)",
+      "evidence_type": "hospital health information page",
+      "sample_size": null,
+      "access": "full page"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-HRV-063",
+      "claim": "A review estimates that full recovery takes up to 24 hours after low-intensity aerobic exercise, 24 to 48 hours after threshold-intensity exercise, and at least 48 hours after high-intensity exercise",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1007/s40279-013-0083-4",
+      "evidence_type": "quantitative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract text: \"up to 24 h following low-intensity exercise, 24-48 h following threshold-intensity exercise and at least 48 h following high-intensity exercise\". Concerns cardiac parasympathetic (autonomic) recovery after a single aerobic session, in athletes and healthy individuals. Abstract only; number of studies pooled not seen. Also used in the first FAQ answer and step 3."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-HRV-063",
+      "claim": "Among 28,175 app users, morning HRV was 4.8% lower after hard training days",
+      "source_id": "S2",
+      "url": "https://doi.org/10.3390/s21237932",
+      "evidence_type": "large observational analysis of app data",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text: \"increased physiological stress after hard training (+1% heart rate, -4.8% rMSSD, p < 0.05)\"; 28,175 users; measurements taken upon waking. The reference level for the percentage is not spelled out in the text read. The FAQ rounds this to \"about 5%\"."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-HRV-063",
+      "claim": "that influence is what most wearable HRV figures reflect",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1007/s40279-013-0083-4",
+      "evidence_type": "quantitative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Framing statement, not a study finding. RMSSD as an index of cardiac parasympathetic modulation is stated in S7 full text (\"RMSSD and HFnu indicate the level of cardiac parasympathetic modulation\") and in S11 (\"vagal-related indices\"). That most wearables report RMSSD is consistent with VILO-HRV-004 and VILO-HRV-012; not separately sourced here."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-HRV-063",
+      "claim": "intensity is a primary determinant of how HRV recovers straight after a session, usually more slowly after harder efforts",
+      "source_id": "S3",
+      "url": "https://doi.org/10.3389/fphys.2017.00301",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text: \"exercise intensity is a primary determinant of the immediate post-exercise recovery of HRV ... time-dependent recovery that is usually (though not always) slowed following a greater preceding exercise intensity\". The review's focus is the first minutes after exercise; the article says \"straight after a session\"."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-HRV-063",
+      "claim": "The authors attribute the slower phase of recovery mainly to the gradual clearance of metabolic by-products and a fall in circulating catecholamines (adrenaline and related hormones), with body-temperature regulation possibly involved",
+      "source_id": "S3",
+      "url": "https://doi.org/10.3389/fphys.2017.00301",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text: slower autonomic adjustments \"believed to be elicited primarily by an intensity-dependent combination of gradual metabolite clearance (i.e., reduced metaboreflex input) and a reduction in circulating catecholamines, while thermoregulatory factors ... may also be involved\". That passage describes the slow phase of post-exercise heart rate deceleration (parasympathetic reactivation and sympathetic withdrawal); applying it to HRV recovery is the review's own framing elsewhere (\"effect of intensity on HRV recovery is likely associated with ... stimulation of the muscle metaboreflex\"). The gloss \"adrenaline and related hormones\" is the drafting agent's."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-HRV-063",
+      "claim": "Over the following 1 to 48 hours, shifts in blood plasma volume probably play a part, though the mechanisms are not completely understood. Fitter people recovered faster",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1007/s40279-013-0083-4",
+      "evidence_type": "quantitative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract: \"baroreflex stimulation (e.g. exercise-induced changes in plasma volume) probably mediates parasympathetic reactivation in the intermediate term (1-48 h post-exercise)\"; \"mechanisms ... are not completely understood\"; \"Cardiac autonomic recovery occurs more rapidly in individuals with greater aerobic fitness\"."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-HRV-063",
+      "claim": "After rest days RMSSD was 1.6% higher. Training was self-rated, and one author develops the app",
+      "source_id": "S2",
+      "url": "https://doi.org/10.3390/s21237932",
+      "evidence_type": "large observational analysis of app data",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text: \"improved physiological profile after rest days (-0.6% heart rate, +1.6% rMSSD, p < 0.05)\"; training annotated by users in the app questionnaire; Conflicts of Interest: \"M.A. is a developer of the HRV4Training app.\" Same figures as VILO-HRV-012."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-HRV-063",
+      "claim": "RMSSD over four hours of the night was 87% of its rest-day value after a moderate endurance session and 55% after a marathon",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1055/s-0030-1249625",
+      "evidence_type": "experimental (within-subject)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract: \"root-mean-square of differences between adjacent R-R intervals to 87+/-10% and 55+/-16%\" of baseline after moderate endurance exercise and marathon; baseline is the night after a rest day; \"ten healthy, physically active men\"; \"continuous four-hour period starting 30 min after going to bed\". Abstract only; the moderate session is not described. FAQ wording \"roughly half the usual value\" refers to the 55%."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-HRV-063",
+      "claim": "Thirty-minute runs, even at vigorous intensity, raised heart rate during the night without changing HRV. A 90-minute moderate run lowered HRV compared with a control day",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1007/s00421-011-2034-9",
+      "evidence_type": "experimental (within-subject)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract: 14 healthy men, runs \"starting at 6 p.m.\"; 30 min at 45% (easy), 60% (moderate) and 75% (vigorous) of maximal oxygen uptake; \"Increased exercise intensity elevated nocturnal HR compared to control day (p < 0.001), but it did not affect nocturnal HRV\"; \"Nocturnal HRV was lower after the 90-min exercise day compared to control day (p < 0.01)\". Abstract only; the HRV index used is not named in the abstract."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-HRV-063",
+      "claim": "every level of exercise strain was associated with lower HRV during sleep than on non-exercise days",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1038/s41467-025-58271-x",
+      "evidence_type": "large observational study (wearable data)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text: \"All levels of exercise strain were associated with lower HRV compared to non-exercise days.\" 14,689 participants, one-year interval, wrist-worn biometric device; HRV is PPG-derived RMSSD."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-HRV-063",
+      "claim": "A maximal session instead of a light one was associated with HRV 14.1% lower when it ended two hours before the person's usual sleep time, and 32.6% lower when it ended two hours after",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1038/s41467-025-58271-x",
+      "evidence_type": "large observational study (wearable data)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text: \"Engaging in maximal exercise instead of light exercise is associated with a 14.1% (8.3 unit) decrease in HRV if the exercise ended 2-h before habitual sleep onset, and an 32.6% (14.6 unit) decrease in HRV if the exercise ended 2-h after habitual sleep onset\". Table 5 contrasts read in the XML. Observational; competing-interest statement names two authors affiliated with the device maker. The device brand is not named in the article."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-HRV-063",
+      "claim": "A meta-analysis of 26 studies (412 participants) found that RMSSD fell after a single resistance session, more so with higher training volume. Those readings were taken 8 to 30 minutes after the session",
+      "source_id": "S7",
+      "url": "https://doi.org/10.1016/j.jshs.2020.11.008",
+      "evidence_type": "systematic review with meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text: \"only 26 studies (with a total of 412 participants) met the inclusion criteria\"; RMSSD decrease SMD -1.01 (95% CI -1.29 to -0.74) \"of ~30 min (8-30 min) after the ARE session\"; subgroup difference by training volume for RMSSD p = 0.01; conclusion: changes \"greater with higher training volume\". Only 15 of the 26 studies reported RMSSD; the article does not give the SMD."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-HRV-063",
+      "claim": "a cyclist wrote that their HRV always drops considerably the night after high-intensity training and bounces back the following night. One reply said it can be worse after evening sessions",
+      "source_id": "S8",
+      "url": "https://www.trainerroad.com/forum/t/hrv-drop-after-high-intensity/92130",
+      "evidence_type": "community anecdote",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: thread text read directly: \"my HRV always drops considerably the night after high-intensity training. It tends to bounce back the following night\"; reply: \"It can be even worse if you do them in the evening.\" Anecdote, labelled as such in the article."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-HRV-063",
+      "claim": "low-intensity exercise tends to raise parasympathetic HRV measures within 24 hours, while intense exercise lowers them for one to two days",
+      "source_id": "S9",
+      "url": "https://doi.org/10.3389/fphys.2014.00073",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text: \"low-intensity exercise ... is likely to acutely increase vagal-related HRV indices within 24 h after exercise, while intense exercise ... decreases those indices for 1-2 days (Stanley et al., 2013a)\". Buchheit is summarizing Stanley 2013 (S1)."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-HRV-063",
+      "claim": "parasympathetic recovery does not appear to coincide with the recovery of energy stores or the neuromuscular system, while cautioning that data on strength exercise are limited",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1007/s40279-013-0083-4",
+      "evidence_type": "quantitative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract: \"Cardiac parasympathetic reactivation does not appear to coincide with the recovery of all physiological systems (e.g. energy stores or the neuromuscular system). However, this may reflect the limited data currently available on parasympathetic reactivation following strength/resistance-based exercise\". Both sentences are reflected in the article."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-HRV-063",
+      "claim": "A parasympathetic HRV measure was suppressed three hours later and back to baseline at 24 hours, as was lifting performance. Muscle pain was still above baseline at 72 hours",
+      "source_id": "S10",
+      "url": "https://doi.org/10.1519/JSC.0b013e3181da7858",
+      "evidence_type": "experimental (single group, repeated measures)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract: \"7 weightlifters ... 2-hour weight training\"; suppressed parasympathetic power (HF HRV) at 3 hours; \"returned to baseline values in 24 hours and further increased above baseline during 48-72 hours\"; muscle pain \"remained higher than baseline values for the 72-hour recovery period\". Abstract only. Session followed a 10-day detraining period and HRV was a 5-minute seated ECG, not an overnight reading; the abstract's own conclusion is that HF HRV mirrored weightlifting performance; the article states that performance recovered on the same schedule and that soreness outlasted both."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-HRV-063",
+      "claim": "RMSSD was 12% lower after high self-reported alcohol intake and 10% lower on days users reported being sick. Both are at least twice the change seen after hard training",
+      "source_id": "S2",
+      "url": "https://doi.org/10.3390/s21237932",
+      "evidence_type": "large observational analysis of app data",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text: \"rMSSD reduced by 12% after high alcohol intake\"; \"rMSSD reduced by 10% when sick with respect to the baseline category of not sick\". Ratio is the drafting agent's arithmetic (12/4.8 = 2.5; 10/4.8 = 2.1). \"High\" intake is not defined in the text read."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-HRV-063",
+      "claim": "resting HRV is largely unaffected by overreaching, meaning a period of overload that reduces performance, and noted that methodological problems may explain this",
+      "source_id": "S11",
+      "url": "https://doi.org/10.1007/s40279-016-0484-2",
+      "evidence_type": "systematic review with meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract: \"Resting HRV is largely unaffected by overreaching, although this may be the result of methodological issues that warrant further investigation\"; overreaching defined as \"a period of overreaching leading to attenuated performance\"; endurance-trained athletes. Abstract only. \"Several low days do not confirm overtraining\" is the drafting agent's reading, consistent with VILO-REC-053."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-HRV-063",
+      "claim": "five consumer devices had average errors of about 6% to 16% for overnight HRV",
+      "source_id": "S12",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "evidence_type": "validation study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract: HRV MAPE 5.96%, 7.15%, 8.17%, 10.52% and 16.32% for the five devices; 13 healthy adults, 536 nights, ECG reference. Abstract only; the abstract does not name the HRV index, so the article says \"overnight HRV\". Device names are not repeated in the article."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-HRV-063",
+      "claim": "A 5% dip on a single night is therefore within the error of the devices tested (our inference)",
+      "source_id": "S12",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "evidence_type": "validation study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: inference by the drafting agent from the MAPE range (lowest 5.96%), labelled as such in the text."
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-HRV-063",
+      "claim": "an HRV that is normal for one person may not be normal for another, and that a healthcare provider is the best source for understanding yours",
+      "source_id": "S13",
+      "url": "https://my.clevelandclinic.org/health/symptoms/21773-heart-rate-variability-hrv",
+      "evidence_type": "hospital health information page",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: page text: \"HRV that's normal in one person may not be normal for someone else. A healthcare provider is your best source for understanding your heart rate variability and what you should do about it.\""
+    },
+    {
+      "claim_id": "C22",
+      "article_id": "VILO-HRV-063",
+      "claim": "links between HRV and running performance appeared only with averages of at least three to four days, not single readings",
+      "source_id": "S9",
+      "url": "https://doi.org/10.3389/fphys.2014.00073",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text: correlations with running performance \"could only be observed using the average of at least 3-4 days of HR and HRV data, as opposed to isolated measures taken on single days\". Endurance athletes."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-HRV-004",
+    "VILO-REC-040",
+    "VILO-HRV-012",
+    "VILO-REC-048",
+    "VILO-REC-053",
+    "VILO-HRV-038"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-HRV-004",
+      "slug": "what-is-heart-rate-variability",
+      "url": "/blog/what-is-heart-rate-variability/",
+      "anchor": "what HRV actually measures",
+      "placement": "body and keep-reading",
+      "relation": "parent (hrv pillar explainer)"
+    },
+    {
+      "article_id": "VILO-REC-040",
+      "slug": "why-is-my-resting-heart-rate-higher-after-a-workout",
+      "url": "/blog/why-is-my-resting-heart-rate-higher-after-a-workout/",
+      "anchor": "Resting heart rate after a workout",
+      "placement": "body and keep-reading",
+      "relation": "sibling; same question for resting heart rate"
+    },
+    {
+      "article_id": "VILO-HRV-012",
+      "slug": "why-does-my-hrv-drop-after-a-rest-day",
+      "url": "/blog/why-does-my-hrv-drop-after-a-rest-day/",
+      "anchor": "why HRV can drop after a rest day",
+      "placement": "body and keep-reading",
+      "relation": "sibling (hrv); the reverse scenario"
+    },
+    {
+      "article_id": "VILO-REC-048",
+      "slug": "should-you-train-with-a-low-recovery-score",
+      "url": "/blog/should-you-train-with-a-low-recovery-score/",
+      "anchor": "training with a low recovery score",
+      "placement": "body and keep-reading",
+      "relation": "related (recovery); the decision that follows"
+    }
+  ],
+  "internal_links_note": "Four links. VILO-HRV-004 and VILO-HRV-012 are PUBLISHED in registry.json on 2026-12-17; VILO-REC-040 (2027-01-15) and VILO-REC-048 (2027-01-27) are SCHEDULED before this article's 2027-02-19. Other earlier articles that would fit if the limit of four is relaxed: VILO-REC-053 (overtraining early signs), VILO-HRV-038 (why HRV changes every day), VILO-HRV-013 (alcohol), VILO-REC-015 (exercise timing).",
+  "knowledge_graph": {
+    "parent": "VILO-HRV-004",
+    "role": "Long-tail question in the hrv pillar, HRV Trends cluster; HRV counterpart of VILO-REC-040 and mirror of VILO-HRV-012",
+    "siblings": [
+      "VILO-HRV-012",
+      "VILO-REC-040",
+      "VILO-HRV-038",
+      "VILO-REC-048",
+      "VILO-REC-053"
+    ]
+  },
+  "faq": [
+    {
+      "question": "How long does HRV stay low after a hard workout?",
+      "answer": "Usually one to two days. A 2013 review estimated that full parasympathetic recovery takes up to 24 hours after low-intensity aerobic exercise, 24 to 48 hours after threshold-intensity exercise and at least 48 hours after high-intensity exercise, with faster recovery in fitter people. These are estimates across studies of aerobic exercise, not a rule for any one person."
+    },
+    {
+      "question": "Is a big HRV drop after exercise a bad sign?",
+      "answer": "Not by itself. Lower HRV after intense or very long exercise is a consistent finding, from about 5% on an average hard day in app data to roughly half the usual value on the night after a marathon in one small study. Persistence and symptoms matter more than the size of one reading."
+    },
+    {
+      "question": "Does lifting weights lower HRV like cardio does?",
+      "answer": "Shortly afterwards, yes. A meta-analysis of 26 studies found lower RMSSD 8 to 30 minutes after a resistance session, with larger drops at higher training volume. Evidence on the following day is thin. In one study of seven weightlifters, a parasympathetic HRV measure was back to baseline 24 hours after a two-hour session."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessment by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure checked against abstract text, full-text XML or page text. Six of eleven scientific sources were read as abstracts only. The recovery-time estimates concern aerobic exercise; the article says so in the FAQ."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "Two meta-analyses, one quantitative review, two narrative reviews, two large observational datasets, three small experiments. The lab studies are small and male; both large datasets come from self-selected app or device users with declared commercial ties. Next-day evidence for strength training rests on one study of seven lifters."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Says in the first 100 words that the dip is expected and temporary, gives its usual size and duration, and when to look further."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Puts the small average effect in app data (about 5%) beside the larger overnight effects of long, late and extreme sessions, separates strength from aerobic evidence, and states that HRV recovery is not muscle recovery. Competing pages seen in search were device-maker guides."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Answer box, descriptive headings, three self-contained FAQ answers, terms defined on first use."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; the timing bullet is dense."
+      }
+    },
+    "total": 88,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "All 13 sources opened on 2026-12-17 (5 full text, 1 full official page, 1 full forum thread, 6 abstract only). Figures matched to the wording of the downloaded abstracts, PMC XML or page text, not to tool summaries. Two statements are the drafting agent's arithmetic or inference and are labelled or recorded in the ledger.",
+    "safety_check": "pass",
+    "safety_check_note": "No diagnosis from wearable data; says HRV does not confirm overtraining; tells the reader when to talk to a clinician and which symptoms need prompt medical attention; observational findings described as associations; no medication or supplement advice; Vilo product not mentioned; no device brands named.",
+    "body_word_count": 1079,
+    "known_gaps": [
+      "reddit.com could not be fetched (tried once); a TrainerRoad forum thread is the community source.",
+      "Stanley 2013, Hynynen 2010, Myllymäki 2012, Chen 2011, Bellenger 2016 and Dial 2025 were read as abstracts only.",
+      "No study was found that measures overnight wearable HRV on the night after a strength session; the meta-analysis covers 8 to 30 minutes after, and the one next-day study has seven participants.",
+      "The symptom list in step 6 (chest pain, fainting, palpitations, breathlessness) is general safety advice without its own citation.",
+      "No source gives a validated threshold (size or number of days) at which a low HRV needs medical review; the article does not invent one.",
+      "Search volume and ranking difficulty were not measured."
+    ],
+    "reviewer_first_look": [
+      "Chen 2011 (seven weightlifters, abstract only): HRV and lifting performance were back to baseline at 24 hours while soreness lasted 72 hours; check the section heading does not overstate this.",
+      "Leota 2025 figures (14.1% and 32.6% lower HRV, maximal versus light strain) and the wording of the timing bullet."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-02-19",
+  "content_hash": "5a16c34b997a3770601cd4cecbc7c9bfe1d1fa362d166e432dc765f75a4b8c46",
+  "versions": [],
+  "cover_image": "/images/blog/why-is-my-hrv-low-after-a-hard-workout.jpg"
+}

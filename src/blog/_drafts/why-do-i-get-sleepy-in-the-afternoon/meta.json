@@ -1,0 +1,525 @@
+{
+  "article_id": "VILO-CIR-065",
+  "title": "Why Do I Get Sleepy in the Afternoon?",
+  "slug": "why-do-i-get-sleepy-in-the-afternoon",
+  "meta_title": "Why Do I Get Sleepy in the Afternoon? The Body-Clock Dip",
+  "meta_description": "Afternoon sleepiness is mostly a body-clock dip, not the lunch. What sleep studies show, what makes it worse, and when daytime sleepiness needs a clinician.",
+  "category": "circadian",
+  "pillar": "circadian",
+  "cluster": "Body Clock",
+  "format": "real-world-signal",
+  "primary_query": "Why Do I Get Sleepy in the Afternoon?",
+  "secondary_queries": [
+    "why am I so tired after lunch",
+    "what causes the afternoon slump",
+    "post-lunch dip",
+    "is it normal to feel sleepy every afternoon"
+  ],
+  "research_brief": "src/blog/_drafts/why-do-i-get-sleepy-in-the-afternoon/brief.md",
+  "body_markdown": "src/blog/_drafts/why-do-i-get-sleepy-in-the-afternoon/article.md",
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "sources": [
+    {
+      "source_id": 1,
+      "citation": "Monk TH. The post-lunch dip in performance. Clinics in Sports Medicine. 2005;24(2):e15-e23",
+      "year": 2005,
+      "url": "https://doi.org/10.1016/j.csm.2004.12.002",
+      "evidence_type": "narrative review",
+      "sample": null,
+      "access": "abstract only (PubMed PMID 15892914, raw text via NCBI E-utilities)"
+    },
+    {
+      "source_id": 2,
+      "citation": "National Institute for Occupational Safety and Health. NIOSH Training for Nurses on Shift Work and Long Work Hours. Module 2: Afternoon Dip in Wakefulness. Last reviewed March 31, 2020 (archived page)",
+      "year": 2020,
+      "url": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod2/21.html",
+      "evidence_type": "official training material",
+      "sample": null,
+      "access": "full page (raw page text via curl)"
+    },
+    {
+      "source_id": 3,
+      "citation": "Reyner LA, Wells SJ, Mortlock V, Horne JA. 'Post-lunch' sleepiness during prolonged, monotonous driving: effects of meal size. Physiology & Behavior. 2012;105(4):1088-1091",
+      "year": 2012,
+      "url": "https://doi.org/10.1016/j.physbeh.2011.11.025",
+      "evidence_type": "experimental (double-blind, repeated measures, driving simulator)",
+      "sample": "12 young men, sleep restricted to 5 h",
+      "access": "abstract only (PMID 22155490)"
+    },
+    {
+      "source_id": 4,
+      "citation": "National Heart, Lung, and Blood Institute. How Sleep Works: Your Sleep/Wake Cycle. Updated March 24, 2022",
+      "year": 2022,
+      "url": "https://www.nhlbi.nih.gov/health/sleep/sleep-wake-cycle",
+      "evidence_type": "guideline (official guidance)",
+      "sample": null,
+      "access": "full page (raw page text via curl)"
+    },
+    {
+      "source_id": 5,
+      "citation": "Lavie P. Ultrashort sleep-waking schedule. III. 'Gates' and 'forbidden zones' for sleep. Electroencephalography and Clinical Neurophysiology. 1986;63(5):414-425",
+      "year": 1986,
+      "url": "https://doi.org/10.1016/0013-4694(86)90123-9",
+      "evidence_type": "experimental",
+      "sample": "three experiments: 6, 8 and 8 subjects",
+      "access": "abstract only (PMID 2420557)"
+    },
+    {
+      "source_id": 6,
+      "citation": "Carskadon MA, Dement WC. Multiple sleep latency tests during the constant routine. Sleep. 1992;15(5):396-399",
+      "year": 1992,
+      "url": "https://doi.org/10.1093/sleep/15.5.396",
+      "evidence_type": "experimental",
+      "sample": "16 volunteers aged 10-12, 16-17 and 62-74",
+      "access": "abstract only (PMID 1455121)"
+    },
+    {
+      "source_id": 7,
+      "citation": "Pack AI, Pack AM, Rodgman E, Cucchiara A, Dinges DF, Schwab CW. Characteristics of crashes attributed to the driver having fallen asleep. Accident Analysis & Prevention. 1995;27(6):769-775",
+      "year": 1995,
+      "url": "https://doi.org/10.1016/0001-4575(95)00034-8",
+      "evidence_type": "observational (crash database)",
+      "sample": "4,333 crashes, North Carolina, 1990-1992",
+      "access": "abstract only (PMID 8749280)"
+    },
+    {
+      "source_id": 8,
+      "citation": "Bes F, Jobert M, Schulz H. Modeling napping, post-lunch dip, and other variations in human sleep propensity. Sleep. 2009;32(3):392-398",
+      "year": 2009,
+      "url": "https://doi.org/10.1093/sleep/32.3.392",
+      "evidence_type": "mathematical model",
+      "sample": null,
+      "access": "abstract only (PMID 19294959; PMC API returned front matter only)"
+    },
+    {
+      "source_id": 9,
+      "citation": "Orr WC, Shadid G, Harnish MJ, Elsenbruch S. Meal composition and its effect on postprandial sleepiness. Physiology & Behavior. 1997;62(4):709-712",
+      "year": 1997,
+      "url": "https://doi.org/10.1016/s0031-9384(97)00012-7",
+      "evidence_type": "experimental",
+      "sample": "two experiments, 10 men each",
+      "access": "abstract only (PMID 9284488)"
+    },
+    {
+      "source_id": 10,
+      "citation": "Wells AS, Read NW. Influences of fat, energy, and time of day on mood and performance. Physiology & Behavior. 1996;59(6):1069-1076",
+      "year": 1996,
+      "url": "https://doi.org/10.1016/0031-9384(95)02253-8",
+      "evidence_type": "experimental",
+      "sample": "18 healthy men",
+      "access": "abstract only (PMID 8737894)"
+    },
+    {
+      "source_id": 11,
+      "citation": "Khosla S, Deak MC, Gault D, et al; American Academy of Sleep Medicine Board of Directors. Consumer sleep technology: an American Academy of Sleep Medicine position statement. Journal of Clinical Sleep Medicine. 2018;14(5):877-880",
+      "year": 2018,
+      "url": "https://doi.org/10.5664/jcsm.7128",
+      "evidence_type": "guideline (position statement)",
+      "sample": null,
+      "access": "abstract only (PMID 29734997)"
+    },
+    {
+      "source_id": 12,
+      "citation": "Slama H, Deliens G, Schmitz R, Peigneux P, Leproult R. Afternoon nap and bright light exposure improve cognitive flexibility post lunch. PLoS One. 2015;10(5):e0125359",
+      "year": 2015,
+      "url": "https://doi.org/10.1371/journal.pone.0125359",
+      "evidence_type": "RCT (randomized crossover within two groups)",
+      "sample": "25 healthy young adults (15 nap/wake, 10 light/placebo)",
+      "access": "full text (PMC4446306 XML)"
+    },
+    {
+      "source_id": 13,
+      "citation": "National Heart, Lung, and Blood Institute. Sleep Apnea: Symptoms. Updated January 9, 2025",
+      "year": 2025,
+      "url": "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms",
+      "evidence_type": "guideline (official guidance)",
+      "sample": null,
+      "access": "full page (raw page text via curl)"
+    },
+    {
+      "source_id": 14,
+      "citation": "National Institute of Neurological Disorders and Stroke. Narcolepsy. Last reviewed August 25, 2026",
+      "year": 2026,
+      "url": "https://www.ninds.nih.gov/health-information/disorders/narcolepsy",
+      "evidence_type": "guideline (official guidance)",
+      "sample": null,
+      "access": "full page (raw page text via curl)"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-CIR-065",
+      "claim": "Sleepiness has a second, smaller daily peak in the mid-afternoon, and a research review notes it can occur even when a person has had no lunch and does not know what time it is",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.csm.2004.12.002",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. Abstract: dip 'can occur even when the individual has had no lunch and is unaware of the time of day' and is 'linked to an increase in sleep propensity'. Abstract limits it to 'some performance variables, and some individuals'; the article notes this in the FAQ. 'Second, smaller peak' also matches sources 5 and 8."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-CIR-065",
+      "claim": "the need for sleep has been building since you woke, and the body clock's wake-promoting signal dips at this hour",
+      "source_id": 2,
+      "url": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod2/21.html",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full page. 'circadian rhythms that promote wakefulness dip, and sleep drive builds up enough so that pressure to sleep dominates'. Training page without references."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-CIR-065",
+      "claim": "A short or disturbed night makes the dip worse, and a heavy lunch can add to it",
+      "source_id": 3,
+      "url": "https://doi.org/10.1016/j.physbeh.2011.11.025",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. 'worsened by a disturbed prior night's sleep' is a background statement in the abstract, not this study's result; heavy-lunch effect is the study's result in 12 sleep-restricted men."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-CIR-065",
+      "claim": "One is the need for sleep, which grows the longer you have been awake",
+      "source_id": 4,
+      "url": "https://www.nhlbi.nih.gov/health/sleep/sleep-wake-cycle",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full page: 'a biological need for sleep that increases when you have been awake for a long time'."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-CIR-065",
+      "claim": "The other is the circadian rhythm, the body's roughly 24-hour cycle, set by a central clock in the brain",
+      "source_id": 4,
+      "url": "https://www.nhlbi.nih.gov/health/sleep/sleep-wake-cycle",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full page: clocks 'typically follow a 24-hour repeating rhythm'; 'central circadian clock, located in your brain'."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-CIR-065",
+      "claim": "In the evening the wake signal dominates again, which can make it hard to fall asleep early",
+      "source_id": 2,
+      "url": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod2/21.html",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full page: 'This boost in wakefulness can make it difficult to fall asleep early.'"
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-CIR-065",
+      "claim": "In three experiments from 1986, each built around a night of sleep deprivation, volunteers (six, eight and eight people) spent 24 hours or more alternating 13 minutes awake with 7 minutes of trying either to sleep or to resist sleep. All three showed the same shape: a main crest of sleepiness at night and a secondary peak in the mid-afternoon",
+      "source_id": 5,
+      "url": "https://doi.org/10.1016/0013-4694(86)90123-9",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. Subject numbers 6/8/8, 13 min waking-7 min schedule, 24 h (experiments 1, 2) and 36 h (experiment 3), and 'a major nocturnal sleepiness crest and a secondary mid-afternoon sleepiness peak' all match the abstract. The abstract says experiments 2 and 3 began after a night of deprivation; for experiment 1 the deprivation night appears to fall inside the 24 h protocol. Wording 'built around' chosen for that reason."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-CIR-065",
+      "claim": "Sixteen volunteers had the speed at which they fell asleep tested every two hours while they followed a constant routine with a small meal each hour. Teenagers aged 16 to 17 and adults aged 62 to 74 showed a midday rise in sleep tendency, which the authors called unrelated to food intake. Children aged 10 to 12 did not. On an ordinary baseline day, the time-of-day effect was not statistically significant",
+      "source_id": 6,
+      "url": "https://doi.org/10.1093/sleep/15.5.396",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. n = 16, three age groups, MSLT at 2-hour intervals, small meals each hour, significant Time of Day effect in the two older groups only, baseline not significant, 'unrelated to food intake': all match. Group sizes are not in the abstract."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-CIR-065",
+      "claim": "Among 4,333 North Carolina crashes from 1990 to 1992 in which police judged the driver to be asleep and not intoxicated, crashes clustered at two times: between midnight and 7 a.m., and around 3 p.m.",
+      "source_id": 7,
+      "url": "https://doi.org/10.1016/0001-4575(95)00034-8",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. 4333 crashes, 1990-1992, 'judged to be asleep but not intoxicated', 'midnight to 7.00 a.m.' and 'mid-afternoon ... (3.00 p.m.)' match. Abstract says 'the uniform crash reporting system'; 'police judged' follows the abstract's later phrase 'attributed by the police'."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-CIR-065",
+      "claim": "The authors of a 2012 driving study describe the dip as worsened by a disturbed prior night's sleep",
+      "source_id": 3,
+      "url": "https://doi.org/10.1016/j.physbeh.2011.11.025",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. Verbatim background statement; attributed to the authors, not presented as a finding."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-CIR-065",
+      "claim": "In a mathematical model of sleep propensity, the afternoon \"nap zone\" shrank or disappeared when night sleep was moved later, and daytime sleepiness rose when it was moved earlier",
+      "source_id": 8,
+      "url": "https://doi.org/10.1093/sleep/32.3.392",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. 'nap zone is attenuated or disappears when night sleep is delayed, SP increases during daytime when night sleep is advanced'. Labelled in the text as a model prediction. evidence_type: mathematical model (closest ledger category used)."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-CIR-065",
+      "claim": "12 young men who had slept five hours ate a light lunch (305 calories) or a heavy one (922 calories) before a two-hour monotonous drive in a simulator. After the heavy lunch they drifted out of lane more often and their brain-wave recordings showed more signs of sleepiness; self-rated sleepiness showed only a trend. Sleepiness worsened across the drive after either lunch",
+      "source_id": 3,
+      "url": "https://doi.org/10.1016/j.physbeh.2011.11.025",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. 12 young male drivers, sleep restricted to 5 h, 305 vs 922 cal, 2 h drive, significant increases in incidents and EEG 4-11 Hz power, trend for subjective sleepiness, worsening over the drive in both conditions: all match."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-CIR-065",
+      "claim": "The review cited above says a high-carbohydrate lunch \"certainly\" worsens the dip",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.csm.2004.12.002",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: 'It is certainly exacerbated by a high-carbohydrate lunch'. One-word quotation. The primary studies behind it were not opened."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-CIR-065",
+      "claim": "A pair of experiments, each in 10 men and using a 5 p.m. meal, found that a solid meal shortened the time taken to fall asleep compared with water, with no difference between high-fat, high-carbohydrate and mixed meals",
+      "source_id": 9,
+      "url": "https://doi.org/10.1016/s0031-9384(97)00012-7",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. 'Ten normal male subjects participated in each study'; meal at 1700; solid meal vs equal volume of water; no significant differences between constituents. Solid-vs-water came from one experiment and the constituent comparison from the other; the sentence combines them."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-CIR-065",
+      "claim": "18 men reported more lassitude after all four test meals, with little change in performance",
+      "source_id": 10,
+      "url": "https://doi.org/10.1016/0031-9384(95)02253-8",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: 'Subjective lassitude increased following ingestion of all four meals, but there was little change in performance'; 18 healthy males."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-CIR-065",
+      "claim": "The same review says the dip may be more likely in extreme morning types",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.csm.2004.12.002",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: 'may be more likely to occur in extreme morning-type individuals'."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-CIR-065",
+      "claim": "the American Academy of Sleep Medicine says consumer sleep technology cannot be used to diagnose or treat sleep disorders",
+      "source_id": 11,
+      "url": "https://doi.org/10.5664/jcsm.7128",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: 'CSTs cannot be utilized for the diagnosis and/or treatment of sleep disorders at this time'. Statement dates from 2018."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-CIR-065",
+      "claim": "In an experiment with 25 well-rested young adults, a 30-minute nap opportunity (about 13 minutes of actual sleep on average) or 30 minutes of bright blue-enriched light at about 2,000 lux reduced the accuracy cost of switching between tasks after lunch, while that cost rose in the comparison sessions. The study was small, and a commercial source provided the light devices",
+      "source_id": 12,
+      "url": "https://doi.org/10.1371/journal.pone.0125359",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. n = 25 (15 nap/wake, mean age 22.1 in that group; 10 light/placebo); total sleep time 13.2 +/- 10.1 min; 'about 2000 lux under the blue bright light condition'; accuracy switch-cost increased post lunch in both control conditions and decreased with both interventions; competing-interests note says a commercial source provided the light emitting systems. Two participants did not sleep at all in the nap."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-CIR-065",
+      "claim": "A mid-afternoon dip that lifts by evening is the ordinary pattern",
+      "source_id": 2,
+      "url": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod2/21.html",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full page describes the afternoon dip and the evening boost in wakefulness. 'Ordinary pattern' is the article's summary wording."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-CIR-065",
+      "claim": "The National Heart, Lung, and Blood Institute lists daytime sleepiness and tiredness among the symptoms of sleep apnea, along with frequent loud snoring and gasping for air during sleep",
+      "source_id": 13,
+      "url": "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full page: 'Frequent loud snoring', 'Gasping for air', 'Daytime sleepiness and tiredness'."
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-CIR-065",
+      "claim": "The National Institute of Neurological Disorders and Stroke describes the sleepiness of narcolepsy as severe and not improved by getting enough sleep at night",
+      "source_id": 14,
+      "url": "https://www.ninds.nih.gov/health-information/disorders/narcolepsy",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full page: 'EDS causes severe daytime sleepiness that doesn't improve, even after getting enough sleep at night.'"
+    }
+  ],
+  "related_article_ids": [
+    "VILO-CIR-026",
+    "VILO-STR-005",
+    "VILO-SLP-060",
+    "VILO-CIR-007"
+  ],
+  "parent_article_id": null,
+  "sibling_article_ids": [
+    "VILO-CIR-026",
+    "VILO-CIR-046",
+    "VILO-SLP-060"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-CIR-026",
+      "href": "/blog/what-is-a-chronotype/",
+      "anchor": "what a chronotype is",
+      "placement": "body and Keep reading",
+      "relation": "sibling in the Body Clock cluster; morning types"
+    },
+    {
+      "article_id": "VILO-STR-005",
+      "href": "/blog/why-does-my-wearable-show-stress-after-eating/",
+      "anchor": "why a wearable shows stress after eating",
+      "placement": "body and Keep reading",
+      "relation": "what a wearable shows after lunch"
+    },
+    {
+      "article_id": "VILO-SLP-060",
+      "href": "/blog/how-long-should-a-nap-be/",
+      "anchor": "how long a nap should be",
+      "placement": "body and Keep reading",
+      "relation": "next step for readers who nap through the dip"
+    },
+    {
+      "article_id": "VILO-CIR-007",
+      "href": "/blog/when-to-stop-drinking-coffee-before-bed/",
+      "anchor": "when to stop drinking it before bed",
+      "placement": "body and Keep reading",
+      "relation": "next step for readers who use afternoon caffeine"
+    }
+  ],
+  "internal_links_note": "All four targets are PUBLISHED or scheduled before 2027-02-22 (VILO-CIR-026 on 2026-12-25, VILO-SLP-060 on 2027-02-14; VILO-STR-005 and VILO-CIR-007 are published).",
+  "faq": [
+    {
+      "question": "Is the afternoon slump caused by eating lunch?",
+      "answer": "Not mainly. A research review says the dip can occur even when a person has had no lunch and does not know the time of day, and a study that gave a small meal every hour still found a midday rise in sleep tendency in teenagers and older adults. A large lunch can add to it: in one simulator study of sleep-restricted young men, a 922-calorie lunch led to more lane drifting than a 305-calorie one."
+    },
+    {
+      "question": "What time is the afternoon dip?",
+      "answer": "Mid-afternoon, in studies of people on a daytime schedule. Crashes attributed to a sleeping driver in North Carolina clustered around 3 p.m.. The exact hour is likely to vary: a mathematical model predicts that the afternoon rise in sleepiness changes with when you slept the night before."
+    },
+    {
+      "question": "Is it normal to feel sleepy every afternoon?",
+      "answer": "A mild dip in the mid-afternoon is a documented feature of human sleepiness, described in a research review as rooted in human biology, though the review says it appears in some people and not others. It is not normal to fall asleep without meaning to, or to stay sleepy all day after enough sleep. Daytime sleepiness is a symptom of sleep apnea and narcolepsy, so persistent sleepiness is a reason to see a clinician."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessed by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure, sample size and quotation re-checked against raw abstract text, PMC XML or raw page text. Nine of fourteen sources were readable only as abstracts."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "One narrative review, small laboratory experiments (n = 10 to 25, two from 1986 and 1992), one crash database, one model, five official pages. No meta-analysis exists for this question that I found."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers 'is it lunch or my body clock' in the first paragraph, then causes, what to watch and when to see a clinician."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Gives the actual experiments and their limits, and reports that the meal-composition evidence conflicts."
+      },
+      "geo_answer_clarity": {
+        "score": 13,
+        "max": 15,
+        "note": "Short answer block, descriptive headings, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; circadian rhythm and sleep need defined on first use; the study bullets are dense."
+      }
+    },
+    "total": 86,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "Self-check only. All 14 sources opened: 4 official pages and 1 paper read in full (2, 4, 13, 14; 12), 9 papers abstract only (1, 3, 5, 6, 7, 8, 9, 10, 11). No figure is stated that is not in the text read. Model output and background statements are labelled as such.",
+    "safety_check": "pass",
+    "safety_check_note": "No diagnosis from wearable data; associations and police-report data described as such; persistent or all-day sleepiness, unintended sleep and snoring or breathing pauses are pointed to a clinician; drowsy driving warning; no medication, supplement or caffeine dose advice; no Vilo product feature and no named competitor device mentioned.",
+    "word_count": 1095,
+    "word_count_note": "Body from the opening scenario to the end of 'When afternoon sleepiness is more than a dip', counted as whitespace-separated tokens including headings and citation markers; excludes title, FAQ and references. Range for real-world-signal: 700-1,100.",
+    "known_gaps": [
+      "Nine research papers read as abstract only, including the anchoring review (source 1).",
+      "No community posts: reddit.com blocked the fetch tool and a forum search returned only vendor blog posts.",
+      "The direct experiments are small and old, and none tested young or middle-aged adults after a normal night."
+    ],
+    "reviewer_priorities": [
+      "C1 and C13: both rest on the abstract of Monk 2005 (full text not read). In particular the review's claim that a high-carbohydrate lunch 'certainly' worsens the dip conflicts with sources 9 and 10; the article reports the conflict.",
+      "C7: Lavie 1986 abstract is ambiguous on whether experiment 1 subjects were sleep-deprived before the protocol started; the article says the experiments were 'built around a night of sleep deprivation'. Check against the full paper."
+    ],
+    "qa_pass": "2026-12-17: figures, sample sizes, ages, calorie values, times and quotations for C1-C21 checked against raw abstract text (NCBI E-utilities efetch), PMC XML (source 12) or downloaded page text (sources 2, 4, 13, 14). Corrections made during QA: removed an unsupported sentence about feeling more alert at 7 p.m.; added that Lavie's subjects alternated sleep attempts with resisting sleep; added the non-significant baseline result from source 6; noted the 5 p.m. meal time in source 9; changed 'manufacturer' to 'commercial source' for source 12; removed an uncited 'an hour or two' duration."
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-02-22",
+  "content_hash": "ac2f81b55dd63f97514c5656c641bf586f1cb5d83f59705baaede18719411266",
+  "versions": [],
+  "cover_image": "/images/blog/why-do-i-get-sleepy-in-the-afternoon.jpg"
+}

@@ -1,0 +1,523 @@
+{
+  "article_id": "VILO-WEA-067",
+  "title": "Why Do My Ring and My Watch Show Different Numbers?",
+  "slug": "why-do-two-wearables-show-different-data",
+  "meta_title": "Why Do My Ring and My Watch Show Different Numbers?",
+  "meta_description": "Two wearables can disagree without either being broken: different body sites, HRV formulas, time windows and algorithms. What same-night studies found.",
+  "category": "wearables",
+  "pillar": "wearables",
+  "cluster": "Tracking Accuracy",
+  "format": "real-world-signal",
+  "primary_query": "Why Do My Ring and My Watch Show Different Numbers?",
+  "secondary_queries": [
+    "why do two wearables show different data",
+    "why is my ring HRV different from my watch HRV",
+    "ring vs watch deep sleep different",
+    "why do my ring and watch show different step counts",
+    "which is more accurate ring or watch",
+    "should I average two fitness trackers"
+  ],
+  "research_brief": "src/blog/_drafts/why-do-two-wearables-show-different-data/brief.md",
+  "body_markdown": "src/blog/_drafts/why-do-two-wearables-show-different-data/article.md",
+  "body_word_count": 1093,
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "title": "Quantitative Comparison of Photoplethysmographic Waveform Characteristics: Effect of Measurement Site",
+      "authors": "Hartmann V, Liu H, Chen F, Qiu Q, Hughes S, Zheng D",
+      "year": 2019,
+      "journal": "Frontiers in Physiology",
+      "citation": "2019;10:198",
+      "doi": "10.3389/fphys.2019.00198",
+      "url": "https://doi.org/10.3389/fphys.2019.00198",
+      "read_at": "PMC6412091 via NCBI BioC API",
+      "evidence_type": "experimental (within-subject lab comparison)",
+      "sample_size": "36 healthy adults",
+      "access": "full text",
+      "notes": "Lab infrared sensor on a finger clip, one-minute supine recordings; not a consumer ring or watch. Authors call it a pilot."
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "title": "heartRateVariabilitySDNN (Apple Developer Documentation, HealthKit)",
+      "authors": "Apple Inc.",
+      "year": 2026,
+      "journal": "Apple Developer Documentation",
+      "citation": "accessed 2026-12-17",
+      "doi": null,
+      "url": "https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier/heartratevariabilitysdnn",
+      "read_at": "documentation JSON endpoint (the HTML page is script-rendered)",
+      "evidence_type": "manufacturer documentation",
+      "sample_size": null,
+      "access": "full text",
+      "notes": "Describes the HealthKit data type, not the watch's sampling schedule. Can change."
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "title": "Validation of nocturnal resting heart rate and heart rate variability in consumer wearables",
+      "authors": "Dial MB, Hollander ME, Vatne EA, Emerson AM, Edwards NA, Hagen JA",
+      "year": 2025,
+      "journal": "Physiological Reports",
+      "citation": "2025;13(16):e70527",
+      "doi": "10.14814/phy2.70527",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "read_at": "PMC12367097 via NCBI BioC API",
+      "evidence_type": "validation study (repeated nights, home)",
+      "sample_size": "13 adults, 536 nights",
+      "access": "full text",
+      "notes": "Used here for its description of each maker's published calculation rules and for its discussion of undisclosed processing, not for accuracy figures."
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "title": "Accuracy of Three Commercial Wearable Devices for Sleep Tracking in Healthy Adults",
+      "authors": "Robbins R, Weaver MD, Sullivan JP, Quan SF, Gilmore K, Shaw S, Benz A, Qadri S, Barger LK, Czeisler CA, Duffy JF",
+      "year": 2024,
+      "journal": "Sensors (Basel)",
+      "citation": "2024;24(20):6532",
+      "doi": "10.3390/s24206532",
+      "url": "https://doi.org/10.3390/s24206532",
+      "read_at": "PMC11511193 via NCBI BioC API",
+      "evidence_type": "validation study (single lab night, PSG reference)",
+      "sample_size": "35 adults (device results for 35, 33 and 29)",
+      "access": "full text",
+      "notes": "Robbins is a member of the Oura Ring Medical Advisory Board and reports consulting fees from Oura Ring Inc. No funding statement was present in the copy read."
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "title": "Readiness, recovery, and strain: an evaluation of composite health scores in consumer wearables",
+      "authors": "Doherty C, Baldwin M, Lambe R, Burke D, Altini M",
+      "year": 2025,
+      "journal": "Translational Exercise Biomedicine",
+      "citation": "2025;2(2):128-144",
+      "doi": "10.1515/teb-2025-0001",
+      "url": "https://doi.org/10.1515/teb-2025-0001",
+      "read_at": "Crossref record (abstract)",
+      "evidence_type": "review of manufacturer documentation and literature",
+      "sample_size": "14 composite scores, 10 manufacturers",
+      "access": "abstract only",
+      "notes": "Publisher page returned HTTP 405."
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "title": "A Validation of Six Wearable Devices for Estimating Sleep, Heart Rate and Heart Rate Variability in Healthy Adults",
+      "authors": "Miller DJ, Sargent C, Roach GD",
+      "year": 2022,
+      "journal": "Sensors (Basel)",
+      "citation": "2022;22(16):6317",
+      "doi": "10.3390/s22166317",
+      "url": "https://doi.org/10.3390/s22166317",
+      "read_at": "PMC9412437 full-text XML via Europe PMC",
+      "evidence_type": "validation study (single lab night, PSG and ECG reference)",
+      "sample_size": "53 healthy young adults",
+      "access": "full text",
+      "notes": "Research group receives funding and equipment from WHOOP. One of the six devices is a forehead patch; Apple data came through a third-party app."
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "title": "Validation of Oura ring energy expenditure and steps in laboratory and free-living",
+      "authors": "Kristiansson E, Fridolfsson J, Arvidsson D, Holmäng A, Börjesson M, Andersson-Hall U",
+      "year": 2023,
+      "journal": "BMC Medical Research Methodology",
+      "citation": "2023;23:50",
+      "doi": "10.1186/s12874-023-01868-x",
+      "url": "https://doi.org/10.1186/s12874-023-01868-x",
+      "read_at": "PMC9950693 via NCBI BioC API; correction notice PMC10492264",
+      "evidence_type": "validation study (14-day free-living, hip pedometer reference)",
+      "sample_size": "30 adults in free-living, 389 person-days",
+      "access": "full text",
+      "notes": "A 2023 correction updated MAPE values; MAPE is not cited. Ring-versus-hip, not ring-versus-watch."
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-WEA-067",
+      "claim": "They sit on different parts of the body",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3389/fphys.2019.00198",
+      "evidence_type": "experimental (within-subject lab comparison)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Supports only that measurement site changes the PPG signal. Full text; results paragraph re-read 2026-12-17."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-WEA-067",
+      "claim": "can use different formulas under the same label",
+      "source_id": "S2",
+      "url": "https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier/heartratevariabilitysdnn",
+      "evidence_type": "manufacturer documentation",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Apple documentation text (SDNN) set against S3's statement that all five tested devices report RMSSD. Both re-read 2026-12-17."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-WEA-067",
+      "claim": "average different parts of the night, and run their own undisclosed software",
+      "source_id": "S3",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "evidence_type": "validation study (repeated nights, home)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, methods ('Manufacturer-defined data collection methods') and discussion. Re-read 2026-12-17."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-WEA-067",
+      "claim": "When 35 adults wore a ring and two watches on the same lab night, the three devices reported average deep sleep of 95, 79 and 51 minutes",
+      "source_id": "S4",
+      "url": "https://doi.org/10.3390/s24206532",
+      "evidence_type": "validation study (single lab night, PSG reference)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, comparison table: deep sleep 95 (21), 79 (27), 51 (18) min. The means are for n = 35, 33 and 29, which the body text states; the short answer does not. Re-read 2026-12-17."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-WEA-067",
+      "claim": "Apple's developer documentation says HealthKit \"uses SDNN heart rate variability,\" the standard deviation of the intervals between beats",
+      "source_id": "S2",
+      "url": "https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier/heartratevariabilitysdnn",
+      "evidence_type": "manufacturer documentation",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Quoted words checked against the documentation text: 'HealthKit uses SDNN heart rate variability, which uses the standard deviation of the inter-beat (RR) intervals between normal heartbeats'."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-WEA-067",
+      "claim": "A 2025 validation study of five other wearables (Garmin Fenix 6, Oura Gen 3 and Gen 4, Polar Grit X Pro, WHOOP 4.0) notes that all of them report HRV as RMSSD",
+      "source_id": "S3",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "evidence_type": "validation study (repeated nights, home)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'All devices report HRV as RMSSD.' Applies to the models tested."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-WEA-067",
+      "claim": "The two rings split the night into five-minute samples and average them all. One watch uses only a four-hour window after sleep onset. One band weights its value toward the last period of deep sleep.",
+      "source_id": "S3",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "evidence_type": "validation study (repeated nights, home)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text methods: Oura Gen 3/Gen 4 five-minute samples averaged for the entire night; Polar Grit X Pro four-hour window after sleep onset; WHOOP 4.0 weighted towards the last slow wave sleep stage. These are the authors' summaries of manufacturer documentation."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-WEA-067",
+      "claim": "One watch defines resting heart rate as the lowest 30-minute average in a 24-hour period; the researchers could not tell which 30 minutes it had used and left it out of that comparison",
+      "source_id": "S3",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "evidence_type": "validation study (repeated nights, home)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: Garmin Fenix 6, 'the lowest 30 min average in a 24 h period'; omitted from the RHR analysis."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-WEA-067",
+      "claim": "In 36 healthy adults lying still, researchers moved one lab sensor between six body sites. With normal breathing, 95% of finger recordings were fully analyzable, compared with 86% from the underside of the wrist and 67% from the top of the wrist, and the pulse signal was significantly larger at the finger than at any other site",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3389/fphys.2019.00198",
+      "evidence_type": "experimental (within-subject lab comparison)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text results: finger 95% (34 of 36), wrist under 86%, wrist upper 67% under normal breathing; mean amplitude significantly larger at finger than the other five sites (all p < 0.001). 'Fully analyzable' = all four waveform characteristics derivable."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-WEA-067",
+      "claim": "That experiment used an infrared lab sensor clipped to the finger for one minute at a time, not a consumer ring or watch",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3389/fphys.2019.00198",
+      "evidence_type": "experimental (within-subject lab comparison)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text methods: 880 nm emitter, finger clip, one-minute recordings."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-WEA-067",
+      "claim": "manufacturers do not describe how they filter out noise, judge signal quality or fill in missing data",
+      "source_id": "S3",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "evidence_type": "validation study (repeated nights, home)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text discussion, near-verbatim paraphrase. Refers to the manufacturers of the devices in that study."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-WEA-067",
+      "claim": "A 2025 review of 14 composite scores from 10 manufacturers found \"significant discrepancies\" in data collection timeframes and metric weighting, and reported that none of the manufacturers disclosed its exact formula",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1515/teb-2025-0001",
+      "evidence_type": "review of manufacturer documentation and literature",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only (Crossref). Quoted words and counts match the abstract."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-WEA-067",
+      "claim": "35 adults aged 20 to 50 without sleep disorders wore an Oura Ring Gen3 on the index finger, a Fitbit Sense 2 on one wrist and an Apple Watch Series 8 on the other, while polysomnography (PSG, the lab sleep test) recorded the same night",
+      "source_id": "S4",
+      "url": "https://doi.org/10.3390/s24206532",
+      "evidence_type": "validation study (single lab night, PSG reference)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text abstract and protocol. Study site: Brigham and Women's Hospital, Boston."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-WEA-067",
+      "claim": "Total sleep 421 / 428 / 442 min; deep sleep 95 / 79 / 51 min (table); reported for 35, 33 and 29 participants; PSG measured about 95 minutes of deep sleep",
+      "source_id": "S4",
+      "url": "https://doi.org/10.3390/s24206532",
+      "evidence_type": "validation study (single lab night, PSG reference)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text comparison table. PSG deep sleep 95, 94 and 94 min in the three matching subsets. Differences computed by us: 442-421 = 21; 95-51 = 44."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-WEA-067",
+      "claim": "The two watches were both on wrists and still disagreed with each other, so body site cannot be the whole explanation",
+      "source_id": "S4",
+      "url": "https://doi.org/10.3390/s24206532",
+      "evidence_type": "validation study (single lab night, PSG reference)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Our inference from the table, labelled as such in the text. The Fitbit and Apple means come from partly different subsets (n = 33 and 29)."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-WEA-067",
+      "claim": "The lead author sits on Oura's medical advisory board and reports consulting fees from the company",
+      "source_id": "S4",
+      "url": "https://doi.org/10.3390/s24206532",
+      "evidence_type": "validation study (single lab night, PSG reference)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Conflict-of-interest statement, full text. Sibling article VILO-WEA-008 also says Oura funded the study; no funding statement was in the copy read, so it is not repeated here. Reviewer should check the publisher page."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-WEA-067",
+      "claim": "53 young adults wore six devices at once for one night. Against PSG, average error in total sleep time ranged from a 12-minute underestimate to a 44-minute overestimate, depending on the device",
+      "source_id": "S6",
+      "url": "https://doi.org/10.3390/s22166317",
+      "evidence_type": "validation study (single lab night, PSG and ECG reference)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text results: biases +39.5, +43.8, -0.8, +1.5, -12.2, -5.5 min. One of the six devices is a forehead patch."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-WEA-067",
+      "claim": "For HRV, one app's value came from a three-minute test before lights out, another's from a four-hour period within sleep, and for two others the sampling period was not specified",
+      "source_id": "S6",
+      "url": "https://doi.org/10.3390/s22166317",
+      "evidence_type": "validation study (single lab night, PSG and ECG reference)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text methods 2.4.1 to 2.4.4: Garmin three-minute period about 30 to 60 min before lights out; Polar four-hour period; Apple (third-party Sleep Watch app) and Oura not specified."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-WEA-067",
+      "claim": "That research group receives funding and equipment from WHOOP",
+      "source_id": "S6",
+      "url": "https://doi.org/10.3390/s22166317",
+      "evidence_type": "validation study (single lab night, PSG and ECG reference)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Conflict-of-interest statement, full text."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-WEA-067",
+      "claim": "Over 14 days of normal life in 30 adults, an Oura ring averaged 13,446 steps a day while a pedometer on the hip averaged 11,322, a gap of about 2,100 steps. The two counts were still strongly correlated (r = 0.77)",
+      "source_id": "S7",
+      "url": "https://doi.org/10.1186/s12874-023-01868-x",
+      "evidence_type": "validation study (14-day free-living, hip pedometer reference)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text free-living table: 13,446 vs 11,322, mean difference 2,124 (SD 4,256), r = 0.77, 389 person-days; 30 participants in free-living per the results text."
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-WEA-067",
+      "claim": "The 2025 study stresses wearing devices as the manufacturer recommends, because PPG is sensitive to noise",
+      "source_id": "S3",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "evidence_type": "validation study (repeated nights, home)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text introduction: PPG 'highly sensitive to noise, especially during movement'; 'crucial that devices are worn appropriately'. 'Keep the same finger or wrist' is our practical extension, not from the source."
+    },
+    {
+      "claim_id": "C22",
+      "article_id": "VILO-WEA-067",
+      "claim": "We found no published way to translate one brand's value into another's",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1515/teb-2025-0001",
+      "evidence_type": "review of manufacturer documentation and literature",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Statement about our own search (2026-12-17), not a finding of any source; S5 is the nearest context."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-HRV-032",
+    "VILO-REC-021",
+    "VILO-WEA-008",
+    "VILO-WEA-047"
+  ],
+  "internal_links": [
+    {
+      "slug": "rmssd-vs-sdnn",
+      "url": "/blog/rmssd-vs-sdnn/",
+      "anchor": "RMSSD vs SDNN",
+      "placement": "body and Keep reading",
+      "relation": "sibling (which formula a device reports)"
+    },
+    {
+      "slug": "what-is-a-readiness-score",
+      "url": "/blog/what-is-a-readiness-score/",
+      "anchor": "what a readiness score is",
+      "placement": "body and Keep reading",
+      "relation": "related (composite scores differ by brand)"
+    },
+    {
+      "slug": "how-accurate-are-wearable-sleep-stages",
+      "url": "/blog/how-accurate-are-wearable-sleep-stages/",
+      "anchor": "how accurate wearable sleep stages are",
+      "placement": "body and Keep reading",
+      "relation": "sibling (stage accuracy)"
+    },
+    {
+      "slug": "how-accurate-is-wearable-hrv",
+      "url": "/blog/how-accurate-is-wearable-hrv/",
+      "anchor": "how accurate wearable HRV is",
+      "placement": "FAQ and Keep reading",
+      "relation": "sibling (HRV accuracy)"
+    }
+  ],
+  "internal_links_note": "Checked against registry.json on 2026-12-17: VILO-WEA-008 is PUBLISHED; VILO-REC-021 (2026-12-18), VILO-HRV-032 (2027-01-03) and VILO-WEA-047 (2027-01-26) are scheduled before this article (2027-02-25).",
+  "knowledge_graph": {
+    "parent": "VILO-WEA-008",
+    "siblings": [
+      "VILO-WEA-028",
+      "VILO-WEA-047",
+      "VILO-HRV-032",
+      "VILO-REC-021"
+    ],
+    "future_link_candidates": [
+      "VILO-WEA-086 how-to-read-wearable-trends",
+      "VILO-HRV-091 best-time-to-measure-hrv"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Which is more accurate, a ring or a watch?",
+      "answer": "There is no general answer. Validation studies test specific models and software versions, and results differ by metric: devices that agree closely on total sleep time can disagree widely on deep sleep [4]. How close nightly HRV sits to ECG is covered in how accurate wearable HRV is."
+    },
+    {
+      "question": "Why is the HRV gap between my two devices so large?",
+      "answer": "The two most likely reasons are the formula and the time window. Apple's HealthKit stores HRV as SDNN [2], while the five other devices in one validation study report RMSSD [3], and devices average different parts of the night [3]."
+    },
+    {
+      "question": "Should I average the numbers from my two devices?",
+      "answer": "No. The values can come from different formulas, time windows and body sites, so an average describes neither. Pick one device for each metric and follow its trend."
+    },
+    {
+      "question": "Is it normal for step counts to differ by a couple of thousand?",
+      "answer": "It can be. In one 14-day study, a ring counted about 2,100 more steps a day on average than a hip-worn pedometer, although the two counts were strongly correlated [7]."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "scheduled_for": "2027-02-25",
+  "quality_report": {
+    "self_assessed": true,
+    "note": "Writer's self-assessment, not an independent review.",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure and both quotations were re-read in the source text or tables on 2026-12-17. Two inferences are labelled as ours in the text."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "Five peer-reviewed studies in full text, one manufacturer document, one review by abstract only. Samples are small (30 to 53) and healthy. The body-site study used a lab sensor, and the step study compares ring with hip, not ring with watch."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers 'is one of them wrong' in the first 100 words and ends with a rule for which number to follow."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Separates four causes and shows same-person, same-night data without ranking products. Competing pages were seen only as search summaries."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Short answer box, numbered causes, one small table, four self-contained FAQs, terms defined on first use."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; body is near the top of the format's word range."
+      }
+    },
+    "total": 88,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "evidence_check_note": "All seven sources opened; six read in full, one as abstract (labelled). No figure is left that the writer believes may be wrong. Community sources could not be opened and none is cited.",
+    "safety_check_note": "No diagnosis from wearable data; says a gap between devices is not a sign of illness and that matching numbers do not rule one out; lists symptoms that warrant a clinician. No claim about Vilo's ring. Named devices appear only with figures from the cited studies and are not ranked.",
+    "open_points": [
+      "Robbins 2024 funding: sibling article VILO-WEA-008 says Oura funded the study; the copy read here had only the conflict-of-interest statement.",
+      "The deep sleep means of 95, 79 and 51 minutes come from 35, 33 and 29 participants; the short answer gives the figures without the differing n."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "content_hash": "09cfe13375de4eae71f60c56cec40df25234383eeeecef9a253e2e13680b7aae",
+  "content_hash_algorithm": "sha256 of article.md",
+  "versions": [],
+  "cover_image": "/images/blog/why-do-two-wearables-show-different-data.jpg"
+}
