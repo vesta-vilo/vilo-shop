@@ -1,0 +1,535 @@
+{
+  "article_id": "VILO-WH-045",
+  "title": "Why Do I Get Night Sweats Before My Period?",
+  "slug": "night-sweats-before-period",
+  "meta_title": "Night Sweats Before Your Period: Causes",
+  "meta_description": "Night sweats before a period are commonly reported and likely tied to falling hormones. What studies show, other causes, and when to see a clinician.",
+  "category": "womens-health",
+  "pillar": "womens-health",
+  "cluster": "Cycle and Sleep",
+  "format": "real-world-signal",
+  "primary_query": "why do I get night sweats before my period",
+  "secondary_queries": [
+    "night sweats before period normal",
+    "night sweats week before period",
+    "are night sweats before period a sign of perimenopause",
+    "hot flashes before period in 30s",
+    "why do night sweats stop when period starts"
+  ],
+  "research_brief": "src/blog/_drafts/night-sweats-before-period/brief.md",
+  "body_markdown": "src/blog/_drafts/night-sweats-before-period/article.md",
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Temperature regulation in women: Effects of the menstrual cycle",
+      "authors": "Baker FC, Siboza F, Fuller A",
+      "year": 2020,
+      "journal": "Temperature",
+      "url": "https://doi.org/10.1080/23328940.2020.1735927",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7575238/",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "Abstract read as raw text (NCBI E-utilities; the publisher does not allow full-text XML). Body sentences read on the PMC page through a fetch tool that returned short verbatim clauses; only the first ~100,000 characters of the page were covered."
+    },
+    {
+      "id": 2,
+      "title": "Menopausal-like hot flashes reported in women of reproductive age",
+      "authors": "Hahn PM, Wong J, Reid RL",
+      "year": 1998,
+      "journal": "Fertility and Sterility",
+      "url": "https://doi.org/10.1016/s0015-0282(98)00281-7",
+      "read_at": "https://pubmed.ncbi.nlm.nih.gov/9806575/",
+      "evidence_type": "prospective cohort with retrospective survey",
+      "sample_size": "242 women aged 18-45 (157 PMS, 27 chronic cycle-related symptoms, 58 controls), one cycle",
+      "access": "ABSTRACT ONLY (raw text via NCBI E-utilities). Full text is paywalled and was not read."
+    },
+    {
+      "id": 3,
+      "title": "Cyclicity of breast tenderness and night-time vasomotor symptoms in mid-life women: information collected using the Daily Perimenopause Diary",
+      "authors": "Hale GE, Hitchcock CL, Williams LA, Vigna YM, Prior JC",
+      "year": 2003,
+      "journal": "Climacteric",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12841883/",
+      "read_at": "https://pubmed.ncbi.nlm.nih.gov/12841883/",
+      "evidence_type": "diary study, convenience sample",
+      "sample_size": "24 women, mean age 47, 98 cycles",
+      "access": "ABSTRACT ONLY (raw text via NCBI E-utilities). Full text was not read."
+    },
+    {
+      "id": 4,
+      "title": "Persistent Night Sweats: Diagnostic Evaluation",
+      "authors": "Bryce C",
+      "year": 2020,
+      "journal": "American Family Physician",
+      "url": "https://www.aafp.org/pubs/afp/issues/2020/1001/p427.html",
+      "read_at": "https://www.aafp.org/pubs/afp/issues/2020/1001/p427.html",
+      "evidence_type": "clinical review for family physicians",
+      "sample_size": null,
+      "access": "Full article page read through a fetch tool, twice; the second pass returned exact clauses for each statement used. I did not see the raw page text myself."
+    },
+    {
+      "id": 5,
+      "title": "Tracking Sleep, Temperature, Heart Rate, and Daily Symptoms Across the Menstrual Cycle with the Oura Ring in Healthy Women",
+      "authors": "Alzueta E, de Zambotti M, Javitz H, Dulai T, Albinni B, Simon KC, Sattari N, Zhang J, Shuster A, Mednick SC, Baker FC",
+      "year": 2022,
+      "journal": "International Journal of Women's Health",
+      "url": "https://doi.org/10.2147/IJWH.S341917",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9005074/",
+      "evidence_type": "small observational study (consumer wearable)",
+      "sample_size": "26 women aged 18-35, one cycle each",
+      "access": "Full text (raw XML via NCBI E-utilities, including Table 2)."
+    },
+    {
+      "id": 6,
+      "title": "Control of sweating during the human menstrual cycle",
+      "authors": "Kolka MA, Stephenson LA",
+      "year": 1989,
+      "journal": "European Journal of Applied Physiology and Occupational Physiology",
+      "url": "https://doi.org/10.1007/BF02332224",
+      "read_at": "https://pubmed.ncbi.nlm.nih.gov/2767071/",
+      "evidence_type": "laboratory experiment",
+      "sample_size": "7 women",
+      "access": "ABSTRACT ONLY (raw text via NCBI E-utilities). Full text was not read."
+    },
+    {
+      "id": 7,
+      "title": "Menopausal hot flashes: mechanisms, endocrinology, treatment",
+      "authors": "Freedman RR",
+      "year": 2014,
+      "journal": "Journal of Steroid Biochemistry and Molecular Biology",
+      "url": "https://doi.org/10.1016/j.jsbmb.2013.08.010",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4612529/",
+      "evidence_type": "narrative review by a single author, largely of his own laboratory's work",
+      "sample_size": null,
+      "access": "Full text (author manuscript, raw XML via NCBI E-utilities)."
+    },
+    {
+      "id": 8,
+      "title": "Hot flashes in the late reproductive years: risk factors for African American and Caucasian women",
+      "authors": "Freeman EW, Sammel MD, Grisso JA, Battistini M, Garcia-Espagna B, Hollander L",
+      "year": 2001,
+      "journal": "Journal of Women's Health & Gender-Based Medicine",
+      "url": "https://doi.org/10.1089/152460901750067133",
+      "read_at": "https://pubmed.ncbi.nlm.nih.gov/11224946/",
+      "evidence_type": "population-based prospective cohort",
+      "sample_size": "n = 375 as given in the abstract",
+      "access": "ABSTRACT ONLY (raw text via NCBI E-utilities). Full text was not read."
+    },
+    {
+      "id": 9,
+      "title": "Premenstrual syndrome (PMS)",
+      "authors": "Office on Women's Health, U.S. Department of Health and Human Services",
+      "year": null,
+      "journal": null,
+      "url": "https://womenshealth.gov/menstrual-cycle/premenstrual-syndrome",
+      "read_at": "https://womenshealth.gov/menstrual-cycle/premenstrual-syndrome",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "Page read through a fetch tool (symptom lists and quotes returned). I did not see the raw page text myself."
+    },
+    {
+      "id": 10,
+      "title": "Primary Ovarian Insufficiency",
+      "authors": "MedlinePlus, National Library of Medicine",
+      "year": null,
+      "journal": null,
+      "url": "https://medlineplus.gov/primaryovarianinsufficiency.html",
+      "read_at": "https://medlineplus.gov/primaryovarianinsufficiency.html",
+      "evidence_type": "official health information",
+      "sample_size": null,
+      "access": "Page read through a fetch tool (quotes returned). I did not see the raw page text myself."
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-WH-045",
+      "claim": "After ovulation, progesterone holds body temperature 0.3°C to 0.7°C higher, and temperature falls again as the period approaches [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.1080/23328940.2020.1735927",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract (raw text): 'it is 0.3°C to 0.7°C higher in the post-ovulatory luteal phase when progesterone is high compared with the pre-ovulatory follicular phase'. Body clause via fetch tool: 'remaining high until the approach to menstruation, when it declines as progesterone levels decline'. Same figure as VILO-WH-025."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-WH-045",
+      "claim": "Sweats in the days before a period are commonly reported in the few studies that asked [2][3].",
+      "source_id": 2,
+      "url": "https://doi.org/10.1016/s0015-0282(98)00281-7",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Summary of the Hahn and Hale rows below. 'Commonly' rests on two small studies read as abstracts; Hahn counted 'chills and sweats' over the whole cycle and its abstract does not give the share that fell premenstrually. A reviewer with the full text should confirm that the timing claim holds for [2]."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-WH-045",
+      "claim": "Night sweats that are drenching, that persist through the month, or that come with fever or weight loss should be checked by a clinician [4].",
+      "source_id": 4,
+      "url": "https://www.aafp.org/pubs/afp/issues/2020/1001/p427.html",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Fetch tool clauses: 'Clinicians should identify patients at high risk of infection or malignancy' ... 'by the presence of weight loss, objective fever, or lymphadenopathy'; title concerns persistent night sweats. 'Drenching' appears in the source only for lymphoma prognosis; its use here as a reason to seek care is editorial caution, not a quoted criterion."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-WH-045",
+      "claim": "The usual overnight drop in core temperature is also smaller [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.1080/23328940.2020.1735927",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Fetch tool clause: 'the nocturnal decline in core body temperature is blunted'."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-WH-045",
+      "claim": "In a study of 26 women aged 18 to 35 who wore a finger ring during sleep, skin temperature in the late luteal phase was 0.24°C higher than during the period [5].",
+      "source_id": 5,
+      "url": "https://doi.org/10.2147/IJWH.S341917",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw XML Table 2: distal skin temperature, late luteal coefficient 0.242 (CI 0.148 to 0.336) vs menses; N=26, ages 18-35. Same figure as VILO-WH-025."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-WH-045",
+      "claim": "In a lab study that put seven women through heat exposure and hard exercise, the core temperature at which sweating began was about 0.5°C higher in the luteal phase than in the follicular phase [6].",
+      "source_id": 6,
+      "url": "https://doi.org/10.1007/BF02332224",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: seven women; passive heat (50°C) and cycle exercise at ~80-85% VO2 peak; 'This rightward or upward shift in Tes threshold for initiation of sweating averaged 0.5 degrees C for all experiments.' Luteal days 19-22 (mid-luteal), not the last premenstrual days. Abstract only."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-WH-045",
+      "claim": "Studies of how much women sweat under heat in each phase disagree [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.1080/23328940.2020.1735927",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Fetch tool clauses: 'it has been reported that the sweating rate and pattern of sweating at various cutaneous sites do not differ across the menstrual cycle' and 'In contrast, Lee and colleagues found that women had a higher sweating rate and skin blood flow in the luteal phase when exposed to heat.'"
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-WH-045",
+      "claim": "In the last days of the luteal phase, progesterone and estrogen both decline [5], and core temperature comes down with progesterone [1].",
+      "source_id": 5,
+      "url": "https://doi.org/10.2147/IJWH.S341917",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "[5] raw XML introduction: 'the corpus luteum degenerates, and both progesterone and estrogen levels decline (late luteal phase) resulting in menstruation'. [1] as in C1. The next two sentences (heat shedding during the reset) are labelled in the text as an inference and carry no citation."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-WH-045",
+      "claim": "A review describes a hot flash as an exaggerated heat-loss response, with sweating and widened blood vessels in the skin, set off by a small rise in core temperature.",
+      "source_id": 7,
+      "url": "https://doi.org/10.1016/j.jsbmb.2013.08.010",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw XML abstract: 'Hot flashes (HFs) are a rapid and exaggerated heat dissipation response, consisting of profuse sweating, peripheral vasodilation, and feelings of intense, internal heat. They are triggered by small elevations in core body temperature'."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-WH-045",
+      "claim": "In postmenopausal women who had hot flashes, the range of core temperature that triggered neither sweating nor shivering measured 0.0°C, against 0.4°C in women without them.",
+      "source_id": 7,
+      "url": "https://doi.org/10.1016/j.jsbmb.2013.08.010",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw XML: 'We measured the thermoneutral zone to be 0.0°C in the symptomatic women and 0.4°C in the asymptomatic women [44]', where ref 44 is 'Reduced thermoregulatory null zone in postmenopausal women with hot flashes'. Attributed to the review; primary study not opened, sample size not seen."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-WH-045",
+      "claim": "The same review concludes that estrogen withdrawal is necessary to explain hot flashes but not sufficient [7].",
+      "source_id": 7,
+      "url": "https://doi.org/10.1016/j.jsbmb.2013.08.010",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw XML: 'Therefore, estrogen withdrawal is necessary but not sufficient to explain the occurrence of HFs.' The following sentence in the article (monthly estrogen fall) is labelled a hypothesis."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-WH-045",
+      "claim": "A Canadian study had 242 women keep a daily symptom calendar for one cycle. At least one episode of chills and sweats was recorded by 43.1% of the 58 women with no cycle-related symptoms and by 83.4% of the 157 women with confirmed premenstrual syndrome (PMS). The average was 1.2 episodes per cycle in the first group and 5.6 in the second [2].",
+      "source_id": 2,
+      "url": "https://doi.org/10.1016/s0015-0282(98)00281-7",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: PMS n=157, chronic n=27, controls n=58 (sum 242 is my addition); '83.4% of the PMS group and 81.5% of the chronic group compared with 43.1% of the control group'; means 5.6, 9.5, 1.2. Queen's University, Kingston, Ontario. Ages 18-45. Abstract only. The '184 of the 242' in the next sentence is 157+27."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-WH-045",
+      "claim": "Twenty-four women with an average age of 47, all still menstruating, kept daily diaries for 98 cycles. Night sweats were rated most intense in the three-day window before a period, compared with mid-cycle and the days of bleeding [3].",
+      "source_id": 3,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12841883/",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 'Ninety-eight complete flow-to-flow diaries (from 24 women, mean age 47 years'; three 3-day windows (during flow, mid-cycle, premenstrually); 'Night sweats were maximal premenstrually (p = 0.0035) except in anovulatory cycles'. The article omits the anovulatory-cycle exception. Untreated convenience sample. Abstract only."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-WH-045",
+      "claim": "In a US cohort of women with regular cycles, 31% reported hot flashes, and reports were more likely in women with higher levels of follicle-stimulating hormone, a marker of ovarian aging [8].",
+      "source_id": 8,
+      "url": "https://doi.org/10.1089/152460901750067133",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: ages 35-47, regular cycles at enrollment; 'Thirty-one percent of the sample (n = 375) reported hot flashes (mean age 41 years)'; FSH OR 3.19. The abstract's '(n = 375)' is ambiguous (sample size or number reporting), so the article gives no n. These are hot flashes at any time, not night sweats and not tied to cycle day. 'A marker of ovarian aging' is my gloss. Abstract only."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-WH-045",
+      "claim": "The Office on Women's Health does not include sweating in its list of PMS symptoms [9].",
+      "source_id": 9,
+      "url": "https://womenshealth.gov/menstrual-cycle/premenstrual-syndrome",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Fetch tool returned the physical and emotional symptom lists; sweating, hot flashes and night sweats were not in them ('sleep problems' is). An absence claim checked only through the tool: a reviewer should open the page."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-WH-045",
+      "claim": "A review for family physicians reports that 10% to 41% of primary care patients have night sweats. It names menopause, mood disorders, acid reflux, an overactive thyroid and obesity as commonly associated conditions. It also lists some medicines, including SSRI antidepressants and corticosteroids, as well as infections, smoking and drinking three or more alcoholic drinks a day [4].",
+      "source_id": 4,
+      "url": "https://www.aafp.org/pubs/afp/issues/2020/1001/p427.html",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Fetch tool clauses: 'the cross-sectional prevalence of night sweats ranges from 10% to 41% in the primary care setting'; 'Conditions commonly associated with night sweats include menopause, mood disorders,' ... 'gastroesophageal reflux disease, hyperthyroidism, and obesity'; 'Medications associated with night sweats include selective serotonin reuptake inhibitors,' ... 'angiotensin II receptor blockers, corticosteroids, and thyroid hormone supplements'; 'Many infections can cause night sweats'; 'Current smoking and drinking three or more alcoholic drinks per day were associated with night sweats.' These are associations."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-WH-045",
+      "claim": "One definition the review cites counts only sweating that happens when the bedroom is not excessively hot [4]",
+      "source_id": 4,
+      "url": "https://www.aafp.org/pubs/afp/issues/2020/1001/p427.html",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Fetch tool quote of a 2010 definition: 'sweating at night even when it is not excessively hot in your bedroom'. 'So rule out a warm room first' is my practical reading."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-WH-045",
+      "claim": "Primary ovarian insufficiency means the ovaries stop working normally before age 40. According to MedlinePlus, its first sign is usually irregular or missed periods, and hot flashes and night sweats can follow [10].",
+      "source_id": 10,
+      "url": "https://medlineplus.gov/primaryovarianinsufficiency.html",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Fetch tool quotes: 'Primary ovarian insufficiency (POI) happens when your ovaries stop working normally before you are 40'; 'The first sign of POI is usually irregular or missed periods'; later symptoms include 'Hot flashes' and 'Night sweats'."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-WH-045",
+      "claim": "In the ring study, heart rate was about 2.5 beats per minute higher in the late luteal phase than during the period [5]. Those participants were healthy women without menstrual complaints [5]",
+      "source_id": 5,
+      "url": "https://doi.org/10.2147/IJWH.S341917",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw XML Table 2: heart rate late luteal coefficient 2.49 (CI 1.11 to 3.88) vs menses. Discussion: 'in healthy reproductive-aged women without menstrual-related complaints'. The study did not record sweating."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-WH-045",
+      "claim": "The sweats come with fever, unintended weight loss or swollen lymph nodes. Doctors treat these as signs of a higher risk of infection or cancer [4].",
+      "source_id": 4,
+      "url": "https://www.aafp.org/pubs/afp/issues/2020/1001/p427.html",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Same clauses as C3 ('weight loss, objective fever, or lymphadenopathy'; 'high risk of infection or malignancy')."
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-WH-045",
+      "claim": "Your periods have become irregular or have stopped, especially before age 40 [10].",
+      "source_id": 10,
+      "url": "https://medlineplus.gov/primaryovarianinsufficiency.html",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "From the MedlinePlus description of POI (irregular or missed periods as first sign, before 40). The advice to see a clinician is editorial; the page itself was reported as mentioning care-seeking only in connection with difficulty getting pregnant."
+    },
+    {
+      "claim_id": "C22",
+      "article_id": "VILO-WH-045",
+      "claim": "They bother you or affect your daily life [9].",
+      "source_id": 9,
+      "url": "https://womenshealth.gov/menstrual-cycle/premenstrual-syndrome",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Fetch tool quote: 'Talk to your doctor or nurse if your symptoms bother you or affect your daily life.' (said of PMS symptoms)."
+    },
+    {
+      "claim_id": "C23",
+      "article_id": "VILO-WH-045",
+      "claim": "The family-physician review notes that night sweats on their own do not indicate a higher risk of death [4].",
+      "source_id": 4,
+      "url": "https://www.aafp.org/pubs/afp/issues/2020/1001/p427.html",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Fetch tool quote: 'The presence of night sweats alone does not indicate an increased risk of death.'"
+    }
+  ],
+  "related_article_ids": [
+    "VILO-WH-025",
+    "VILO-WH-034",
+    "VILO-WH-016",
+    "VILO-SLP-030"
+  ],
+  "internal_links": [
+    {
+      "slug": "body-temperature-and-the-menstrual-cycle",
+      "article_id": "VILO-WH-025",
+      "url": "/blog/body-temperature-and-the-menstrual-cycle/",
+      "anchor": "body temperature across the menstrual cycle",
+      "status_when_drafted": "SCHEDULED 2026-12-24"
+    },
+    {
+      "slug": "how-perimenopause-affects-sleep",
+      "article_id": "VILO-WH-034",
+      "url": "/blog/how-perimenopause-affects-sleep/",
+      "anchor": "how perimenopause affects sleep",
+      "status_when_drafted": "SCHEDULED 2027-01-06"
+    },
+    {
+      "slug": "does-room-temperature-affect-rem-sleep",
+      "article_id": "VILO-SLP-030",
+      "url": "/blog/does-room-temperature-affect-rem-sleep/",
+      "anchor": "room temperature and sleep",
+      "status_when_drafted": "SCHEDULED 2026-12-31"
+    },
+    {
+      "slug": "how-the-menstrual-cycle-affects-sleep",
+      "article_id": "VILO-WH-016",
+      "url": "/blog/how-the-menstrual-cycle-affects-sleep/",
+      "anchor": "How Does the Menstrual Cycle Affect Sleep? (Keep reading only)",
+      "status_when_drafted": "PUBLISHED 2026-12-02"
+    }
+  ],
+  "knowledge_graph": {
+    "parent": "Women's Health pillar / Cycle and Sleep cluster",
+    "siblings": [
+      "VILO-WH-016",
+      "VILO-WH-025",
+      "VILO-WH-034"
+    ],
+    "later_related": [
+      "VILO-SLP-099",
+      "VILO-WH-064",
+      "VILO-WH-084",
+      "VILO-WH-094"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Are night sweats before a period a sign of perimenopause?",
+      "answer": "They can be, but not always. In one study, 43.1% of women aged 18 to 45 with no cycle-related symptoms recorded at least one episode of chills and sweats in a cycle [2]. In a US cohort aged 35 to 47 with regular cycles, 31% reported hot flashes [8]. Menopausal stage is judged from bleeding patterns and hormone levels, so a clinician is the person to ask."
+    },
+    {
+      "question": "Why do the night sweats stop when my period starts?",
+      "answer": "Nobody has tested this directly. Core temperature is raised after ovulation and declines with progesterone as the period approaches [1]. Once temperature has returned to its lower range, the shift that plausibly sets off the sweating is over. This is an inference from temperature studies, not a measured finding."
+    },
+    {
+      "question": "Can a smart ring detect night sweats?",
+      "answer": "Studies of a finger ring show a rise in skin temperature and heart rate during sleep before a period [5]. Those are trends in temperature and pulse. They do not measure sweat, and they cannot identify the cause of a night sweat."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "Agent-checked on 2026-12-17; all claims pending human verification. 10 sources: 2 read in full text as raw XML (5, 7); 1 review with abstract as raw text plus body clauses through a fetch tool (1); 4 primary studies as abstracts only (2, 3, 6, 8); 3 web pages through a fetch tool (4, 9, 10). Reddit not accessible; one Mumsnet thread opened as anecdote and not cited in the article.",
+  "quality_report": {
+    "label": "Self-assessment by the drafting agent; not a review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 21,
+        "max": 25,
+        "note": "Every figure re-read in the source abstract, table or returned quote. The central mechanism is unproven and is labelled as inference or hypothesis in the text."
+      },
+      "evidence_quality": {
+        "score": 14,
+        "max": 20,
+        "note": "No study measures sweating during sleep across the premenstrual days. The two studies of premenstrual sweats are small, old and read as abstracts only; the rest is mechanism (reviews, one 7-person lab study) and official guidance."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Scenario plus direct answer, including when to see a clinician, inside the first 100 words."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Says plainly that the cause is untested, that the luteal sweating threshold is higher rather than lower, and gives the control-group figure from the one study of reproductive-age women. No original data."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Short answer block, descriptive headings, defined terms, three self-contained FAQs."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; body near the top of the range."
+      }
+    },
+    "total": 85,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "QA pass 2026-12-17: each figure, unit and sample size re-read against raw abstract text (2, 3, 6, 8, and the abstract of 1), raw full-text XML (5, 7) or exact clauses returned by a fetch tool (1 body, 4, 9, 10). Changes made during QA: the Hale finding was reworded to the study's three-day windows; 'most participants came from a PMS clinic' was replaced with the countable '184 of the 242'; the sample size for source 8 was dropped because the abstract's '(n = 375)' is ambiguous; the heat-and-exercise setting was added to the 7-woman study; the null-zone figures were attributed to postmenopausal women; a causal 'because' about warm bedrooms was removed. Limits for a human: four primary studies are abstract-only; sources 4, 9 and 10 and the body of source 1 were read through a fetch tool, not as raw text; the claim that the OWH page omits sweating is an absence checked only through that tool.",
+    "safety_check": "pass",
+    "safety_check_note": "No diagnosis from wearable data; states that a temperature trend does not measure sweat, cannot identify a cause and cannot diagnose perimenopause, thyroid disease or infection, and should not be used to judge when pregnancy is or is not possible. Clinician guidance given in the short answer and in a dedicated list (fever, weight loss, swollen lymph nodes, month-long or drenching sweats, irregular or missed periods, new medicine, bothersome symptoms). Tells readers not to stop a prescribed medicine on their own; no dose or supplement advice. Mechanisms labelled as inference or hypothesis; associations not presented as causes. No Vilo product or feature mentioned. The ring in source 5 is described only as a finger ring and named only in the reference title.",
+    "word_count": 1072,
+    "word_count_note": "Body only, from the scenario through the last section before Related questions; FAQ, references and disclaimer excluded. Range for real-world-signal: 700-1,100."
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-01-23",
+  "content_hash": "a1df40ed775dac241c7d3d90679c789d8ec10247d2f44117b5565d3bdcc10903",
+  "versions": [],
+  "cover_image": "/images/blog/night-sweats-before-period.jpg"
+}

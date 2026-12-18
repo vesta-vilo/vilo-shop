@@ -1,0 +1,455 @@
+{
+  "article_id": "VILO-STR-050",
+  "title": "Why Does My Heart Rate Spike During Meetings?",
+  "slug": "why-does-my-heart-rate-spike-during-meetings",
+  "meta_title": "Why Does My Heart Rate Spike During Meetings?",
+  "meta_description": "Being evaluated, waiting for your turn and talking all raise heart rate. What lab and wearable studies show, what a device can tell you, and when to get help.",
+  "category": "stress",
+  "pillar": "stress",
+  "cluster": "Stress Signals",
+  "format": "real-world-signal",
+  "primary_query": "Why does my heart rate spike during meetings?",
+  "secondary_queries": [
+    "heart rate goes up when presenting at work",
+    "why does my heart race before I speak in a meeting",
+    "is it normal for heart rate to rise during a presentation",
+    "wearable shows stress during meetings",
+    "high heart rate on video calls",
+    "heart rate over 100 while sitting in a meeting"
+  ],
+  "research_brief": "src/blog/_drafts/why-does-my-heart-rate-spike-during-meetings/brief.md",
+  "body_markdown": "src/blog/_drafts/why-does-my-heart-rate-spike-during-meetings/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "authors": "Bigalke JA, Greenlund IM, Nicevski JR, Tikkanen AL, Carter JR",
+      "title": "Sympathetic neural reactivity to the Trier social stress test",
+      "journal": "The Journal of Physiology",
+      "year": 2022,
+      "url": "https://doi.org/10.1113/JP283358",
+      "evidence_type": "laboratory experiment (within-subject)",
+      "sample_size": "26 healthy adults (11 men, 15 women, age 25 ± 6)",
+      "access": "full text (PMC9401978 XML via NCBI E-utilities)"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "authors": "American Heart Association",
+      "title": "Tachycardia: Fast Heart Rate",
+      "journal": "heart.org",
+      "year": 2024,
+      "url": "https://www.heart.org/en/health-topics/arrhythmia/about-arrhythmia/tachycardia--fast-heart-rate",
+      "evidence_type": "official guidance (patient information)",
+      "sample_size": null,
+      "access": "full page (raw HTML read); last reviewed Sep 24, 2024"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "authors": "Dickerson SS, Kemeny ME",
+      "title": "Acute Stressors and Cortisol Responses: A Theoretical Integration and Synthesis of Laboratory Research",
+      "journal": "Psychological Bulletin",
+      "year": 2004,
+      "url": "https://doi.org/10.1037/0033-2909.130.3.355",
+      "evidence_type": "meta-analysis",
+      "sample_size": "208 laboratory studies",
+      "access": "abstract only (PubMed record 15122924 via NCBI E-utilities)"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "authors": "Waugh CE, Panage S, Mendes WB, Gotlib IH",
+      "title": "Cardiovascular and affective recovery from anticipatory threat",
+      "journal": "Biological Psychology",
+      "year": 2010,
+      "url": "https://doi.org/10.1016/j.biopsycho.2010.01.010",
+      "evidence_type": "randomized laboratory experiment",
+      "sample_size": "61 adults (speech n = 26, anticipation n = 35)",
+      "access": "full text (author manuscript, PMC2875335 XML via NCBI E-utilities)"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "authors": "Bernardi L, Wdowczyk-Szulc J, Valenti C, Castoldi S, Passino C, Spadacini G, Sleight P",
+      "title": "Effects of controlled breathing, mental activity and mental stress with or without verbalization on heart rate variability",
+      "journal": "Journal of the American College of Cardiology",
+      "year": 2000,
+      "url": "https://doi.org/10.1016/S0735-1097(00)00595-7",
+      "evidence_type": "laboratory experiment",
+      "sample_size": "12 healthy volunteers",
+      "access": "abstract only (PubMed record 10807448; publisher page returned HTTP 403)"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "authors": "MedlinePlus Medical Encyclopedia, US National Library of Medicine",
+      "title": "Heart palpitations",
+      "journal": "MedlinePlus",
+      "year": 2026,
+      "url": "https://medlineplus.gov/ency/article/003081.htm",
+      "evidence_type": "official guidance (patient information)",
+      "sample_size": null,
+      "access": "full page (raw HTML read); review date 6/4/2026"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "authors": "Presby DM, Jasinski SR, Capodilupo ER",
+      "title": "Wearable derived cardiovascular responses to stressors in free-living conditions",
+      "journal": "PLOS ONE",
+      "year": 2023,
+      "url": "https://doi.org/10.1371/journal.pone.0285332",
+      "evidence_type": "observational analysis of wearable user data (authors employed by WHOOP)",
+      "sample_size": "1,778 users; 8,928 high-stress work events",
+      "access": "full text (PMC10237460 XML via NCBI E-utilities)"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "authors": "Gagnon J, Khau M, Lavoie-Hudon L, Vachon F, Drapeau V, Tremblay S",
+      "title": "Comparing a Fitbit Wearable to an Electrocardiogram Gold Standard as a Measure of Heart Rate Under Psychological Stress: A Validation Study",
+      "journal": "JMIR Formative Research",
+      "year": 2022,
+      "url": "https://doi.org/10.2196/37885",
+      "evidence_type": "device validation study",
+      "sample_size": "34 university students",
+      "access": "full text (PMC9813817 XML via NCBI E-utilities)"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "authors": "Bent B, Goldstein BA, Kibbe WA, Dunn JP",
+      "title": "Investigating sources of inaccuracy in wearable optical heart rate sensors",
+      "journal": "npj Digital Medicine",
+      "year": 2020,
+      "url": "https://doi.org/10.1038/s41746-020-0226-6",
+      "evidence_type": "device validation study",
+      "sample_size": "53 adults; six devices",
+      "access": "full text (PMC7010823 XML via NCBI E-utilities)"
+    },
+    {
+      "source_id": "S10",
+      "ref_number": 10,
+      "authors": "National Institute of Mental Health",
+      "title": "Social Anxiety Disorder: What You Need to Know",
+      "journal": "NIMH",
+      "year": 2025,
+      "url": "https://www.nimh.nih.gov/health/publications/social-anxiety-disorder-more-than-just-shyness",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "full page (raw HTML read); revised 2025"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-STR-050",
+      "claim": "In one laboratory study, 26 healthy adults averaged 70 beats per minute (bpm) at rest, 78 while silently preparing a speech and 91 while delivering it to two judges. They were back at 71 in the five minutes of quiet that followed the test.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1113/JP283358",
+      "evidence_type": "laboratory experiment (within-subject)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'HR (Base: 70 ± 9 vs. Prep: 78 ± 12 bpm, P = .0001)'; 'HR (Base: 70 ± 9 vs. Speech: 91 ± 18 bpm, P < .0001)'; 'HR quickly returned to baseline levels at the cessation of the stress task (Base: 70 ± 9 vs. Recovery: 71 ± 11 bpm, P = 1.00)'; 'panel of two judges'; '5-minutes of quiet recovery were recorded'; participants 'asked to refrain from talking' during preparation. Values are group means; SDs (up to ±18 bpm in the speech) are not given in the article. Maths phase (87 bpm) came between the speech and recovery and is not quoted. Protocol was adapted (seated, limited movement) because nerve activity was being recorded."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-STR-050",
+      "claim": "The American Heart Association lists anxiety and fright among the common causes of a rapid heartbeat.",
+      "source_id": "S2",
+      "url": "https://www.heart.org/en/health-topics/arrhythmia/about-arrhythmia/tachycardia--fast-heart-rate",
+      "evidence_type": "official guidance (patient information)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'A rapid heartbeat may be your body's response to common conditions such as: Anxiety, Fright, Severe emotional distress, Strenuous exercise, Fever ...'. Listed under sinus tachycardia."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-STR-050",
+      "claim": "A meta-analysis of 208 laboratory studies found that this was one of the features that decided whether a task raised the stress hormone cortisol. Tasks that were both uncontrollable and open to judgment produced the largest hormone responses.",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1037/0033-2909.130.3.355",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. Abstract: '208 laboratory studies'; tasks 'elicited cortisol responses if they were uncontrollable or characterized by social-evaluative threat (task performance could be negatively judged by others)'; 'Tasks containing both uncontrollable and social-evaluative elements were associated with the largest cortisol and adrenocorticotropin hormone changes'. Article states that this is hormone, not heart rate, evidence. Consistent with VILO-STR-031's use of the same paper."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-STR-050",
+      "claim": "The standard laboratory test built on the same idea is the Trier Social Stress Test: a speech and then mental arithmetic in front of judges who give no feedback. It raises heart rate too.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1113/JP283358",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text describes preparation, 5-minute speech and 5-minute mental arithmetic before judges who 'did not offer any other feedback' and kept 'a straight face'. 'Built on the same idea' and the comparison with workplace meetings are our framing; the article labels the meeting comparison as inference."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-STR-050",
+      "claim": "In the same study, heart rate was already 8 bpm above resting during silent preparation, before anyone spoke.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1113/JP283358",
+      "evidence_type": "laboratory experiment (within-subject)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "78 minus 70 bpm from the values quoted in C1; our subtraction of the two group means."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-STR-050",
+      "claim": "Sixty-one adults prepared a speech for an evaluator. A coin flip then decided whether they gave it or sat waiting to learn if they would have to. The researchers subtracted the physical effect of speaking aloud, measured in a separate reading task. After that correction, the overall size of the heart rate rise did not differ between people who spoke and people who only waited.",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1016/j.biopsycho.2010.01.010",
+      "evidence_type": "randomized laboratory experiment",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'Sixty-one individuals participated'; coin flip assigned 'Speech (n = 26) or the Anticipation (n = 35)'; speech-condition HR was regressed on a script-control reading period and the intercept subtracted ('pHR'); 'there was no effect of condition on overall stress magnitude'. Model estimates (+8.03 bpm in preparation, +5.82 bpm in the stress period) are not quoted in the article. The trajectories did differ: speech-givers showed an initial spike that then declined; the article says only that overall size did not differ. The anticipation group's second coin flip was fixed so that they never spoke."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-STR-050",
+      "claim": "In 12 healthy volunteers, reading aloud and free talking shortened the average interval between heartbeats, which means a faster heart rate. They also shifted heart rate variability (HRV), the beat-to-beat variation in timing, through the change in breathing frequency.",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1016/S0735-1097(00)00595-7",
+      "evidence_type": "laboratory experiment",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. Abstract: 'In 12 healthy volunteers'; 'Reading aloud, free talking and mental arithmetic aloud shifted the respiratory frequency into the LF band ... with decrease in mean RR but with minor differences in crude RR variability'; 'Simple mental and verbal activities markedly affect HRV through changes in respiratory frequency'. No bpm figures available from the abstract, so none are given. The sentence 'breathing drives part of the beat-to-beat pattern' is general physiology in our words."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-STR-050",
+      "claim": "MedlinePlus, the US National Library of Medicine's health encyclopedia, lists caffeine and nicotine among the things that can cause palpitations, next to anxiety, stress and fear.",
+      "source_id": "S6",
+      "url": "https://medlineplus.gov/ency/article/003081.htm",
+      "evidence_type": "official guidance (patient information)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'Heart palpitations can be due to: Anxiety, stress, panic attack, or fear; Caffeine intake; ... Nicotine intake'. 'A cup just before a meeting can overlap with the meeting itself' is our remark, not from the source; no caffeine dose or timing claim is made."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-STR-050",
+      "claim": "It examined 8,928 periods logged as \"high-stress work\" by 1,778 adults, either entered by the user or detected automatically. Heart rate, counted only while the wearer was motionless, was higher during those periods and for up to 30 minutes afterwards than in the 30 minutes before.",
+      "source_id": "S7",
+      "url": "https://doi.org/10.1371/journal.pone.0285332",
+      "evidence_type": "observational analysis of wearable user data (authors employed by WHOOP)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: '8928 high-stress work periods'; Table 3 'Overall (N = 1778)'; under-21s excluded; activities 'logged via manual input from a participant or auto-detected by the WHOOP analytics platform'; 'HR motionless is elevated during and for up to 30-minutes after high-stress work (P<0.05)'. All three authors are WHOOP employees (competing interests statement). Size of the rise is shown only in a figure, so no bpm value is given. Table 3 reports a mean heart rate of 113.6 bpm during these events including motion, which suggests many were not desk meetings; the article says the paper does not define the work."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-STR-050",
+      "claim": "In 34 university students who took the speech-and-arithmetic test, a Fitbit Versa 2 detected the change in heart rate in every phase. Compared with an electrocardiogram (ECG), its average miss was 5.87 bpm overall: 4.32 bpm during relaxation and 8.94 bpm during the anticipation phase. The authors judged its agreement with ECG to be poor, with larger gaps at higher heart rates.",
+      "source_id": "S8",
+      "url": "https://doi.org/10.2196/37885",
+      "evidence_type": "device validation study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'A total of 34 university students'; 'significant pairwise differences for all phases'; 'overall MAE of 5.87 (SD 6.57, 95% CI 3.57-8.16) bpm'; Table 2 'Relaxation 4.32 ... Anticipation 8.94 ... Oral 6.60 ... Arithmetic 6.13'; 'poor indices of agreement'; 'small differences between the 2 devices for bpm <90 and greater differences for higher bpm'. The authors also call the accuracy 'acceptable' (MAE under their 10 bpm threshold); the article reports the numbers and the poor agreement verdict. Named device claims are limited to what this paper reports."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-STR-050",
+      "claim": "In a study of 53 adults and six devices, error was higher during typing than at rest for every device.",
+      "source_id": "S9",
+      "url": "https://doi.org/10.1038/s41746-020-0226-6",
+      "evidence_type": "device validation study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: '53 individuals'; 'six wearable devices (four consumer-grade and two research-grade models)'; 'MAE was higher during typing compared with rest in all devices'. Typing task lasted 1 minute. Matches VILO-WEA-028's use of the same finding. The extension to note-taking or gesturing is labelled as inference in the text."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-STR-050",
+      "claim": "MedlinePlus advises calling 911 if palpitations come with chest pain, shortness of breath, loss of consciousness, unusual sweating, or dizziness. It advises contacting a provider about a pulse above 100 bpm that occurs without exercise, anxiety or fever, or about new or different palpitations.",
+      "source_id": "S6",
+      "url": "https://medlineplus.gov/ency/article/003081.htm",
+      "evidence_type": "official guidance (patient information)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'Call 911 or the local emergency number if you have: Loss of alertness (consciousness), Chest pain, Shortness of breath, Unusual sweating, Dizziness or lightheadedness'; 'Contact your provider right away if: ... You have new or different heart palpitations. Your pulse is more than 100 beats per minute (without exercise, anxiety, or fever).' The page also says to see a provider if you have never had palpitations before; not quoted."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-STR-050",
+      "claim": "The National Institute of Mental Health describes social anxiety disorder as a fear of being judged or scrutinized that lasts at least six months and interferes with work, school or relationships, and advises talking to a health care provider if that sounds familiar.",
+      "source_id": "S10",
+      "url": "https://www.nimh.nih.gov/health/publications/social-anxiety-disorder-more-than-just-shyness",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: fear of situations where they 'might be judged or scrutinized by others'; 'These feelings must last at least 6 months and interfere with daily life, such as work, school, or relationships'; 'talk to a health care provider'; symptom list includes 'Have a rapid heart rate'. Paraphrase, not a diagnostic statement about the reader."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-STR-050",
+      "claim": "The American Heart Association defines tachycardia as a resting heart rate over 100 bpm.",
+      "source_id": "S2",
+      "url": "https://www.heart.org/en/health-topics/arrhythmia/about-arrhythmia/tachycardia--fast-heart-rate",
+      "evidence_type": "official guidance (patient information)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'Tachycardia is a resting heart rate over 100 beats per minute.' Used in the FAQ only. 'We found no cut-off specific to meetings' is a statement about our search, not a finding."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-STR-023",
+    "VILO-STR-031",
+    "VILO-WEA-028",
+    "VILO-STR-014"
+  ],
+  "parent_article_id": null,
+  "sibling_article_ids": [
+    "VILO-STR-023",
+    "VILO-STR-031",
+    "VILO-STR-019",
+    "VILO-STR-005"
+  ],
+  "internal_links": [
+    {
+      "slug": "how-wearables-measure-heart-rate",
+      "url": "/blog/how-wearables-measure-heart-rate/",
+      "anchor": "how wearables measure heart rate",
+      "placement": "body and Keep reading",
+      "target_status": "SCHEDULED 2026-12-28 (earlier than this article)"
+    },
+    {
+      "slug": "what-does-a-wearable-stress-score-measure",
+      "url": "/blog/what-does-a-wearable-stress-score-measure/",
+      "anchor": "what a wearable stress score actually measures",
+      "placement": "body and Keep reading",
+      "target_status": "SCHEDULED 2026-12-21 (earlier than this article)"
+    },
+    {
+      "slug": "acute-vs-chronic-stress",
+      "url": "/blog/acute-vs-chronic-stress/",
+      "anchor": "acute stress, as opposed to chronic stress",
+      "placement": "body and Keep reading",
+      "target_status": "SCHEDULED 2027-01-02 (earlier than this article)"
+    },
+    {
+      "slug": "slow-breathing-and-stress",
+      "url": "/blog/slow-breathing-and-stress/",
+      "anchor": "what slow breathing can and cannot do for perceived stress",
+      "placement": "body and Keep reading",
+      "target_status": "PUBLISHED"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is it normal for my heart rate to go up when I speak in a meeting?",
+      "answer": "In healthy adults, yes. In a laboratory study of 26 healthy adults, average heart rate rose from 70 bpm at rest to 91 bpm during a speech to judges and returned to 71 bpm in the five-minute recovery period."
+    },
+    {
+      "question": "Why does my heart rate rise before I have said anything?",
+      "answer": "Anticipation is enough. Heart rate was 8 bpm above resting during silent speech preparation in one study. In another, people who only waited to learn whether they would speak showed a rise similar in size to people who spoke, once the physical effect of talking was removed."
+    },
+    {
+      "question": "How high is too high during a meeting?",
+      "answer": "We found no cut-off specific to meetings. The American Heart Association defines tachycardia as a resting heart rate over 100 bpm. MedlinePlus advises contacting a provider about a pulse above 100 bpm that occurs without exercise, anxiety or fever, and calling 911 for chest pain, shortness of breath or loss of consciousness."
+    },
+    {
+      "question": "Does a heart rate spike in meetings mean I have anxiety?",
+      "answer": "No. A wearable shows pulse rate and cannot diagnose anything. A rapid heart rate is one of several signs the National Institute of Mental Health lists for social anxiety disorder, which also involves fear lasting at least six months that interferes with daily life. A health care provider can assess that."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "self_assessed": true,
+    "note": "Writer's self-assessment, not a review. A human must verify the ledger.",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure re-checked in source text. Lab figures are group means from one adapted protocol; the step from lab speech tasks to workplace meetings is labelled as inference."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "No study of real workplace meetings was found. Evidence is small laboratory experiments (n = 12 to 61), one meta-analysis read as abstract (hormones, not heart rate), one manufacturer-authored observational study, two validation studies and three official pages. S3 and S5 are abstract only."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answer and reassurance inside the first 100 words, with the safety caveat in the answer box."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Separates evaluation, anticipation, talking and caffeine, and gives measured lab values and wearable error under social stress; the pages seen in search summaries gave causes without figures."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Short answer box, descriptive headings, four self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Terms defined on first use; body near the top of the length range."
+      }
+    },
+    "total": 87,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "evidence_check_notes": "All ten sources opened on 2026-12-17. Each number, sample size and description checked against source text (PMC XML, PubMed abstract or raw page HTML), not tool summaries. S3 and S5 abstract only, stated in the article. No forum material is used as evidence or cited.",
+    "safety_check_notes": "No diagnosis from wearable data; emergency and provider guidance quoted from MedlinePlus; social anxiety disorder described from NIMH with referral to a provider; no medication, supplement or caffeine dose advice; observational finding labelled as such; no Vilo product claims; named devices (Fitbit Versa 2, WHOOP) only as reported in the cited papers.",
+    "body_word_count": 1063
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-01-30",
+  "content_hash": "7103bb19989ac54239c8920bd0e2b71edcd86ba776a97727900b0c5a3a046a05",
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-17",
+      "reason": "Initial draft",
+      "sources_added": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+      ],
+      "sources_removed": [],
+      "reviewer": null,
+      "approval_status": "DRAFT_READY"
+    }
+  ],
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "cover_image": "/images/blog/why-does-my-heart-rate-spike-during-meetings.jpg"
+}

@@ -1,0 +1,514 @@
+{
+  "article_id": "VILO-WEA-047",
+  "title": "How Accurate Is Wearable HRV?",
+  "slug": "how-accurate-is-wearable-hrv",
+  "meta_title": "How Accurate Is Wearable HRV?",
+  "meta_description": "In validation studies, nightly HRV from five wearables missed the ECG value by about 6% to 16% on average. Short readings and daytime values are less reliable.",
+  "category": "wearables",
+  "pillar": "wearables",
+  "cluster": "Tracking Accuracy",
+  "format": "evidence-brief",
+  "primary_query": "How Accurate Is Wearable HRV?",
+  "secondary_queries": [
+    "how accurate is smart ring HRV",
+    "is wearable HRV accurate compared to ECG",
+    "chest strap vs ring HRV accuracy",
+    "why do two wearables show different HRV",
+    "can I trust daytime HRV readings from a watch",
+    "is nightly HRV more accurate than a spot reading"
+  ],
+  "research_brief": "src/blog/_drafts/how-accurate-is-wearable-hrv/brief.md",
+  "body_markdown": "src/blog/_drafts/how-accurate-is-wearable-hrv/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "title": "Validation of nocturnal resting heart rate and heart rate variability in consumer wearables",
+      "authors": "Dial MB, Hollander ME, Vatne EA, Emerson AM, Edwards NA, Hagen JA",
+      "year": 2025,
+      "journal": "Physiological Reports",
+      "citation": "2025;13(16):e70527",
+      "doi": "10.14814/phy2.70527",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "read_at": "PMC12367097 via NCBI BioC API",
+      "evidence_type": "validation study (repeated nights, home)",
+      "sample_size": "13 adults, 536 nights",
+      "access": "full text",
+      "notes": "Funded by the Air Force Research Laboratory; no competing interests declared. Chest-strap ECG reference."
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "title": "Accuracy Assessment of Oura Ring Nocturnal Heart Rate and Heart Rate Variability in Comparison With Electrocardiography in Time and Frequency Domains: Comprehensive Analysis",
+      "authors": "Cao R, Azimi I, Sarhaddi F, Niela-Vilen H, Axelin A, Liljeberg P, Rahmani AM",
+      "year": 2022,
+      "journal": "Journal of Medical Internet Research",
+      "citation": "2022;24(1):e27487",
+      "doi": "10.2196/27487",
+      "url": "https://doi.org/10.2196/27487",
+      "read_at": "PMC8808342 via NCBI BioC API",
+      "evidence_type": "validation study (one night, home)",
+      "sample_size": "35 analysed of 46 recruited",
+      "access": "full text",
+      "notes": "Ring generation not stated in the paper."
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "title": "Deriving Accurate Nocturnal Heart Rate, rMSSD and Frequency HRV from the Oura Ring",
+      "authors": "Liang T, Yilmaz G, Soon CS",
+      "year": 2024,
+      "journal": "Sensors (Basel)",
+      "citation": "2024;24(23):7475",
+      "doi": "10.3390/s24237475",
+      "url": "https://doi.org/10.3390/s24237475",
+      "read_at": "PMC11644394 via NCBI BioC API",
+      "evidence_type": "validation study (sleep laboratory, secondary analysis)",
+      "sample_size": "114",
+      "access": "full text",
+      "notes": "Supplementary tables not read. No conflicts of interest declared."
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "title": "How accurate is pulse rate variability as an estimate of heart rate variability? A review on studies comparing photoplethysmographic technology with an electrocardiogram",
+      "authors": "Schäfer A, Vagedes J",
+      "year": 2013,
+      "journal": "International Journal of Cardiology",
+      "citation": "2013;166(1):15-29",
+      "doi": "10.1016/j.ijcard.2012.03.119",
+      "url": "https://doi.org/10.1016/j.ijcard.2012.03.119",
+      "read_at": "PubMed abstract, PMID 22809539, via NCBI E-utilities",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "abstract only",
+      "notes": "Full text not available to us."
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "title": "Validation of the Apple Watch for Heart Rate Variability Measurements during Relax and Mental Stress in Healthy Subjects",
+      "authors": "Hernando D, Roca S, Sancho J, Alesanco Á, Bailón R",
+      "year": 2018,
+      "journal": "Sensors (Basel)",
+      "citation": "2018;18(8):2619",
+      "doi": "10.3390/s18082619",
+      "url": "https://doi.org/10.3390/s18082619",
+      "read_at": "PMC6111985 via NCBI BioC API",
+      "evidence_type": "validation study (seated laboratory protocol)",
+      "sample_size": "20",
+      "access": "full text",
+      "notes": "watchOS 4.2; Polar H7 chest-strap reference. No conflict of interest declared."
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "title": "Feasible assessment of recovery and cardiovascular health: accuracy of nocturnal HR and HRV assessed via ring PPG in comparison to medical grade ECG",
+      "authors": "Kinnunen H, Rantanen A, Kenttä T, Koskimäki H",
+      "year": 2020,
+      "journal": "Physiological Measurement",
+      "citation": "2020;41(4):04NT01",
+      "doi": "10.1088/1361-6579/ab840a",
+      "url": "https://doi.org/10.1088/1361-6579/ab840a",
+      "read_at": "PubMed abstract, PMID 32217820, via NCBI E-utilities",
+      "evidence_type": "validation study",
+      "sample_size": "49",
+      "access": "abstract only",
+      "notes": "First author affiliation includes Oura Health Ltd."
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "title": "A Validation of Six Wearable Devices for Estimating Sleep, Heart Rate and Heart Rate Variability in Healthy Adults",
+      "authors": "Miller DJ, Sargent C, Roach GD",
+      "year": 2022,
+      "journal": "Sensors (Basel)",
+      "citation": "2022;22(16):6317",
+      "doi": "10.3390/s22166317",
+      "url": "https://doi.org/10.3390/s22166317",
+      "read_at": "PMC9412437 via NCBI BioC API",
+      "evidence_type": "validation study (one night, sleep laboratory)",
+      "sample_size": "53",
+      "access": "full text",
+      "notes": "Authors' research group receives funding and equipment from WHOOP; WHOOP and Somfit supplied data directly."
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "title": "The Accuracy of Acquiring Heart Rate Variability from Portable Devices: A Systematic Review and Meta-Analysis",
+      "authors": "Dobbs WC, Fedewa MV, MacDonald HV, Holmes CJ, Cicone ZS, Plews DJ, Esco MR",
+      "year": 2019,
+      "journal": "Sports Medicine",
+      "citation": "2019;49(3):417-435",
+      "doi": "10.1007/s40279-019-01061-5",
+      "url": "https://doi.org/10.1007/s40279-019-01061-5",
+      "read_at": "PubMed abstract, PMID 30706234, via NCBI E-utilities",
+      "evidence_type": "systematic review and meta-analysis",
+      "sample_size": "23 studies, 301 effects",
+      "access": "abstract only",
+      "notes": "Device types not listed in the abstract."
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-WEA-047",
+      "claim": "When five consumer wearables were compared with a chest-strap electrocardiogram (ECG) over 536 nights, their nightly heart rate variability (HRV) values missed the ECG value by about 6% to 16% on average, depending on the device",
+      "source_id": "S1",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "evidence_type": "validation study (repeated nights, home)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, abstract and Table 3. MAPE 5.96% to 16.32%; 536 nights is the study total, with 139 to 470 nights per device. Figures re-read in the table text on 2026-12-17."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-WEA-047",
+      "claim": "Single five-minute readings, metrics other than RMSSD (the most common HRV formula) and some individual users show larger errors",
+      "source_id": [
+        "S2",
+        "S3"
+      ],
+      "url": [
+        "https://doi.org/10.2196/27487",
+        "https://doi.org/10.3390/s24237475"
+      ],
+      "evidence_type": "validation study (one night, home); validation study (sleep laboratory, secondary analysis)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text of both. S2 Tables 2 and 3 (5-minute vs nightly; SDNN, LF, LF:HF); S3 results on participant-level error. 'The most common HRV formula' is the writer's description: S1 says all five devices it tested report RMSSD, and Vilo article VILO-HRV-032 documents Apple using SDNN."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-WEA-047",
+      "claim": "Agreement also worsens with movement",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1016/j.ijcard.2012.03.119",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: 'Physical activity and some mental stressors seem to impair the agreement of PRV and HRV, often to an inacceptable extent.'"
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-WEA-047",
+      "claim": "Strictly, the result is pulse rate variability, which researchers use as an estimate of HRV",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1016/j.ijcard.2012.03.119",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; the abstract defines PRV and frames the review as PRV as an estimate of HRV."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-WEA-047",
+      "claim": "HRV depends on the accuracy and continuity of every interval, and that pulse timing from PPG is likely to be noisier than beat timing from ECG",
+      "source_id": "S3",
+      "url": "https://doi.org/10.3390/s24237475",
+      "evidence_type": "validation study (sleep laboratory, secondary analysis)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Discussion 4.2: HRV 'is more sensitive to the accuracy and continuity of the interval values'; 'there is likely to be some noise in the IBI estimation from PPG waveforms'."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-WEA-047",
+      "claim": "In 20 healthy volunteers sitting at a screen with the arm kept still, the beat-interval series from an Apple Watch was missing about 10% of intervals, in gaps of 3.3 to 10.4 seconds. RMSSD and SDNN still did not differ significantly from a chest strap, but frequency-domain power was significantly lower because of the gaps",
+      "source_id": "S5",
+      "url": "https://doi.org/10.3390/s18082619",
+      "evidence_type": "validation study (seated laboratory protocol)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. Results 3.1: 1321 missing RR intervals, 'around 10% of total intervals', gap length 3.3 to 10.4 s. Results 3.2: no significant differences in any temporal parameter. Conclusion: LF and HF significantly different 'due to the appearance of gaps'. Participants were told to minimise left-arm movement. 'Missed beats are common even in still conditions' generalises from this one study and one device."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-WEA-047",
+      "claim": "Device table: Garmin Fenix 6 150 nights, 5.3 ms, 10.5%, 0.87; Oura Gen 3 470, 3.9 ms, 7.2%, 0.97; Oura Gen 4 139, 3.9 ms, 6.0%, 0.99; Polar Grit X Pro 206, 7.3 ms, 16.3%, 0.82; WHOOP 4.0 289, 4.2 ms, 8.2%, 0.94",
+      "source_id": "S1",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "evidence_type": "validation study (repeated nights, home)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Table 3 (HRV): nights 150/470/139/206/289; MAE 5.29/3.91/3.93/7.27/4.17 ms; MAPE 10.52/7.15/5.96/16.32/8.17%; CCC 0.87/0.97/0.99/0.82/0.94. Rounded to one decimal. Checked cell by cell against the table text."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-WEA-047",
+      "claim": "The authors treated a percentage error above 10% as unacceptable",
+      "source_id": "S1",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "evidence_type": "validation study (repeated nights, home)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Methods: MAPE 'values >10% were regarded as unacceptable'."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-WEA-047",
+      "claim": "In 35 healthy adults monitored for one night at home, an Oura ring's nightly RMSSD correlated closely with ECG (r = 0.96) yet read 15.9 ms lower on average",
+      "source_id": "S2",
+      "url": "https://doi.org/10.2196/27487",
+      "evidence_type": "validation study (one night, home)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Table 3: r = 0.96210, mean bias -15.88 ms; text says the ring underestimates RMSSD. Matches VILO-HRV-004 ('about 16 ms')."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-WEA-047",
+      "claim": "An earlier study of 49 adults, whose lead author was affiliated with the ring's maker, reported a mean bias of only -1.2 ms",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1088/1361-6579/ab840a",
+      "evidence_type": "validation study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: 49 adults, nightly average HRV r2 = 0.980, mean bias -1.2 ms. Affiliation from the PubMed record. Participants were aged 15 to 72."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-WEA-047",
+      "claim": "A third, in 114 adults in a sleep lab, found mean differences of 2.5 to 3.8 ms after discarding five-minute segments in which fewer than 80% of intervals were rated valid, a filter that removed roughly 30% to 35% of segments",
+      "source_id": "S3",
+      "url": "https://doi.org/10.3390/s24237475",
+      "evidence_type": "validation study (sleep laboratory, secondary analysis)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. Results: rMSSD mean bias 2.50 to 3.79 ms at the 80% threshold; 'about 30-35% of the data were rejected' (Table 2 retention 66.7% and 72.3%). Supplementary tables not read."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-WEA-047",
+      "claim": "For the four whose values were taken from consumer apps (Apple Watch Series 6 through a third-party app, Garmin Forerunner 245, Polar Vantage V and Oura Gen 2), RMSSD read 8.7 to 22.4 ms low on average, and intraclass correlation with ECG ranged from 0.24 to 0.67. The lowest figure came from a three-minute test taken while awake. For WHOOP 3.0 ... intraclass correlation was 0.99",
+      "source_id": "S7",
+      "url": "https://doi.org/10.3390/s22166317",
+      "evidence_type": "validation study (one night, sleep laboratory)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Table 6 and Results: bias -9.6, -22.4, -8.7, -10.2 ms; ICC 0.67, 0.24, 0.65, 0.63; WHOOP -4.5 ms, ICC 0.99. Garmin measured in a 3-minute period about 30 to 60 minutes before lights out. Somfit (forehead patch, data supplied by maker; -20.5 ms, ICC 0.69) is not in this sentence."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-WEA-047",
+      "claim": "The authors call the app-based comparisons \"naive,\" because some apps do not say which part of the night they sample. ... Five of the six devices also overestimated low HRV and underestimated high HRV. The research group receives funding and equipment from WHOOP",
+      "source_id": "S7",
+      "url": "https://doi.org/10.3390/s22166317",
+      "evidence_type": "validation study (one night, sleep laboratory)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Discussion 4.2 (quotation mark word 'naive' verified) and Conflicts of Interest. Proportional bias reported for Apple Watch, Garmin, Polar, Oura and Somfit. 'Part of that error may be a mismatch in timing' is the writer's inference, hedged in the text; the authors raise sampling during wake for Garmin."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-WEA-047",
+      "claim": "five-minute RMSSD still correlated well with ECG (r = 0.92), but individual five-minute readings ranged from about 44 ms below ECG to 14 ms above it (the study's 95% interval). SDNN correlated at 0.52 in five-minute windows and 0.88 as a nightly average. The LF/HF ratio ... reached only 0.35 and 0.70",
+      "source_id": "S2",
+      "url": "https://doi.org/10.2196/27487",
+      "evidence_type": "validation study (one night, home)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Tables 2 and 3: RMSSD r 0.91502, interval -44.07 to 14.13; SDNN 0.51772 and 0.88469; LF:HF 0.35455 and 0.69837. The paper labels the interval '95% CI' in a Bland-Altman analysis; a reviewer should confirm it is the limits of agreement."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-WEA-047",
+      "claim": "five-minute errors were probably random noise, which averaging reduces, and recommended windows of at least 30 minutes. It also found that more than half of its 22 participants aged 45 to 68 had a median five-minute HRV error above 10%, while most younger participants stayed below it",
+      "source_id": "S3",
+      "url": "https://doi.org/10.3390/s24237475",
+      "evidence_type": "validation study (sleep laboratory, secondary analysis)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Results 3.1, Discussion 4.3 and Conclusion. 'Median error' is median absolute percentage error per participant."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-WEA-047",
+      "claim": "A meta-analysis of 23 studies published before July 2017 found that HRV from portable devices differed from ECG by a small standardized amount (effect size 0.23, 95% CI 0.05 to 0.42), with results varying widely between studies",
+      "source_id": "S8",
+      "url": "https://doi.org/10.1007/s40279-019-01061-5",
+      "evidence_type": "systematic review and meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: 23 studies, 301 effects, ES 0.23 (0.05-0.42), I2 78.6%, articles before July 29, 2017. 'Eight years before' = 2017 search end vs 2025 publication of S1."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-WEA-047",
+      "claim": "Irregular rhythms such as atrial fibrillation interfere with HRV readings, and the authors of the five-device study call for validation in people who have them",
+      "source_id": "S1",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "evidence_type": "validation study (repeated nights, home)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, limitations paragraph."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-WEA-047",
+      "claim": "One validation study describes devices that average the whole sleep period, one that uses the first four hours of sleep, and one that weights its value toward the last period of deep sleep",
+      "source_id": "S1",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "evidence_type": "validation study (repeated nights, home)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Methods. The source says 'slow wave sleep'; the article says 'deep sleep'."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-WEA-047",
+      "claim": "A review of studies comparing pulse-based and ECG-based variability found sufficient accuracy at rest and agreement that was often unacceptable during physical activity",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1016/j.ijcard.2012.03.119",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. The review is from 2013 and covers several pulse-wave technologies, mostly not consumer wearables."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-WEA-028",
+    "VILO-HRV-032",
+    "VILO-HRV-038",
+    "VILO-HRV-004"
+  ],
+  "internal_links": [
+    {
+      "slug": "how-wearables-measure-heart-rate",
+      "url": "/blog/how-wearables-measure-heart-rate/",
+      "anchor": "how wearables measure heart rate",
+      "placement": "body and Keep reading",
+      "relation": "prerequisite (PPG mechanics)"
+    },
+    {
+      "slug": "rmssd-vs-sdnn",
+      "url": "/blog/rmssd-vs-sdnn/",
+      "anchor": "RMSSD vs SDNN",
+      "placement": "body and Keep reading",
+      "relation": "sibling (which formula a device reports)"
+    },
+    {
+      "slug": "why-does-my-hrv-change-every-day",
+      "url": "/blog/why-does-my-hrv-change-every-day/",
+      "anchor": "why HRV changes every day",
+      "placement": "body and Keep reading",
+      "relation": "next step (reading night-to-night change)"
+    },
+    {
+      "slug": "what-is-heart-rate-variability",
+      "url": "/blog/what-is-heart-rate-variability/",
+      "anchor": "What Is Heart Rate Variability, and What Does It Actually Measure?",
+      "placement": "Keep reading",
+      "relation": "parent concept (Keep reading only)"
+    }
+  ],
+  "internal_links_note": "Checked against registry.json on 2026-12-17: VILO-HRV-004 is PUBLISHED; VILO-WEA-028 (2026-12-28), VILO-HRV-032 (2027-01-03) and VILO-HRV-038 (2027-01-12) are scheduled before this article (2027-01-26).",
+  "knowledge_graph": {
+    "parent": "VILO-WEA-028",
+    "siblings": [
+      "VILO-WEA-008",
+      "VILO-HRV-004",
+      "VILO-HRV-032",
+      "VILO-HRV-038"
+    ],
+    "future_link_candidates": [
+      "VILO-WEA-067 why-do-two-wearables-show-different-data",
+      "VILO-WEA-086 how-to-read-wearable-trends",
+      "VILO-HRV-091 best-time-to-measure-hrv"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Is a chest strap more accurate than a ring or watch for HRV?",
+      "answer": "A chest strap records the heart's electrical signal, and validation studies use it as the reference that optical devices are judged against [1][5]. Against that reference, nightly RMSSD from five wearables was off by about 6% to 16% on average, depending on the device [1]."
+    },
+    {
+      "question": "Why do two wearables give me different HRV numbers?",
+      "answer": "Apart from sensor differences, they may not measure the same part of the night. One validation study describes devices that average the whole sleep period, one that uses the first four hours of sleep, and one that weights its value toward the last period of deep sleep [1]. Some also report a different formula."
+    },
+    {
+      "question": "Can I trust a daytime HRV reading from a wearable?",
+      "answer": "Less than an overnight one. A review of studies comparing pulse-based and ECG-based variability found sufficient accuracy at rest, but agreement that was often unacceptable during physical activity [4]. Take any daytime reading sitting or lying still, and repeat it under the same conditions."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "scheduled_for": "2027-01-26",
+  "quality_report": {
+    "self_assessed": true,
+    "note": "Writer's self-assessment, not an independent review.",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure and the one quoted word were re-checked against the source text or tables on 2026-12-17. Three sources were read as abstracts only."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "Five validation studies in full text, one older meta-analysis and one review by abstract. Samples are small (13 to 114) and healthy; no recent meta-analysis and no ring study during daytime activity were found."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Gives a number and its conditions in the first 100 words, then explains when the number is trustworthy."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Organises accuracy by condition instead of brand ranking; sets the app-reported lab study and the two differing ring offsets beside the widely quoted five-device result. Competing pages were seen only as search summaries."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Short answer box, descriptive headings, terms defined on first use, one table, three self-contained FAQs."
+      },
+      "readability": {
+        "score": 8,
+        "max": 10,
+        "note": "Plain language, but the validation section is dense with statistics (MAPE, CCC, intraclass correlation)."
+      }
+    },
+    "total": 87,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "evidence_check_notes": "All eight sources opened on 2026-12-17: five in full text through the NCBI BioC API (supplements not read), three as PubMed abstracts (S4, S6, S8), which the article states. Bibliographic details checked against Crossref or PubMed. QA changes: 'has not been validated in those groups' changed to what the authors actually say (they call for validation); 'PPG timing is noisier' and 'mostly random noise' hedged to match the source; 'authors affiliated' narrowed to the lead author; a statement that the meta-analysis predates the devices in the table replaced with the verifiable gap in dates. Left out on purpose: the z-score concordance values in S1 (text and table disagree), the direction of bias in S1 (limits of agreement for one device do not centre on its bias) and ring generations for S2 and S6 (not stated in what we read).",
+    "safety_check_notes": "No diagnosis from wearable data; symptoms directed to a clinician; says a wearable HRV value cannot diagnose or rule out a heart condition; no medication advice; no statement about Vilo products or their accuracy; named devices appear only with figures reported by the cited studies, with model and study conditions; conflicts of interest disclosed.",
+    "word_count": 1166,
+    "word_count_scope": "article body from the short answer to the end of the last body section, including table cells; excludes title, dek, FAQ and references",
+    "open_issues": [
+      "Reddit could not be fetched; one Garmin forum thread was read for context and is not cited.",
+      "S4, S6 and S8 were read as abstracts only.",
+      "C14: the 5-minute RMSSD interval is labelled \"95% CI\" in the source; presented as \"the study's 95% interval\".",
+      "C12/C13: the summary of the six-device lab study leaves out the forehead patch and attributes part of the error to timing mismatch as a hedged inference.",
+      "The device table names five commercial models with figures from one study of 13 people."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "content_hash": "36d461bd262fa22a0f0a71cdb9a67973c5e336ca059a5fc7386c04161c3c2c5f",
+  "content_hash_algorithm": "sha256 of article.md",
+  "versions": [],
+  "cover_image": "/images/blog/how-accurate-is-wearable-hrv.jpg"
+}

@@ -1,0 +1,589 @@
+{
+  "article_id": "VILO-SLP-049",
+  "title": "Why Does It Take Me So Long to Fall Asleep?",
+  "slug": "why-does-it-take-so-long-to-fall-asleep",
+  "meta_title": "Why Does It Take So Long to Fall Asleep? Causes and Norms",
+  "meta_description": "Up to 30 minutes to fall asleep is rated good sleep quality by an expert panel. What makes it longer, what a wearable can tell you, and when it is insomnia.",
+  "category": "sleep",
+  "pillar": "sleep",
+  "cluster": "Sleep Disruption",
+  "format": "real-world-signal",
+  "primary_query": "Why Does It Take Me So Long to Fall Asleep?",
+  "secondary_queries": [
+    "how long should it take to fall asleep",
+    "normal sleep latency",
+    "takes over an hour to fall asleep",
+    "why can't I fall asleep even when tired",
+    "is sleep latency on my wearable accurate",
+    "falling asleep too fast meaning"
+  ],
+  "research_brief": "src/blog/_drafts/why-does-it-take-so-long-to-fall-asleep/brief.md",
+  "body_markdown": "src/blog/_drafts/why-does-it-take-so-long-to-fall-asleep/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11",
+    "S12",
+    "S13"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "title": "National Sleep Foundation's sleep quality recommendations: first report",
+      "authors": "Ohayon M, Wickwire EM, Hirshkowitz M, et al.",
+      "year": 2017,
+      "journal": "Sleep Health",
+      "citation": "2017;3(1):6-19",
+      "doi": "10.1016/j.sleh.2016.11.006",
+      "url": "https://doi.org/10.1016/j.sleh.2016.11.006",
+      "read_at": "eScholarship author-deposited PDF (escholarship.org/uc/item/9xc5x5h2), text extracted locally",
+      "evidence_type": "expert consensus informed by systematic review",
+      "sample_size": "18-member panel; 277 studies",
+      "access": "full text (Figure 2 not readable in extracted text)"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "title": "What Is Insomnia?",
+      "authors": "National Heart, Lung, and Blood Institute",
+      "year": 2022,
+      "journal": null,
+      "citation": "Updated March 24, 2022; accessed 2026-12-17",
+      "doi": null,
+      "url": "https://www.nhlbi.nih.gov/health/insomnia",
+      "read_at": "nhlbi.nih.gov page (fetch tool and direct download of page text)",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "full page"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "title": "Normal polysomnography parameters in healthy adults: a systematic review and meta-analysis",
+      "authors": "Boulos MI, Jairam T, Kendzerska T, Im J, Mekhael A, Murray BJ",
+      "year": 2019,
+      "journal": "The Lancet Respiratory Medicine",
+      "citation": "2019;7(6):533-543",
+      "doi": "10.1016/S2213-2600(19)30057-8",
+      "url": "https://doi.org/10.1016/S2213-2600(19)30057-8",
+      "read_at": "NCBI E-utilities efetch (PubMed 31006560 abstract)",
+      "evidence_type": "systematic review and meta-analysis",
+      "sample_size": "169 studies; 5,273 participants",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "title": "Nocturnal cognitive arousal is associated with objective sleep disturbance and indicators of physiologic hyperarousal in good sleepers and individuals with insomnia disorder",
+      "authors": "Kalmbach DA, Buysse DJ, Cheng P, Roth T, Yang A, Drake CL",
+      "year": 2020,
+      "journal": "Sleep Medicine",
+      "citation": "2020;71:151-160",
+      "doi": "10.1016/j.sleep.2019.11.1184",
+      "url": "https://doi.org/10.1016/j.sleep.2019.11.1184",
+      "read_at": "NCBI E-utilities efetch (PMC8212183 author-manuscript full-text XML)",
+      "evidence_type": "cross-sectional laboratory study (polysomnography)",
+      "sample_size": "52 adults (18 with insomnia disorder, 34 healthy sleepers)",
+      "access": "full text (author manuscript)"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "title": "The effect of caffeine on subsequent sleep: A systematic review and meta-analysis",
+      "authors": "Gardiner C, Weakley J, Burke LM, Roach GD, Sargent C, Maniar N, Townshend A, Halson SL",
+      "year": 2023,
+      "journal": "Sleep Medicine Reviews",
+      "citation": "2023;69:101764",
+      "doi": "10.1016/j.smrv.2023.101764",
+      "url": "https://doi.org/10.1016/j.smrv.2023.101764",
+      "read_at": "NCBI E-utilities efetch (PubMed 36870101 abstract)",
+      "evidence_type": "systematic review and meta-analysis",
+      "sample_size": "24 studies",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "title": "Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness",
+      "authors": "Chang AM, Aeschbach D, Duffy JF, Czeisler CA",
+      "year": 2015,
+      "journal": "Proceedings of the National Academy of Sciences",
+      "citation": "2015;112(4):1232-1237",
+      "doi": "10.1073/pnas.1418490112",
+      "url": "https://doi.org/10.1073/pnas.1418490112",
+      "read_at": "NCBI E-utilities efetch (PubMed 25535358 abstract; PMC4313820 record returned abstract and significance statement only)",
+      "evidence_type": "laboratory experiment",
+      "sample_size": null,
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "title": "Circadian Rhythm Disorders: Types",
+      "authors": "National Heart, Lung, and Blood Institute",
+      "year": 2022,
+      "journal": null,
+      "citation": "Updated March 24, 2022; accessed 2026-12-17",
+      "doi": null,
+      "url": "https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders/types",
+      "read_at": "nhlbi.nih.gov page (fetch tool and direct download of page text)",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "full page"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "title": "Restless Legs",
+      "authors": "MedlinePlus, National Library of Medicine",
+      "year": 2025,
+      "journal": null,
+      "citation": "Updated December 9, 2025; accessed 2026-12-17",
+      "doi": null,
+      "url": "https://medlineplus.gov/restlesslegs.html",
+      "read_at": "medlineplus.gov page (fetch tool and direct download of page text)",
+      "evidence_type": "official health information",
+      "sample_size": null,
+      "access": "full page"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "title": "Insomnia: Treatment",
+      "authors": "National Heart, Lung, and Blood Institute",
+      "year": 2022,
+      "journal": null,
+      "citation": "Updated March 24, 2022; accessed 2026-12-17",
+      "doi": null,
+      "url": "https://www.nhlbi.nih.gov/health/insomnia/treatment",
+      "read_at": "nhlbi.nih.gov page (fetch tool and direct download of page text)",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "full page"
+    },
+    {
+      "source_id": "S10",
+      "ref_number": 10,
+      "title": "Behavioral and psychological treatments for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline",
+      "authors": "Edinger JD, Arnedt JT, Bertisch SM, et al.",
+      "year": 2021,
+      "journal": "Journal of Clinical Sleep Medicine",
+      "citation": "2021;17(2):255-262",
+      "doi": "10.5664/jcsm.8986",
+      "url": "https://doi.org/10.5664/jcsm.8986",
+      "read_at": "NCBI E-utilities efetch (PMC7853203 record returned the abstract with all recommendation statements)",
+      "evidence_type": "guideline",
+      "sample_size": null,
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S11",
+      "ref_number": 11,
+      "title": "Performance of seven consumer sleep-tracking devices compared with polysomnography",
+      "authors": "Chinoy ED, Cuellar JA, Huwa KE, Jameson JT, Watson CH, Bessman SC, Hirsch DA, Cooper AD, Drummond SPA, Markwald RR",
+      "year": 2021,
+      "journal": "Sleep",
+      "citation": "2021;44(5):zsaa291",
+      "doi": "10.1093/sleep/zsaa291",
+      "url": "https://doi.org/10.1093/sleep/zsaa291",
+      "read_at": "NCBI E-utilities efetch (PMC8120339 full-text XML)",
+      "evidence_type": "validation study against polysomnography",
+      "sample_size": "34 healthy young adults; three lab nights",
+      "access": "full text (supplementary tables not read)"
+    },
+    {
+      "source_id": "S12",
+      "ref_number": 12,
+      "title": "Insomnia: Diagnosis",
+      "authors": "National Heart, Lung, and Blood Institute",
+      "year": 2022,
+      "journal": null,
+      "citation": "Updated March 24, 2022; accessed 2026-12-17",
+      "doi": null,
+      "url": "https://www.nhlbi.nih.gov/health/insomnia/diagnosis",
+      "read_at": "nhlbi.nih.gov page (fetch tool and direct download of page text)",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "full page"
+    },
+    {
+      "source_id": "S13",
+      "ref_number": 13,
+      "title": "Normal multiple sleep latency test values in adults: A systematic review and meta-analysis",
+      "authors": "Iskander A, Jairam T, Wang C, Murray BJ, Boulos MI",
+      "year": 2023,
+      "journal": "Sleep Medicine",
+      "citation": "2023;109:143-148",
+      "doi": "10.1016/j.sleep.2023.06.019",
+      "url": "https://doi.org/10.1016/j.sleep.2023.06.019",
+      "read_at": "NCBI E-utilities efetch (PubMed 37442016 abstract)",
+      "evidence_type": "systematic review and meta-analysis",
+      "sample_size": "110 healthy adult cohorts",
+      "access": "abstract only (erratum Sleep Med 2023;110:179 not read)"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-SLP-049",
+      "claim": "Taking up to 30 minutes to fall asleep is within what a National Sleep Foundation expert panel rated as good sleep quality; more than 60 minutes was rated poor at every age",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1016/j.sleh.2016.11.006",
+      "evidence_type": "expert consensus informed by systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Full text: \"a sleep latency of ≤15 minutes (ie, 0-15) was rated as an appropriate measure for indexing good sleep quality. Sleep latencies ranging from 16 to 30 minutes were judged similarly to be good sleep quality\"; \"For all age groups, a sleep latency >60 minutes indicates poor sleep quality\" (the extracted text renders '>' as 'N')."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-SLP-049",
+      "claim": "an 18-member panel convened by the National Sleep Foundation reviewed 277 studies",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1016/j.sleh.2016.11.006",
+      "evidence_type": "expert consensus informed by systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Full text: \"The 18-member panel\"; \"277 studies met the final inclusion criteria\"; three rounds of voting, modified Delphi RAND/UCLA method."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-SLP-049",
+      "claim": "A latency of 46 to 60 minutes was rated a sign of poor sleep quality for every age group except older adults",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1016/j.sleh.2016.11.006",
+      "evidence_type": "expert consensus informed by systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Full text: \"For all age groups excepting older adults, a sleep latency of 45-60 minutes (ie, 46-60 minutes) indicates poor sleep quality.\" The text gives no rating for 31 to 45 minutes; the article does not state one."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-SLP-049",
+      "claim": "Chronic insomnia occurs three or more nights a week, lasts more than three months, and cannot be fully explained by another health problem",
+      "source_id": "S2",
+      "url": "https://www.nhlbi.nih.gov/health/insomnia",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Page text: \"Chronic (long-term) insomnia occurs 3 or more nights a week, lasts more than 3 months, and cannot be fully explained by another health problem.\" Also: \"trouble falling asleep, staying asleep, or getting good quality sleep. This happens even if you have the time and the right environment to sleep well.\" The short answer's 'It is treatable, so see a clinician' is the article's own advice; treatability is supported by S9 and S10."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-SLP-049",
+      "claim": "In a meta-analysis of sleep-lab recordings from 5,273 healthy adults across 169 studies, sleep onset latency increased by about 1.1 minutes per decade of age",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1016/S2213-2600(19)30057-8",
+      "evidence_type": "systematic review and meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Abstract: \"169 studies, comprising 5273 participants\"; \"sleep onset latency increased by 1.1 min (0.3 to 1.9)\" per decade; in-laboratory studies of healthy controls. Abstract only."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-SLP-049",
+      "claim": "people who reported more thinking and worrying while trying to sleep took longer to fall asleep on both recorded nights. An insomnia diagnosis was not associated with latency once that thinking was accounted for.",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1016/j.sleep.2019.11.1184",
+      "evidence_type": "cross-sectional laboratory study (polysomnography)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Full text: \"Nocturnal cognitive arousal was associated with longer sleep latency on the adaptation night (β=.37, p=.04) and the baseline night (β=.52, p=.003), whereas insomnia diagnosis, depressive symptoms, and somatic arousal were not significant\". 52 adults, 18 insomnia, 34 healthy sleepers confirmed. Association only."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-SLP-049",
+      "claim": "On the second night, the nine participants with high scores took 37 minutes longer to fall asleep than the 43 with low scores",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1016/j.sleep.2019.11.1184",
+      "evidence_type": "cross-sectional laboratory study (polysomnography)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Full text: \"Participants with high nocturnal cognitive arousal took 37 minutes longer to fall asleep\" (post hoc comparison, baseline night = second night); Table 4 header: low n=43/52, high n=9/52 (PSAS-C > 16). Authors state ratings were retrospective and directionality cannot be determined; the article says so. Table 4 cell values were not legible in the extracted text; the 37-minute figure is from the Results and Discussion text."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-SLP-049",
+      "claim": "A meta-analysis of 24 studies found that caffeine added 9 minutes to sleep onset latency on average",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1016/j.smrv.2023.101764",
+      "evidence_type": "systematic review and meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Abstract: \"24 studies included in the analysis\"; \"an increase in sleep onset latency of 9 min\". Abstract only. Matches VILO-CIR-007."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-SLP-049",
+      "claim": "people who read on a light-emitting e-reader before bed took longer to fall asleep than when they read a printed book. They were also less sleepy in the evening, released less melatonin, and their body clock shifted later",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1073/pnas.1418490112",
+      "evidence_type": "laboratory experiment",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Abstract: \"Participants reading an LE-eBook took longer to fall asleep and had reduced evening sleepiness, reduced melatonin secretion, later timing of their circadian clock, and reduced next-morning alertness than when reading a printed book.\" Sample size and the size of the latency difference were not accessible; none is stated."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-SLP-049",
+      "claim": "delayed sleep-wake phase disorder, in which people fall asleep later than they would like, struggle to wake on time, and find that this interferes with work, school or social responsibilities",
+      "source_id": "S7",
+      "url": "https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders/types",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Page text: \"you may fall asleep later than you would like and then find it difficult to wake up on time in the morning. Delayed sleep-wake phase disorder often interferes with work, school, or social responsibilities.\" The preceding sentence about an early bedtime producing a long latency is labelled in the article as inference."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-SLP-049",
+      "claim": "Restless legs syndrome makes the legs uncomfortable when you are lying down or sitting and can make it hard to fall asleep",
+      "source_id": "S8",
+      "url": "https://medlineplus.gov/restlesslegs.html",
+      "evidence_type": "official health information",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Page text: \"Your legs become uncomfortable when you are lying down or sitting\"; \"RLS can make it hard to fall asleep and stay asleep.\""
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-SLP-049",
+      "claim": "Three or more nights a week for more than three months is the pattern described for chronic insomnia",
+      "source_id": "S2",
+      "url": "https://www.nhlbi.nih.gov/health/insomnia",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Same passage as C4."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-SLP-049",
+      "claim": "Cognitive behavioral therapy for insomnia (CBT-I) is a 6- to 8-week program that the institute says is usually recommended as the first treatment for long-term insomnia",
+      "source_id": "S9",
+      "url": "https://www.nhlbi.nih.gov/health/insomnia/treatment",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Page text: \"CBT-I is a 6- to 8-week treatment plan\"; \"This is usually recommended as the first treatment option for long-term insomnia\"."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-SLP-049",
+      "claim": "The American Academy of Sleep Medicine's guideline gives it a strong recommendation, and suggests that clinicians not rely on sleep hygiene advice alone",
+      "source_id": "S10",
+      "url": "https://doi.org/10.5664/jcsm.8986",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Abstract: \"We recommend that clinicians use multicomponent cognitive behavioral therapy for insomnia ... (STRONG)\"; \"We suggest that clinicians not use sleep hygiene as a single-component therapy ... (CONDITIONAL)\". Abstract only."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-SLP-049",
+      "claim": "In a lab study of 34 healthy young adults, several of seven consumer devices (four wrist-worn, three non-wearable, no ring) differed from polysomnography on sleep latency, each by less than 5 minutes",
+      "source_id": "S11",
+      "url": "https://doi.org/10.1093/sleep/zsaa291",
+      "evidence_type": "validation study against polysomnography",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Full text: \"34 healthy young adults\"; \"four wearable ... and three nonwearable\" devices, the four wearables described as wrist-worn, none a ring; \"Several of the consumer devices significantly differed on the sleep latency measures SOL and LPS ... These differences, although significant, were low magnitude (each <5 min)\". Mean bias, not night-level error."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-SLP-049",
+      "claim": "readings on nights with longer latencies were more variable and more biased",
+      "source_id": "S11",
+      "url": "https://doi.org/10.1093/sleep/zsaa291",
+      "evidence_type": "validation study against polysomnography",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Full text: \"the nights with higher sleep latencies were more variable and biased. This pattern is further corroborated by the significant proportional biases found for all devices, either on one or both of the sleep latency measures.\" The next bullet (device must guess when you started trying) is labelled inference."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-SLP-049",
+      "claim": "Keep a sleep diary for one to two weeks. Write down when you go to sleep, wake up and nap, when you have caffeine or alcohol, and when you exercise",
+      "source_id": "S12",
+      "url": "https://www.nhlbi.nih.gov/health/insomnia/diagnosis",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Page text: \"keep a sleep diary for 1 to 2 weeks before seeing your doctor\"; \"Write down when you go to sleep, wake up, and take naps each day. Also write down how sleepy you feel throughout the day, when you drink caffeine or alcohol, and when you exercise.\" Providers may ask \"How long it takes you to fall asleep\"."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-SLP-049",
+      "claim": "Stimulus control therapy, one component of CBT-I, involves going to bed only when you are sleepy, getting out of bed if you cannot sleep, and using the bed only for sleep and sexual activity",
+      "source_id": "S9",
+      "url": "https://www.nhlbi.nih.gov/health/insomnia/treatment",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Page text: \"This involves going to bed only when you are sleepy, getting out of bed if you cannot sleep, and using your bed only for sleep and sexual activity.\" Listed among the parts of CBT-I."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-SLP-049",
+      "claim": "The American Academy of Sleep Medicine suggests stimulus control as a treatment for chronic insomnia in adults",
+      "source_id": "S10",
+      "url": "https://doi.org/10.5664/jcsm.8986",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Abstract: \"We suggest that clinicians use stimulus control as a single-component therapy for the treatment of chronic insomnia disorder in adults. (CONDITIONAL)\". The article does not state that the recommendation is conditional; a reviewer may want that added."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-SLP-049",
+      "claim": "On the multiple sleep latency test, a daytime nap test used in sleep clinics, healthy adults took 11.7 minutes on average to fall asleep across 110 study groups, and very short latencies indicate excessive daytime sleepiness",
+      "source_id": "S13",
+      "url": "https://doi.org/10.1016/j.sleep.2023.06.019",
+      "evidence_type": "systematic review and meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Abstract: \"110 healthy adult cohorts\"; \"average mean sleep latency was 11.7 min (95% CI: 10.8-12.6 ...) for cohorts evaluated using the earlier definition of sleep onset and 11.8 min\" with the later definition; \"Very short sleep latencies are indicative of excessive daytime sleepiness\". Abstract only; erratum not read. 'Used in sleep clinics' is general background, not from the abstract."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-STR-037",
+    "VILO-CIR-007",
+    "VILO-CIR-026",
+    "VILO-WEA-008",
+    "VILO-SLP-002",
+    "VILO-SLP-010"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-STR-037",
+      "slug": "how-stress-affects-sleep",
+      "url": "/blog/how-stress-affects-sleep/",
+      "anchor": "how stress affects sleep",
+      "placement": "body and keep-reading",
+      "relation": "related (stress); wider evidence on stress and sleep"
+    },
+    {
+      "article_id": "VILO-CIR-007",
+      "slug": "when-to-stop-drinking-coffee-before-bed",
+      "url": "/blog/when-to-stop-drinking-coffee-before-bed/",
+      "anchor": "when to stop drinking coffee before bed",
+      "placement": "body and keep-reading",
+      "relation": "related (circadian); same Gardiner 2023 source"
+    },
+    {
+      "article_id": "VILO-CIR-026",
+      "slug": "what-is-a-chronotype",
+      "url": "/blog/what-is-a-chronotype/",
+      "anchor": "what a chronotype is",
+      "placement": "body and keep-reading",
+      "relation": "related (circadian); late chronotype and DSWPD"
+    },
+    {
+      "article_id": "VILO-WEA-008",
+      "slug": "how-accurate-are-wearable-sleep-stages",
+      "url": "/blog/how-accurate-are-wearable-sleep-stages/",
+      "anchor": "how accurate wearable sleep stages are",
+      "placement": "body and keep-reading",
+      "relation": "related (wearables); same Chinoy 2021 source"
+    }
+  ],
+  "internal_links_note": "On 2026-12-17 in registry.json: VILO-CIR-007 and VILO-WEA-008 are PUBLISHED; VILO-CIR-026 (2026-12-25) and VILO-STR-037 (2027-01-11) are SCHEDULED before this article's 2027-01-29. VILO-SLP-041 and VILO-STR-043 are scheduled earlier but were RESEARCH_REQUIRED with no draft, so they are not linked. VILO-SLP-073 (screens before bed) and VILO-SLP-093 (wind down) are later and not linked.",
+  "knowledge_graph": {
+    "parent": null,
+    "role": "Long-tail question in the sleep pillar, Sleep Disruption cluster; sleep-onset counterpart of VILO-SLP-002 (waking at 3 AM)",
+    "siblings": [
+      "VILO-SLP-002",
+      "VILO-SLP-009",
+      "VILO-SLP-010",
+      "VILO-SLP-041",
+      "VILO-STR-043"
+    ]
+  },
+  "faq": [
+    {
+      "question": "How long should it take to fall asleep?",
+      "answer": "A National Sleep Foundation expert panel rated 15 minutes or less as a sign of good sleep quality at every age and judged 16 to 30 minutes similarly. More than 60 minutes was rated a sign of poor sleep quality for all age groups."
+    },
+    {
+      "question": "Is falling asleep the moment my head hits the pillow a good sign?",
+      "answer": "Not necessarily. On the multiple sleep latency test, a daytime nap test used in sleep clinics, healthy adults took 11.7 minutes on average to fall asleep across 110 study groups, and very short latencies indicate excessive daytime sleepiness. That test is not the same as bedtime at home, but if you fall asleep almost instantly and are sleepy during the day, mention it to a clinician."
+    },
+    {
+      "question": "Should I get out of bed if I can't fall asleep?",
+      "answer": "It is part of a recognized treatment. Stimulus control therapy, one component of CBT-I, involves going to bed only when you are sleepy, getting out of bed if you cannot sleep, and using the bed only for sleep and sexual activity. The American Academy of Sleep Medicine suggests stimulus control as a treatment for chronic insomnia in adults."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessment by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure checked against the source's own text. Five of eight journal sources were read as abstracts only; the e-reader result is stated without a number because the full text was not accessible."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "One expert consensus report, three meta-analyses, one guideline, one small polysomnography study (nine people in the high-arousal group), one device validation study in healthy young adults, five official pages. No readable normative table for night-time latency."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "States what is normal, the likely contributors and the insomnia threshold in the first 100 words."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Gives the actual consensus ratings behind the usual rule of thumb and the finding that device latency is least reliable on long-latency nights. The list of contributors is familiar ground."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Answer box, descriptive headings, three self-contained FAQ answers, terms defined."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; the consensus-ratings paragraph is number-heavy."
+      }
+    },
+    "total": 87,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "body_word_count": 1057,
+    "word_count_note": "Counted from article.md: title through 'What to observe', excluding FAQ and references.",
+    "evidence_check_notes": "20 ledger rows, each matched to source text on 2026-12-17. Three statements are labelled in the article as the writer's inference (early bedtime producing long latency; device guessing when you started trying; falling asleep faster at a later bedtime). No community post could be opened, so none is cited.",
+    "safety_check_notes": "No diagnosis from wearable data. Insomnia, delayed sleep-wake phase disorder and restless legs are referred to a clinician. Cognitive arousal is presented as an association with direction unresolved. Treatment statements quote NHLBI and the AASM guideline; no medication or supplement advice. No Vilo product claims. No device brands named.",
+    "reviewer_priorities": [
+      "C7: the 37-minute difference rests on nine high-arousal participants in a post hoc comparison; check Table 4 in the published version.",
+      "C1/C3: confirm against Figure 2 of Ohayon 2017 how 31 to 45 minutes was rated, and whether the article should say so."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-01-29",
+  "content_hash": "45d26135a7676c0316d6cc29ad1bcc41c0a5d1976215a06bf4c6df2613b6f4fe",
+  "versions": [],
+  "cover_image": "/images/blog/why-does-it-take-so-long-to-fall-asleep.jpg"
+}

@@ -1,0 +1,514 @@
+{
+  "article_id": "VILO-STR-043",
+  "title": "Why Do I Feel Wired but Tired at Night?",
+  "slug": "why-am-i-wired-but-tired-at-night",
+  "meta_title": "Why Do I Feel Wired but Tired at Night?",
+  "meta_description": "Tired and sleepy are different states. See what holds sleep off at night: a busy mind, the body clock’s evening alertness peak, late light and caffeine.",
+  "category": "stress",
+  "pillar": "stress",
+  "cluster": "Stress and Sleep",
+  "format": "real-world-signal",
+  "primary_query": "Why do I feel wired but tired at night?",
+  "secondary_queries": [
+    "tired but wired at night",
+    "why am I exhausted but can't sleep",
+    "tired all day awake at night",
+    "why do I get a second wind at night",
+    "is feeling wired at night caused by cortisol",
+    "tired but not sleepy at bedtime"
+  ],
+  "research_brief": "src/blog/_drafts/why-am-i-wired-but-tired-at-night/brief.md",
+  "body_markdown": "src/blog/_drafts/why-am-i-wired-but-tired-at-night/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "authors": "Shen J, Barbera J, Shapiro CM",
+      "title": "Distinguishing sleepiness and fatigue: focus on definition and measurement",
+      "journal": "Sleep Medicine Reviews",
+      "year": 2006,
+      "url": "https://doi.org/10.1016/j.smrv.2005.05.004",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "abstract only (PubMed abstract via NCBI E-utilities, PMID 16376590)",
+      "main_findings": "Sleepiness and fatigue are interrelated but distinct; the terms are often used interchangeably or merged under the lay term tired; fatigue measures have remained subjective.",
+      "limitations": "Narrative review from 2006; abstract only read."
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "authors": "Kalmbach DA, Buysse DJ, Cheng P, Roth T, Yang A, Drake CL",
+      "title": "Nocturnal cognitive arousal is associated with objective sleep disturbance and indicators of physiologic hyperarousal in good sleepers and individuals with insomnia disorder",
+      "journal": "Sleep Medicine",
+      "year": 2020,
+      "url": "https://doi.org/10.1016/j.sleep.2019.11.1184",
+      "evidence_type": "cross-sectional laboratory study (two PSG nights + MSLT)",
+      "sample_size": "52 adults (18 insomnia disorder, 34 healthy sleepers); high cognitive arousal group n=9",
+      "access": "full text (PMC8212183 author manuscript, raw XML via NCBI E-utilities)",
+      "main_findings": "High nocturnal cognitive arousal associated with longer PSG sleep latency, lower sleep efficiency, shorter total sleep time on both nights, and longer MSLT latency; somatic arousal not associated with PSG or MSLT.",
+      "limitations": "Arousal rated retrospectively next morning, direction not determinable; small high-arousal group; single site; multiple analyses."
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "authors": "Shekleton JA, Rajaratnam SMW, Gooley JJ, Van Reen E, Czeisler CA, Lockley SW",
+      "title": "Improved neurobehavioral performance during the wake maintenance zone",
+      "journal": "Journal of Clinical Sleep Medicine",
+      "year": 2013,
+      "url": "https://doi.org/10.5664/jcsm.2588",
+      "evidence_type": "inpatient experimental study (constant routine)",
+      "sample_size": "31 healthy adults (8 women), 18-29 y",
+      "access": "full text (PMC3601314 web page text; abstract also checked in raw PMC XML)",
+      "main_findings": "Performance in the 3 h before melatonin onset was better than in an earlier 3-h block despite longer time awake, most clearly after extended wakefulness.",
+      "limitations": "Healthy young adults only; measured performance, not sleep onset; underpowered for single-day comparisons (authors estimate 146 needed); no multiple-comparison correction."
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "authors": "Chang AM, Aeschbach D, Duffy JF, Czeisler CA",
+      "title": "Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "year": 2015,
+      "url": "https://doi.org/10.1073/pnas.1418490112",
+      "evidence_type": "randomized crossover inpatient trial",
+      "sample_size": "12 healthy young adults (6 women), mean age 24.9",
+      "access": "full text (PMC4313820 web page text)",
+      "main_findings": "E-reader vs print book for ~4 h before bed, 5 evenings each: reduced evening sleepiness, sleep latency 25.65 vs 15.75 min, melatonin onset 22:31 vs 21:01 the following day.",
+      "limitations": "12 people; ~4 h exposure in very dim room light is heavier than typical use; inpatient."
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "authors": "National Heart, Lung, and Blood Institute",
+      "title": "Insomnia: Causes and Risk Factors",
+      "journal": "NIH web page (updated March 24, 2022)",
+      "year": 2022,
+      "url": "https://www.nhlbi.nih.gov/health/insomnia/causes",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "full page text",
+      "main_findings": "Lists caffeine, long daytime naps, and TV or electronic devices close to bedtime among lifestyle habits that can raise the risk of sleep problems; stress and worry raise insomnia risk.",
+      "limitations": "Patient-level guidance without citations."
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "authors": "Dressle RJ, Riemann D",
+      "title": "Hyperarousal in insomnia disorder: current evidence and potential mechanisms",
+      "journal": "Journal of Sleep Research",
+      "year": 2023,
+      "url": "https://doi.org/10.1111/jsr.13928",
+      "evidence_type": "theoretical (narrative) review",
+      "sample_size": null,
+      "access": "abstract only (PubMed abstract via NCBI E-utilities, PMID 37183177)",
+      "main_findings": "No conclusive evidence for involvement of heart rate and HRV; recent evidence points to neuroendocrine variables; literature supports cortical arousal (high-frequency EEG); broad evidence for cognitive-emotional hyperarousal.",
+      "limitations": "Narrative review of insomnia disorder; mostly cross-sectional evidence; abstract only read."
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "authors": "National Heart, Lung, and Blood Institute",
+      "title": "Insomnia: Treatment",
+      "journal": "NIH web page (updated March 24, 2022)",
+      "year": 2022,
+      "url": "https://www.nhlbi.nih.gov/health/insomnia/treatment",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "full page text",
+      "main_findings": "Stimulus control therapy involves going to bed only when sleepy, getting out of bed if you cannot sleep, and using the bed only for sleep and sexual activity.",
+      "limitations": "Patient-level guidance."
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "authors": "National Heart, Lung, and Blood Institute",
+      "title": "What Is Insomnia?",
+      "journal": "NIH web page (updated March 24, 2022)",
+      "year": 2022,
+      "url": "https://www.nhlbi.nih.gov/health/insomnia",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "full page text",
+      "main_findings": "Chronic insomnia occurs 3 or more nights a week and lasts more than 3 months.",
+      "limitations": "Patient-level guidance."
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "authors": "Edinger JD, Arnedt JT, Bertisch SM, et al.",
+      "title": "Behavioral and psychological treatments for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline",
+      "journal": "Journal of Clinical Sleep Medicine",
+      "year": 2021,
+      "url": "https://doi.org/10.5664/jcsm.8986",
+      "evidence_type": "clinical practice guideline",
+      "sample_size": null,
+      "access": "abstract only (PubMed abstract via NCBI E-utilities, PMID 33164742; it lists the recommendations)",
+      "main_findings": "Strong recommendation for multicomponent CBT-I for chronic insomnia disorder in adults.",
+      "limitations": "Applies to chronic insomnia disorder, not occasional sleeplessness."
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-STR-043",
+      "claim": "sleep researchers treat them as related but distinct",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1016/j.smrv.2005.05.004",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: \"two interrelated, but distinct phenomena\". The one-line definitions of fatigue and sleepiness in the same sentence are our plain-language gloss, not the review's wording. Abstract only."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-STR-043",
+      "claim": "fatigue is still measured only by self-report",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1016/j.smrv.2005.05.004",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: \"Measures of fatigue have remained subjective\". Review is from 2006; abstract only."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-STR-043",
+      "claim": "took longer to fall asleep in the next day's nap test: 15.5 minutes on average against 12.1 for everyone else",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1016/j.sleep.2019.11.1184",
+      "evidence_type": "cross-sectional laboratory study (two PSG nights + MSLT)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Table 4 in raw PMC XML: MSLT latency 15.51±4.18 (high cognitive arousal, n=9) vs 12.12±4.28 (low, n=43). \"Slept less that night\": TST 5.70 vs 6.95 h, same table. Full text."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-STR-043",
+      "claim": "the high-arousal group took about 58 minutes to fall asleep, against about 21 minutes for the rest",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1016/j.sleep.2019.11.1184",
+      "evidence_type": "cross-sectional laboratory study (two PSG nights + MSLT)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Table 4, baseline night: sleep latency 57.56±44.64 vs 20.74±19.89 min. Rounded. Full text."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-STR-043",
+      "claim": "was 71% against 87%",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1016/j.sleep.2019.11.1184",
+      "evidence_type": "cross-sectional laboratory study (two PSG nights + MSLT)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Table 4: sleep efficiency 71.06% vs 86.97%. Full text."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-STR-043",
+      "claim": "was not associated with the recorded sleep measures",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1016/j.sleep.2019.11.1184",
+      "evidence_type": "cross-sectional laboratory study (two PSG nights + MSLT)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: \"Insomnia diagnosis, depression, and somatic arousal were not associated with PSG sleep parameters or MSLT latency.\" Examples (racing heart, muscle tension) are from the paper's description of the PSAS somatic factor."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-STR-043",
+      "claim": "the authors say they cannot determine which came first",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1016/j.sleep.2019.11.1184",
+      "evidence_type": "cross-sectional laboratory study (two PSG nights + MSLT)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Limitations: \"we cannot determine directionality between cognitive arousal and nocturnal wakefulness\". Full text."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-STR-043",
+      "claim": "places the peak in the early evening, around 6 to 10 p.m.",
+      "source_id": "S3",
+      "url": "https://doi.org/10.5664/jcsm.2588",
+      "evidence_type": "inpatient experimental study (constant routine)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Introduction: \"maximal circadian drive for alertness occurs in the early evening around 6-10 pm\". This is background stated by the paper, citing earlier work, not its own result."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-STR-043",
+      "claim": "a roughly three-hour window of reduced sleep tendency shortly before the body starts releasing melatonin",
+      "source_id": "S3",
+      "url": "https://doi.org/10.5664/jcsm.2588",
+      "evidence_type": "inpatient experimental study (constant routine)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract (raw XML): \"a ∼3-h window of reduced sleep propensity that occurs shortly before the onset of melatonin synthesis\"."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-STR-043",
+      "claim": "31 healthy adults aged 18 to 29 were kept awake for about 50 hours",
+      "source_id": "S3",
+      "url": "https://doi.org/10.5664/jcsm.2588",
+      "evidence_type": "inpatient experimental study (constant routine)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: \"Thirty-one adults (8 F; 18-29 y) ... ∼50-h constant routine\"."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-STR-043",
+      "claim": "were better than in an earlier three-hour block, even though they had been awake longer",
+      "source_id": "S3",
+      "url": "https://doi.org/10.5664/jcsm.2588",
+      "evidence_type": "inpatient experimental study (constant routine)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: performance in the 3 hours before melatonin onset \"significantly improved compared to performance during a 3-hour block earlier in the biological day, despite a longer time awake\". Clearest on day 2 of the constant routine; the article does not state that nuance."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-STR-043",
+      "claim": "took nearly 10 minutes longer to fall asleep (25.7 versus 15.8 minutes)",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1073/pnas.1418490112",
+      "evidence_type": "randomized crossover inpatient trial",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: \"nearly 10 min longer ... 25.65 ± 18.78 min vs. 15.75 ± 13.09 min; P = 0.009\". Rounded."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-STR-043",
+      "claim": "more than 1.5 hours later, at 10:31 p.m. instead of 9:01 p.m., for a 10 p.m. bedtime",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1073/pnas.1418490112",
+      "evidence_type": "randomized crossover inpatient trial",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: DLMO \">1.5 h later on the day following the LE-eBook condition (22:31 ± 0:42) than in the print-book condition (21:01 ± 0:49)\"; scheduled sleep episode 22:00-06:00. 12 participants, ~4 h reading, five evenings per condition confirmed."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-STR-043",
+      "claim": "lists caffeine, long daytime naps and electronic devices close to bedtime among habits that raise the risk of sleep problems",
+      "source_id": "S5",
+      "url": "https://www.nhlbi.nih.gov/health/insomnia/causes",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text, Lifestyle section, checked 2026-12-17."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-STR-043",
+      "claim": "it found no conclusive evidence that heart rate or heart rate variability is involved, while saying recent evidence points to a role for hormonal (neuroendocrine) measures",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1111/jsr.13928",
+      "evidence_type": "theoretical (narrative) review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract wording matches closely. Abstract only: the body of the review may qualify this, and the article does not say which hormones."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-STR-043",
+      "claim": "going to bed only when you are sleepy and getting out of bed if you cannot sleep",
+      "source_id": "S7",
+      "url": "https://www.nhlbi.nih.gov/health/insomnia/treatment",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text on stimulus control therapy, checked 2026-12-17. Presented as a description of a therapy component, not as advice to restrict sleep."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-STR-043",
+      "claim": "three or more nights a week for more than three months",
+      "source_id": "S8",
+      "url": "https://www.nhlbi.nih.gov/health/insomnia",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: \"occurs 3 or more nights a week, lasts more than 3 months\"."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-STR-043",
+      "claim": "the American Academy of Sleep Medicine strongly recommends CBT-I",
+      "source_id": "S9",
+      "url": "https://doi.org/10.5664/jcsm.8986",
+      "evidence_type": "clinical practice guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract, recommendation 1 (STRONG). Abstract only."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-STR-043",
+      "claim": "That a late-running clock puts this window on top of your bedtime is our inference, not a tested finding.",
+      "source_id": "S3",
+      "url": "https://doi.org/10.5664/jcsm.2588",
+      "evidence_type": "inpatient experimental study (constant routine)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Editorial inference, labelled as such in the text. The paper only says the WMZ contribution to sleep-onset insomnia complaints \"should be assessed further\"."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-STR-037",
+    "VILO-CIR-026",
+    "VILO-CIR-007",
+    "VILO-STR-023",
+    "VILO-SLP-002",
+    "VILO-STR-014"
+  ],
+  "parent_article_id": "VILO-STR-037",
+  "sibling_article_ids": [
+    "VILO-SLP-002",
+    "VILO-STR-023"
+  ],
+  "internal_links": [
+    {
+      "slug": "how-stress-affects-sleep",
+      "url": "/blog/how-stress-affects-sleep/",
+      "anchor": "how stress affects sleep",
+      "placement": "body and Keep reading",
+      "target_status": "SCHEDULED 2027-01-11"
+    },
+    {
+      "slug": "what-is-a-chronotype",
+      "url": "/blog/what-is-a-chronotype/",
+      "anchor": "what a chronotype is",
+      "placement": "body and Keep reading",
+      "target_status": "SCHEDULED 2026-12-25"
+    },
+    {
+      "slug": "when-to-stop-drinking-coffee-before-bed",
+      "url": "/blog/when-to-stop-drinking-coffee-before-bed/",
+      "anchor": "when to stop drinking coffee before bed",
+      "placement": "body and Keep reading",
+      "target_status": "PUBLISHED"
+    },
+    {
+      "slug": "what-does-a-wearable-stress-score-measure",
+      "url": "/blog/what-does-a-wearable-stress-score-measure/",
+      "anchor": "what a wearable stress score measures",
+      "placement": "body and Keep reading",
+      "target_status": "SCHEDULED 2026-12-21"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is feeling wired at night caused by high cortisol?",
+      "answer": "Not necessarily. A 2023 review of hyperarousal in insomnia found broad support for mental and emotional arousal, such as worry about sleep, and says recent evidence points to a role for hormonal measures. It is about diagnosed insomnia, not about any one evening. Wearables that use heart signals do not measure hormones."
+    },
+    {
+      "question": "Why do I get a second wind in the evening?",
+      "answer": "The body clock's alerting signal peaks in the early evening. Researchers describe a roughly three-hour \"wake maintenance zone\" of reduced sleep tendency shortly before melatonin release begins. In one study of 31 young adults, attention scores improved in that window despite longer time awake."
+    },
+    {
+      "question": "Should I go to bed when I am tired but not sleepy?",
+      "answer": "NHLBI describes one component of insomnia therapy as going to bed only when you are sleepy and getting up if you cannot sleep. That is part of a structured program for insomnia. If sleep trouble is frequent, ask a clinician before restricting your time in bed on your own."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "self_assessed": true,
+    "note": "Writer's self-assessment, not a review. A human must verify the ledger.",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure re-checked against raw PMC text, the PubMed abstract or the NHLBI page. One inference (late clock and bedtime) is labelled in the text."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "Core studies are small (9 high-arousal people, 31 and 12 participants). Three sources read as abstracts only. No study tests the \"wired but tired\" complaint directly in the general population."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers the question in the opening and addresses the cortisol explanation readers meet elsewhere."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Separates fatigue from sleepiness with nap-test data and states the limits of the cortisol account; competing pages mostly assert it."
+      },
+      "geo_answer_clarity": {
+        "score": 13,
+        "max": 15,
+        "note": "Short answer, descriptive headings, three self-contained FAQs."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Technical terms defined on first use; body 1,061 words."
+      }
+    },
+    "total": 86,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "evidence_check_notes": "All 19 ledger rows traced to source text. Abstract-only sources: S1, S6, S9. S3 full text read as web page text; its abstract confirmed in raw XML.",
+    "safety_check_notes": "No diagnosis from wearable data; no dose advice; stimulus control described as NHLBI describes it with a pointer to a clinician; chronic insomnia threshold and CBT-I referral included; association not presented as cause; no Vilo product features mentioned.",
+    "body_word_count": 1061,
+    "known_gaps": [
+      "reddit.com blocked the fetch tool; community context comes from one public Insomnia Coach forum thread and search results, used as anecdote only and not cited in the article",
+      "No population data on how common the complaint is",
+      "Cortisol evidence summarised from a review abstract only"
+    ]
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-01-20",
+  "content_hash": "eeef2a15c73f3e136e9d15f5b3539b866cd8c8c9c1ce9aa5573c356ffe22b872",
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-17",
+      "reason": "Initial draft",
+      "sources_added": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ],
+      "sources_removed": [],
+      "reviewer": null,
+      "approval_status": "DRAFT_READY"
+    }
+  ],
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "cover_image": "/images/blog/why-am-i-wired-but-tired-at-night.jpg"
+}

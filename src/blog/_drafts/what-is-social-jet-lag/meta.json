@@ -1,0 +1,517 @@
+{
+  "article_id": "VILO-CIR-046",
+  "title": "What Is Social Jet Lag?",
+  "slug": "what-is-social-jet-lag",
+  "meta_title": "What Is Social Jet Lag? Definition, Causes and Evidence",
+  "meta_description": "Social jet lag is the gap between your sleep timing on work days and free days. How it is measured, how common it is, and what studies do and do not show.",
+  "category": "circadian",
+  "pillar": "circadian",
+  "cluster": "Body Clock",
+  "format": "evidence-brief",
+  "primary_query": "What Is Social Jet Lag?",
+  "secondary_queries": [
+    "social jet lag definition",
+    "how to calculate social jet lag",
+    "is social jet lag bad for you",
+    "social jet lag vs jet lag",
+    "does sleeping in on weekends cause social jet lag"
+  ],
+  "research_brief": "src/blog/_drafts/what-is-social-jet-lag/brief.md",
+  "body_markdown": "src/blog/_drafts/what-is-social-jet-lag/article.md",
+  "source_ids": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "sources": [
+    {
+      "id": "1",
+      "title": "Social jetlag: misalignment of biological and social time",
+      "authors": "Wittmann M, Dinich J, Merrow M, Roenneberg T",
+      "year": 2006,
+      "journal": "Chronobiology International",
+      "citation": "2006;23(1-2):497-509",
+      "url": "https://doi.org/10.1080/07420520500545979",
+      "evidence_type": "cross-sectional",
+      "sample_size": "501",
+      "access": "abstract only (PubMed PMID 16687322)"
+    },
+    {
+      "id": "2",
+      "title": "Chronotype and social jetlag: a (self-) critical review",
+      "authors": "Roenneberg T, Pilz LK, Zerbini G, Winnebeck EC",
+      "year": 2019,
+      "journal": "Biology",
+      "citation": "2019;8(3):54",
+      "url": "https://doi.org/10.3390/biology8030054",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "full text (PMC XML; cited passages read directly)",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6784249/"
+    },
+    {
+      "id": "3",
+      "title": "Evaluation of sleep habits and disturbances among US adults, 2017-2020",
+      "authors": "Di H, Guo Y, Daghlas I, Wang L, Liu G, Pan A, Liu L, Shan Z",
+      "year": 2022,
+      "journal": "JAMA Network Open",
+      "citation": "2022;5(11):e2240788",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2022.40788",
+      "evidence_type": "cross-sectional",
+      "sample_size": "9,004",
+      "access": "full text (PMC XML)",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9644264/"
+    },
+    {
+      "id": "4",
+      "title": "Social jetlag and obesity: a systematic review and meta-analysis",
+      "authors": "Arab A, Karimi E, Garaulet M, Scheer FAJL",
+      "year": 2024,
+      "journal": "Obesity Reviews",
+      "citation": "2024;25(3):e13664",
+      "url": "https://doi.org/10.1111/obr.13664",
+      "evidence_type": "meta-analysis",
+      "sample_size": "43 studies; 231,648",
+      "access": "full text (author manuscript, PMC XML)",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12510443/"
+    },
+    {
+      "id": "5",
+      "title": "The association between metabolic parameters and evening chronotype and social jetlag in non-shift workers: a meta-analysis",
+      "authors": "Zhang R, Cai X, Lin C, Yang W, Lv F, Wu J, Ji L",
+      "year": 2022,
+      "journal": "Frontiers in Endocrinology",
+      "citation": "2022;13:1008820",
+      "url": "https://doi.org/10.3389/fendo.2022.1008820",
+      "evidence_type": "meta-analysis",
+      "sample_size": "not stated for the social jet lag comparison",
+      "access": "full text (PMC XML)",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9720311/"
+    },
+    {
+      "id": "6",
+      "title": "The association between social jetlag, the metabolic syndrome, and type 2 diabetes mellitus in the general population: the New Hoorn Study",
+      "authors": "Koopman ADM, Rauh SP, van 't Riet E, Groeneveld L, van der Heijden AA, Elders PJ, Dekker JM, Nijpels G, Beulens JW, Rutters F",
+      "year": 2017,
+      "journal": "Journal of Biological Rhythms",
+      "citation": "2017;32(4):359-368",
+      "url": "https://doi.org/10.1177/0748730417713572",
+      "evidence_type": "cross-sectional",
+      "sample_size": "1,585",
+      "access": "full text (PMC XML)",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5564947/"
+    },
+    {
+      "id": "7",
+      "title": "Social jetlag and related risks for human health: a timely review",
+      "authors": "Caliandro R, Streng AA, van Kerkhof LWM, van der Horst GTJ, Chaves I",
+      "year": 2021,
+      "journal": "Nutrients",
+      "citation": "2021;13(12):4543",
+      "url": "https://doi.org/10.3390/nu13124543",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "full text (PMC XML)",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8707256/"
+    },
+    {
+      "id": "8",
+      "title": "Ad libitum weekend recovery sleep fails to prevent metabolic dysregulation during a repeating pattern of insufficient sleep and weekend recovery sleep",
+      "authors": "Depner CM, Melanson EL, Eckel RH, Snell-Bergeon JK, Perreault L, Bergman BC, Higgins JA, Guerin MK, Stothard ER, Morton SJ, Wright KP Jr",
+      "year": 2019,
+      "journal": "Current Biology",
+      "citation": "2019;29(6):957-967",
+      "url": "https://doi.org/10.1016/j.cub.2019.01.069",
+      "evidence_type": "RCT",
+      "sample_size": "36 (8 control, 14 sleep restriction, 14 weekend recovery)",
+      "access": "abstract only (PubMed PMID 30827911)"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-CIR-046",
+      "claim": "Researchers measure it as the difference between the midpoint of your sleep on free days and on work days",
+      "source_id": "2",
+      "url": "https://doi.org/10.3390/biology8030054",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'SJL was defined as the absolute difference between the midsleep on free days (MSF) and that on workdays (MSW)'. Also cited to [1], abstract only, for the concept."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-CIR-046",
+      "claim": "In a national US survey, 46.5% of adults had at least one hour",
+      "source_id": "3",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2022.40788",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text and abstract: 46.5% (95% CI 42.6% to 50.3%) with 1 hour or more. NHANES 2017-2020, self-reported."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-CIR-046",
+      "claim": "Observational studies link it to higher body weight, but the associations are small and do not show cause",
+      "source_id": "4",
+      "url": "https://doi.org/10.1111/obr.13664",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: r = 0.12 for BMI; authors state the cross-sectional designs preclude cause-and-effect."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-CIR-046",
+      "claim": "The term social jet lag comes from a 2006 questionnaire study of 501 volunteers by chronobiologists in Munich. They described the \"discrepancy between work and free days, between social and biological time\"",
+      "source_id": "1",
+      "url": "https://doi.org/10.1080/07420520500545979",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; quotation and n = 501 checked against the PubMed abstract text. Affiliation Ludwig-Maximilian University Munich."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-CIR-046",
+      "claim": "many sleep logs looked as if people flew several time zones west on Friday evening and came back on Monday morning",
+      "source_id": "2",
+      "url": "https://doi.org/10.3390/biology8030054",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'Many sleep-logs looked like subjects were flying several time zones to the west on Friday evenings and returning on Monday mornings'. Paraphrased, not quoted."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-CIR-046",
+      "claim": "the review calls the misalignment chronic, not transient",
+      "source_id": "2",
+      "url": "https://doi.org/10.3390/biology8030054",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'the misalignment is not transient, as it is for travel jetlag, but chronic'. The preceding sentence on clock adjustment after a flight rests on the review's 'about a day for each time zone crossed', stated qualitatively."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-CIR-046",
+      "claim": "people recover mostly by sleeping in, not by going to bed earlier. A \"sleep-corrected\" formula, proposed by another researcher in 2017",
+      "source_id": "2",
+      "url": "https://doi.org/10.3390/biology8030054",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'subjects predominantly compensate for this sleep debt by sleeping in on free days and not by going to bed earlier'; Jankowski 2017 formula as described by the review. Jankowski's paper was not opened."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-CIR-046",
+      "claim": "Late chronotypes have more... Intermediate types have the least",
+      "source_id": "2",
+      "url": "https://doi.org/10.3390/biology8030054",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, section 3.3."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-CIR-046",
+      "claim": "most severe in the school years, then smaller but present through working life until retirement",
+      "source_id": "2",
+      "url": "https://doi.org/10.3390/biology8030054",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: adolescents 'experience the most severe SJL, which decreases, but continues to be present, through work life until retirement'."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-CIR-046",
+      "claim": "9,004 adults averaged 1.10 hours. 46.5% had at least one hour and 19.3% had at least two. Two hours or more was more common among younger adults, non-Hispanic Black adults, full-time workers and regular shift workers",
+      "source_id": "3",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2022.40788",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: mean 1.10 h (1.05 to 1.15); 46.5%; '19.3% having experienced at least 2 hours' (Discussion); subgroup statement from Results."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-CIR-046",
+      "claim": "an earlier European study of more than 65,000 people in which 69% had at least one hour and 33% had two or more",
+      "source_id": "3",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2022.40788",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Secondary citation: figures as reported by Di et al. for Roenneberg et al. 2012 (Current Biology), which I could not open (403). Attributed in the text to the citing paper."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-CIR-046",
+      "claim": "43 observational studies with 231,648 participants... body mass index (correlation 0.12)... odds ratio 1.20, 95% confidence interval 1.02 to 1.40... Thirty-six of the 43 studies were cross-sectional... certainty of most results as very low",
+      "source_id": "4",
+      "url": "https://doi.org/10.1111/obr.13664",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text Results and GRADE table: r 0.12 (0.07 to 0.17); OR 1.20 (1.02, 1.40). The abstract prints '1.02, 1.140', apparently a typo; the Results and Table 3 value is used. 36 cross-sectional, 6 longitudinal, 1 case-control. GRADE very low for all outcomes except fat mass (low). '20% higher odds' is my restatement of OR 1.20."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-CIR-046",
+      "claim": "a waist circumference 0.80 cm larger in people with more social jet lag, and no difference in body mass index, fasting glucose, HbA1c or HDL cholesterol",
+      "source_id": "5",
+      "url": "https://doi.org/10.3389/fendo.2022.1008820",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: WMD 0.80 cm (0.77 to 0.83); 'the mean BMI, fasting blood glucose, HbA1c, and HDL-c levels were not different between small and large SJL groups'. Groups split at about 1 hour."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-CIR-046",
+      "claim": "Among 1,585 Dutch adults with an average age of about 61, shift workers excluded... prevalence ratio 1.64 after adjusting for sex, employment and education... body mass index confounded or mediated that link... under 61... prevalence ratio 1.75... No significant association appeared in those 61 and older, and the data were cross-sectional",
+      "source_id": "6",
+      "url": "https://doi.org/10.1177/0748730417713572",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: n = 1585, age 60.8; 94 shift workers excluded; PR 1.64 (1.1 to 2.4) for >2 h vs <1 h (model 2); 'confounded or mediated by BMI'; under 61: metabolic syndrome 2.13 (1.3 to 3.4), diabetes/prediabetes 1.75 (1.2 to 2.5); no significant association at 61 and over."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-CIR-046",
+      "claim": "One study of 145 adults found a higher resting heart rate with more than two hours of social jet lag, another did not confirm a heart rate link, and four studies found no association with blood pressure. On mood, the review says studies \"have contradicting results\"",
+      "source_id": "7",
+      "url": "https://doi.org/10.3390/nu13124543",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text of the review; the primary studies (Rutters, Wong, and the blood-pressure studies) were not opened and the findings are attributed to the review. Quotation checked verbatim."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-CIR-046",
+      "claim": "Social jet lag goes up with sleep debt, which makes timing effects hard to separate from sleep loss",
+      "source_id": "2",
+      "url": "https://doi.org/10.3390/biology8030054",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "[2]: 'positively associated with perceived sleep debt, making it difficult to disentangle pure sleep timing effects and those of sleep deprivation'. [7]: 'positively associated with sleep deficit'."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-CIR-046",
+      "claim": "10 of the 43 studies measured it with a wrist activity monitor and the rest used questionnaires",
+      "source_id": "4",
+      "url": "https://doi.org/10.1111/obr.13664",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 17 open questions, 15 MCTQ, 10 actigraphy, 1 CCQ. 'Wrist activity monitor' is my plain-language term for actigraphy."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-CIR-046",
+      "claim": "The authors of the US survey note that it cannot fully represent circadian disruption",
+      "source_id": "3",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2022.40788",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, limitations: 'it could not fully accurately represent the degree of circadian disruption'."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-CIR-046",
+      "claim": "melatonin and cortisol rhythms shift quickly when sleep times do",
+      "source_id": "2",
+      "url": "https://doi.org/10.3390/biology8030054",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, section 3.4.1: markers 'move in conjunction with advanced or delayed sleep times quite rapidly (e.g., about 45 minutes after only two days)'. Number left out of the article."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-CIR-046",
+      "claim": "a group allowed to sleep freely over a weekend between short-sleep workweeks ended up with a delayed circadian phase, and insulin sensitivity 9% to 27% below baseline once short sleep resumed",
+      "source_id": "8",
+      "url": "https://doi.org/10.1016/j.cub.2019.01.069",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: 'the circadian phase was delayed'; 'whole-body, hepatic, and muscle insulin sensitivity decreased ~9%-27% during recurrent insufficient sleep versus baseline'. The range spans three tissue measures; the article says so only implicitly. Said in the text to be abstract only."
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-CIR-046",
+      "claim": "The 2019 review calls that a common misconception and locates the cause in workday constraints. It points to a cohort in which short weekday sleepers who got no weekend catch-up sleep had higher mortality than those who did",
+      "source_id": "2",
+      "url": "https://doi.org/10.3390/biology8030054",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, section 3.4.3. The cohort (Akerstedt et al.) was not opened; described as the review describes it."
+    },
+    {
+      "claim_id": "C22",
+      "article_id": "VILO-CIR-046",
+      "claim": "Surveys taken during COVID-19 lockdowns, when many people worked from home, found longer weekday sleep and less social jet lag",
+      "source_id": "7",
+      "url": "https://doi.org/10.3390/nu13124543",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text of the review; the three underlying surveys were not opened."
+    },
+    {
+      "claim_id": "C23",
+      "article_id": "VILO-CIR-046",
+      "claim": "Studies commonly compare people with less than one hour, one to two hours, and more than two hours",
+      "source_id": "6",
+      "url": "https://doi.org/10.1177/0748730417713572",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "[6] uses <1 h, 1-2 h, >2 h; [3] reports 1 h and 2 h cutoffs. 'No clinical threshold' is my statement of absence: no official threshold was found in this search."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-CIR-026",
+    "VILO-CIR-017",
+    "VILO-CIR-035",
+    "VILO-SLP-010"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-CIR-026",
+      "href": "/blog/what-is-a-chronotype/",
+      "anchor": "what a chronotype is",
+      "placement": "body and Keep reading",
+      "relation": "parent concept (same cluster, Body Clock)"
+    },
+    {
+      "article_id": "VILO-CIR-017",
+      "href": "/blog/why-does-my-sleep-score-change-after-traveling/",
+      "anchor": "why your sleep score changes after traveling",
+      "placement": "body and Keep reading",
+      "relation": "sibling (travel jet lag)"
+    },
+    {
+      "article_id": "VILO-CIR-035",
+      "href": "/blog/morning-light-and-circadian-rhythm/",
+      "anchor": "how much morning light your body clock needs",
+      "placement": "body and Keep reading",
+      "relation": "sibling (shifting the clock with light)"
+    },
+    {
+      "article_id": "VILO-SLP-010",
+      "href": "/blog/how-to-build-a-consistent-sleep-schedule/",
+      "anchor": "how to build a consistent sleep schedule",
+      "placement": "body and Keep reading",
+      "relation": "related (action lab)"
+    }
+  ],
+  "parent_article_id": "VILO-CIR-026",
+  "sibling_article_ids": [
+    "VILO-CIR-017",
+    "VILO-CIR-035",
+    "VILO-CIR-007"
+  ],
+  "future_link_candidates": [
+    "VILO-SLP-069 (can-you-catch-up-on-sleep)",
+    "VILO-SLP-080 (why-do-i-sleep-worse-on-sunday-nights)",
+    "VILO-CIR-075 (why-daylight-saving-time-affects-sleep)",
+    "VILO-SLP-018 (sleep-regularity-and-health; published, not linked to stay within four links)"
+  ],
+  "faq": [
+    {
+      "question": "Is social jet lag the same as jet lag?",
+      "answer": "No. Travel jet lag is a temporary mismatch that fades as your body clock adjusts to a new time zone. Social jet lag involves no travel. It is the gap between your sleep timing on work days and free days, and it repeats every week for as long as the schedule lasts."
+    },
+    {
+      "question": "How much social jet lag is too much?",
+      "answer": "There is no clinical threshold. Studies commonly compare people with less than one hour, one to two hours, and more than two hours. Those are research categories. They are not medical cutoffs, and the associations found at two hours or more come from observational studies that cannot show cause."
+    },
+    {
+      "question": "Should I stop sleeping in on weekends?",
+      "answer": "Not if it means getting less sleep. Researchers who study social jet lag trace it to the constraints of the workday schedule, not to the weekend lie-in. One laboratory experiment did find that weekend catch-up sleep failed to prevent metabolic changes from repeated short sleep, so getting enough sleep on work nights is the better target."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessed by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure and both quotations re-checked on 2026-12-17 against source full text (six sources) or the PubMed abstract (two). Several findings are reported through reviews whose primary studies were not opened; each is attributed to the review."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "Two meta-analyses, a nationally representative US survey, a cohort analysis and two narrative reviews. Nearly all observational and cross-sectional; one small laboratory experiment read as abstract only."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Definition, formula and a worked example inside the first 100 words."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Adds effect sizes, the GRADE rating, the abstract-versus-results discrepancy check, and the originators' correction of the sleeping-in advice. No original data."
+      },
+      "geo_answer_clarity": {
+        "score": 13,
+        "max": 15,
+        "note": "Short answer, descriptive headings, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; statistical terms explained on first use."
+      }
+    },
+    "total": 86,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_notes": "No figure is left that I believe may be wrong. Used the Results and GRADE-table confidence interval (1.02 to 1.40) for the obesity odds ratio because the abstract's '1.140' is an apparent typo. The 2012 European prevalence figures are a secondary citation and are labelled as such. A per-hour obesity odds figure seen in news snippets was not used because the primary paper could not be opened.",
+    "safety_check": "pass",
+    "safety_check_notes": "No diagnosis from wearable data; associations are stated as associations; no medication or supplement advice; tells readers when to see a clinician; no Vilo product feature is mentioned; no named competitor device.",
+    "body_word_count": 1193,
+    "word_count_note": "Short answer through the practical section; excludes title, dek, FAQ and references.",
+    "reviewer_first_look": [
+      "Obesity odds ratio interval: the article uses 1.02 to 1.40 from the paper's Results; its abstract prints 1.140.",
+      "Depner 2019 (abstract only): '9% to 27% below baseline' spans whole-body, hepatic and muscle insulin sensitivity."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-01-24",
+  "content_hash": "55415f16215464377c9aa51c106ab48403799338d914738b7838794a5dad0697",
+  "versions": [],
+  "cover_image": "/images/blog/what-is-social-jet-lag.jpg"
+}

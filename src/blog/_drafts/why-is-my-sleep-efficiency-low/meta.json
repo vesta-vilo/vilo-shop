@@ -1,0 +1,404 @@
+{
+  "article_id": "VILO-SLP-041",
+  "title": "Why Is My Sleep Efficiency Low When I Slept Through the Night?",
+  "slug": "why-is-my-sleep-efficiency-low",
+  "meta_title": "Why Is My Sleep Efficiency Low When I Slept Through the Night?",
+  "meta_description": "Sleep efficiency is time asleep divided by time in bed. It can read low after an unbroken night: falling asleep, lie-ins, brief wakings and tracker error.",
+  "category": "sleep",
+  "pillar": "sleep",
+  "cluster": "Sleep Quality",
+  "format": "real-world-signal",
+  "primary_query": "Why is my sleep efficiency low when I slept through the night?",
+  "secondary_queries": [
+    "what is a good sleep efficiency",
+    "why does my sleep tracker say I was awake when I wasn't",
+    "how is sleep efficiency calculated",
+    "sleep efficiency low but I feel fine",
+    "does low sleep efficiency mean insomnia"
+  ],
+  "research_brief": "src/blog/_drafts/why-is-my-sleep-efficiency-low/brief.md",
+  "body_markdown": "src/blog/_drafts/why-is-my-sleep-efficiency-low/article.md",
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "sources": [
+    {
+      "source_id": 1,
+      "citation": "Reed DL, Sacco WP. Measuring Sleep Efficiency: What Should the Denominator Be? J Clin Sleep Med. 2016;12(2):263-266",
+      "year": 2016,
+      "url": "https://doi.org/10.5664/jcsm.5498",
+      "evidence_type": "review / methods commentary",
+      "access": "abstract verbatim (PMC4751425 via NCBI efetch, which returns only the abstract for this record); full text read only through the fetch tool's model summary"
+    },
+    {
+      "source_id": 2,
+      "citation": "Robbins R, et al. Accuracy of Three Commercial Wearable Devices for Sleep Tracking in Healthy Adults. Sensors (Basel). 2024;24(20):6532",
+      "year": 2024,
+      "url": "https://doi.org/10.3390/s24206532",
+      "evidence_type": "experimental (device validation vs PSG)",
+      "access": "full text incl. Table 4 (PMC11511193 via NCBI efetch)"
+    },
+    {
+      "source_id": 3,
+      "citation": "Ohayon M, et al. National Sleep Foundation's sleep quality recommendations: first report. Sleep Health. 2017;3(1):6-19",
+      "year": 2017,
+      "url": "https://doi.org/10.1016/j.sleh.2016.11.006",
+      "evidence_type": "expert consensus (modified Delphi)",
+      "access": "abstract only"
+    },
+    {
+      "source_id": 4,
+      "citation": "National Sleep Foundation. What is good quality sleep? National Sleep Foundation provides guidance. News release, January 23, 2017",
+      "year": 2017,
+      "url": "https://www.eurekalert.org/news-releases/532436",
+      "evidence_type": "official guidance (news release summarizing source 3)",
+      "access": "full release (EurekAlert via fetch tool; verbatim text checked in the ScienceDaily reprint of the same release)"
+    },
+    {
+      "source_id": 5,
+      "citation": "Schyvens AM, et al. A performance validation of six commercial wrist-worn wearable sleep-tracking devices for sleep stage scoring compared to polysomnography. SLEEP Advances. 2025;6(2):zpaf021",
+      "year": 2025,
+      "url": "https://doi.org/10.1093/sleepadvances/zpaf021",
+      "evidence_type": "experimental (device validation vs PSG)",
+      "access": "full text incl. Tables 4 and 5 (PMC12038347 via NCBI efetch)"
+    },
+    {
+      "source_id": 6,
+      "citation": "Winser MA, McBean AL, Montgomery-Downs HE. Minimum duration of actigraphy-defined nocturnal awakenings necessary for morning recall. Sleep Med. 2013;14(7):688-691",
+      "year": 2013,
+      "url": "https://doi.org/10.1016/j.sleep.2013.03.018",
+      "evidence_type": "observational (field study, actigraphy + self-report)",
+      "access": "abstract only"
+    },
+    {
+      "source_id": 7,
+      "citation": "Chee NIYN, et al. Multi-night validation of a sleep tracking ring in adolescents compared with a research actigraph and polysomnography. Nat Sci Sleep. 2021;13:177-190",
+      "year": 2021,
+      "url": "https://doi.org/10.2147/NSS.S286070",
+      "evidence_type": "experimental (device validation vs PSG)",
+      "access": "full text incl. Table 2 (PMC7894804 via NCBI efetch)"
+    },
+    {
+      "source_id": 8,
+      "citation": "Ohayon MM, Carskadon MA, Guilleminault C, Vitiello MV. Meta-analysis of quantitative sleep parameters from childhood to old age in healthy individuals. Sleep. 2004;27(7):1255-1273",
+      "year": 2004,
+      "url": "https://doi.org/10.1093/sleep/27.7.1255",
+      "evidence_type": "meta-analysis",
+      "access": "abstract only"
+    },
+    {
+      "source_id": 9,
+      "citation": "Khosla S, et al. Consumer Sleep Technology: An American Academy of Sleep Medicine Position Statement. J Clin Sleep Med. 2018;14(5):877-880",
+      "year": 2018,
+      "url": "https://doi.org/10.5664/jcsm.7128",
+      "evidence_type": "guideline (position statement)",
+      "access": "abstract only"
+    },
+    {
+      "source_id": 10,
+      "citation": "NHLBI. Sleep Apnea: Symptoms. Updated January 9, 2025",
+      "year": 2025,
+      "url": "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms",
+      "evidence_type": "guideline",
+      "access": "full page (through fetch tool; page is script-rendered so raw text could not be pulled)"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-SLP-041",
+      "claim": "Sleep efficiency is total sleep time divided by time in bed, multiplied by 100",
+      "source_id": 1,
+      "url": "https://doi.org/10.5664/jcsm.5498",
+      "evidence_type": "review / methods commentary",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Abstract verbatim: 'ratio of total sleep time (TST) to time in bed (TIB) (multiplied by 100 to yield a percentage)'."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-SLP-041",
+      "claim": "Time in bed, taken literally, includes reading, texting, talking with a partner and watching television, both before you try to sleep and after your final awakening, none of which the measure is meant to capture",
+      "source_id": 1,
+      "url": "https://doi.org/10.5664/jcsm.5498",
+      "evidence_type": "review / methods commentary",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Abstract verbatim: 'TIB includes non-sleep-related activity (e.g., reading, texting, conversing with a partner, watching television) both prior to initiating sleep and after the final awakening'; 'Non-sleep related activities in bed do not reflect that construct.'"
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-SLP-041",
+      "claim": "With eight hours in bed, 90% means 48 minutes awake and 85% means 72 minutes awake; fifteen minutes is about three percentage points of an eight-hour night",
+      "source_id": 1,
+      "url": "https://doi.org/10.5664/jcsm.5498",
+      "evidence_type": "review / methods commentary",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Writers' arithmetic on the definition (480 min x 0.10 = 48; x 0.15 = 72; 15/480 = 3.1%). The second figure is labelled 'by our arithmetic' in the text. No source figure."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-SLP-041",
+      "claim": "One validation study divided sleep by the whole recording from lights out to lights on; another divided by the sleep period",
+      "source_id": 2,
+      "url": "https://doi.org/10.3390/s24206532",
+      "evidence_type": "experimental (device validation vs PSG)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Robbins verbatim: 'Sleep efficiency was calculated as the proportion of the recording (from lights out to lights on) spent in any stage of sleep.' Schyvens (source 5) verbatim: 'Sleep efficiency (SE) was calculated by dividing the TST by the SPT.'"
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-SLP-041",
+      "claim": "In a lab study of 35 adults aged 20 to 50, screened to exclude sleep disorders (funded by a ring maker), it took 13 to 15 minutes on average to fall asleep on PSG",
+      "source_id": 2,
+      "url": "https://doi.org/10.3390/s24206532",
+      "evidence_type": "experimental (device validation vs PSG)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Verbatim: 'Thirty-five participants (aged 20-50 years) without a sleep disorder'; Table 4 PSG sleep latency 13 (22), 13 (22), 15 (23) min for the three device-matched subsets (n=35/33/29); 'This research was funded by Oura Ring Inc.' Large SDs: latency varied widely between people."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-SLP-041",
+      "claim": "Healthy adults spent an average of 32 to 38 minutes awake after first falling asleep, and 46 to 50 minutes awake across the eight hours in bed; PSG sleep efficiency averaged 90%; authors say the lab setting probably does not generalize to home",
+      "source_id": 2,
+      "url": "https://doi.org/10.3390/s24206532",
+      "evidence_type": "experimental (device validation vs PSG)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Table 4 PSG columns: WASO 38 (37), 36 (35), 32 (33) min; Wake 50 (41), 49 (40), 46 (40) min; Sleep Efficiency 90% (9%), 90% (8%), 90% (8%). The three values are the same PSG nights restricted to each device's subset. 8 h scheduled sleep episode. Verbatim: 'the controlled laboratory setting is probably not generalizable to sleep in the home environment'."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-SLP-041",
+      "claim": "The National Sleep Foundation panel reviewed 277 studies and agreed that sleep efficiency, time to fall asleep, the number of awakenings longer than five minutes and time awake after falling asleep are appropriate indicators of sleep quality",
+      "source_id": 3,
+      "url": "https://doi.org/10.1016/j.sleh.2016.11.006",
+      "evidence_type": "expert consensus (modified Delphi)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Abstract verbatim: 'A systematic literature review identified 277 studies'; 'sleep latency, number of awakenings >5minutes, wake after sleep onset, and sleep efficiency ... appropriate indicators of good sleep quality across the life-span'. Abstract only; age-specific thresholds in the full report were not read."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-SLP-041",
+      "claim": "Good quality sleep: asleep for at least 85% of the time in bed, falling asleep in 30 minutes or less, waking no more than once a night, awake for 20 minutes or less after first falling asleep",
+      "source_id": 4,
+      "url": "https://www.eurekalert.org/news-releases/532436",
+      "evidence_type": "official guidance (news release summarizing source 3)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Release verbatim: 'Sleeping more time while in bed (at least 85 percent of the total time)'; 'Falling asleep in 30 minutes or less'; 'Waking up no more than once per night'; 'Being awake for 20 minutes or less after initially falling asleep'. Figures are attributed in the text to the Foundation's summary, because the full report (source 3) could not be opened. A reviewer with journal access should check them against the report's tables, which give thresholds by age group."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-SLP-041",
+      "claim": "Quiet wakefulness and sleep look alike to a motion sensor, so wake is hard for a device to detect",
+      "source_id": 5,
+      "url": "https://doi.org/10.1093/sleepadvances/zpaf021",
+      "evidence_type": "experimental (device validation vs PSG)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Verbatim: 'The detection of wake within sleep is difficult due to the similarity in movement between restful wake and sleep.'"
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-SLP-041",
+      "claim": "In six wrist devices in 62 adults, some with suspected sleep apnea, every device undercounted time awake after falling asleep by about 12 to 48 minutes on average and overestimated sleep efficiency by 2 to 10 percentage points",
+      "source_id": 5,
+      "url": "https://doi.org/10.1093/sleepadvances/zpaf021",
+      "evidence_type": "experimental (device validation vs PSG)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Verbatim: 'Sixty-two adults'; 'both patients with suspected sleep apnea as well as healthy participants'; 'all the wearable devices significantly underestimated WASO by 12.38-47.94 minutes'; 'significantly overestimated SE by 2.20% ... to 10.19%'. Table 4 and 5 biases match. n per device 20 to 41. The sibling article VILO-WEA-008 quotes 12 to 40 minutes, which is this paper's total wake (W) figure (-11.76 to -39.57), not WASO; both are correct."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-SLP-041",
+      "claim": "For one device, the limits of agreement ran from about 16 points below the lab value to 22 above",
+      "source_id": 5,
+      "url": "https://doi.org/10.1093/sleepadvances/zpaf021",
+      "evidence_type": "experimental (device validation vs PSG)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Table 5, Fitbit Charge 5: upper LoA 22.42, lower LoA -15.64. Paper defines LoA as 2 SDs from the bias. Device is not named in the article."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-SLP-041",
+      "claim": "A home study of 39 healthy adults: the average waking had to last 259 seconds to be recalled, range 30 seconds to 10 minutes; actigraphy, preliminary",
+      "source_id": 6,
+      "url": "https://doi.org/10.1016/j.sleep.2013.03.018",
+      "evidence_type": "observational (field study, actigraphy + self-report)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Abstract verbatim: '39 healthy adults'; 'Recall thresholds ranged from 30 to 600 s with a mean of 259 s (4 min 19 s)'; 'Our preliminary study'. Abstract only, stated in the text."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-SLP-041",
+      "claim": "In 53 healthy adolescents, a sleep ring overestimated time awake after falling asleep by 31 to 46 minutes on average and underestimated total sleep by 33 to 47 minutes",
+      "source_id": 7,
+      "url": "https://doi.org/10.2147/NSS.S286070",
+      "evidence_type": "experimental (device validation vs PSG)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Verbatim: 'Fifty-three adolescents (28 females; aged 15-19 years)'; 'underestimated TST by an average of 32.8 to 47.3 minutes ... and overestimated WASO by an average of 30.7 to 46.3 minutes across the different TIB conditions'. Same WASO figure as VILO-SLP-002. Second-generation ring; text says 'one ring model in teenagers'."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-SLP-041",
+      "claim": "A meta-analysis of 65 studies covering 3,577 healthy people found that sleep efficiency declines with age in adults, and it was the only measure that kept declining significantly after 60",
+      "source_id": 8,
+      "url": "https://doi.org/10.1093/sleep/27.7.1255",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Abstract verbatim: '65 studies representing 3,577 subjects'; 'In adults, total sleep time, sleep efficiency ... all significantly decreased with age'; 'only sleep efficiency continued to significantly decrease after 60 years of age'. Abstract only; no effect size."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-SLP-041",
+      "claim": "Consumer sleep technology cannot be used to diagnose or treat sleep disorders, though it can support a conversation with a clinician",
+      "source_id": 9,
+      "url": "https://doi.org/10.5664/jcsm.7128",
+      "evidence_type": "guideline (position statement)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Abstract verbatim: 'CSTs cannot be utilized for the diagnosis and/or treatment of sleep disorders at this time. However, CSTs may be utilized to enhance the patient-clinician interaction'. Abstract only. Statement dates from 2018."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-SLP-041",
+      "claim": "Loud snoring, gasping, pauses in breathing and daytime sleepiness are listed symptoms of sleep apnea, and you may not know you have them until someone tells you",
+      "source_id": 10,
+      "url": "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Quotes returned by the fetch tool: 'Breathing that starts and stops', 'Frequent loud snoring', 'Gasping for air', 'Daytime sleepiness and tiredness'; 'You may not know you have these symptoms until someone tells you.' Raw page text could not be pulled (script-rendered), so a human should recheck the wording."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-WEA-008",
+    "VILO-SLP-002",
+    "VILO-SLP-009"
+  ],
+  "parent_article": null,
+  "sibling_article_ids": [
+    "VILO-SLP-002",
+    "VILO-SLP-009",
+    "VILO-SLP-010",
+    "VILO-SLP-036"
+  ],
+  "internal_links": [
+    {
+      "slug": "how-accurate-are-wearable-sleep-stages",
+      "anchor": "how accurate wearable sleep stages are",
+      "placement": "body, keep reading"
+    },
+    {
+      "slug": "why-do-i-wake-up-at-3am",
+      "anchor": "why you wake up at 3 AM",
+      "placement": "body, keep reading"
+    },
+    {
+      "slug": "why-am-i-tired-after-9-hours-of-sleep",
+      "anchor": "why you can feel tired after nine hours of sleep",
+      "placement": "body, keep reading"
+    }
+  ],
+  "internal_links_note": "All three targets are PUBLISHED in registry.json on 2026-12-17.",
+  "faq": [
+    {
+      "question": "What is a good sleep efficiency?",
+      "answer": "A National Sleep Foundation expert panel lists being asleep for at least 85% of the time in bed as an indicator of good sleep quality. In one lab study, healthy adults aged 20 to 50 averaged about 90% on polysomnography. Efficiency declines with age, and wearable readings carry their own error."
+    },
+    {
+      "question": "Can a tracker show awake time when I did not wake up?",
+      "answer": "Yes, in two ways. You may have woken briefly and not remembered it: in one home study the average waking had to last about four minutes to be recalled. Or the device may be wrong: in one study a sleep ring overestimated time awake by 31 to 46 minutes on average, while six wrist devices in another study undercounted it."
+    },
+    {
+      "question": "Does low sleep efficiency mean I have insomnia?",
+      "answer": "Not by itself. Time spent falling asleep, time in bed awake by choice and device error all lower the number. Consumer sleep technology cannot be used to diagnose sleep disorders. If you regularly struggle to fall or stay asleep and your days are affected, talk to a clinician."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessed by the writing agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure matched to source text or tables in the QA pass. Three arithmetic statements are the writers' own and are plain or labelled. The 85% / 30 min / once / 20 min markers come from the Foundation's news release, not the report's tables."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "One meta-analysis, one consensus report, one position statement, three PSG validation studies. Four of ten sources read as abstract only; source 1 verbatim only for the abstract. The recall-threshold study is small, actigraphy-based and preliminary. One validation study is manufacturer-funded (disclosed in the text)."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers the exact mismatch (unbroken night, low number), then what counts as low, then what to check."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "The two competing pages opened give no PSG validation data for wake or efficiency and do not cover unremembered wakings; one mentions definition differences briefly. The denominator argument, the lab baseline of about 90% in healthy adults and the two-direction device error are the added value."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Answer inside the first 100 words; three self-contained FAQ answers; descriptive headings."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; PSG and limits of agreement defined on first use."
+      }
+    },
+    "total": 87,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "evidence_check_notes": "QA pass 2026-12-17. Sources 2, 5 and 7 checked against the raw PMC XML text and tables (NCBI efetch), not a model summary. Sources 1, 3, 6, 8 and 9 checked against the raw PubMed/PMC abstract text. Source 4 checked verbatim in the ScienceDaily reprint of the release. Source 10 and the body of source 1 were read only through the fetch tool's model summary. No figure from the body of source 1 is used. No forum material is used as evidence. A sleep-restriction threshold seen only in the model summary of source 1 was left out because it could not be verified.",
+    "safety_check_notes": "No diagnosis from wearable data; device errors stated in both directions; no medication, supplement or therapy instructions; sleep apnea symptoms and persistent sleep problems referred to a clinician; no Vilo product claims and no product mention; competitor devices are not named in the article.",
+    "word_count": 1086,
+    "word_count_scope": "article body from the opening scenario to the end of 'What to observe for two weeks', including headings and citation markers; excludes title, dek, FAQ and references",
+    "known_gaps": [
+      "reddit.com blocked the fetch tool; the former Fitbit community thread now redirects; community context is one Garmin forum thread plus search snippets",
+      "Full text of the National Sleep Foundation report (source 3) not accessible; age-specific thresholds not read",
+      "Sources 3, 6, 8, 9 abstract only; source 1 abstract verbatim, body via summary",
+      "No study was found that measures how consumer apps define the time-in-bed window, so the article only advises readers to check their own app"
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "content_hash": "6277d341b6a6a8a588df03bb23063883fa02fcfdc0b03c772166730b02deaa8b",
+  "versions": [],
+  "cover_image": "/images/blog/why-is-my-sleep-efficiency-low.jpg",
+  "scheduled_for": "2027-01-17"
+}

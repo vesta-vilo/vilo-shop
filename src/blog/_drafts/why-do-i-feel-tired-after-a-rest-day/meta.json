@@ -1,0 +1,508 @@
+{
+  "article_id": "VILO-REC-042",
+  "title": "Why Do I Feel More Tired After a Rest Day?",
+  "slug": "why-do-i-feel-tired-after-a-rest-day",
+  "meta_title": "Why Do I Feel More Tired After a Rest Day?",
+  "meta_description": "Feeling more tired on a rest day can reflect delayed fatigue from earlier training, the missing energy lift from exercise, or a changed routine. What research shows.",
+  "category": "recovery",
+  "pillar": "recovery",
+  "cluster": "Training Recovery",
+  "format": "real-world-signal",
+  "primary_query": "Why Do I Feel More Tired After a Rest Day?",
+  "secondary_queries": [
+    "why am I more tired on rest days",
+    "feel worse after a rest day",
+    "exhausted on rest day after workout",
+    "sluggish after a day off from training",
+    "is it normal to be tired on rest days",
+    "tired on rest day overtraining"
+  ],
+  "research_brief": "src/blog/_drafts/why-do-i-feel-tired-after-a-rest-day/brief.md",
+  "body_markdown": "src/blog/_drafts/why-do-i-feel-tired-after-a-rest-day/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "title": "Monitoring the athlete training response: subjective self-reported measures trump commonly used objective measures: a systematic review",
+      "authors": "Saw AE, Main LC, Gastin PB",
+      "year": 2016,
+      "journal": "British Journal of Sports Medicine",
+      "citation": "2016;50(5):281-291",
+      "doi": "10.1136/bjsports-2015-094758",
+      "url": "https://doi.org/10.1136/bjsports-2015-094758",
+      "read_at": "NCBI E-utilities efetch (PubMed 26423706 abstract; PMC4789708 full-text XML)",
+      "evidence_type": "systematic review",
+      "sample_size": "56 studies of athletes",
+      "access": "full text"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "title": "Acute and Residual Soccer Match-Related Fatigue: A Systematic Review and Meta-analysis",
+      "authors": "Silva JR, Rumpf MC, Hertzog M, Castagna C, Farooq A, Girard O, Hader K",
+      "year": 2018,
+      "journal": "Sports Medicine",
+      "citation": "2018;48(3):539-583",
+      "doi": "10.1007/s40279-017-0798-8",
+      "url": "https://doi.org/10.1007/s40279-017-0798-8",
+      "read_at": "NCBI E-utilities efetch (PubMed 29098658 abstract)",
+      "evidence_type": "systematic review with meta-analysis",
+      "sample_size": "77 studies, n = 1,105 soccer players",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "title": "The effect of a single bout of exercise on energy and fatigue states: a systematic review and meta-analysis",
+      "authors": "Loy BD, O'Connor PJ, Dishman RK",
+      "year": 2013,
+      "journal": "Fatigue: Biomedicine, Health & Behavior",
+      "citation": "2013;1(4):223-242",
+      "doi": "10.1080/21641846.2013.843266",
+      "url": "https://doi.org/10.1080/21641846.2013.843266",
+      "read_at": "Publisher abstract as indexed by OpenAlex API (tandfonline.com returned HTTP 403; journal not in PubMed); bibliographic data from Crossref API",
+      "evidence_type": "systematic review with meta-analysis",
+      "sample_size": "16 studies, 678 participants",
+      "access": "abstract only (via OpenAlex copy of the publisher abstract)"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "title": "The Acute Relationships Between Affect, Physical Feeling States, and Physical Activity in Daily Life: A Review of Current Evidence",
+      "authors": "Liao Y, Shonkoff ET, Dunton GF",
+      "year": 2015,
+      "journal": "Frontiers in Psychology",
+      "citation": "2015;6:1975",
+      "doi": "10.3389/fpsyg.2015.01975",
+      "url": "https://doi.org/10.3389/fpsyg.2015.01975",
+      "read_at": "NCBI E-utilities efetch (PMC4688389 full-text XML); abstract via Europe PMC",
+      "evidence_type": "systematic review (free-living studies, non-clinical populations)",
+      "sample_size": "14 studies; 7 tested physical feeling states after activity",
+      "access": "full text"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "title": "Depressive mood symptoms and fatigue after exercise withdrawal: the potential role of decreased fitness",
+      "authors": "Berlin AA, Kop WJ, Deuster PA",
+      "year": 2006,
+      "journal": "Psychosomatic Medicine",
+      "citation": "2006;68:224-230",
+      "doi": "10.1097/01.psy.0000204628.73273.23",
+      "url": "https://doi.org/10.1097/01.psy.0000204628.73273.23",
+      "read_at": "Europe PMC REST API (PubMed 16554387 abstract)",
+      "evidence_type": "RCT",
+      "sample_size": "40 regular exercisers (20 withdrawal, 20 continued)",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "title": "Acute effects of breaking up prolonged sitting on fatigue and cognition: a pilot study",
+      "authors": "Wennberg P, Boraxbekk CJ, Wheeler M, Howard B, Dempsey PC, Lambert G, Eikelis N, Larsen R, Sethi P, Occleston J, Hernestål-Boman J, Ellis KA, Owen N, Dunstan DW",
+      "year": 2016,
+      "journal": "BMJ Open",
+      "citation": "2016;6(2):e009630",
+      "doi": "10.1136/bmjopen-2015-009630",
+      "url": "https://doi.org/10.1136/bmjopen-2015-009630",
+      "read_at": "NCBI E-utilities efetch (PubMed 26920441 abstract; PMC4769400 full-text XML)",
+      "evidence_type": "randomised crossover trial (pilot)",
+      "sample_size": "19 overweight/obese adults aged 45-75 (10 men, 9 women)",
+      "access": "full text"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "title": "Sleep inertia: current insights",
+      "authors": "Hilditch CJ, McHill AW",
+      "year": 2019,
+      "journal": "Nature and Science of Sleep",
+      "citation": "2019;11:155-165",
+      "doi": "10.2147/NSS.S188911",
+      "url": "https://doi.org/10.2147/NSS.S188911",
+      "read_at": "NCBI E-utilities efetch (PMC6710480 full-text XML); abstract via Europe PMC",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "full text"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "title": "Postexercise muscle glycogen resynthesis in humans",
+      "authors": "Burke LM, van Loon LJC, Hawley JA",
+      "year": 2017,
+      "journal": "Journal of Applied Physiology",
+      "citation": "2017;122(5):1055-1067",
+      "doi": "10.1152/japplphysiol.00860.2016",
+      "url": "https://doi.org/10.1152/japplphysiol.00860.2016",
+      "read_at": "NCBI E-utilities efetch (PubMed 27789774 abstract)",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "title": "Reply 26 in \"Are there any benefits to short Z2 workouts?\"",
+      "authors": "TrainerRoad Forum user",
+      "year": 2019,
+      "journal": null,
+      "citation": "Forum post dated February 7, 2019",
+      "doi": null,
+      "url": "https://www.trainerroad.com/forum/t/are-there-any-benefits-to-short-z2-workouts/11238/26",
+      "read_at": "trainerroad.com (Discourse JSON of the post)",
+      "evidence_type": "community anecdote",
+      "sample_size": null,
+      "access": "full post; anecdote only"
+    },
+    {
+      "source_id": "S10",
+      "ref_number": 10,
+      "title": "Fatigue (MedlinePlus Medical Encyclopedia)",
+      "authors": "US National Library of Medicine / A.D.A.M.",
+      "year": 2025,
+      "journal": null,
+      "citation": "Review date May 19, 2025; accessed 2026-12-17",
+      "doi": null,
+      "url": "https://medlineplus.gov/ency/article/003088.htm",
+      "read_at": "medlineplus.gov page text (direct download)",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "full page"
+    },
+    {
+      "source_id": "S11",
+      "ref_number": 11,
+      "title": "Prevention, diagnosis, and treatment of the overtraining syndrome: joint consensus statement of the European College of Sport Science and the American College of Sports Medicine",
+      "authors": "Meeusen R, Duclos M, Foster C, Fry A, Gleeson M, Nieman D, Raglin J, Rietjens G, Steinacker J, Urhausen A",
+      "year": 2013,
+      "journal": "Medicine & Science in Sports & Exercise",
+      "citation": "2013;45(1):186-205",
+      "doi": "10.1249/MSS.0b013e318279a10a",
+      "url": "https://doi.org/10.1249/MSS.0b013e318279a10a",
+      "read_at": "NCBI E-utilities efetch (PubMed 23247672 abstract)",
+      "evidence_type": "guideline (consensus statement)",
+      "sample_size": null,
+      "access": "abstract only"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-REC-042",
+      "claim": "in a review of 56 athlete studies, self-reported well-being improved when training load dropped / Subjective well-being typically got worse when training load rose sharply and improved when it fell",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1136/bjsports-2015-094758",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Abstract and full text read: \"Fifty-six original studies\"; \"Subjective well-being was typically impaired with an acute increase in training load, and also with chronic training, while an acute decrease in training load improved subjective well-being.\" Population is athletes; the studies cover periods of reduced load, not single rest days (stated in the article)."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-REC-042",
+      "claim": "subjective and objective measures generally did not correlate, and the self-reported ones tracked training load more sensitively in 22 of 54 studies",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1136/bjsports-2015-094758",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Full text: \"Subjective and objective measures of athlete well-being generally did not correlate\"; \"subjective measures were more sensitive and consistent than objective measures in 22 of the 54 studies\". Same figure as used in VILO-REC-020."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-REC-042",
+      "claim": "A meta-analysis of 77 studies in 1,105 soccer players found that well-being, muscle soreness and physical performance were still impaired 72 hours after a match, and concluded that 72 hours is not long enough to recover fully",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1007/s40279-017-0798-8",
+      "evidence_type": "systematic review with meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Abstract only: \"77 eligible studies (n = 1105)\"; \"physical performance (2-4%, ES = 0.3-0.5), creatine kinase ..., well-being (ES = 0.2-0.4) and delayed onset muscle soreness (DOMS, ES = 0.6-1.3) remained substantially impaired at G + 72 h\"; \"a period of 72 h post-match play is not long enough to completely restore homeostatic balance\". Studies include match simulations as well as real matches. The statement that a match is a heavier load than most gym sessions is the drafting agent's comment, not from the source."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-REC-042",
+      "claim": "A meta-analysis of 16 studies with 678 participants found that a single bout of exercise, usually 21 to 40 minutes at moderate intensity, raised feelings of energy (average effect size 0.47). The average effect on feelings of fatigue was close to zero",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1080/21641846.2013.843266",
+      "evidence_type": "systematic review with meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Abstract only, read as indexed by OpenAlex (publisher page blocked): \"16 studies involving 678 participants\"; \"Most studies involved 21-40 minutes of moderate-intensity aerobic-type exercise\"; energy Δ = 0.47 (95% CI 0.39, 0.56); fatigue Δ = 0.03 (95% CI -0.08, 0.13). A reviewer with journal access should confirm against the publisher's version. Abstract notes the studies were mostly in students."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-REC-042",
+      "claim": "five of the seven that measured it reported higher feelings of energy in the hours after physical activity",
+      "source_id": "S4",
+      "url": "https://doi.org/10.3389/fpsyg.2015.01975",
+      "evidence_type": "systematic review (free-living studies, non-clinical populations)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Full text: \"Seven studies also tested effects of physical activity on subsequent physical feeling states\"; \"Five studies found a significant positive association between physical activity and subsequent feeling of energy ..., one did not find a significant association ..., and one did not report the significance test result\". One of the five was in children. Review calls this \"some evidence\"."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-REC-042",
+      "claim": "a day without a workout is a day without that lift",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1080/21641846.2013.843266",
+      "evidence_type": "systematic review with meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Drafting agent's inference from S3 and S4; labelled as inference in the text. No study of single rest days found."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-REC-042",
+      "claim": "In a randomized trial, 40 adults who exercised at least three times a week either kept going or stopped for two weeks. Fatigue appeared in the group that stopped after one week",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1097/01.psy.0000204628.73273.23",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Abstract only: \"Forty participants ... who exercised regularly (>= 30 minutes aerobic exercise >= 3 times/week) were randomized to aerobic exercise withdrawal (n = 20) or to continue regular exercise (n = 20) for 2 weeks\"; \"Fatigue and somatic depressive symptoms emerged after 1 week of exercise withdrawal (p = .05)\". The p value is borderline; the article does not give an effect size. Journal issue number not verified and omitted."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-REC-042",
+      "claim": "19 overweight or obese adults aged 45 to 75 spent a seven-hour lab day seated on two occasions. When the last five hours were broken up with three minutes of light walking every 30 minutes, their self-rated fatigue was lower at four and seven hours than when they sat without a break",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1136/bmjopen-2015-009630",
+      "evidence_type": "randomised crossover trial (pilot)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Abstract and full text: \"19 overweight/obese adults (45-75 years)\"; initial 2 h seated, then 5 h per condition; \"3 min bouts of light-intensity walking every 30 min\"; fatigue lower at 4 h (-13.32, 95% CI -23.48 to -3.16) and 7 h (-10.73, 95% CI -20.89 to -0.58). Table 2 fatigue scores at 4 h: active 34.3, sedentary 47.1. Authors describe a small exploratory pilot."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-REC-042",
+      "claim": "it usually clears within 30 minutes, although full recovery can take at least an hour, and that it is worse after prior sleep loss",
+      "source_id": "S7",
+      "url": "https://doi.org/10.2147/NSS.S188911",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Full text: \"a return to these levels within 30 mins of awakening\"; \"full recovery does not appear to be complete until at least an hour after awakening\"; \"Sleep inertia is worse under conditions of prior sleep loss.\" Consistent with VILO-SLP-009. \"A rough first hour is expected\" after catch-up sleep is the agent's reading of these statements."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-REC-042",
+      "claim": "a later phase, from 4 to 24 hours, in which total carbohydrate intake matters more than its timing or form",
+      "source_id": "S8",
+      "url": "https://doi.org/10.1152/japplphysiol.00860.2016",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Abstract only: \"During the later phase of recovery (4-24 h), CHO intake should meet the anticipated fuel needs of the training/competition, with the type, form, and pattern of intake being less important than total intake.\" The following sentence in the article (eating much less could slow refuelling) is labelled as the agent's inference; the review did not study feelings of tiredness."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-REC-042",
+      "claim": "One cyclist wrote on a training forum that they often feel sluggish after a full rest day and better after an easy ride",
+      "source_id": "S9",
+      "url": "https://www.trainerroad.com/forum/t/are-there-any-benefits-to-short-z2-workouts/11238/26",
+      "evidence_type": "community anecdote",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Post read in full: the user writes that an easy ride on a rest day leaves them feeling better on the next real riding day and that they can often feel sluggish after a \"proper\" rest day. Paraphrased, not quoted. Anecdote only; labelled as such."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-REC-042",
+      "claim": "fatigue that is not relieved by enough sleep, good nutrition or a low-stress environment should be evaluated by a health care provider",
+      "source_id": "S10",
+      "url": "https://medlineplus.gov/ency/article/003088.htm",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Page text: \"When fatigue is not relieved by enough sleep, good nutrition, or a low-stress environment, it should be evaluated by your health care provider.\" Review date on page: 5/19/2025."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-REC-042",
+      "claim": "A sports medicine consensus statement describes that as a diagnosis made only after disease, infection, underfueling and other causes have been ruled out / lists fatigue, performance decline and mood disturbance as symptoms of overtraining syndrome",
+      "source_id": "S11",
+      "url": "https://doi.org/10.1249/MSS.0b013e318279a10a",
+      "evidence_type": "guideline (consensus statement)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Abstract only: \"exclusion diagnosis\"; \"symptoms of OTS, such as fatigue, performance decline, and mood disturbances\"; \"exclusion of organic diseases or infections and factors such as dietary caloric restriction (negative energy balance) and insufficient carbohydrate and/or protein intake, iron deficiency ...\"; \"excessive overload plus inadequate recovery\". \"Underfueling\" paraphrases the caloric restriction wording. \"Persist for weeks\" in the FAQ is the agent's practical wording, not a threshold from the source."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-REC-020",
+    "VILO-REC-029",
+    "VILO-HRV-012",
+    "VILO-SLP-009",
+    "VILO-REC-040",
+    "VILO-REC-021"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-REC-020",
+      "slug": "what-to-track-to-understand-recovery",
+      "url": "/blog/what-to-track-to-understand-recovery/",
+      "anchor": "a daily self-rating belongs next to the sensor data",
+      "placement": "body and keep-reading",
+      "relation": "sibling (recovery)"
+    },
+    {
+      "article_id": "VILO-REC-029",
+      "slug": "why-am-i-still-sore-days-after-a-workout",
+      "url": "/blog/why-am-i-still-sore-days-after-a-workout/",
+      "anchor": "why soreness can peak on day two or three",
+      "placement": "body and keep-reading",
+      "relation": "sibling (recovery, Training Recovery); scheduled 2026-12-30"
+    },
+    {
+      "article_id": "VILO-HRV-012",
+      "slug": "why-does-my-hrv-drop-after-a-rest-day",
+      "url": "/blog/why-does-my-hrv-drop-after-a-rest-day/",
+      "anchor": "why HRV can drop after a rest day",
+      "placement": "body and keep-reading",
+      "relation": "counterpart (the sensor side of the same rest-day question)"
+    },
+    {
+      "article_id": "VILO-SLP-009",
+      "slug": "why-am-i-tired-after-9-hours-of-sleep",
+      "url": "/blog/why-am-i-tired-after-9-hours-of-sleep/",
+      "anchor": "why you can feel tired after nine hours of sleep",
+      "placement": "body and keep-reading",
+      "relation": "related (sleep inertia, catch-up sleep)"
+    }
+  ],
+  "internal_links_note": "Checked against registry.json on 2026-12-17: VILO-REC-020, VILO-HRV-012 and VILO-SLP-009 are PUBLISHED; VILO-REC-029 is SCHEDULED for 2026-12-30, before this article's 2027-01-18. Later articles that would fit once live and are not linked: VILO-REC-048 (train with a low recovery score), VILO-REC-053 (overtraining early signs), VILO-REC-072 (rest days per week), VILO-REC-081 (active recovery), VILO-REC-089 (score high, feel exhausted).",
+  "knowledge_graph": {
+    "parent": null,
+    "role": "Long-tail question in the recovery pillar, Training Recovery cluster; the felt-experience counterpart of VILO-HRV-012 (HRV drops after a rest day)",
+    "siblings": [
+      "VILO-REC-020",
+      "VILO-REC-029",
+      "VILO-REC-040",
+      "VILO-HRV-012",
+      "VILO-REC-003"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Is it normal to feel tired on a rest day?",
+      "answer": "It has plausible explanations: fatigue from a hard match was still measurable 72 hours later in a meta-analysis of soccer players, and a day off often changes sleep, food and movement. On average, though, well-being improves when training load falls. Tiredness that does not lift with enough sleep and food should be evaluated by a health care provider."
+    },
+    {
+      "question": "Should I do light exercise on a rest day instead of nothing?",
+      "answer": "There is no trial of this for rest-day tiredness. A single bout of mostly moderate exercise raises feelings of energy on average, and in one small study short walking breaks lowered fatigue during a day of sitting. An easy walk is reasonable to try. If you are run down from heavy training, more rest may be what you need."
+    },
+    {
+      "question": "Does feeling tired on a rest day mean I am overtraining?",
+      "answer": "Not by itself. A day or two of tiredness after hard training is expected. A consensus statement lists fatigue, performance decline and mood disturbance as symptoms of overtraining syndrome, and describes it as a diagnosis of exclusion. If tiredness and poor performance persist for weeks despite rest, see a clinician."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessment by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 21,
+        "max": 25,
+        "note": "Every figure checked against the source's own abstract or full text. No study tests a single rest day, so the article's explanations are indirect; this is stated in the short answer and three inferences are labelled in the text."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "Two meta-analyses, two systematic reviews, one RCT, one crossover pilot, one consensus statement, two narrative reviews. Populations differ from the reader (athletes, soccer players, students, overweight older adults). Five of nine scientific sources read as abstract only; one of those via an index copy of the abstract."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Three explanations and the when-to-see-a-clinician line are inside the first 100 words."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Competing pages seen in search (Stylist, Well+Good, Runner's World ZA) give trainer opinion without studies; this article says no direct study exists, states that the average effect of lower load is to feel better, and ties each explanation to a named study with its limits."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Answer box, descriptive headings, three self-contained FAQ answers, terms defined on first use."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; the sitting-study paragraph is dense."
+      }
+    },
+    "total": 86,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "All 11 sources opened on 2026-12-17 (4 full text, 1 full official page, 1 full forum post, 5 abstract only). Figures matched to the wording of the downloaded abstract, XML or page text, not to search-tool summaries. Inferences are labelled in the article.",
+    "safety_check": "pass",
+    "safety_check_note": "No diagnosis from wearable data; says tiredness is not measured by a sensor; when to see a health care provider quoted from MedlinePlus; overtraining syndrome described as a diagnosis of exclusion for a clinician; no medication, supplement or carbohydrate dose advice; observational and indirect evidence described as such; Vilo product not mentioned; no device brands named.",
+    "body_word_count": 1057,
+    "known_gaps": [
+      "No study found that measures how people feel on a single rest day compared with training days; all explanations are indirect.",
+      "reddit.com could not be fetched (tried once); a TrainerRoad forum post is the community source, and it is one sentence from one user.",
+      "Loy 2013 (S3): publisher page returned 403 and the journal is not in PubMed; abstract read from the OpenAlex index copy.",
+      "Silva 2018, Berlin 2006, Burke 2017 and Meeusen 2013 read as abstracts only.",
+      "Caffeine timing, alcohol and menstrual-cycle effects on rest-day tiredness were not researched and are not covered.",
+      "Search volume and ranking difficulty were not measured."
+    ],
+    "reviewer_first_look": [
+      "Loy 2013 figures (16 studies, 678 participants, energy effect size 0.47, fatigue 0.03) against the publisher's abstract or full text.",
+      "Whether the Silva 2018 soccer-match finding (impairment at 72 h) is a fair basis for the 'delayed fatigue' explanation for recreational training."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "scheduled_for": "2027-01-18",
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "content_hash": "829c47b4fd71d9055a8df9a933311e35055b89cdf585ac2ffb22c25ddeefd48d",
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-17",
+      "reason": "Initial draft by drafting agent",
+      "sources_added": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
+      ],
+      "sources_removed": [],
+      "reviewer": null,
+      "approval_status": "DRAFT_READY"
+    }
+  ]
+}

@@ -1,0 +1,517 @@
+{
+  "article_id": "VILO-REC-048",
+  "title": "Should You Work Out When Your Recovery Score Is Low?",
+  "slug": "should-you-train-with-a-low-recovery-score",
+  "meta_title": "Should You Work Out With a Low Recovery Score?",
+  "meta_description": "Usually yes, but make it an easy session. What HRV-guided training trials found, why a recovery score is weaker evidence, and when to rest instead.",
+  "category": "recovery",
+  "pillar": "recovery",
+  "cluster": "Recovery Scores",
+  "format": "action-lab",
+  "primary_query": "Should You Work Out When Your Recovery Score Is Low?",
+  "secondary_queries": [
+    "should I train with a low recovery score",
+    "low readiness score work out or rest",
+    "should I skip my workout if my HRV is low",
+    "HRV-guided training does it work",
+    "is it bad to work out after a bad night's sleep",
+    "train hard when recovery is green"
+  ],
+  "research_brief": "src/blog/_drafts/should-you-train-with-a-low-recovery-score/brief.md",
+  "body_markdown": "src/blog/_drafts/should-you-train-with-a-low-recovery-score/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "title": "Heart Rate Variability-Guided Training for Enhancing Cardiac-Vagal Modulation, Aerobic Fitness, and Endurance Performance: A Methodological Systematic Review with Meta-Analysis",
+      "authors": "Manresa-Rocamora A, Sarabia JM, Javaloyes A, Flatt AA, Moya-Ramon M",
+      "year": 2021,
+      "journal": "International Journal of Environmental Research and Public Health",
+      "citation": "2021;18(19):10299",
+      "doi": "10.3390/ijerph181910299",
+      "url": "https://doi.org/10.3390/ijerph181910299",
+      "read_at": "PMC8507742 full-text XML via NCBI E-utilities (efetch db=pmc)",
+      "evidence_type": "meta-analysis",
+      "sample_size": "8 studies, 199 participants",
+      "access": "full text"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "title": "Should You Work Out When You're Sick?",
+      "authors": "Cleveland Clinic (quotes sports medicine physician Heather Rainey, MD)",
+      "year": 2026,
+      "journal": "Cleveland Clinic Health Essentials (hospital health information page)",
+      "citation": "July 8, 2026",
+      "doi": null,
+      "url": "https://health.clevelandclinic.org/should-i-still-work-out-if-im-sick-or-skip-it",
+      "read_at": "same URL",
+      "evidence_type": "official health information (hospital patient-education page, not a guideline)",
+      "sample_size": null,
+      "access": "full page"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "title": "Endurance training guided individually by daily heart rate variability measurements",
+      "authors": "Kiviniemi AM, Hautala AJ, Kinnunen H, Tulppo MP",
+      "year": 2007,
+      "journal": "European Journal of Applied Physiology",
+      "citation": "2007;101(6):743-751",
+      "doi": "10.1007/s00421-007-0552-2",
+      "url": "https://doi.org/10.1007/s00421-007-0552-2",
+      "read_at": "PubMed record PMID 17849143 (NCBI E-utilities)",
+      "evidence_type": "RCT",
+      "sample_size": "26 men (HRV-guided 9, predefined 8, control 9)",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "title": "Monitoring and adapting endurance training on the basis of heart rate variability monitored by wearable technologies: A systematic review with meta-analysis",
+      "authors": "Düking P, Zinner C, Trabelsi K, Reed JL, Holmberg HC, Kunz P, Sperlich B",
+      "year": 2021,
+      "journal": "Journal of Science and Medicine in Sport",
+      "citation": "2021;24(11):1180-1192",
+      "doi": "10.1016/j.jsams.2021.04.012",
+      "url": "https://doi.org/10.1016/j.jsams.2021.04.012",
+      "read_at": "PubMed record PMID 34489178 (NCBI E-utilities)",
+      "evidence_type": "meta-analysis",
+      "sample_size": "8 studies, 198 participants",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "title": "Readiness, recovery, and strain: an evaluation of composite health scores in consumer wearables",
+      "authors": "Doherty C, Baldwin M, Lambe R, Burke D, Altini M",
+      "year": 2025,
+      "journal": "Translational Exercise Biomedicine",
+      "citation": "2025;2(2):128-144",
+      "doi": "10.1515/teb-2025-0001",
+      "url": "https://doi.org/10.1515/teb-2025-0001",
+      "read_at": "Crossref record for the DOI (publisher abstract); publisher page returned HTTP 405",
+      "evidence_type": "narrative/systematic evaluation of manufacturer documentation",
+      "sample_size": "14 composite scores, 10 manufacturers",
+      "access": "abstract only (volume, issue and pages taken from sibling drafts' reference lists, not re-checked)"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "title": "Disconnection Between Self-Reported Wellbeing and Heart Rate Variability from Wearables",
+      "authors": "Ungaro CT, Wolfe AS, Isaacs ZJ, De Chavez PJD, Freese EC",
+      "year": 2026,
+      "journal": "Sensors",
+      "citation": "2026;26(4):1325",
+      "doi": "10.3390/s26041325",
+      "url": "https://doi.org/10.3390/s26041325",
+      "read_at": "PMC12944331 full-text XML via NCBI E-utilities",
+      "evidence_type": "observational (within-person, 3 months)",
+      "sample_size": "39 adults",
+      "access": "full text"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "title": "Monitoring the athlete training response: subjective self-reported measures trump commonly used objective measures: a systematic review",
+      "authors": "Saw AE, Main LC, Gastin PB",
+      "year": 2016,
+      "journal": "British Journal of Sports Medicine",
+      "citation": "2016;50(5):281-291",
+      "doi": "10.1136/bjsports-2015-094758",
+      "url": "https://doi.org/10.1136/bjsports-2015-094758",
+      "read_at": "PMC4789708 full-text XML via NCBI E-utilities",
+      "evidence_type": "systematic review",
+      "sample_size": "56 studies (54 in the responsiveness analysis)",
+      "access": "full text (passages on results searched and read; not read end to end)"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "title": "Effects of Acute Sleep Loss on Physical Performance: A Systematic and Meta-Analytical Review",
+      "authors": "Craven J, McCartney D, Desbrow B, Sabapathy S, Bellinger P, Roberts L, Irwin C",
+      "year": 2022,
+      "journal": "Sports Medicine",
+      "citation": "2022;52(11):2669-2690",
+      "doi": "10.1007/s40279-022-01706-y",
+      "url": "https://doi.org/10.1007/s40279-022-01706-y",
+      "read_at": "PMC9584849 full-text XML via NCBI E-utilities",
+      "evidence_type": "meta-analysis",
+      "sample_size": "69 publications, 227 outcome measures",
+      "access": "full text (abstract, Table 2, discussion and limitations passages read)"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "title": "Masters, do you use resting HR for recovery",
+      "authors": "TrainerRoad Forum users",
+      "year": 2026,
+      "journal": "TrainerRoad Forum (user thread)",
+      "citation": "May 2026",
+      "doi": null,
+      "url": "https://www.trainerroad.com/forum/t/masters-do-you-use-resting-hr-for-recovery/113447",
+      "read_at": "same URL (.md view)",
+      "evidence_type": "community discussion (anecdote only)",
+      "sample_size": null,
+      "access": "first page of thread read"
+    },
+    {
+      "source_id": "S10",
+      "ref_number": 10,
+      "title": "Validation of nocturnal resting heart rate and heart rate variability in consumer wearables",
+      "authors": "Dial MB, Hollander ME, Vatne EA, Emerson AM, Edwards NA, Hagen JA",
+      "year": 2025,
+      "journal": "Physiological Reports",
+      "citation": "2025;13(16):e70527",
+      "doi": "10.14814/phy2.70527",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "read_at": "PMC12367097 full-text XML via NCBI E-utilities",
+      "evidence_type": "experimental (device validation)",
+      "sample_size": "13 adults, 536 nights",
+      "access": "full text (abstract and results table passages read)"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-REC-048",
+      "claim": "A meta-analysis of eight of these trials (199 participants) found no significant difference in fitness or performance gains compared with a fixed plan",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3390/ijerph181910299",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. 'In total, there were 199 participants (106 ... HRV-guided ... 93 predefined)'; eight included studies. Maximal aerobic capacity SMD 0.20 (-0.07, 0.47), endurance performance SMD 0.20 (-0.09, 0.48), both p > 0.05. QA: first draft said gains were 'no smaller'; changed to 'no significant difference' because the trials were not non-inferiority tests. Note: sibling VILO-REC-020 ledger records VO2max SMD as 0.13 (-0.12, 0.39); the text I read gives 0.20 (-0.07, 0.47) for maximal aerobic capacity. This article does not quote that figure; a reviewer may want to reconcile the sibling."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-REC-048",
+      "claim": "people did low-intensity exercise or rested on days when their heart rate variability (HRV) fell below their own baseline / High-intensity exercise is prescribed when HRV is within or above the person's baseline range, and low-intensity exercise or rest when it is suppressed",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3390/ijerph181910299",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Introduction: 'high intensity exercise is prescribed when resting HRV is within or above baseline ranges and low intensity exercise (or passive rest) is prescribed when values are suppressed'."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-REC-048",
+      "claim": "with a fever, chest tightness, vomiting or diarrhea, talk with a healthcare provider before exercising",
+      "source_id": "S2",
+      "url": "https://health.clevelandclinic.org/should-i-still-work-out-if-im-sick-or-skip-it",
+      "evidence_type": "official health information (hospital patient-education page, not a guideline)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page read. It lists fever, difficulty breathing, tightness in chest, nausea or vomiting, diarrhea, muscle aches, fatigue under 'talk with your healthcare provider first'. Hospital patient-education page quoting one physician; not a clinical guideline. Mayo Clinic pages on the same rule refused the fetch (HTTP 403)."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-REC-048",
+      "claim": "An early trial, in 2007, randomized 26 healthy, moderately fit men for four weeks. The fixed-plan group ran hard four days a week. The HRV-guided group ran hard only when morning HRV was steady or rising, and otherwise ran easy or rested. Maximal running speed improved more in the HRV-guided group (0.9 vs. 0.5 km/h); the change in peak oxygen uptake did not differ between groups",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1007/s00421-007-0552-2",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY. Abstract: 26 males randomized (TRA n=8, HRV n=9, control n=9); 4 weeks; TRA 6 days/week, two low and four high intensity; HRV group high intensity on 'increase or no change', low intensity or rest on significant decrease (below 10-day mean minus SD, or decreasing trend for 2 days); change in Load(max) 0.5 +/- 0.4 (TRA) vs 0.9 +/- 0.2 km/h (HRV), P = 0.048 adjusted for baseline; no significant between-group difference in VO2peak change. QA: 'The first trial' changed to 'An early trial' (S1 only shows it is the earliest of its included studies). The article does not mention the control group."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-REC-048",
+      "claim": "Across eight trials lasting two to eight weeks, the difference in endurance performance was small and not statistically significant (standardized mean difference 0.20, 95% CI −0.09 to 0.48). The authors concluded that if HRV-guided training is better at all, it is \"only by a small margin\"",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3390/ijerph181910299",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. 'intervention length ranged from 2 to 8 weeks'; 'SMD+ = 0.20 (95% CI = -0.09, 0.48)', p = 0.18; quotation checked verbatim in abstract and conclusions. Same figures as sibling drafts VILO-REC-020 and VILO-REC-021. Not every one of the eight studies contributed to the performance outcome; the article says 'across eight trials' loosely."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-REC-048",
+      "claim": "A second meta-analysis (eight studies, 198 participants) reported that most HRV-guided programs included fewer moderate- or high-intensity sessions, again with no significant difference in performance",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1016/j.jsams.2021.04.012",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY. Abstract: '8 studies (198 participants)'; 'most HRV-guided interventions included fewer moderate- and/or high-intensity training sessions'; performance g = 0.079, p = 0.597. The abstract's CI for performance (-0.050 to 0.393) is not centred on g, so no number from it is quoted. Likely overlaps heavily with the trials in S1; the article does not claim independence. The abstract also reports a significant effect on submaximal physiological parameters and fewer non-responders, not mentioned in the article."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-REC-048",
+      "claim": "They used one HRV measure, taken on waking in seven of the eight studies",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3390/ijerph181910299",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'Seven studies (87.5%) carried out daily HRV assessments in the morning after awakening'."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-REC-048",
+      "claim": "A 2025 review of 14 composite scores from 10 manufacturers found that none disclosed its exact formula, and few offered empirical validation",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1515/teb-2025-0001",
+      "evidence_type": "narrative/systematic evaluation of manufacturer documentation",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY (Crossref copy of the publisher abstract): '14 CHS across 10 major wearable manufacturers'; 'None of the manufacturers disclosed their exact algorithmic formulas, and few provided empirical validation or peer-reviewed evidence'. The sentence that follows in the article ('In our search we found no trial testing whether following a commercial recovery score improves fitness or prevents injury') is the writer's statement about its own search, not a finding of any source."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-REC-048",
+      "claim": "In a three-month study of 39 adults wearing a wrist tracker, overnight HRV was about the same on days people reported feeling stressed and days they did not (63.5 vs. 63.1 ms), and only slightly higher on days they reported feeling recovered (64.5 vs. 61.7 ms)",
+      "source_id": "S6",
+      "url": "https://doi.org/10.3390/s26041325",
+      "evidence_type": "observational (within-person, 3 months)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. 39 participants, three months, wrist-worn tracker (Whoop 4, not named in the article); Stressed 63.5 vs Not 63.1 ms, p = 0.63; Recovered 64.5 vs Not 61.7 ms, p < 0.01 (Table 2). Authors are PepsiCo employees and PepsiCo funded the study; answers were yes/no; sample small and young. The funding is stated in sibling VILO-REC-021 but not in this article for length."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-REC-048",
+      "claim": "In a systematic review of athlete studies, self-reported measures tracked training load more sensitively and consistently than objective ones in 22 of 54 studies",
+      "source_id": "S7",
+      "url": "https://doi.org/10.1136/bjsports-2015-094758",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'subjective measures were more sensitive and consistent than objective measures in 22 of the 54 studies'. Same wording as sibling VILO-REC-020."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-REC-048",
+      "claim": "Cleveland Clinic describes a \"neck check\": symptoms only above the neck, such as a runny nose, usually allow a lighter workout, with effort cut by at least half",
+      "source_id": "S2",
+      "url": "https://health.clevelandclinic.org/should-i-still-work-out-if-im-sick-or-skip-it",
+      "evidence_type": "official health information (hospital patient-education page, not a guideline)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page read: above-the-neck symptoms 'probably safe to exercise'; 'consider doing a less intense workout. Try cutting your efforts by at least 50%'. 'Usually allow' paraphrases 'probably safe'."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-REC-048",
+      "claim": "A meta-analysis of 69 publications found that acute sleep loss (six hours of sleep or less in 24 hours, including nights with none) reduced exercise performance by an average of 7.6% (95% CI −11.9 to −3.1), with very large differences between studies. Tasks done in the morning were largely unaffected; afternoon and evening tasks were consistently worse",
+      "source_id": "S8",
+      "url": "https://doi.org/10.1007/s40279-022-01706-y",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. '227 outcome measures ... derived from 69 publications'; 'mean % change = -7.56%, 95% CI -11.9 to -3.13, p = 0.001, I2 = 98.1%' (rounded in the article); sleep loss defined as <= 6 h sleep in any 24 h period, covering deprivation and restriction protocols; 'tasks performed in the PM were consistent[ly negative], while tasks performed in the AM were largely unaffected'. 89% of participants male; early-restriction protocols alone were not significant (-5.85, CI crosses 0). 'Reason to train earlier' follows the authors' own recommendation to prioritise morning exercise; 'skip maximal efforts' is the writer's inference."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-REC-048",
+      "claim": "Swap, don't skip ... This is the rule the trials used",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3390/ijerph181910299",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "S1 full text (see C2) and S3 abstract. 'Move the hard session to another day' and the conversational-pace definition are the writer's practical suggestions; the article labels the definition as ours."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-REC-048",
+      "claim": "In a 2026 TrainerRoad forum thread, one member said they check their watch's readiness figure against how they feel and make the final call themselves, except when ill",
+      "source_id": "S9",
+      "url": "https://www.trainerroad.com/forum/t/masters-do-you-use-resting-hr-for-recovery/113447",
+      "evidence_type": "community discussion (anecdote only)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Thread read (post 5, May 2, 2026): reads Garmin readiness, checks it against feeling, 'ultimately it's down to if I want to train. Except with illness'. Anecdote only; labelled as such. Brand not named in the article."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-REC-048",
+      "claim": "The trials were small (14 to 40 participants per comparison), short and built around endurance training",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3390/ijerph181910299",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'Analysis unit sample size at pre-intervention varied from 14 to 40 participants'; eligibility required endurance training; two studies combined endurance and strength training."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-REC-048",
+      "claim": "Against an ECG chest strap, consumer wearables were off by roughly 6% to 16% for overnight HRV, depending on the device",
+      "source_id": "S10",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "evidence_type": "experimental (device validation)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: HRV MAPE 5.96% (lowest) to 16.32% (highest) across five devices against Polar H10; 13 adults, 536 nights. Same figures as sibling drafts."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-REC-048",
+      "claim": "Stop exercising if you have chest pain, difficulty breathing, dizziness or feel faint",
+      "source_id": "S2",
+      "url": "https://health.clevelandclinic.org/should-i-still-work-out-if-im-sick-or-skip-it",
+      "evidence_type": "official health information (hospital patient-education page, not a guideline)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page read: 'Stop exercising and rest if you experience any of the following symptoms: Chest pain, Difficulty breathing, Dizziness, Feel faint'. 'and seek medical care' is the writer's added safety advice, placed after the citation."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-REC-021",
+    "VILO-REC-003",
+    "VILO-HRV-038",
+    "VILO-REC-020"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-REC-021",
+      "slug": "what-is-a-readiness-score",
+      "url": "/blog/what-is-a-readiness-score/",
+      "anchor": "what a readiness score is",
+      "placement": "body and keep-reading",
+      "relation": "parent (definition of the score)",
+      "target_status_on_2026_12_17": "SCHEDULED 2026-12-18"
+    },
+    {
+      "article_id": "VILO-REC-003",
+      "slug": "why-is-my-recovery-score-low-after-good-sleep",
+      "url": "/blog/why-is-my-recovery-score-low-after-good-sleep/",
+      "anchor": "Why a recovery score can be low after good sleep",
+      "placement": "body and keep-reading",
+      "relation": "sibling (recovery scores)",
+      "target_status_on_2026_12_17": "PUBLISHED"
+    },
+    {
+      "article_id": "VILO-HRV-038",
+      "slug": "why-does-my-hrv-change-every-day",
+      "url": "/blog/why-does-my-hrv-change-every-day/",
+      "anchor": "why HRV is different every day",
+      "placement": "body and keep-reading",
+      "relation": "related (hrv), day-to-day variation",
+      "target_status_on_2026_12_17": "SCHEDULED 2027-01-12"
+    },
+    {
+      "article_id": "VILO-REC-020",
+      "slug": "what-to-track-to-understand-recovery",
+      "url": "/blog/what-to-track-to-understand-recovery/",
+      "anchor": "what to track to understand recovery",
+      "placement": "body and keep-reading",
+      "relation": "sibling (recovery tracking)",
+      "target_status_on_2026_12_17": "PUBLISHED"
+    }
+  ],
+  "internal_links_note": "All four targets are PUBLISHED or scheduled before this article's date (2027-01-27) in registry.json on 2026-12-17.",
+  "knowledge_graph": {
+    "parent": "VILO-REC-021",
+    "role": "Decision article of the Recovery Scores cluster: what to do with a low score",
+    "siblings": [
+      "VILO-REC-003",
+      "VILO-REC-020"
+    ],
+    "later_related": [
+      "VILO-REC-089",
+      "VILO-HRV-063",
+      "VILO-REC-072"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Will taking an easy day because of a low score cost me fitness?",
+      "answer": "In the research so far, no. HRV-guided programs, which replace hard sessions with easy ones or rest when HRV is suppressed, produced fitness and performance changes that did not differ significantly from fixed plans across eight trials. A second meta-analysis found that most such programs included fewer moderate- or high-intensity sessions. These were small, short trials of endurance training."
+    },
+    {
+      "question": "Is it bad to work out after a bad night's sleep?",
+      "answer": "Expect a weaker session. A meta-analysis of 69 publications found that acute sleep loss (six hours or less in 24 hours) lowered exercise performance by about 7.6% on average, with results varying widely between studies. Morning tasks were largely unaffected. The analysis measured performance, not injury risk."
+    },
+    {
+      "question": "Should I train hard whenever my recovery score is high?",
+      "answer": "A high score is not an instruction. In HRV-guided trials, hard sessions were scheduled when HRV was at or above baseline, but those trials used an HRV reading, and commercial composite scores have little published validation. Pain, illness or deep fatigue still count, whatever the number says."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessment by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 21,
+        "max": 25,
+        "note": "Every figure checked against source text; three sources are abstract-only; the step from an HRV reading to a composite score is stated as a gap, not bridged."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "Two meta-analyses of small, short trials, one RCT (abstract), one large meta-analysis on sleep loss; illness guidance is a hospital patient page; no trial of a commercial score exists in what was found."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers yes/no in the first sentence and gives a decision sequence."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Separates what HRV-guided trials tested from what a recovery score is, and reports the modest pooled effect; no original data."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Direct answer block, descriptive headings, numbered steps, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; one standardized mean difference and two confidence intervals may be dense."
+      }
+    },
+    "total": 86,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "Self-assessed after an evidence QA pass on 2026-12-17. Each cited source was opened (full-text XML from PMC for S1, S6, S7, S8, S10; PubMed abstracts for S3, S4; Crossref abstract for S5; pages for S2, S9) and each figure was matched against the source's own text with text searches, not a tool summary. Corrections made in QA: 'no smaller than' changed to 'no significant difference' (C1); sleep-loss definition widened to include total deprivation (C12); forum member's role and gender removed (C14); '14 to 40 per group' changed to 'per comparison' (C15). Open for a human: full texts of S3, S4 and S5.",
+    "safety_check": "pass",
+    "safety_check_note": "Self-assessed. No diagnosis from wearable data; illness and warning symptoms are sent to a healthcare provider; associations not presented as causation; no medication or supplement advice; wearable estimates distinguished from ECG; no Vilo product claims; no claims about named competitor devices.",
+    "word_count": 982,
+    "word_count_note": "Body from the short answer to the end of the limits section, whitespace split of article.md with Markdown markers included. Dek, FAQ and references excluded. Close to the 1,000-word ceiling for Action Lab.",
+    "known_gaps": [
+      "No trial was found that tests following a commercial recovery or readiness score; the article says so.",
+      "Kiviniemi 2007, Düking 2021 and Doherty 2025 were read as abstracts only (publisher pages refused the fetch tools).",
+      "Illness guidance comes from one Cleveland Clinic patient page; Mayo Clinic pages returned HTTP 403. A sports-medicine position statement would be a stronger source.",
+      "Reddit was not attempted beyond search (known to block the tools); community context is one TrainerRoad thread.",
+      "Evidence is almost entirely from endurance training; nothing specific to strength training on low-score days.",
+      "No evidence was found linking a low score to injury risk; the article states the absence and makes no claim.",
+      "Competing articles were read only as search-result summaries. No search volume or difficulty data was available; none is stated."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "content_hash": "ba7d4f39dd649173e58fbb162d5a279eeb7eb0a257e6aedb4214be6140ef6ac7",
+  "versions": [],
+  "cover_image": "/images/blog/should-you-train-with-a-low-recovery-score.jpg",
+  "scheduled_for": "2027-01-27"
+}

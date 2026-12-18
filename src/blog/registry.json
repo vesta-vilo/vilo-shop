@@ -768,12 +768,13 @@
       "primary_query": "Why Is My Sleep Efficiency Low When I Slept Through the Night?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 5,
       "scheduled_for": "2027-01-17",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/why-is-my-sleep-efficiency-low.jpg"
     },
     {
       "article_id": "VILO-REC-042",
@@ -785,12 +786,13 @@
       "primary_query": "Why Do I Feel More Tired After a Rest Day?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 5,
       "scheduled_for": "2027-01-18",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/why-do-i-feel-tired-after-a-rest-day.jpg"
     },
     {
       "article_id": "VILO-STR-043",
@@ -802,12 +804,13 @@
       "primary_query": "Why Do I Feel Wired but Tired at Night?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 5,
       "scheduled_for": "2027-01-20",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/why-am-i-wired-but-tired-at-night.jpg"
     },
     {
       "article_id": "VILO-HRV-044",
@@ -819,12 +822,13 @@
       "primary_query": "What Is a Normal Resting Heart Rate?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 5,
       "scheduled_for": "2027-01-21",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/what-is-a-normal-resting-heart-rate.jpg"
     },
     {
       "article_id": "VILO-WH-045",
@@ -836,12 +840,13 @@
       "primary_query": "Why Do I Get Night Sweats Before My Period?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 5,
       "scheduled_for": "2027-01-23",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/night-sweats-before-period.jpg"
     },
     {
       "article_id": "VILO-CIR-046",
@@ -853,12 +858,13 @@
       "primary_query": "What Is Social Jet Lag?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 5,
       "scheduled_for": "2027-01-24",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/what-is-social-jet-lag.jpg"
     },
     {
       "article_id": "VILO-WEA-047",
@@ -870,12 +876,13 @@
       "primary_query": "How Accurate Is Wearable HRV?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 5,
       "scheduled_for": "2027-01-26",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/how-accurate-is-wearable-hrv.jpg"
     },
     {
       "article_id": "VILO-REC-048",
@@ -887,12 +894,13 @@
       "primary_query": "Should You Work Out When Your Recovery Score Is Low?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 5,
       "scheduled_for": "2027-01-27",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/should-you-train-with-a-low-recovery-score.jpg"
     },
     {
       "article_id": "VILO-SLP-049",
@@ -904,12 +912,13 @@
       "primary_query": "Why Does It Take Me So Long to Fall Asleep?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 5,
       "scheduled_for": "2027-01-29",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/why-does-it-take-so-long-to-fall-asleep.jpg"
     },
     {
       "article_id": "VILO-STR-050",
@@ -921,12 +930,13 @@
       "primary_query": "Why Does My Heart Rate Spike During Meetings?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 5,
       "scheduled_for": "2027-01-30",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/why-does-my-heart-rate-spike-during-meetings.jpg"
     },
     {
       "article_id": "VILO-HRV-051",
