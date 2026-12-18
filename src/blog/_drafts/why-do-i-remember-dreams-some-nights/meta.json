@@ -643,7 +643,7 @@
   "created_at": "2026-12-17",
   "updated_at": "2026-12-17",
   "published_at": null,
-  "scheduled_for": "2027-03-15",
+  "scheduled_for": "2027-03-28",
   "content_hash": "5bf6015d0723157f5c8137663f13298586105968d4a45ab899170ef4679bf6ca",
   "content_hash_algorithm": "sha256 of article.md",
   "versions": [],

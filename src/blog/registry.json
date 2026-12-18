@@ -447,7 +447,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 3,
-      "scheduled_for": "2026-12-21",
+      "scheduled_for": "2026-12-20",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/what-does-a-wearable-stress-score-measure.jpg"
@@ -465,7 +465,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 3,
-      "scheduled_for": "2026-12-22",
+      "scheduled_for": "2026-12-23",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/what-is-a-good-hrv-by-age.jpg"
@@ -519,7 +519,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 3,
-      "scheduled_for": "2026-12-27",
+      "scheduled_for": "2026-12-28",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/what-does-rem-sleep-do.jpg"
@@ -537,7 +537,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 3,
-      "scheduled_for": "2026-12-28",
+      "scheduled_for": "2026-12-29",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/how-wearables-measure-heart-rate.jpg"
@@ -555,7 +555,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 3,
-      "scheduled_for": "2026-12-30",
+      "scheduled_for": "2026-12-31",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/why-am-i-still-sore-days-after-a-workout.jpg"
@@ -573,7 +573,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 3,
-      "scheduled_for": "2026-12-31",
+      "scheduled_for": "2027-01-01",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/does-room-temperature-affect-rem-sleep.jpg"
@@ -591,7 +591,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 4,
-      "scheduled_for": "2027-01-02",
+      "scheduled_for": "2027-01-04",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/acute-vs-chronic-stress.jpg"
@@ -609,7 +609,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 4,
-      "scheduled_for": "2027-01-03",
+      "scheduled_for": "2027-01-05",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/rmssd-vs-sdnn.jpg"
@@ -627,7 +627,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 4,
-      "scheduled_for": "2027-01-05",
+      "scheduled_for": "2027-01-07",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/how-sleep-affects-muscle-recovery.jpg"
@@ -645,7 +645,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 4,
-      "scheduled_for": "2027-01-06",
+      "scheduled_for": "2027-01-09",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/how-perimenopause-affects-sleep.jpg"
@@ -663,7 +663,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 4,
-      "scheduled_for": "2027-01-08",
+      "scheduled_for": "2027-01-10",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/morning-light-and-circadian-rhythm.jpg"
@@ -681,7 +681,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 4,
-      "scheduled_for": "2027-01-09",
+      "scheduled_for": "2027-01-12",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/how-much-sleep-do-adults-need.jpg"
@@ -699,7 +699,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 4,
-      "scheduled_for": "2027-01-11",
+      "scheduled_for": "2027-01-14",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/how-stress-affects-sleep.jpg"
@@ -717,7 +717,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 4,
-      "scheduled_for": "2027-01-12",
+      "scheduled_for": "2027-01-15",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/why-does-my-hrv-change-every-day.jpg"
@@ -735,7 +735,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 4,
-      "scheduled_for": "2027-01-14",
+      "scheduled_for": "2027-01-16",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/how-much-deep-sleep-do-you-need.jpg"
@@ -753,7 +753,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 4,
-      "scheduled_for": "2027-01-15",
+      "scheduled_for": "2027-01-19",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/why-is-my-resting-heart-rate-higher-after-a-workout.jpg"
@@ -771,7 +771,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 5,
-      "scheduled_for": "2027-01-17",
+      "scheduled_for": "2027-01-20",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/why-is-my-sleep-efficiency-low.jpg"
@@ -789,7 +789,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 5,
-      "scheduled_for": "2027-01-18",
+      "scheduled_for": "2027-01-21",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/why-do-i-feel-tired-after-a-rest-day.jpg"
@@ -807,7 +807,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 5,
-      "scheduled_for": "2027-01-20",
+      "scheduled_for": "2027-01-23",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/why-am-i-wired-but-tired-at-night.jpg"
@@ -825,7 +825,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 5,
-      "scheduled_for": "2027-01-21",
+      "scheduled_for": "2027-01-25",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/what-is-a-normal-resting-heart-rate.jpg"
@@ -843,7 +843,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 5,
-      "scheduled_for": "2027-01-23",
+      "scheduled_for": "2027-01-26",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/night-sweats-before-period.jpg"
@@ -861,7 +861,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 5,
-      "scheduled_for": "2027-01-24",
+      "scheduled_for": "2027-01-27",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/what-is-social-jet-lag.jpg"
@@ -879,7 +879,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 5,
-      "scheduled_for": "2027-01-26",
+      "scheduled_for": "2027-01-29",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/how-accurate-is-wearable-hrv.jpg"
@@ -897,7 +897,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 5,
-      "scheduled_for": "2027-01-27",
+      "scheduled_for": "2027-01-30",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/should-you-train-with-a-low-recovery-score.jpg"
@@ -915,7 +915,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 5,
-      "scheduled_for": "2027-01-29",
+      "scheduled_for": "2027-02-01",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/why-does-it-take-so-long-to-fall-asleep.jpg"
@@ -933,7 +933,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 5,
-      "scheduled_for": "2027-01-30",
+      "scheduled_for": "2027-02-03",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/why-does-my-heart-rate-spike-during-meetings.jpg"
@@ -951,7 +951,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 6,
-      "scheduled_for": "2027-02-01",
+      "scheduled_for": "2027-02-06",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/why-is-my-sleeping-heart-rate-high.jpg"
@@ -969,7 +969,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 6,
-      "scheduled_for": "2027-02-02",
+      "scheduled_for": "2027-02-07",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/why-is-my-rem-sleep-low.jpg"
@@ -987,7 +987,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 6,
-      "scheduled_for": "2027-02-04",
+      "scheduled_for": "2027-02-08",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/overtraining-early-signs.jpg"
@@ -1005,7 +1005,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 6,
-      "scheduled_for": "2027-02-05",
+      "scheduled_for": "2027-02-10",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/how-pregnancy-changes-heart-rate-and-hrv.jpg"
@@ -1023,7 +1023,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 6,
-      "scheduled_for": "2027-02-07",
+      "scheduled_for": "2027-02-12",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/does-melatonin-work-for-sleep.jpg"
@@ -1041,7 +1041,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 6,
-      "scheduled_for": "2027-02-08",
+      "scheduled_for": "2027-02-15",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/why-do-i-wake-up-before-my-alarm.jpg"
@@ -1059,7 +1059,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 6,
-      "scheduled_for": "2027-02-10",
+      "scheduled_for": "2027-02-17",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/why-is-my-heart-rate-high-after-sauna.jpg"
@@ -1077,7 +1077,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 6,
-      "scheduled_for": "2027-02-11",
+      "scheduled_for": "2027-02-18",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/why-is-my-stress-high-when-sitting-still.jpg"
@@ -1095,7 +1095,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 6,
-      "scheduled_for": "2027-02-13",
+      "scheduled_for": "2027-02-20",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/how-to-improve-hrv.jpg"
@@ -1113,7 +1113,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 6,
-      "scheduled_for": "2027-02-14",
+      "scheduled_for": "2027-02-21",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/how-long-should-a-nap-be.jpg"
@@ -1131,7 +1131,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 7,
-      "scheduled_for": "2027-02-16",
+      "scheduled_for": "2027-02-22",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/do-cold-plunges-help-recovery.jpg"
@@ -1149,7 +1149,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 7,
-      "scheduled_for": "2027-02-17",
+      "scheduled_for": "2027-02-24",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/does-meditation-change-hrv.jpg"
@@ -1167,7 +1167,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 7,
-      "scheduled_for": "2027-02-19",
+      "scheduled_for": "2027-02-25",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/why-is-my-hrv-low-after-a-hard-workout.jpg"
@@ -1185,7 +1185,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 7,
-      "scheduled_for": "2027-02-20",
+      "scheduled_for": "2027-02-26",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/does-birth-control-affect-hrv-and-temperature.jpg"
@@ -1203,7 +1203,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 7,
-      "scheduled_for": "2027-02-22",
+      "scheduled_for": "2027-03-01",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/why-do-i-get-sleepy-in-the-afternoon.jpg"
@@ -1221,7 +1221,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 7,
-      "scheduled_for": "2027-02-23",
+      "scheduled_for": "2027-03-04",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/how-to-get-more-deep-sleep.jpg"
@@ -1239,7 +1239,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 7,
-      "scheduled_for": "2027-02-25",
+      "scheduled_for": "2027-03-06",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/why-do-two-wearables-show-different-data.jpg"
@@ -1257,7 +1257,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 7,
-      "scheduled_for": "2027-02-26",
+      "scheduled_for": "2027-03-08",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/why-does-recovery-drop-before-getting-sick.jpg"
@@ -1275,7 +1275,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 7,
-      "scheduled_for": "2027-02-28",
+      "scheduled_for": "2027-03-09",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/can-you-catch-up-on-sleep.jpg"
@@ -1293,7 +1293,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 7,
-      "scheduled_for": "2027-03-01",
+      "scheduled_for": "2027-03-10",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/why-do-i-wake-up-with-a-racing-heart.jpg"
@@ -1311,7 +1311,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 8,
-      "scheduled_for": "2027-03-03",
+      "scheduled_for": "2027-03-13",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/what-your-overnight-heart-rate-curve-means.jpg"
@@ -1329,7 +1329,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 8,
-      "scheduled_for": "2027-03-04",
+      "scheduled_for": "2027-03-14",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/how-many-rest-days-per-week.jpg"
@@ -1347,7 +1347,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 8,
-      "scheduled_for": "2027-03-06",
+      "scheduled_for": "2027-03-16",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/does-screen-time-before-bed-affect-sleep.jpg"
@@ -1365,7 +1365,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 8,
-      "scheduled_for": "2027-03-07",
+      "scheduled_for": "2027-03-17",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/cycle-syncing-workouts-evidence.jpg"
@@ -1383,7 +1383,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 8,
-      "scheduled_for": "2027-03-09",
+      "scheduled_for": "2027-03-20",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/why-daylight-saving-time-affects-sleep.jpg"
@@ -1401,7 +1401,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 8,
-      "scheduled_for": "2027-03-10",
+      "scheduled_for": "2027-03-23",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/does-dehydration-affect-recovery.jpg"
@@ -1419,7 +1419,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 8,
-      "scheduled_for": "2027-03-12",
+      "scheduled_for": "2027-03-25",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/does-walking-reduce-stress.jpg"
@@ -1437,7 +1437,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 8,
-      "scheduled_for": "2027-03-13",
+      "scheduled_for": "2027-03-26",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/is-high-hrv-always-good.jpg"
@@ -1455,7 +1455,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 8,
-      "scheduled_for": "2027-03-15",
+      "scheduled_for": "2027-03-28",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/why-do-i-remember-dreams-some-nights.jpg"
@@ -1473,7 +1473,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 8,
-      "scheduled_for": "2027-03-16",
+      "scheduled_for": "2027-03-29",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/why-do-i-sleep-worse-on-sunday-nights.jpg"
@@ -1491,7 +1491,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 9,
-      "scheduled_for": "2027-03-18",
+      "scheduled_for": "2027-03-30",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/does-active-recovery-work.jpg"
@@ -1509,7 +1509,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 9,
-      "scheduled_for": "2027-03-19",
+      "scheduled_for": "2027-04-02",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/what-is-vagal-tone.jpg"
@@ -1527,7 +1527,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 9,
-      "scheduled_for": "2027-03-21",
+      "scheduled_for": "2027-04-04",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/why-does-my-heart-rate-rise-after-coffee.jpg"
@@ -1545,7 +1545,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 9,
-      "scheduled_for": "2027-03-22",
+      "scheduled_for": "2027-04-07",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/can-a-wearable-predict-your-period.jpg"
@@ -1563,7 +1563,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 9,
-      "scheduled_for": "2027-03-24",
+      "scheduled_for": "2027-04-09",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/how-to-adjust-to-a-new-time-zone.jpg"
@@ -1581,7 +1581,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 9,
-      "scheduled_for": "2027-03-25",
+      "scheduled_for": "2027-04-10",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/how-to-read-wearable-trends.jpg"
@@ -1599,7 +1599,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 9,
-      "scheduled_for": "2027-03-27",
+      "scheduled_for": "2027-04-11",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/why-is-my-respiratory-rate-higher-at-night.jpg"
@@ -1617,7 +1617,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 9,
-      "scheduled_for": "2027-03-28",
+      "scheduled_for": "2027-04-13",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/does-magnesium-help-sleep.jpg"
@@ -1635,7 +1635,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 9,
-      "scheduled_for": "2027-03-30",
+      "scheduled_for": "2027-04-14",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/why-is-my-recovery-score-high-when-i-feel-exhausted.jpg"
@@ -1653,7 +1653,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 9,
-      "scheduled_for": "2027-03-31",
+      "scheduled_for": "2027-04-17",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/why-does-poor-sleep-make-stress-worse.jpg"
@@ -1671,7 +1671,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 10,
-      "scheduled_for": "2027-04-02",
+      "scheduled_for": "2027-04-19",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/best-time-to-measure-hrv.jpg"
@@ -1689,7 +1689,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 10,
-      "scheduled_for": "2027-04-03",
+      "scheduled_for": "2027-04-20",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/how-long-is-a-sleep-cycle.jpg"
@@ -1707,7 +1707,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 10,
-      "scheduled_for": "2027-04-05",
+      "scheduled_for": "2027-04-21",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/how-to-wind-down-before-bed.jpg"
@@ -1725,7 +1725,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 10,
-      "scheduled_for": "2027-04-06",
+      "scheduled_for": "2027-04-24",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/how-to-track-cycle-with-sleep-and-hrv.jpg"
@@ -1743,7 +1743,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 10,
-      "scheduled_for": "2027-04-08",
+      "scheduled_for": "2027-04-26",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/how-shift-work-affects-sleep.jpg"
@@ -1761,7 +1761,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 10,
-      "scheduled_for": "2027-04-09",
+      "scheduled_for": "2027-04-27",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/how-to-plan-a-deload-week.jpg"
@@ -1779,7 +1779,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 10,
-      "scheduled_for": "2027-04-11",
+      "scheduled_for": "2027-04-28",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/how-to-take-recovery-breaks-during-work.jpg"
@@ -1797,7 +1797,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 10,
-      "scheduled_for": "2027-04-12",
+      "scheduled_for": "2027-04-30",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/does-heat-affect-hrv.jpg"
@@ -1815,7 +1815,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 10,
-      "scheduled_for": "2027-04-14",
+      "scheduled_for": "2027-05-01",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/why-do-i-wake-up-hot-at-night.jpg"
@@ -1833,7 +1833,7 @@
       "publication_status": "SCHEDULED",
       "evidence_status": "agent_checked_human_review_pending",
       "batch": 10,
-      "scheduled_for": "2027-04-15",
+      "scheduled_for": "2027-05-04",
       "published_at": null,
       "updated_at": null,
       "cover_image": "/images/blog/why-does-work-stress-lower-recovery.jpg"
