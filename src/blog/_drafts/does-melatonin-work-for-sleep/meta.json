@@ -1,0 +1,637 @@
+{
+  "article_id": "VILO-CIR-055",
+  "title": "Does Melatonin Actually Help You Sleep?",
+  "slug": "does-melatonin-work-for-sleep",
+  "meta_title": "Does Melatonin Actually Help You Sleep?",
+  "meta_description": "In trials, melatonin helps people fall asleep about 7 minutes sooner. What the evidence shows for insomnia and jet lag, plus label accuracy and safety.",
+  "category": "circadian",
+  "pillar": "circadian",
+  "cluster": "Light",
+  "format": "evidence-brief",
+  "primary_query": "Does Melatonin Actually Help You Sleep?",
+  "secondary_queries": [
+    "does melatonin work for insomnia",
+    "how much faster do you fall asleep with melatonin",
+    "does melatonin help with jet lag",
+    "is melatonin safe to take every night",
+    "is melatonin regulated by the FDA",
+    "is melatonin safe for kids"
+  ],
+  "research_brief": "src/blog/_drafts/does-melatonin-work-for-sleep/brief.md",
+  "body_markdown": "src/blog/_drafts/does-melatonin-work-for-sleep/article.md",
+  "source_ids": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+  ],
+  "sources": [
+    {
+      "id": "1",
+      "title": "Meta-analysis: melatonin for the treatment of primary sleep disorders",
+      "authors": "Ferracioli-Oda E, Qawasmi A, Bloch MH",
+      "year": 2013,
+      "journal": "PLoS One",
+      "citation": "2013;8(5):e63773",
+      "url": "https://doi.org/10.1371/journal.pone.0063773",
+      "evidence_type": "meta-analysis",
+      "sample_size": "19 trials, 1,683 participants",
+      "access": "full text (Europe PMC XML)",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3656905/"
+    },
+    {
+      "id": "2",
+      "title": "Clinical practice guideline for the pharmacologic treatment of chronic insomnia in adults: an American Academy of Sleep Medicine clinical practice guideline",
+      "authors": "Sateia MJ, Buysse DJ, Krystal AD, Neubauer DN, Heald JL",
+      "year": 2017,
+      "journal": "Journal of Clinical Sleep Medicine",
+      "citation": "2017;13(2):307-349",
+      "url": "https://doi.org/10.5664/jcsm.6470",
+      "evidence_type": "guideline",
+      "sample_size": "3 melatonin trials",
+      "access": "abstract read directly (NCBI); melatonin section and definition of WEAK read on the PMC full-text page through the fetch tool",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5263087/"
+    },
+    {
+      "id": "3",
+      "title": "Melatonin for the prevention and treatment of jet lag",
+      "authors": "Herxheimer A, Petrie KJ",
+      "year": 2002,
+      "journal": "Cochrane Database of Systematic Reviews",
+      "citation": "2002;(2):CD001520",
+      "url": "https://doi.org/10.1002/14651858.CD001520",
+      "evidence_type": "systematic review",
+      "sample_size": "10 trials",
+      "access": "abstract only (PubMed PMID 12076414)"
+    },
+    {
+      "id": "4",
+      "title": "Clinical practice guideline for the treatment of intrinsic circadian rhythm sleep-wake disorders: an update for 2015",
+      "authors": "Auger RR, Burgess HJ, Emens JS, Deriy LV, Thomas SM, Sharkey KM",
+      "year": 2015,
+      "journal": "Journal of Clinical Sleep Medicine",
+      "citation": "2015;11(10):1199-1236",
+      "url": "https://doi.org/10.5664/jcsm.5100",
+      "evidence_type": "guideline",
+      "sample_size": null,
+      "access": "abstract only (PubMed PMID 26414986)"
+    },
+    {
+      "id": "5",
+      "title": "Melatonin natural health products and supplements: presence of serotonin and significant variability of melatonin content",
+      "authors": "Erland LA, Saxena PK",
+      "year": 2017,
+      "journal": "Journal of Clinical Sleep Medicine",
+      "citation": "2017;13(2):275-281",
+      "url": "https://doi.org/10.5664/jcsm.6462",
+      "evidence_type": "experimental (laboratory product analysis)",
+      "sample_size": "31 supplements",
+      "access": "abstract only (NCBI, PMID 27855744)"
+    },
+    {
+      "id": "6",
+      "title": "Melatonin: what you need to know",
+      "authors": "National Center for Complementary and Integrative Health",
+      "year": 2024,
+      "journal": "National Institutes of Health",
+      "citation": null,
+      "url": "https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know",
+      "evidence_type": "guideline (official health information)",
+      "sample_size": null,
+      "access": "full page (page text read directly; last updated May 2024)"
+    },
+    {
+      "id": "7",
+      "title": "Trends in use of melatonin supplements among US adults, 1999-2018",
+      "authors": "Li J, Somers VK, Xu H, Lopez-Jimenez F, Covassin N",
+      "year": 2022,
+      "journal": "JAMA",
+      "citation": "2022;327(5):483-485",
+      "url": "https://doi.org/10.1001/jama.2021.23652",
+      "evidence_type": "cross-sectional (repeated national survey, NHANES)",
+      "sample_size": "55,021",
+      "access": "full text of research letter on PMC, read through the fetch tool only",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8808329/"
+    },
+    {
+      "id": "8",
+      "title": "Efficacy and safety of exogenous melatonin for secondary sleep disorders and sleep disorders accompanying sleep restriction: meta-analysis",
+      "authors": "Buscemi N, Vandermeer B, Hooton N, Pandya R, Tjosvold L, Hartling L, Vohra S, Klassen TP, Baker G",
+      "year": 2006,
+      "journal": "BMJ",
+      "citation": "2006;332(7538):385-393",
+      "url": "https://doi.org/10.1136/bmj.38731.532766.F6",
+      "evidence_type": "meta-analysis",
+      "sample_size": "9 trials, 427 participants (sleep restriction); 17 trials, 651 participants (safety)",
+      "access": "abstract only (PubMed PMID 16473858)"
+    },
+    {
+      "id": "9",
+      "title": "Questions and answers on dietary supplements",
+      "authors": "US Food and Drug Administration",
+      "year": null,
+      "journal": "FDA",
+      "citation": null,
+      "url": "https://www.fda.gov/food/information-consumers-using-dietary-supplements/questions-and-answers-dietary-supplements",
+      "evidence_type": "guideline (official regulatory information)",
+      "sample_size": null,
+      "access": "full page, read through the fetch tool"
+    },
+    {
+      "id": "10",
+      "title": "Quantity of melatonin and CBD in melatonin gummies sold in the US",
+      "authors": "Cohen PA, Avula B, Wang YH, Katragunta K, Khan I",
+      "year": 2023,
+      "journal": "JAMA",
+      "citation": "2023;329(16):1401-1402",
+      "url": "https://doi.org/10.1001/jama.2023.2296",
+      "evidence_type": "experimental (laboratory product analysis)",
+      "sample_size": "25 products",
+      "access": "full text of research letter on PMC, read through the fetch tool; headline figures also match the NCCIH page text",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10130950/"
+    },
+    {
+      "id": "11",
+      "title": "Pediatric melatonin ingestions — United States, 2012–2021",
+      "authors": "Lelak K, Vohra V, Neuman MI, Toce MS, Sethuraman U",
+      "year": 2022,
+      "journal": "MMWR Morbidity and Mortality Weekly Report",
+      "citation": "2022;71(22):725-729",
+      "url": "https://doi.org/10.15585/mmwr.mm7122a1",
+      "evidence_type": "cross-sectional (poison control center reports)",
+      "sample_size": "260,435 reports",
+      "access": "full text (CDC page text read directly)",
+      "full_text_url": "https://www.cdc.gov/mmwr/volumes/71/wr/mm7122a1.htm"
+    },
+    {
+      "id": "12",
+      "title": "Health advisory: melatonin use in children and adolescents",
+      "authors": "American Academy of Sleep Medicine",
+      "year": 2022,
+      "journal": "AASM position statement",
+      "citation": null,
+      "url": "https://aasm.org/advocacy/position-statements/melatonin-use-in-children-and-adolescents-health-advisory/",
+      "evidence_type": "guideline (health advisory)",
+      "sample_size": null,
+      "access": "full page, read through the fetch tool only (direct request blocked)"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-CIR-055",
+      "claim": "Across 19 placebo-controlled trials in people with sleep disorders, melatonin users fell asleep about 7 minutes sooner and slept about 8 minutes longer",
+      "source_id": "1",
+      "url": "https://doi.org/10.1371/journal.pone.0063773",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 19 studies, 1,683 subjects; sleep latency WMD 7.06 min, total sleep time WMD 8.25 min (fixed-effect)."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-CIR-055",
+      "claim": "The American Academy of Sleep Medicine suggests that clinicians not use it for chronic insomnia in adults",
+      "source_id": "2",
+      "url": "https://doi.org/10.5664/jcsm.6470",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract text read directly: 'We suggest that clinicians not use melatonin as a treatment for sleep onset or sleep maintenance insomnia (versus no treatment) in adults. (WEAK)'."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-CIR-055",
+      "claim": "The evidence is better for body-clock problems: jet lag and delayed sleep-wake phase disorder",
+      "source_id": "3, 4",
+      "url": "https://doi.org/10.1002/14651858.CD001520",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Editorial comparison, not a statement from either source. [3] abstract: 9 of 10 trials positive. [4] abstract: positive endorsement of strategically timed melatonin for DSWPD. Counter-evidence [8] is stated in the body."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-CIR-055",
+      "claim": "tested products often contained a different amount than the label stated",
+      "source_id": "5",
+      "url": "https://doi.org/10.5664/jcsm.6462",
+      "evidence_type": "experimental (laboratory product analysis)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: more than 71% of supplements not within 10% of label claim."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-CIR-055",
+      "claim": "Melatonin is a hormone that the brain produces in response to darkness. It helps set the timing of circadian rhythms, the body's 24-hour internal clock, and it helps with sleep. Light at night can block its production",
+      "source_id": "6",
+      "url": "https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know",
+      "evidence_type": "guideline (official health information)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text read directly; near-verbatim."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-CIR-055",
+      "claim": "In a national US health survey of 55,021 adults, the share who reported taking melatonin rose from 0.4% in 1999–2000 to 2.1% in 2017–2018",
+      "source_id": "7",
+      "url": "https://doi.org/10.1001/jama.2021.23652",
+      "evidence_type": "cross-sectional (repeated national survey, NHANES)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Read through the fetch tool on the PMC page only: 0.4% (95% CI 0.2-1.0) to 2.1% (1.5-2.9); 55,021 adults across ten NHANES cycles. Direct text check failed (PMC API returned no body). Reviewer should confirm."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-CIR-055",
+      "claim": "It combined 19 randomized, placebo-controlled trials with 1,683 adults and children who had primary sleep disorders",
+      "source_id": "1",
+      "url": "https://doi.org/10.1371/journal.pone.0063773",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text; matches."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-CIR-055",
+      "claim": "Time to fall asleep was 7.06 minutes shorter (95% confidence interval 4.37 to 9.75). Total sleep time was 8.25 minutes longer (1.74 to 14.75). Sleep quality improved by a standardized mean difference of 0.22",
+      "source_id": "1",
+      "url": "https://doi.org/10.1371/journal.pone.0063773",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text; all three figures and intervals match. 'Small effect' for SMD 0.22 is the conventional reading, not the authors' word."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-CIR-055",
+      "claim": "Under a second statistical model that allows for those differences, the gain in falling asleep was about 10 minutes, and the gain in total sleep time was no longer statistically significant",
+      "source_id": "1",
+      "url": "https://doi.org/10.1371/journal.pone.0063773",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: random-effects sleep latency WMD 10.18 min (6.1 to 14.27); total sleep time WMD 8.48 min (-4.02 to 20.98), interval includes zero. Heterogeneity I2 56% and 44%."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-CIR-055",
+      "claim": "The authors call the effects \"modest\" and smaller than those of other insomnia drugs",
+      "source_id": "1",
+      "url": "https://doi.org/10.1371/journal.pone.0063773",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text abstract: 'The effects of melatonin on sleep are modest'; 'absolute benefit of melatonin compared to placebo is smaller than other pharmacological treatments for insomnia'."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-CIR-055",
+      "claim": "It grades that recommendation as weak, and says a weak recommendation \"should not be construed as an indication of ineffectiveness.\" It rests on three trials, all in adults over 55, with evidence rated very low in quality, and the task force judged benefits and harms to be about equal",
+      "source_id": "2",
+      "url": "https://doi.org/10.5664/jcsm.6470",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Read on the PMC full-text page through the fetch tool: three studies of melatonin, 'only older adults (> 55 years)', overall quality 'very low', 'benefits to be approximately equal to harms'. Not re-checked against raw text (page too long for direct fetch). The dose used in those trials is deliberately not stated in the article."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-CIR-055",
+      "claim": "the American College of Physicians strongly recommends cognitive behavioral therapy for insomnia (CBT-I) as the initial treatment",
+      "source_id": "6",
+      "url": "https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know",
+      "evidence_type": "guideline (official health information)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "NCCIH page text read directly. The ACP guideline itself was not opened; the claim is attributed to NCCIH in the text."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-CIR-055",
+      "claim": "in nine of ten trials, melatonin taken close to the target bedtime at the destination reduced jet lag after flights crossing five or more time zones. The benefit was likely to be greater the more time zones were crossed and smaller for westward flights",
+      "source_id": "3",
+      "url": "https://doi.org/10.1002/14651858.CD001520",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract read directly; matches. Review is from 2002. Dose figures in the abstract are deliberately not repeated."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-CIR-055",
+      "claim": "taken at the wrong time, early in the day, it is \"liable to cause sleepiness and delay adaptation to local time\"",
+      "source_id": "3",
+      "url": "https://doi.org/10.1002/14651858.CD001520",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract; verbatim quote."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-CIR-055",
+      "claim": "A 2006 meta-analysis of nine trials with 427 participants found no evidence that melatonin shortened the time to fall asleep in sleep problems that come with sleep restriction, such as jet lag and shift work",
+      "source_id": "8",
+      "url": "https://doi.org/10.1136/bmj.38731.532766.F6",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 9 RCTs, 427 participants, WMD -1.0 min (-2.3 to 0.3)."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-CIR-055",
+      "claim": "NCCIH's summary is that melatonin \"may help with jet lag,\" and that studies in shift workers were generally small or inconclusive",
+      "source_id": "6",
+      "url": "https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know",
+      "evidence_type": "guideline (official health information)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text read directly."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-CIR-055",
+      "claim": "The AASM's circadian guideline endorses strategically timed melatonin for it, at what it calls a second-tier degree of confidence",
+      "source_id": "4",
+      "url": "https://doi.org/10.5664/jcsm.5100",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 'positive endorsement (at a second-tier degree of confidence) of strategically timed melatonin (for the treatment of DSWPD ...)'."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-CIR-055",
+      "claim": "NCCIH says melatonin appears to help these patients sleep, but that it is uncertain whether the benefits outweigh the possible harms",
+      "source_id": "6",
+      "url": "https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know",
+      "evidence_type": "guideline (official health information)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Read through the fetch tool; wording paraphrased."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-CIR-055",
+      "claim": "By law, the FDA does not approve dietary supplements or their labeling before they are sold. The firm is responsible for making sure its product is safe and correctly labeled",
+      "source_id": "9",
+      "url": "https://www.fda.gov/food/information-consumers-using-dietary-supplements/questions-and-answers-dietary-supplements",
+      "evidence_type": "guideline (official regulatory information)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Read through the fetch tool: 'by law, FDA does not approve dietary supplements or their labeling'; firm responsible. Paraphrased."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-CIR-055",
+      "claim": "In 31 supplements, melatonin content ranged from 83% below to 478% above the labeled amount, and more than 71% were not within 10% of the label. Eight contained serotonin, a related compound",
+      "source_id": "5",
+      "url": "https://doi.org/10.5664/jcsm.6462",
+      "evidence_type": "experimental (laboratory product analysis)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract read directly: -83% to +478%; >71% not within 10% margin; serotonin in eight. The abstract says '30 commercial supplements' in one sentence and 'a total of 31 supplements were analyzed' in the next; 31 used."
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-CIR-055",
+      "claim": "In 25 melatonin gummy products sold in the US, 22 were inaccurately labeled. One had no detectable melatonin, and the rest held 74% to 347% of the labeled quantity",
+      "source_id": "10",
+      "url": "https://doi.org/10.1001/jama.2023.2296",
+      "evidence_type": "experimental (laboratory product analysis)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Research letter read through the fetch tool; the same figures appear in NCCIH page text read directly."
+    },
+    {
+      "claim_id": "C22",
+      "article_id": "VILO-CIR-055",
+      "claim": "NCCIH says short-term use \"appears to be safe for most people,\" and that information on long-term safety is lacking",
+      "source_id": "6",
+      "url": "https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know",
+      "evidence_type": "guideline (official health information)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text read directly; quote verbatim."
+    },
+    {
+      "claim_id": "C23",
+      "article_id": "VILO-CIR-055",
+      "claim": "The 2006 meta-analysis found no evidence of adverse effects with use of three months or less, across 17 trials with 651 participants",
+      "source_id": "8",
+      "url": "https://doi.org/10.1136/bmj.38731.532766.F6",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract; matches."
+    },
+    {
+      "claim_id": "C24",
+      "article_id": "VILO-CIR-055",
+      "claim": "People who take any medicine should consult their health care provider first. People with epilepsy and people on blood thinners need medical supervision. Safety in pregnancy and breastfeeding has not been studied enough. In older people melatonin may stay active longer and cause daytime drowsiness, and the AASM recommends against its use in people with dementia",
+      "source_id": "6",
+      "url": "https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know",
+      "evidence_type": "guideline (official health information)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text read directly; paraphrased closely."
+    },
+    {
+      "claim_id": "C25",
+      "article_id": "VILO-CIR-055",
+      "claim": "US poison control centers received 260,435 reports of children and teens swallowing melatonin from 2012 to 2021, and the yearly number rose 530%. Most reports (94.3%) were unintentional and most children (82.8%) had no symptoms, but 4,097 were hospitalized",
+      "source_id": "11",
+      "url": "https://doi.org/10.15585/mmwr.mm7122a1",
+      "evidence_type": "cross-sectional (poison control center reports)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "CDC page text read directly; all figures match. Population is age 19 and under. The report's two deaths are not mentioned because their cause is not established in the report."
+    },
+    {
+      "claim_id": "C26",
+      "article_id": "VILO-CIR-055",
+      "claim": "An AASM health advisory tells parents to store melatonin like any other medication, out of children's reach, and to talk to a pediatric health care professional before giving it",
+      "source_id": "12",
+      "url": "https://aasm.org/advocacy/position-statements/melatonin-use-in-children-and-adolescents-health-advisory/",
+      "evidence_type": "guideline (health advisory)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Read through the fetch tool only; direct request to aasm.org was blocked."
+    },
+    {
+      "claim_id": "C27",
+      "article_id": "VILO-CIR-055",
+      "claim": "For children, the AASM says a health care professional should recommend the dose and timing, and it suggests choosing a product with the USP Verified Mark",
+      "source_id": "12",
+      "url": "https://aasm.org/advocacy/position-statements/melatonin-use-in-children-and-adolescents-health-advisory/",
+      "evidence_type": "guideline (health advisory)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Read through the fetch tool only. Reviewer should confirm wording on the page."
+    },
+    {
+      "claim_id": "C28",
+      "article_id": "VILO-CIR-055",
+      "claim": "NCCIH says there are uncertainties about what dose to use and when, about effects of long-term use, and about whether benefits outweigh risks",
+      "source_id": "6",
+      "url": "https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know",
+      "evidence_type": "guideline (official health information)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text read directly (children section)."
+    },
+    {
+      "claim_id": "C29",
+      "article_id": "VILO-CIR-055",
+      "claim": "In the US it is sold as a dietary supplement, which NCCIH says is regulated less strictly than a prescription or over-the-counter drug",
+      "source_id": "6",
+      "url": "https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know",
+      "evidence_type": "guideline (official health information)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text read directly."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-SLP-049",
+    "VILO-CIR-035",
+    "VILO-CIR-026",
+    "VILO-CIR-017"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-CIR-026",
+      "href": "/blog/what-is-a-chronotype/",
+      "anchor": "what a chronotype is",
+      "placement": "body and Keep reading",
+      "relation": "sibling (circadian pillar); scheduled 2026-12-25"
+    },
+    {
+      "article_id": "VILO-SLP-049",
+      "href": "/blog/why-does-it-take-so-long-to-fall-asleep/",
+      "anchor": "why it takes so long to fall asleep",
+      "placement": "body and Keep reading",
+      "relation": "related (sleep onset); scheduled 2027-01-29"
+    },
+    {
+      "article_id": "VILO-CIR-035",
+      "href": "/blog/morning-light-and-circadian-rhythm/",
+      "anchor": "how much morning light your body clock needs",
+      "placement": "body and Keep reading",
+      "relation": "sibling (circadian pillar, Light cluster); scheduled 2027-01-08"
+    },
+    {
+      "article_id": "VILO-CIR-017",
+      "href": "/blog/why-does-my-sleep-score-change-after-traveling/",
+      "anchor": "why sleep changes after traveling",
+      "placement": "body",
+      "relation": "sibling (jet lag); published 2026-12-06"
+    }
+  ],
+  "parent_article_id": null,
+  "sibling_article_ids": [
+    "VILO-CIR-035",
+    "VILO-CIR-026",
+    "VILO-CIR-017"
+  ],
+  "future_link_candidates": [
+    "VILO-SLP-088 (does-magnesium-help-sleep)",
+    "VILO-CIR-085 (how-to-adjust-to-a-new-time-zone)",
+    "VILO-CIR-095 (how-shift-work-affects-sleep)"
+  ],
+  "faq": [
+    {
+      "question": "Does melatonin help with jet lag?",
+      "answer": "It may. A Cochrane review found that melatonin reduced jet lag in nine of ten trials after flights crossing five or more time zones, with less benefit on westward flights. A later meta-analysis found no effect on the time it took to fall asleep. Taken at the wrong time of day it can cause sleepiness and delay adaptation, so ask a clinician about timing."
+    },
+    {
+      "question": "Is it safe to take melatonin every night?",
+      "answer": "That is not known. NCCIH says short-term use appears to be safe for most people and that information on long-term safety is lacking. People who take medication, are pregnant or breastfeeding, or have epilepsy should talk to a health care provider first."
+    },
+    {
+      "question": "Is melatonin safe for children?",
+      "answer": "Talk to a pediatric health care professional before giving it. NCCIH says there are uncertainties about what dose to use and when, about effects of long-term use, and about whether benefits outweigh risks. The AASM advises storing it out of children's reach like any medication."
+    },
+    {
+      "question": "Is melatonin regulated by the FDA?",
+      "answer": "In the US it is sold as a dietary supplement, which NCCIH says is regulated less strictly than a prescription or over-the-counter drug. The FDA does not approve dietary supplements or their labels before sale. In two laboratory studies, most tested melatonin products did not match their labels."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessed by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Figures from [1], [3], [5], [6], [8], [11] checked against source text on 2026-12-17. Figures from [2] (melatonin section), [7], [10], [12] were read only through a fetch tool that summarizes the page."
+      },
+      "evidence_quality": {
+        "score": 17,
+        "max": 20,
+        "note": "Two meta-analyses, a Cochrane review, two AASM guidelines and NIH/FDA/CDC pages. Three of the journal sources were abstract only; the Cochrane review is from 2002."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers the question with the effect size in the first 100 words."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Separates insomnia from body-clock uses, gives the random-effects result and the conflicting jet lag meta-analysis. No original data."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Short answer box, descriptive headings, four self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; meta-analysis, CBT-I and circadian rhythm defined on first use."
+      }
+    },
+    "total": 88,
+    "minimum_target": 85,
+    "body_word_count": 1169,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "evidence_check_notes": "All 29 ledger claims matched to source text or, where noted, to a fetch-tool reading of the page. Changed during QA: removed the statement that serotonin was unlisted on labels (not in the abstract); replaced \"second of its two tiers\" with the guideline's own phrase; left out the two deaths in the CDC report (cause not established) and the trial dose behind the AASM insomnia recommendation. Community anecdote not used in the article: reddit blocked; other forums seen only as search snippets.",
+    "safety_check_notes": "No dose or timing advice of our own; the only dosing statements are that a clinician should set dose and timing (AASM advisory) and the Cochrane warning about wrong-time use. Readers are told to talk to a clinician, with children, pregnancy, breastfeeding, epilepsy, blood thinners and medication named. No diagnosis from wearable data. No Vilo product claims and no named competitor devices.",
+    "reviewer_priorities": [
+      "C11: the three-trial, over-55, very-low-quality and benefits-equal-harms details of the AASM insomnia recommendation were read through a summarizing fetch tool, not raw text.",
+      "C13/C15: the jet lag evidence rests on two abstracts (a 2002 Cochrane review and a 2006 meta-analysis) that point in different directions; check the framing against the full texts."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-02-07",
+  "content_hash": "ab4b6d09a209caa80f4a07dfb435b4cb0f4a3115bbbeb43dc46c1d80a97fc824",
+  "versions": [],
+  "cover_image": "/images/blog/does-melatonin-work-for-sleep.jpg"
+}

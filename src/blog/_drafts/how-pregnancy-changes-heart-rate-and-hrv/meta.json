@@ -1,0 +1,442 @@
+{
+  "article_id": "VILO-WH-054",
+  "title": "How Does Pregnancy Change Resting Heart Rate and HRV?",
+  "slug": "how-pregnancy-changes-heart-rate-and-hrv",
+  "meta_title": "Pregnancy, Resting Heart Rate and HRV: What Changes",
+  "meta_description": "Resting heart rate rises and HRV falls until early in the third trimester, then both turn back before delivery. What studies show, and what a wearable cannot tell you.",
+  "category": "womens-health",
+  "pillar": "womens-health",
+  "cluster": "Pregnancy",
+  "format": "evidence-brief",
+  "primary_query": "how does pregnancy change resting heart rate and HRV",
+  "secondary_queries": [
+    "resting heart rate during pregnancy by trimester",
+    "HRV during pregnancy",
+    "when does resting heart rate peak in pregnancy",
+    "does HRV go back to normal after birth"
+  ],
+  "research_brief": "src/blog/_drafts/how-pregnancy-changes-heart-rate-and-hrv/brief.md",
+  "body_markdown": "src/blog/_drafts/how-pregnancy-changes-heart-rate-and-hrv/article.md",
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Trends in sensor-based health metrics during and after pregnancy: descriptive data from the Apple Women's Health Study",
+      "authors": "Mishra A, Park J, Shapiro I, Fisher-Colbrie T, Baird DD, Suharwardy S, Zhang S, Jukic AMZ, Curry CL",
+      "year": 2024,
+      "journal": "AJOG Global Reports",
+      "url": "https://doi.org/10.1016/j.xagr.2024.100388",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11408385/",
+      "evidence_type": "prospective digital cohort (descriptive)",
+      "sample_size": "757 pregnancies from 733 participants",
+      "access": "Full text read as raw XML (NCBI E-utilities)."
+    },
+    {
+      "id": 2,
+      "title": "Physiological changes in pregnancy",
+      "authors": "Soma-Pillay P, Nelson-Piercy C, Tolppanen H, Mebazaa A",
+      "year": 2016,
+      "journal": "Cardiovascular Journal of Africa",
+      "url": "https://doi.org/10.5830/CVJA-2016-021",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4928162/",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "Full text read as raw XML (NCBI E-utilities)."
+    },
+    {
+      "id": 3,
+      "title": "Trends of blood pressure and heart rate in normal pregnancies: a systematic review and meta-analysis",
+      "authors": "Loerup L, Pullon RM, Birks J, Fleming S, Mackillop LH, Gerry S, Watkinson PJ",
+      "year": 2019,
+      "journal": "BMC Medicine",
+      "url": "https://doi.org/10.1186/s12916-019-1399-1",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6737610/",
+      "evidence_type": "systematic review and meta-analysis",
+      "sample_size": "Heart rate: 13 studies, 10,948 measurements from 8,317 women",
+      "access": "Full text read as raw XML (NCBI E-utilities)."
+    },
+    {
+      "id": 4,
+      "title": "Gestation-specific vital sign reference ranges in pregnancy",
+      "authors": "Green LJ, Mackillop LH, Salvi D, Pullon R, Loerup L, Tarassenko L, Mossop J, Edwards C, Gerry S, Birks J, Gauntlett R, Harding K, Chappell LC, Watkinson PJ",
+      "year": 2020,
+      "journal": "Obstetrics & Gynecology",
+      "url": "https://doi.org/10.1097/AOG.0000000000003721",
+      "read_at": "https://pubmed.ncbi.nlm.nih.gov/32028507/",
+      "evidence_type": "prospective longitudinal cohort",
+      "sample_size": "1,041 women, three UK centers",
+      "access": "ABSTRACT ONLY (raw text via Europe PMC API; citation details from NCBI esummary). Full text not open and not read."
+    },
+    {
+      "id": 5,
+      "title": "Monitoring one heart to help two: heart rate variability and resting heart rate using wearable technology in active women across the perinatal period",
+      "authors": "Rowan SP, Lilly CL, Claydon EA, Wallace J, Merryman K",
+      "year": 2022,
+      "journal": "BMC Pregnancy and Childbirth",
+      "url": "https://doi.org/10.1186/s12884-022-05183-z",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9710029/",
+      "evidence_type": "prospective cohort",
+      "sample_size": "18 women with birth data; 7,305 days",
+      "access": "Full text read as raw XML (NCBI E-utilities)."
+    },
+    {
+      "id": 6,
+      "title": "Biometrics of complete human pregnancy recorded by wearable devices",
+      "authors": "Keeler Bruce L, González D, Dasgupta S, Smarr BL",
+      "year": 2024,
+      "journal": "npj Digital Medicine",
+      "url": "https://doi.org/10.1038/s41746-024-01183-9",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11319646/",
+      "evidence_type": "retrospective observational",
+      "sample_size": "97 full-term pregnancies (23 early losses not used)",
+      "access": "Full text read as raw XML (NCBI E-utilities)."
+    },
+    {
+      "id": 7,
+      "title": "The utilization of heart rate variability for autonomic nervous system assessment in healthy pregnant women: systematic review",
+      "authors": "Sharifiheris Z, Rahmani A, Onwuka J, Bender M",
+      "year": 2022,
+      "journal": "JMIR Bioinformatics and Biotechnology",
+      "url": "https://doi.org/10.2196/36791",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11135217/",
+      "evidence_type": "systematic review (narrative synthesis)",
+      "sample_size": "8 studies",
+      "access": "Full text read as raw XML (NCBI E-utilities)."
+    },
+    {
+      "id": 8,
+      "title": "Heart rate variability and pregnancy complications: systematic review",
+      "authors": "Sharifi-Heris Z, Rahmani AM, Axelin A, Rasouli M, Bender M",
+      "year": 2023,
+      "journal": "Interactive Journal of Medical Research",
+      "url": "https://doi.org/10.2196/44430",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10280337/",
+      "evidence_type": "systematic review (narrative synthesis)",
+      "sample_size": "12 studies, 6,656 participants",
+      "access": "Full text read as raw XML (NCBI E-utilities)."
+    },
+    {
+      "id": 9,
+      "title": "Urgent maternal warning signs and symptoms (Hear Her campaign)",
+      "authors": "Centers for Disease Control and Prevention",
+      "year": null,
+      "journal": null,
+      "url": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html",
+      "read_at": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "Web page opened 2026-12-17 through a fetch tool; direct download returned no text, so wording is as the tool quoted it."
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-WH-054",
+      "claim": "In Apple Watch data from 757 pregnancies, median resting heart rate rose from 65.0 beats per minute (bpm) before pregnancy to 75.5 bpm in the third trimester, and median HRV fell from 39.9 to 29.9 milliseconds [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.xagr.2024.100388",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract and Table 2 in raw XML: RHR 65.0 (60.0-70.2) pre-pregnancy, 75.5 (69.0-82.0) third trimester; HRV 39.9 (32.6-48.3), 29.9 (25.2-36.4). Table n is 612 (RHR) and 614 (HRV), fewer than the 757 pregnancies included overall."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-WH-054",
+      "claim": "Blood vessels relax and widen, so the resistance the heart pumps against falls by 25 to 30%. [...] A review of pregnancy physiology puts the rise at 20% by eight weeks and around 40% overall. Most of that comes from the heart pumping more blood per beat, and a smaller part from beating faster. Plasma, the liquid part of blood, expands by about 50%, mostly by 34 weeks [2].",
+      "source_id": 2,
+      "url": "https://doi.org/10.5830/CVJA-2016-021",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw XML: 'by eight weeks' gestation, the cardiac output has already increased by 20%'; 'a 25-30% fall in systemic vascular resistance ... cardiac output increases by around 40%'; 'predominantly via an increase in stroke volume, but also to a lesser extent, an increase in heart rate'; 'Most of this 50% increase occurs by 34 weeks'. The same review gives a 40% SVR fall in its renal section."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-WH-054",
+      "claim": "A meta-analysis pooled heart rate readings from 13 studies and 8,317 healthy pregnant women. Mean heart rate rose from 79.3 bpm at 10 weeks to 86.9 bpm at 40 weeks. That is a rise of 7.6 bpm (95% confidence interval 1.8 to 13.4), less than the 10 to 20 bpm that textbooks commonly give, and the studies differed widely from one another [3].",
+      "source_id": 3,
+      "url": "https://doi.org/10.1186/s12916-019-1399-1",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw XML: 'We extracted heart rate data from 13 studies'; '10,948 heart rate measurements from 8317 women'; abstract values 79.3 (75.5, 83.1), 86.9 (82.2, 91.6), change 7.6 (1.8, 13.4); 'rather than the 10-20 beats/min core texts commonly suggest'; heterogeneity I2 above 50%."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-WH-054",
+      "claim": "A later UK study measured 1,041 women without significant health conditions every four to six weeks of pregnancy. Median heart rate was lowest at 12 weeks, at 82 bpm, and highest at 34.1 weeks, at 91 bpm. The spread was wide: at the peak, the middle 94% of women ranged from 68 to 115 bpm [4].",
+      "source_id": 4,
+      "url": "https://doi.org/10.1097/AOG.0000000000003721",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY: '1,041 met eligibility criteria'; 'without significant comorbidities'; '4-6 weekly intervals'; 'lowest at 12 weeks of gestation: 82 (63-105) ... maximum of 91 (68-115) bpm at 34.1 weeks'. 'Middle 94%' is this article's wording for the 3rd to 97th centile."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-WH-054",
+      "claim": "In 757 pregnancies, median resting heart rate peaked in week 32 at 76.9 bpm. Median HRV reached its low point in week 30 at 28.2 milliseconds. Resting heart rate then fell and HRV rose before delivery. Over the 12 weeks after birth, resting heart rate was a median 3.0 bpm lower than before pregnancy and HRV 2.0 milliseconds higher [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.xagr.2024.100388",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw XML: 'pregnancy week 32 RHR: median 76.9, IQR 70.0-84.0'; 'nadir pregnancy week 30, HRV median 28.2'; 'RHR median 3.0 BPM lower, IQR -6 to 0'; 'HRV median 2.0 milliseconds higher, IQR -1.9 to 6.9'. Aligned to delivery, the peak was eight weeks before (77.0). Postpartum window is 12 weeks per the inclusion criteria."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-WH-054",
+      "claim": "Researchers followed 18 physically active women with a WHOOP strap from before conception to after birth. Mean HRV fell from 66.91 milliseconds before pregnancy to 41.40 in the third trimester, and mean resting heart rate rose from 58.13 to 69.64 bpm. About 49 days before delivery both trends reversed [5].",
+      "source_id": 5,
+      "url": "https://doi.org/10.1186/s12884-022-05183-z",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw XML table: HRV 66.91 (21.06) pre-pregnancy, 41.40 (17.02) third trimester; RHR 58.13 (8.45), 69.64 (10.57); 'at 49 days prior to birth there was a reversal'. Inclusion: active three or more times a week. HRV is RMSSD ('root-mean-square difference of successive heartbeat intervals')."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-WH-054",
+      "claim": "An analysis of 97 full-term pregnancies in Oura ring owners found the same shape. Night-time heart rate climbed and HRV fell until a few weeks before delivery, and both returned toward pre-pregnancy levels afterward [6].",
+      "source_id": 6,
+      "url": "https://doi.org/10.1038/s41746-024-01183-9",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw XML: '97 full-term pregnancies'; HR 'trended upward until a few weeks before delivery'; HRV 'decreasing until a few weeks before the day of delivery'; 'returning to pre-pregnancy levels'. The paper's measures are 'nightly peak' HR and HRV, so no numbers are quoted."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-WH-054",
+      "claim": "A systematic review of eight studies, most using an electrocardiogram, found that standard HRV measures fell from the first to the third trimester in five of the seven studies that compared them. The authors judged the methods too inconsistent to define a normal HRV pattern for each trimester [7].",
+      "source_id": 7,
+      "url": "https://doi.org/10.2196/36791",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw XML: '8 studies met the inclusion criteria'; '88% (7/8) ... electrocardiogram'; 'TD indexes and most of the FD indexes decreased from the first to the third trimesters in the majority (5/7, 71%)'; 'a reliable conclusion regarding ANS function cannot be reached'. 'Standard HRV measures' stands for time-domain and most frequency-domain indices."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-WH-054",
+      "claim": "In the third trimester, the middle half of Apple participants had resting heart rates between 69.0 and 82.0 bpm [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.xagr.2024.100388",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Table 2 IQR for third-trimester RHR: 69.0-82.0."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-WH-054",
+      "claim": "Pre-pregnancy HRV was 39.9 milliseconds in the Apple data and 66.91 in the WHOOP study [1][5]. The WHOOP figure is RMSSD. The Apple paper cites Apple's SDNN data type for its HRV.",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.xagr.2024.100388",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Values as in C1 and C6. The Apple paper does not name the metric in its text; its reference 19 is Apple's heartRateVariabilitySDNN documentation. Human reviewer should confirm the wording is acceptable."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-WH-054",
+      "claim": "The Apple study was funded by Apple and several authors are Apple employees [1]. Many of the 18 women in the WHOOP study were seeking infertility treatment [5]. Pregnancy dates in the ring study were self-reported [6].",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.xagr.2024.100388",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Source 1 disclosures (as returned by the fetch tool from the PMC page); source 5 raw XML: 'small cohort of patients, many of whom were seeking infertility treatment'; source 6 raw XML: data aligned on the date each individual knew they were pregnant."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-WH-054",
+      "claim": "The Apple authors could not separate spontaneous labor from induced or scheduled deliveries [1]. Logged activity also fell during pregnancy in both the Apple and WHOOP studies [1][5].",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.xagr.2024.100388",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Source 1 raw XML: 'The physiology preceding spontaneous labor cannot be differentiated from that leading up to a scheduled cesarean'; activity measures decreased each trimester. Source 5: activity minutes 27.76 pre-pregnancy to 14.34 third trimester. 'Which could affect either signal' is this article's comment, not a finding."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-WH-054",
+      "claim": "A systematic review of 12 studies on HRV and pregnancy complications reported links with some complications and none with gestational diabetes. It found the methods too varied to compare and called for more rigorous research [8].",
+      "source_id": 8,
+      "url": "https://doi.org/10.2196/44430",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw XML abstract: '12 studies with 6656 participants'; 'methodological divergency that hindered a comprehensive comparison'; 'ANS is linked with some common pregnancy complications including fetal growth'; 'do not support an association between ANS and gestational diabetes mellitus'; 'need for further research with robust methodology'."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-WH-054",
+      "claim": "Heart rate and HRV from a wearable cannot confirm a pregnancy, date it, or detect or rule out a complication such as preeclampsia. / Current research [...] does not support using them to detect or rule out a complication [7][8].",
+      "source_id": 8,
+      "url": "https://doi.org/10.2196/44430",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Safety statement. It is this article's reading of reviews 7 and 8 (no validated normal pattern; associations only, heterogeneous methods), not a sentence from either review. No cited study validates a consumer wearable for detecting complications."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-WH-054",
+      "claim": "The Centers for Disease Control and Prevention lists chest pain or a fast-beating heart, trouble breathing, and dizziness or fainting among its urgent maternal warning signs, during pregnancy and in the year after delivery, and says to seek medical care immediately if you have them [9].",
+      "source_id": 9,
+      "url": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Fetch tool quotes: headings 'Chest pain or fast-beating heart', 'Trouble Breathing', 'Dizziness or fainting'; 'during pregnancy and in the year after delivery'; 'Seek medical care immediately if you experience any signs or symptoms that are listed below.' Not checked against raw page text."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-WH-054",
+      "claim": "Scores built from resting heart rate and HRV may read lower for months as a result. That is an inference from the trends, not something these studies tested.",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.xagr.2024.100388",
+      "evidence_type": "inference",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Labelled as inference in the text. No source."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-HRV-004",
+    "VILO-WH-006",
+    "VILO-HRV-044",
+    "VILO-HRV-032"
+  ],
+  "internal_links": [
+    {
+      "slug": "what-is-heart-rate-variability",
+      "article_id": "VILO-HRV-004",
+      "url": "/blog/what-is-heart-rate-variability/",
+      "anchor": "what heart rate variability measures",
+      "status_when_drafted": "PUBLISHED"
+    },
+    {
+      "slug": "how-hrv-changes-during-the-menstrual-cycle",
+      "article_id": "VILO-WH-006",
+      "url": "/blog/how-hrv-changes-during-the-menstrual-cycle/",
+      "anchor": "HRV dips late in the menstrual cycle",
+      "status_when_drafted": "PUBLISHED 2026-11-01"
+    },
+    {
+      "slug": "what-is-a-normal-resting-heart-rate",
+      "article_id": "VILO-HRV-044",
+      "url": "/blog/what-is-a-normal-resting-heart-rate/",
+      "anchor": "What counts as a normal resting heart rate",
+      "status_when_drafted": "SCHEDULED 2027-01-21"
+    },
+    {
+      "slug": "rmssd-vs-sdnn",
+      "article_id": "VILO-HRV-032",
+      "url": "/blog/rmssd-vs-sdnn/",
+      "anchor": "two different formulas",
+      "status_when_drafted": "SCHEDULED 2027-01-03"
+    }
+  ],
+  "knowledge_graph": {
+    "parent": "Women's Health pillar / Pregnancy cluster",
+    "siblings": [
+      "VILO-WH-006",
+      "VILO-HRV-044"
+    ],
+    "later_related": [
+      "VILO-WH-064",
+      "VILO-WH-084",
+      "VILO-WH-094"
+    ]
+  },
+  "faq": [
+    {
+      "question": "When does resting heart rate peak in pregnancy?",
+      "answer": "Early in the third trimester, on average. In Apple Watch data from 757 pregnancies, median resting heart rate peaked in week 32, about eight weeks before delivery, and then declined [1]. In a UK clinic study of 1,041 women, median heart rate was highest at 34.1 weeks [4]. Individual timing varies."
+    },
+    {
+      "question": "Does HRV go back to normal after giving birth?",
+      "answer": "On average, yes, within the first few months. In the Apple Women's Health Study, median HRV over the 12 weeks after delivery was 2.0 milliseconds higher than before pregnancy, and resting heart rate was 3.0 bpm lower [1]. These are group medians. Sleep loss and recovery from birth also affect both signals, and individual results differ."
+    },
+    {
+      "question": "Can a wearable tell if something is wrong with my pregnancy?",
+      "answer": "No. Current research describes average trends in resting heart rate and HRV; it does not support using them to detect or rule out a complication [7][8]. Go by symptoms and prenatal checks. Chest pain, a racing heart, trouble breathing or fainting need immediate medical care, whatever a device shows [9]."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "Agent-checked on 2026-12-17; all claims pending human verification. 9 sources: 7 read in full text as raw XML (1, 2, 3, 5, 6, 7, 8), 1 abstract only (4), 1 official web page read through a fetch tool (9).",
+  "quality_report": {
+    "label": "Self-assessment by the drafting agent; not a review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure re-read in the source's own text or tables. Clinic and wearable values are kept apart; the one inference is labelled."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "One meta-analysis, one reference-range cohort (abstract only), one large industry-funded wearable cohort, two small wearable studies, two systematic reviews. HRV evidence is heterogeneous and the wearable samples are self-selected."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Direction, size and timing of the change are in the first 100 words."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Sets clinic reference data beside wearable data, gives the weeks of peak and reversal, and states funding and sample limits."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Short answer block, descriptive headings, defined terms, three self-contained FAQs."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; number-dense in the study sections."
+      }
+    },
+    "total": 88,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "QA pass 2026-12-17: figures, units and sample sizes re-read against raw full-text XML (sources 1, 2, 3, 5, 6, 7, 8) and raw abstract text (4). Three wording corrections made (see brief.md). CDC page wording (9) was read through a fetch tool only. No numbers taken from source 6.",
+    "safety_check": "pass",
+    "safety_check_note": "No diagnosis from wearable data. States that a wearable cannot confirm or date a pregnancy, or detect or rule out a complication, and that a typical pattern is not evidence that all is well. Cites CDC urgent maternal warning signs and says to seek care immediately. No fertility or contraception use suggested. No Vilo product claims. Competitor devices mentioned only as the devices used in cited studies. No medication or supplement advice.",
+    "word_count": 1048,
+    "word_count_note": "Body only, from the short answer through the last section before Related questions; FAQ, references and disclaimer excluded. Range for evidence-brief: 800-1,200."
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-02-05",
+  "content_hash": "698f9baecb90d6b56da493d343683c19c65c3688bd869d77c239f559b132f0a7",
+  "versions": [],
+  "cover_image": "/images/blog/how-pregnancy-changes-heart-rate-and-hrv.jpg"
+}

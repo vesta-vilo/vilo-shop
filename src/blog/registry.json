@@ -948,12 +948,13 @@
       "primary_query": "Why Is My Sleeping Heart Rate Higher Than Usual?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 6,
       "scheduled_for": "2027-02-01",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/why-is-my-sleeping-heart-rate-high.jpg"
     },
     {
       "article_id": "VILO-DSR-052",
@@ -965,12 +966,13 @@
       "primary_query": "Why Is My REM Sleep So Low?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 6,
       "scheduled_for": "2027-02-02",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/why-is-my-rem-sleep-low.jpg"
     },
     {
       "article_id": "VILO-REC-053",
@@ -982,12 +984,13 @@
       "primary_query": "What Is Overtraining, and What Are the Early Signs?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 6,
       "scheduled_for": "2027-02-04",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/overtraining-early-signs.jpg"
     },
     {
       "article_id": "VILO-WH-054",
@@ -999,12 +1002,13 @@
       "primary_query": "How Does Pregnancy Change Resting Heart Rate and HRV?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 6,
       "scheduled_for": "2027-02-05",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/how-pregnancy-changes-heart-rate-and-hrv.jpg"
     },
     {
       "article_id": "VILO-CIR-055",
@@ -1016,12 +1020,13 @@
       "primary_query": "Does Melatonin Actually Help You Sleep?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 6,
       "scheduled_for": "2027-02-07",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/does-melatonin-work-for-sleep.jpg"
     },
     {
       "article_id": "VILO-SLP-056",
@@ -1033,12 +1038,13 @@
       "primary_query": "Why Do I Wake Up Before My Alarm?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 6,
       "scheduled_for": "2027-02-08",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/why-do-i-wake-up-before-my-alarm.jpg"
     },
     {
       "article_id": "VILO-REC-057",
@@ -1050,12 +1056,13 @@
       "primary_query": "Why Does My Heart Rate Stay High After a Sauna?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 6,
       "scheduled_for": "2027-02-10",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/why-is-my-heart-rate-high-after-sauna.jpg"
     },
     {
       "article_id": "VILO-STR-058",
@@ -1067,12 +1074,13 @@
       "primary_query": "Why Is My Stress Reading High When I'm Sitting Still?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 6,
       "scheduled_for": "2027-02-11",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/why-is-my-stress-high-when-sitting-still.jpg"
     },
     {
       "article_id": "VILO-HRV-059",
@@ -1084,12 +1092,13 @@
       "primary_query": "Can You Raise Your HRV?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 6,
       "scheduled_for": "2027-02-13",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/how-to-improve-hrv.jpg"
     },
     {
       "article_id": "VILO-SLP-060",
@@ -1101,12 +1110,13 @@
       "primary_query": "How Long Should a Nap Be?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 6,
       "scheduled_for": "2027-02-14",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/how-long-should-a-nap-be.jpg"
     },
     {
       "article_id": "VILO-REC-061",

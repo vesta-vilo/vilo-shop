@@ -1,0 +1,679 @@
+{
+  "article_id": "VILO-DSR-052",
+  "title": "Why Is My REM Sleep So Low?",
+  "slug": "why-is-my-rem-sleep-low",
+  "meta_title": "Why Is My REM Sleep So Low?",
+  "meta_description": "A low REM number often comes from short sleep, alcohol, a medication or tracker error. What research says about each, and which signs deserve a clinician.",
+  "category": "deep-sleep-rem",
+  "pillar": "deep-sleep-rem",
+  "cluster": "Sleep Stages",
+  "format": "real-world-signal",
+  "primary_query": "Why Is My REM Sleep So Low?",
+  "secondary_queries": [
+    "low REM sleep on sleep tracker",
+    "what causes low REM sleep",
+    "how much REM sleep is normal",
+    "do antidepressants reduce REM sleep",
+    "how to get more REM sleep"
+  ],
+  "research_brief": "src/blog/_drafts/why-is-my-rem-sleep-low/brief.md",
+  "body_markdown": "src/blog/_drafts/why-is-my-rem-sleep-low/article.md",
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "sources": [
+    {
+      "source_id": 1,
+      "authors": "National Institute of Neurological Disorders and Stroke",
+      "title": "Brain Basics: Understanding Sleep",
+      "journal": "NINDS, National Institutes of Health",
+      "year": 2025,
+      "citation": "Last reviewed February 25, 2025",
+      "url": "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep",
+      "read_at": "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep",
+      "evidence_type": "guideline (official public education)",
+      "sample_size": null,
+      "access": "full text",
+      "notes": "Page downloaded and read directly. Educational summary; no primary data."
+    },
+    {
+      "source_id": 2,
+      "authors": "Kontou TG, Sargent C, Roach GD",
+      "title": "A Week of Sleep Restriction Does Not Affect Nighttime Glucose Concentration in Healthy Adult Males When Slow-Wave Sleep Is Maintained",
+      "journal": "Sensors (Basel)",
+      "year": 2022,
+      "citation": "2022;22(18):6962",
+      "url": "https://doi.org/10.3390/s22186962",
+      "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9500600&retmode=xml",
+      "evidence_type": "RCT (between-groups laboratory experiment; sleep stages were a secondary outcome)",
+      "sample_size": "41 analysed (23 in 9 h group, 18 in 5 h group); 48 enrolled",
+      "access": "full text",
+      "notes": "PMC9500600 XML read directly, including the sleep table. Healthy young men only; sleep restricted by delaying bedtime to 03:00, not by an early alarm. Funded by NHMRC Australia."
+    },
+    {
+      "source_id": 3,
+      "authors": "Gardiner C, Weakley J, Burke LM, Roach GD, Sargent C, Maniar N, Huynh M, Miller DJ, Townshend A, Halson SL",
+      "title": "The effect of alcohol on subsequent sleep in healthy adults: A systematic review and meta-analysis",
+      "journal": "Sleep Medicine Reviews",
+      "year": 2025,
+      "citation": "2025;80:102030",
+      "url": "https://doi.org/10.1016/j.smrv.2024.102030",
+      "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=39631226&rettype=abstract&retmode=text",
+      "evidence_type": "systematic review and meta-analysis",
+      "sample_size": "27 studies",
+      "access": "abstract only",
+      "notes": "PMID 39631226. No pooled minutes taken from the abstract; the sibling article VILO-HRV-013 reports full-text figures that this draft does not repeat."
+    },
+    {
+      "source_id": 4,
+      "authors": "Wichniak A, Wierzbicka A, Walęcka M, Jernajczyk W",
+      "title": "Effects of Antidepressants on Sleep",
+      "journal": "Current Psychiatry Reports",
+      "year": 2017,
+      "citation": "2017;19(9):63",
+      "url": "https://doi.org/10.1007/s11920-017-0816-4",
+      "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=5548844&retmode=xml",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "full text",
+      "notes": "PMC5548844 XML read directly, including Tables 1 and 2. First author discloses speaker honoraria from pharmaceutical companies."
+    },
+    {
+      "source_id": 5,
+      "authors": "Robbins R, Weaver MD, Sullivan JP, Quan SF, Gilmore K, Shaw S, Benz A, Qadri S, Barger LK, Czeisler CA, Duffy JF",
+      "title": "Accuracy of Three Commercial Wearable Devices for Sleep Tracking in Healthy Adults",
+      "journal": "Sensors (Basel)",
+      "year": 2024,
+      "citation": "2024;24(20):6532",
+      "url": "https://doi.org/10.3390/s24206532",
+      "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11511193/fullTextXML",
+      "evidence_type": "experimental (device validation vs PSG)",
+      "sample_size": 35,
+      "access": "full text",
+      "notes": "Europe PMC XML read directly: Tables 2, 4, 5, funding and conflict statements. Funded by Oura Ring Inc.; first author on Oura medical advisory board. One night, healthy adults."
+    },
+    {
+      "source_id": 6,
+      "authors": "Okamoto-Mizuno K, Mizuno K",
+      "title": "Effects of thermal environment on sleep and circadian rhythm",
+      "journal": "Journal of Physiological Anthropology",
+      "year": 2012,
+      "citation": "2012;31:14",
+      "url": "https://doi.org/10.1186/1880-6805-31-14",
+      "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=3427038&retmode=xml",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "full text",
+      "notes": "PMC3427038 XML read directly. The review also notes REM may be well preserved under realistic humid heat; that nuance is in the sibling article VILO-SLP-030."
+    },
+    {
+      "source_id": 7,
+      "authors": "Ohayon MM, Carskadon MA, Guilleminault C, Vitiello MV",
+      "title": "Meta-analysis of quantitative sleep parameters from childhood to old age in healthy individuals: developing normative sleep values across the human lifespan",
+      "journal": "Sleep",
+      "year": 2004,
+      "citation": "2004;27(7):1255-1273",
+      "url": "https://doi.org/10.1093/sleep/27.7.1255",
+      "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=15586779&rettype=abstract&retmode=text",
+      "evidence_type": "meta-analysis",
+      "sample_size": "65 studies, 3,577 subjects",
+      "access": "abstract only",
+      "notes": "PMID 15586779. Older scoring rules; effect sizes depended on subject screening."
+    },
+    {
+      "source_id": 8,
+      "authors": "Boulos MI, Jairam T, Kendzerska T, Im J, Mekhael A, Murray BJ",
+      "title": "Normal polysomnography parameters in healthy adults: a systematic review and meta-analysis",
+      "journal": "The Lancet Respiratory Medicine",
+      "year": 2019,
+      "citation": "2019;7(6):533-543",
+      "url": "https://doi.org/10.1016/S2213-2600(19)30057-8",
+      "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=31006560&rettype=abstract&retmode=text",
+      "evidence_type": "systematic review and meta-analysis",
+      "sample_size": "169 studies, 5,273 participants",
+      "access": "abstract only",
+      "notes": "PMID 31006560. Normative REM tables not accessible."
+    },
+    {
+      "source_id": 9,
+      "authors": "Brillante R, Cossa G, Liu PY, Laks L",
+      "title": "Rapid eye movement and slow-wave sleep rebound after one night of continuous positive airway pressure for obstructive sleep apnoea",
+      "journal": "Respirology",
+      "year": 2012,
+      "citation": "2012;17(3):547-553",
+      "url": "https://doi.org/10.1111/j.1440-1843.2012.02147.x",
+      "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=22309157&rettype=abstract&retmode=text",
+      "evidence_type": "observational (retrospective review of paired sleep studies)",
+      "sample_size": 335,
+      "access": "abstract only",
+      "notes": "PMID 22309157. Used only for the abstract's background statement that REM rebound is observed on CPAP; severe OSA sample (mean AHI 40.7)."
+    },
+    {
+      "source_id": 10,
+      "authors": "National Heart, Lung, and Blood Institute",
+      "title": "Sleep Apnea: Symptoms",
+      "journal": "NHLBI, National Institutes of Health",
+      "year": 2025,
+      "citation": "Last updated January 9, 2025",
+      "url": "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms",
+      "read_at": "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms",
+      "evidence_type": "guideline (official guidance)",
+      "sample_size": null,
+      "access": "full text",
+      "notes": "Page downloaded and read directly. Symptom list only."
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-DSR-052",
+      "claim": "REM periods get longer as the night goes on",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep"
+      ],
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed on page text: 'increasingly longer, deeper REM periods occurring later in the sleep session'."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-DSR-052",
+      "claim": "men limited to five hours in bed got 81 minutes of REM, against 118 minutes for men given nine hours",
+      "source_id": [
+        2
+      ],
+      "url": [
+        "https://doi.org/10.3390/s22186962"
+      ],
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed in abstract and sleep table: night seven REM 81.1 ± 16.3 vs 118.4 ± 20.7 min, p<0.001."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-DSR-052",
+      "claim": "Alcohol delays and shortens REM sleep",
+      "source_id": [
+        3
+      ],
+      "url": [
+        "https://doi.org/10.1016/j.smrv.2024.102030"
+      ],
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY: 'a delay in the onset of rapid eye movement (REM) sleep and a reduction in the duration of REM sleep'."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-DSR-052",
+      "claim": "most antidepressants reduce it",
+      "source_id": [
+        4
+      ],
+      "url": [
+        "https://doi.org/10.1007/s11920-017-0816-4"
+      ],
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed in Table 2: REM sleep marked decreased for sedative and activating TCAs, MAOIs, SSRIs, SNRI/NRI and vortioxetine; no or minimal effect for agomelatine, mirtazapine/trazodone; 0/increase for bupropion. 'Most' is the writer's count of table rows (6 of 9)."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-DSR-052",
+      "claim": "in one validation study their nightly REM totals agreed poorly with the lab recording",
+      "source_id": [
+        5
+      ],
+      "url": [
+        "https://doi.org/10.3390/s24206532"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed in Table 5: REM ICC 0.27, 0.13, 0.37; paper's scale calls ICC below 0.4 poor."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-DSR-052",
+      "claim": "It first appears about 90 minutes after you fall asleep",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep"
+      ],
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed: 'REM sleep first occurs about 90 minutes after falling asleep'."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-DSR-052",
+      "claim": "35 healthy adults aged 20 to 50 who spent one night in a sleep lab averaged about 96 minutes of REM in an eight-hour sleep period ... The standard deviation was 21 minutes",
+      "source_id": [
+        5
+      ],
+      "url": [
+        "https://doi.org/10.3390/s24206532"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed in Table 4: PSG REM 96 (21), 97 (21), 96 (21) min across the three device comparisons; 8 h sleep episode per Methods."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-DSR-052",
+      "claim": "A review of sleep and antidepressants gives 20 to 25% of total sleep time as the normal range",
+      "source_id": [
+        4
+      ],
+      "url": [
+        "https://doi.org/10.1007/s11920-017-0816-4"
+      ],
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed in Table 1: 'Total and relative amounts of stage REM ... Normal values are 20-25%'. A review table, not a normative study."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-DSR-052",
+      "claim": "assigned to nine hours in bed (23 men) or five hours (18 men) for a week, with the short nights created by delaying bedtime to 3 a.m. On the seventh night the five-hour group slept 292 minutes against 465 ... Deep sleep was the same in both groups, at about 120 minutes",
+      "source_id": [
+        2
+      ],
+      "url": [
+        "https://doi.org/10.3390/s22186962"
+      ],
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed: abstract (n = 23, n = 18; 03:00-08:00 h) and table (TST 292.1 vs 465.7; N3 119.3 vs 120.2, p = 0.940). 'Young' = mean ages 21.9 and 24.0."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-DSR-052",
+      "claim": "So when sleep is cut, REM and light sleep absorb the loss.",
+      "source_id": [
+        2
+      ],
+      "url": [
+        "https://doi.org/10.3390/s22186962"
+      ],
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Table: N2 83.7 vs 196.3 min, REM 81.1 vs 118.4, N3 unchanged. N1 not reported in the table. One study in young men; the generalisation is the writer's."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-DSR-052",
+      "claim": "By our calculation from those figures, REM was still about 28% of sleep in the short sleepers and 25% in the others.",
+      "source_id": [
+        2
+      ],
+      "url": [
+        "https://doi.org/10.3390/s22186962"
+      ],
+      "evidence_type": "writer's calculation",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "LABELLED AS OUR CALCULATION: 81.1/292.1 = 27.8%; 118.4/465.7 = 25.4%. The paper does not report percentages."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-DSR-052",
+      "claim": "A meta-analysis of 27 studies in healthy adults found that alcohol delayed the onset of REM sleep and reduced its duration. The disruption appeared at a low dose, which the abstract puts at approximately two standard drinks, and grew with larger doses",
+      "source_id": [
+        3
+      ],
+      "url": [
+        "https://doi.org/10.1016/j.smrv.2024.102030"
+      ],
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY, kept to its wording: low dose '<=0.50 g/kg or approximately two standard drinks', 'progressively worsened with increasing doses'. The text says only the abstract was read. The review's standard drink is not the 14 g US drink (see VILO-HRV-013)."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-DSR-052",
+      "claim": "SSRIs, SNRIs, tricyclics and MAOIs reduce REM sleep and delay the first REM period, while it lists a few sedating antidepressants as having little or no effect on REM",
+      "source_id": [
+        4
+      ],
+      "url": [
+        "https://doi.org/10.1007/s11920-017-0816-4"
+      ],
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed in Table 2: REM latency increased and REM sleep decreased for those classes; mirtazapine and trazodone listed with 0 for both."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-DSR-052",
+      "claim": "more wakefulness and less deep and REM sleep as the typical effects of heat exposure in lab studies",
+      "source_id": [
+        6
+      ],
+      "url": [
+        "https://doi.org/10.1186/1880-6805-31-14"
+      ],
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed verbatim: 'The increased wakefulness and decreased SWS and REM are stereotypical effects that are observed in heat exposure'."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-DSR-052",
+      "claim": "NIH's sleep primer says people spend less time in REM as they age",
+      "source_id": [
+        1
+      ],
+      "url": [
+        "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep"
+      ],
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed: 'As you age, you spend less of your time in REM sleep'."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-DSR-052",
+      "claim": "a meta-analysis of 65 studies (3,577 healthy people) found the REM percentage decreasing with age in adults",
+      "source_id": [
+        7
+      ],
+      "url": [
+        "https://doi.org/10.1093/sleep/27.7.1255"
+      ],
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY: 'In adults ... percentage of REM sleep ... significantly decreased with age'."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-DSR-052",
+      "claim": "A newer meta-analysis of 169 studies (5,273 healthy adults) found no significant change per decade",
+      "source_id": [
+        8
+      ],
+      "url": [
+        "https://doi.org/10.1016/S2213-2600(19)30057-8"
+      ],
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY: REM change per decade 0.0% (95% CI -0.1 to 0.0), not significant."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-DSR-052",
+      "claim": "Our reading is that age is an unlikely explanation for a sudden drop.",
+      "source_id": [
+        7,
+        8
+      ],
+      "url": [
+        "https://doi.org/10.1093/sleep/27.7.1255",
+        "https://doi.org/10.1016/S2213-2600(19)30057-8"
+      ],
+      "evidence_type": "writer's inference",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "LABELLED AS OUR READING in the text. Neither abstract addresses sudden changes within a person."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-DSR-052",
+      "claim": "In studies of people with obstructive sleep apnea, a rebound in REM sleep is observed once treatment with CPAP (continuous positive airway pressure) starts",
+      "source_id": [
+        9
+      ],
+      "url": [
+        "https://doi.org/10.1111/j.1440-1843.2012.02147.x"
+      ],
+      "evidence_type": "observational",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY: 'Rebound of slow-wave sleep (SWS) and rapid eye movement (REM) sleep is observed in patients who are on continuous positive airway pressure (CPAP) therapy'. The follow-on sentence ('suggests untreated apnea can hold REM down') is worded as a suggestion. A reviewer should confirm this is a fair use of a background statement."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-DSR-052",
+      "claim": "three popular devices labeled about 67% to 83% of true REM sleep as REM, and marked roughly 16% to 25% of it as light sleep",
+      "source_id": [
+        5
+      ],
+      "url": [
+        "https://doi.org/10.3390/s24206532"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed in Table 2: REM sensitivity 76.0%, 67.6%, 82.6% (the paper's text gives 67.3% for the second); PSG-REM epochs labelled light 17.8%, 24.5%, 15.8%."
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-DSR-052",
+      "claim": "each device's REM total was within 3 to 7 minutes of the lab figure",
+      "source_id": [
+        5
+      ],
+      "url": [
+        "https://doi.org/10.3390/s24206532"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed: Table 4 device vs PSG 93 vs 96, 90 vs 97, 102 vs 96 min; text: 'between 3 min ... and 7 min ... for REM sleep'. None significant."
+    },
+    {
+      "claim_id": "C22",
+      "article_id": "VILO-DSR-052",
+      "claim": "agreement on the nightly REM total was rated poor for all three devices",
+      "source_id": [
+        5
+      ],
+      "url": [
+        "https://doi.org/10.3390/s24206532"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed, Table 5 (see above)."
+    },
+    {
+      "claim_id": "C23",
+      "article_id": "VILO-DSR-052",
+      "claim": "one of the device makers funded it",
+      "source_id": [
+        5
+      ],
+      "url": [
+        "https://doi.org/10.3390/s24206532"
+      ],
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed: 'This research was funded by Oura Ring Inc.'"
+    },
+    {
+      "claim_id": "C24",
+      "article_id": "VILO-DSR-052",
+      "claim": "Frequent loud snoring, breathing that starts and stops, gasping during sleep, or daytime sleepiness are listed symptoms of sleep apnea and are reasons to see a clinician",
+      "source_id": [
+        10
+      ],
+      "url": [
+        "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms"
+      ],
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Confirmed against page text. 'Reasons to see a clinician' is the article's advice."
+    },
+    {
+      "claim_id": "C25",
+      "article_id": "VILO-DSR-052",
+      "claim": "We found no study showing that deliberately raising REM improves health",
+      "source_id": [],
+      "url": [],
+      "evidence_type": "statement about our search",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Describes the limits of this research session, consistent with VILO-DSR-027. Not a claim that no such study exists."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-DSR-027",
+    "VILO-WEA-008",
+    "VILO-HRV-013",
+    "VILO-SLP-030",
+    "VILO-DSR-011"
+  ],
+  "parent_article": "VILO-DSR-027",
+  "sibling_article_ids": [
+    "VILO-DSR-011",
+    "VILO-WEA-008"
+  ],
+  "internal_links": [
+    {
+      "slug": "what-does-rem-sleep-do",
+      "url": "/blog/what-does-rem-sleep-do/",
+      "anchor": "what REM sleep does",
+      "placement": "body and Keep reading",
+      "relation": "parent (what the stage does); SCHEDULED 2026-12-27"
+    },
+    {
+      "slug": "how-accurate-are-wearable-sleep-stages",
+      "url": "/blog/how-accurate-are-wearable-sleep-stages/",
+      "anchor": "how accurate wearable sleep stages are",
+      "placement": "body and Keep reading",
+      "relation": "sibling (measurement accuracy); PUBLISHED"
+    },
+    {
+      "slug": "how-alcohol-affects-hrv-and-sleep",
+      "url": "/blog/how-alcohol-affects-hrv-and-sleep/",
+      "anchor": "how alcohol affects HRV and sleep",
+      "placement": "body and Keep reading",
+      "relation": "related (alcohol and REM); PUBLISHED"
+    },
+    {
+      "slug": "does-room-temperature-affect-rem-sleep",
+      "url": "/blog/does-room-temperature-affect-rem-sleep/",
+      "anchor": "whether room temperature affects REM sleep",
+      "placement": "body and Keep reading",
+      "relation": "related (heat and REM); SCHEDULED 2026-12-31"
+    }
+  ],
+  "faq": [
+    {
+      "question": "How much REM sleep is normal?",
+      "answer": "There is no official target. In one lab study, 35 healthy adults aged 20 to 50 averaged about 96 minutes of REM in an eight-hour sleep period, with a standard deviation of 21 minutes [5]. One review gives 20 to 25% of total sleep time as the normal range [4]."
+    },
+    {
+      "question": "Does a low REM number mean I have a sleep disorder?",
+      "answer": "Not by itself. Wearables estimate REM, and their nightly totals agreed poorly with lab recordings in one validation study [5]. Short sleep, alcohol and some medications also lower REM [2][3][4]. Loud snoring, pauses in breathing, gasping or daytime sleepiness are reasons to see a clinician, whatever the tracker shows [10]."
+    },
+    {
+      "question": "How can I get more REM sleep?",
+      "answer": "The studies we read point to removing what cuts it: sleeping longer [2], drinking less alcohol in the evening [3] and keeping the bedroom from getting hot [6]. We found no study showing that deliberately raising REM improves health, so treat the number as feedback, not a goal."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "self_assessed": true,
+    "note": "Writer's self-assessment, not an independent review.",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure re-checked against source text, tables or abstract; two inferences and one calculation are labelled in the text."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "Four of ten sources are abstract only (3, 7, 8, 9); the short-sleep finding rests on one experiment in 41 young men; the apnea point rests on an abstract's background statement."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Scenario and direct answer inside the first 100 words; explanations are things a tracker user can check."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Separates REM minutes from REM share under short sleep, and group-average accuracy from per-night agreement."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Short answer box, descriptive headings, terms defined, three self-contained FAQs."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; the explanations list is dense with numbers."
+      }
+    },
+    "total": 87,
+    "minimum_target": 85,
+    "meets_minimum_target": true,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "evidence_check_notes": "All ten sources opened on 2026-12-17. Six read in full text as raw page text or PMC/Europe PMC XML (1, 2, 4, 5, 6, 10), four as PubMed abstracts via NCBI E-utilities (3, 7, 8, 9). QA pass the same day re-checked each figure against the saved source text; changes made: removed an unsupported 'most common' ranking of causes, softened 'usually' to 'often'.",
+    "safety_check_notes": "No diagnosis from wearable data; a low reading is described as not a diagnosis; antidepressant bullet says not to stop or change a prescription and to talk to the prescriber; apnea symptoms and dream enactment directed to a clinician; no dose advice; no Vilo product claim; no device brand named in the text.",
+    "word_count": 1044,
+    "word_count_scope": "article body from the opening scenario to the end of the last body section; excludes title, dek, FAQ and references",
+    "known_gaps": [
+      "Sources 3, 7, 8 and 9 read as abstracts only; the text says so for alcohol and age.",
+      "Short-sleep evidence is one lab experiment in young men who were restricted by a delayed bedtime, not an early alarm.",
+      "The sleep apnea point uses a background statement from an abstract; no study comparing REM in treated and untreated apnea was read in full, and a search summary suggested REM percentage is not consistently lower in apnea.",
+      "Ohayon (decline) and Boulos (no significant change) conflict on age; presented as conflicting.",
+      "Reddit could not be accessed. Two threads on one watch maker's public forum were read through a page-summary tool and are used only as anecdote; a Fitbit community thread found in search now redirects and was not read.",
+      "'Physically acting out your dreams' as a reason to see a clinician carries no citation here; the linked article VILO-DSR-027 cites the evidence.",
+      "Cannabis, caffeine and other medications were not researched and are not mentioned."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-02-02",
+  "content_hash": "cc977c46bfd397c5de1988e92496ee74a759d5d11202ba8aa6f04eba5883d1f4",
+  "content_hash_algorithm": "sha256 of article.md",
+  "versions": [],
+  "cover_image": "/images/blog/why-is-my-rem-sleep-low.jpg"
+}

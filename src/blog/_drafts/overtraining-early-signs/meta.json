@@ -1,0 +1,578 @@
+{
+  "article_id": "VILO-REC-053",
+  "title": "What Is Overtraining, and What Are the Early Signs?",
+  "slug": "overtraining-early-signs",
+  "meta_title": "What Is Overtraining? Early Signs to Know",
+  "meta_description": "Overtraining syndrome is a months-long drop in performance that rest does not fix. The early signs, what heart rate and HRV can show, and when to see a clinician.",
+  "category": "recovery",
+  "pillar": "recovery",
+  "cluster": "Training Load",
+  "format": "evidence-brief",
+  "primary_query": "What Is Overtraining, and What Are the Early Signs?",
+  "secondary_queries": [
+    "early signs of overtraining",
+    "overtraining vs overreaching",
+    "overtraining syndrome symptoms",
+    "can a wearable detect overtraining",
+    "does overtraining raise resting heart rate",
+    "does overtraining lower HRV",
+    "how long does it take to recover from overtraining"
+  ],
+  "research_brief": "src/blog/_drafts/overtraining-early-signs/brief.md",
+  "body_markdown": "src/blog/_drafts/overtraining-early-signs/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "title": "Overtraining syndrome: a practical guide",
+      "authors": "Kreher JB, Schwartz JB",
+      "year": 2012,
+      "journal": "Sports Health",
+      "citation": "2012;4(2):128-138",
+      "doi": "10.1177/1941738111434406",
+      "url": "https://doi.org/10.1177/1941738111434406",
+      "read_at": "PMC3435910 full-text XML via NCBI E-utilities",
+      "evidence_type": "narrative clinical review",
+      "sample_size": null,
+      "access": "full text (relevant passages and tables searched and read; not read end to end)"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "title": "Prevention, diagnosis, and treatment of the overtraining syndrome: joint consensus statement of the European College of Sport Science and the American College of Sports Medicine",
+      "authors": "Meeusen R, Duclos M, Foster C, Fry A, Gleeson M, Nieman D, Raglin J, Rietjens G, Steinacker J, Urhausen A",
+      "year": 2013,
+      "journal": "Medicine & Science in Sports & Exercise",
+      "citation": "2013;45(1):186-205",
+      "doi": "10.1249/MSS.0b013e318279a10a",
+      "url": "https://doi.org/10.1249/MSS.0b013e318279a10a",
+      "read_at": "PubMed record PMID 23247672 (NCBI E-utilities)",
+      "evidence_type": "consensus statement / guideline",
+      "sample_size": null,
+      "access": "abstract only (open full-text copies could not be read: one blocked the fetcher, one PDF could not be converted to text)"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "title": "Overtraining Syndrome Symptoms and Diagnosis in Athletes: Where Is the Research? A Systematic Review",
+      "authors": "Weakley J, Halson SL, Mujika I",
+      "year": 2022,
+      "journal": "International Journal of Sports Physiology and Performance",
+      "citation": "2022;17(5):675-681",
+      "doi": "10.1123/ijspp.2021-0448",
+      "url": "https://doi.org/10.1123/ijspp.2021-0448",
+      "read_at": "PubMed record PMID 35320774 (NCBI E-utilities)",
+      "evidence_type": "systematic review",
+      "sample_size": "0 studies met inclusion criteria",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "title": "Am I overtraining or what's happening to me?",
+      "authors": "Intervals.icu Forum users",
+      "year": 2026,
+      "journal": "Intervals.icu Forum (user thread)",
+      "citation": "June 2026",
+      "doi": null,
+      "url": "https://forum.intervals.icu/t/am-i-overtraining-or-whats-happening-to-me/130373",
+      "read_at": "same URL (.md view)",
+      "evidence_type": "community discussion (anecdote only)",
+      "sample_size": null,
+      "access": "first page of thread read (20 posts)"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "title": "Is heart rate a convenient tool to monitor over-reaching? A systematic review of the literature",
+      "authors": "Bosquet L, Merkari S, Arvisais D, Aubert AE",
+      "year": 2008,
+      "journal": "British Journal of Sports Medicine",
+      "citation": "2008;42(9):709-714",
+      "doi": "10.1136/bjsm.2007.042200",
+      "url": "https://doi.org/10.1136/bjsm.2007.042200",
+      "read_at": "PubMed record PMID 18308872 (NCBI E-utilities)",
+      "evidence_type": "meta-analysis",
+      "sample_size": "competitive athletes; number of studies not given in abstract",
+      "access": "abstract only (an erratum, Br J Sports Med 2008;42(12):1016, exists and was not opened)"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "title": "Monitoring Athletic Training Status Through Autonomic Heart Rate Regulation: A Systematic Review and Meta-Analysis",
+      "authors": "Bellenger CR, Fuller JT, Thomson RL, Davison K, Robertson EY, Buckley JD",
+      "year": 2016,
+      "journal": "Sports Medicine",
+      "citation": "2016;46(10):1461-1486",
+      "doi": "10.1007/s40279-016-0484-2",
+      "url": "https://doi.org/10.1007/s40279-016-0484-2",
+      "read_at": "PubMed record PMID 26888648 (NCBI E-utilities)",
+      "evidence_type": "meta-analysis",
+      "sample_size": "27 studies in the systematic review, 24 in the meta-analysis",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "title": "Monitoring the athlete training response: subjective self-reported measures trump commonly used objective measures: a systematic review",
+      "authors": "Saw AE, Main LC, Gastin PB",
+      "year": 2016,
+      "journal": "British Journal of Sports Medicine",
+      "citation": "2016;50(5):281-291",
+      "doi": "10.1136/bjsports-2015-094758",
+      "url": "https://doi.org/10.1136/bjsports-2015-094758",
+      "read_at": "PMC4789708 full-text XML via NCBI E-utilities",
+      "evidence_type": "systematic review",
+      "sample_size": "56 studies (54 in the responsiveness analysis)",
+      "access": "full text (abstract and results passages read; not read end to end)"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "title": "Overtraining Syndrome (OTS) and Relative Energy Deficiency in Sport (RED-S): Shared Pathways, Symptoms and Complexities",
+      "authors": "Stellingwerff T, Heikura IA, Meeusen R, Bermon S, Seiler S, Mountjoy ML, Burke LM",
+      "year": 2021,
+      "journal": "Sports Medicine",
+      "citation": "2021;51(11):2251-2280",
+      "doi": "10.1007/s40279-021-01491-0",
+      "url": "https://doi.org/10.1007/s40279-021-01491-0",
+      "read_at": "PubMed record PMID 34181189 (NCBI E-utilities)",
+      "evidence_type": "narrative review",
+      "sample_size": "21 training-overload/OTS studies with intake data",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "title": "Diagnosing Overtraining Syndrome: A Scoping Review",
+      "authors": "Carrard J, Rigort AC, Appenzeller-Herzog C, Colledge F, Königstein K, Hinrichs T, Schmidt-Trucksäss A",
+      "year": 2022,
+      "journal": "Sports Health",
+      "citation": "2022;14(5):665-673",
+      "doi": "10.1177/19417381211044739",
+      "url": "https://doi.org/10.1177/19417381211044739",
+      "read_at": "PMC9460078 full-text XML via NCBI E-utilities",
+      "evidence_type": "scoping review",
+      "sample_size": "39 studies",
+      "access": "full text (abstract, introduction, discussion and conclusion passages read)"
+    },
+    {
+      "source_id": "S10",
+      "ref_number": 10,
+      "title": "Overtraining Syndrome",
+      "authors": "Cleveland Clinic",
+      "year": 2024,
+      "journal": "Cleveland Clinic health library (hospital patient-education page)",
+      "citation": "Last updated 02/28/2024",
+      "doi": null,
+      "url": "https://my.clevelandclinic.org/health/diseases/overtraining-syndrome",
+      "read_at": "same URL",
+      "evidence_type": "official health information (hospital patient-education page, not a guideline)",
+      "sample_size": null,
+      "access": "full page"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-REC-053",
+      "claim": "A clinical review puts the performance drop at more than two months / A performance drop lasting more than two months, with more severe symptoms and an additional stressor that no other disease explains.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1177/1941738111434406",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Table 1: OTS '(1) longer performance decrement (> 2 months), (2) more severe symptomatology and maladapted physiology ..., (3) and an additional stressor not explained by other disease'. The table is the review's summary of ECSS terminology; the consensus statement itself was read as abstract only, so the figure is attributed to the review."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-REC-053",
+      "claim": "A temporary drop in performance lasting days to weeks, followed by improved performance after rest. / A longer drop, lasting weeks to months, with psychological or hormonal symptoms. Full recovery follows rest.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1177/1941738111434406",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Table 1: FO 'temporary performance decrement and with improved performance after rest', 'Days to weeks'; NFO 'longer performance decrement but with full recovery after rest; accompanied by increased psychologic and/or neuroendocrinologic symptoms', 'Weeks to months'. 'Hormonal' is a plain-language rendering of 'neuroendocrinologic'. 'This is a normal part of hard training' is the article's gloss on the table's 'Positive (supercompensation)' outcome."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-REC-053",
+      "claim": "No single test or marker is accepted for detecting it",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1249/MSS.0b013e318279a10a",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 'several markers (hormones, performance tests, psychological tests, and biochemical and immune markers) are used, but none of them meet all the criteria to make their use generally accepted.' Abstract only."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-REC-053",
+      "claim": "the distinction between nonfunctional overreaching and overtraining syndrome is very difficult and depends on the clinical outcome and on excluding other diagnoses",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1249/MSS.0b013e318279a10a",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 'The distinction between NFOR and overtraining syndrome (OTS) is very difficult and will depend on the clinical outcome and exclusion diagnosis.' Abstract only."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-REC-053",
+      "claim": "if performance returns with less than 14 to 21 days of rest, the episode is classed as nonfunctional overreaching",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1177/1941738111434406",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'If less than 14 to 21 days of rest are required for return to previous performance, NFO would be diagnosed. If it has been greater than 14 to 21 days of rest, OTS is diagnosed by some.' and 'The diagnosis from history can be made only in retrospect'."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-REC-053",
+      "claim": "Full overtraining syndrome appears to be extremely rare, though exact prevalence data are lacking. / One study cited in the same review found a lifetime prevalence of about 60% in elite runners and 33% in non-elite female runners",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1177/1941738111434406",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'It appears that OTS is extremely rare, but exact prevalence and incidence data are lacking. One study found a NFO lifetime prevalence of ~60% in elite male and female runners, compared with 33% in nonelite female runners.' Primary study not opened; attributed in the text to the review. 'Nonfunctional overreaching is more common' is the article's reading of these figures. Reviewer note: Carrard 2022 (S9) says OTS 'is not infrequent', citing ~30% in young English athletes; the two reviews use the terms differently."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-REC-053",
+      "claim": "The clinical review calls a higher rating of perceived exertion for a given workload one of the initial signs of overreaching",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1177/1941738111434406",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'one of the initial signs of overreaching is increased rating of perceived exertion for a given workload.'"
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-REC-053",
+      "claim": "**Sessions you can start but cannot finish**, or a lost finishing kick",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1177/1941738111434406",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: clues include 'the ability to start a training session but the inability to complete and/or a loss of finishing kick'. The review presents these as clues that raise suspicion of NFO/OTS over organic disease, not specifically as early signs."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-REC-053",
+      "claim": "**Mood changes**, such as irritability, low mood or loss of motivation / **Sleep changes**, such as insomnia or waking unrefreshed, and muscles that stay heavy, sore or stiff",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1177/1941738111434406",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Table 2 (symptoms of OTS): depression, loss of motivation, insomnia, irritability, 'Heavy, sore, stiff muscles', 'Awakening unrefreshed'. S2 abstract lists 'fatigue, performance decline, and mood disturbances'. Table 2 lists symptoms of the syndrome; calling them 'early signs' is the article's framing, which the following paragraph qualifies. 'Low mood' stands for the table's 'Depression'."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-REC-053",
+      "claim": "It found none, and concluded that an evidence base of sufficient quality for understanding the syndrome is lacking",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1123/ijspp.2021-0448",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: inclusion required objective evidence of performance 'from prior to the onset of OTS diagnosis and that performance was suppressed for more than 4 weeks' and objective evidence of psychological symptoms; 'Zero studies' met this; 'an evidence base of sufficient scientific quality for understanding OTS in athletes is lacking'. Abstract only. QA: first draft said at least four weeks; corrected to more than four weeks."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-REC-053",
+      "claim": "a 50-year-old rider described eight days of very low heart rate variability",
+      "source_id": "S4",
+      "url": "https://forum.intervals.icu/t/am-i-overtraining-or-whats-happening-to-me/130373",
+      "evidence_type": "anecdote",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Thread read. Opening post: 'for about 8 days now my HRV has been extremely low and my resting heart rate is 5% higher than normal ... three weeks of heavy training'; later 'I am 50 years old'; later '(this is where I got sick and the HRV decline began)'. Anecdote only. The poster names a wearable brand; the article does not."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-REC-053",
+      "claim": "short periods of overload training, under two weeks, produced a moderate increase in resting heart rate, while longer periods did not change resting values",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1136/bjsm.2007.042200",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 'short-term interventions resulted in a moderate increase in both resting HR (SMD = 0.55; p = 0.01)'; 'Long-term interventions ... without alteration of resting values'; 2-week limit stated; conclusion on day-to-day variability and 'comparison with other signs and symptoms'. Abstract only. Wording consistent with VILO-REC-040."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-REC-053",
+      "claim": "resting HRV is largely unaffected by overreaching, and noted that this could reflect methodological problems in the underlying studies",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1007/s40279-016-0484-2",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 'Resting HRV is largely unaffected by overreaching, although this may be the result of methodological issues that warrant further investigation.' Pooled resting RMSSD in performance-decrease studies was a small increase (SMD 0.26, P = 0.01); number left out of the article. 'Endurance-trained athletes' is from the abstract. Abstract only."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-REC-053",
+      "claim": "resting heart rate, maximal heart rate and HRV do not give consistent results and do not separate the three stages",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1177/1941738111434406",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'Physiologic testing with resting heart rate, maximal heart rate, and HRV do not show consistent results, nor do they allow differentiation of FO, NFO, and OTS.'"
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-REC-053",
+      "claim": "A systematic review of 56 studies found that subjective measures, such as questionnaires on mood and perceived stress, reflected training load with greater sensitivity and consistency than objective measures",
+      "source_id": "S7",
+      "url": "https://doi.org/10.1136/bjsports-2015-094758",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text abstract: 'Fifty-six original studies'; 'subjective measures (eg, mood, perceived stress)'; 'Subjective measures reflected acute and chronic training loads with superior sensitivity and consistency than objective measures.' 54 of the 56 entered the responsiveness analysis."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-REC-053",
+      "claim": "The triggers listed for overtraining syndrome include monotonous training, too many competitions, sleep disturbance, personal and work stress, and previous illness",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1177/1941738111434406",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Table 4 (potential triggers): increased training load without adequate recovery, monotony of training, excessive number of competitions, sleep disturbances, stressors including personal life and occupational, previous illness (also altitude, heat injury, severe 'bonk', not listed in the article)."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-REC-053",
+      "claim": "In 18 of them (86%), energy or carbohydrate availability fell, or differed between groups, during the overload period.",
+      "source_id": "S8",
+      "url": "https://doi.org/10.1007/s40279-021-01491-0",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 'Eighteen of the 21 studies (86%) ... showed indications of an EA decrease or difference between two cohorts within a given study (n = 14 studies) or CHO availability decrease (n = 4 studies)'; 'may be primarily due to misdiagnosed under-fueling'. Abstract only; article labels it a narrative-review argument."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-REC-053",
+      "claim": "Because there is no gold-standard diagnostic test, overtraining syndrome remains a diagnosis of exclusion",
+      "source_id": "S9",
+      "url": "https://doi.org/10.1177/19417381211044739",
+      "evidence_type": "scoping review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text abstract: 'Because of the lack of a gold standard diagnostic test, OTS remains a diagnosis of exclusion.'"
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-REC-053",
+      "claim": "The conditions a clinician would need to rule out include undiagnosed asthma, thyroid disease, diabetes, iron deficiency, infection and malnutrition",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1177/1941738111434406",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'undiagnosed asthma/bronchial hyperreactivity, thyroid disease, adrenal disease, diabetes mellitus or insipidus, iron deficiency with or without anemia, infection ..., and malnutrition'. The review calls the list 'extensive and not limited to' these."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-REC-053",
+      "claim": "A scoping review of 39 studies on diagnostic markers rated the quality of evidence as low, and noted that the proposed diagnostic scores still need validation in larger samples and in female athletes",
+      "source_id": "S9",
+      "url": "https://doi.org/10.1177/19417381211044739",
+      "evidence_type": "scoping review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text conclusion: '39 publications'; 'The quality of evidence available was low as indicated by level 4 rating'; abstract: 'These scores must now be validated in larger samples and within female athletes.'"
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-REC-053",
+      "claim": "The treatment for nonfunctional overreaching and overtraining syndrome is rest or relative rest / There is no evidence-based way to prevent overtraining syndrome, but watching training load, performance and mood can help interrupt the slide from overreaching",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1177/1941738111434406",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'No treatment is required for FO other than balancing overload training with appropriate recovery. Treatment of NFO and OTS is rest; however, some propose that relative rest is more appropriate.'; 'there are no evidence-based means of preventing OTS. However, observation of training load, performance measures, and mood questionnaires can help interrupt the progression from FO to NFO/OTS.'; 'Often, underperformance will be met with an increase in training volume and intensity'."
+    },
+    {
+      "claim_id": "C22",
+      "article_id": "VILO-REC-053",
+      "claim": "Cleveland Clinic advises seeing a healthcare provider as soon as you notice symptoms, and says recovery can take from a few weeks to months",
+      "source_id": "S10",
+      "url": "https://my.clevelandclinic.org/health/diseases/overtraining-syndrome",
+      "evidence_type": "official health information",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'Recovering can take anywhere from a few weeks to months. Visit a provider as soon as you notice symptoms or warning signs.' Page last updated 02/28/2024."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-REC-040",
+    "VILO-REC-020",
+    "VILO-REC-048",
+    "VILO-REC-042"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-REC-040",
+      "slug": "why-is-my-resting-heart-rate-higher-after-a-workout",
+      "url": "/blog/why-is-my-resting-heart-rate-higher-after-a-workout/",
+      "anchor": "why resting heart rate is higher after a workout",
+      "placement": "body and keep-reading",
+      "relation": "sibling (short-term heart rate response to training)",
+      "target_status_on_2026_12_17": "SCHEDULED 2027-01-15"
+    },
+    {
+      "article_id": "VILO-REC-020",
+      "slug": "what-to-track-to-understand-recovery",
+      "url": "/blog/what-to-track-to-understand-recovery/",
+      "anchor": "what to track to understand recovery",
+      "placement": "body and keep-reading",
+      "relation": "parent (recovery tracking)",
+      "target_status_on_2026_12_17": "PUBLISHED"
+    },
+    {
+      "article_id": "VILO-REC-048",
+      "slug": "should-you-train-with-a-low-recovery-score",
+      "url": "/blog/should-you-train-with-a-low-recovery-score/",
+      "anchor": "whether to train with a low recovery score",
+      "placement": "body and keep-reading",
+      "relation": "sibling (single-day decision)",
+      "target_status_on_2026_12_17": "SCHEDULED 2027-01-27"
+    },
+    {
+      "article_id": "VILO-REC-042",
+      "slug": "why-do-i-feel-tired-after-a-rest-day",
+      "url": "/blog/why-do-i-feel-tired-after-a-rest-day/",
+      "anchor": "why you can feel tired after a rest day",
+      "placement": "FAQ and keep-reading",
+      "relation": "sibling (short-term fatigue)",
+      "target_status_on_2026_12_17": "SCHEDULED 2027-01-18"
+    }
+  ],
+  "internal_links_note": "All four targets are PUBLISHED or scheduled before this article's date (2027-02-04) in registry.json on 2026-12-17.",
+  "knowledge_graph": {
+    "parent": "VILO-REC-020",
+    "role": "Definition article of the Training Load cluster: the overreaching to overtraining spectrum",
+    "siblings": [
+      "VILO-REC-040",
+      "VILO-REC-042",
+      "VILO-REC-048"
+    ],
+    "later_related": [
+      "VILO-REC-072",
+      "VILO-REC-096",
+      "VILO-HRV-063",
+      "VILO-REC-089"
+    ]
+  },
+  "faq": [
+    {
+      "question": "How long does it take to recover from overtraining?",
+      "answer": "It depends on the stage. Functional overreaching resolves in days to weeks. Nonfunctional overreaching takes weeks to months, and overtraining syndrome takes months. The stage is usually clear only in retrospect."
+    },
+    {
+      "question": "Can a wearable detect overtraining?",
+      "answer": "No. Reviews find that resting heart rate and HRV change inconsistently with overreaching and do not separate its stages. A trend away from your baseline is a reason to look at sleep, illness, stress, food and training together."
+    },
+    {
+      "question": "Is feeling tired after a hard week overtraining?",
+      "answer": "Usually not. A short drop in performance that recovers with rest is functional overreaching, a normal part of training. See why you can feel tired after a rest day."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessment by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 21,
+        "max": 25,
+        "note": "Every figure and paraphrase checked against source text. Stage definitions come from a review summarizing the consensus terminology, because the consensus statement was readable as an abstract only."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "One consensus statement, two meta-analyses, two systematic or scoping reviews, two narrative reviews. Five of nine scientific sources are abstract-only. Primary evidence on overtraining syndrome itself is weak, and the article says so."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Defines the term and lists early signs inside the first 100 words."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Frames overtraining by recovery time, reports that no study has tracked athletes into the syndrome, and declines to give metric thresholds; no original data."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Self-contained short answer, descriptive headings, three FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language, terms defined on first use; the heart rate section is dense."
+      }
+    },
+    "total": 85,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "evidence_check_notes": "All ten sources opened on 2026-12-17. Each ledger row was checked against the source text (PMC XML, PubMed abstract text or page text), not a tool summary. Corrections made during QA are listed in qa_corrections.",
+    "safety_check_notes": "No diagnosis from wearable data; states that a wearable cannot diagnose overtraining; lists other medical causes and points to a clinician; no metric thresholds; no medication or supplement advice (the antidepressant and sleep-medication passages in the clinical review were left out); no product claims; no named competitor device.",
+    "qa_corrections": [
+      "Performance bullet: 'stalls or declines although training continues' cut to 'A decline in performance'; the consensus abstract supports only 'performance decline'.",
+      "Forum anecdote: 'mentioned having been sick during that period' changed to the poster's own statement that they got sick in the week the HRV decline began.",
+      "Saw 2016 examples of subjective measures cut to mood and perceived stress, the two the abstract names.",
+      "Differential list: 'eating disorders' changed to 'malnutrition', the review's term; 'would consider first' changed to 'would need to rule out'.",
+      "Weakley 2022: 'at least four weeks' corrected to 'more than four weeks'.",
+      "Bellenger 2016 pooled figure (resting RMSSD SMD 0.26) left out of the text; the authors' qualitative conclusion is quoted instead.",
+      "No resting heart rate or HRV threshold is given: none of the sources opened supports one."
+    ],
+    "body_word_count": 1156,
+    "reviewer_first_look": [
+      "Stage definitions and time frames (days to weeks, weeks to months, more than two months; 14 to 21 days of rest) are taken from Kreher and Schwartz's summary; the consensus statement full text was not readable in this run and should be checked.",
+      "Prevalence: 'extremely rare' for OTS and about 60% / 33% lifetime nonfunctional overreaching in runners come from one review citing single studies; Carrard 2022 describes OTS as 'not infrequent'."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "content_hash": "0a6d7cb49e08945bc04069edb825ed8b2d4e5a1457b2e8c0b73d7b9253e7dda9",
+  "versions": [],
+  "cover_image": "/images/blog/overtraining-early-signs.jpg",
+  "scheduled_for": "2027-02-04"
+}

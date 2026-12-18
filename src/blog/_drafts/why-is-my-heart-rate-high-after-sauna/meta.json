@@ -1,0 +1,629 @@
+{
+  "article_id": "VILO-REC-057",
+  "title": "Why Does My Heart Rate Stay High After a Sauna?",
+  "slug": "why-is-my-heart-rate-high-after-sauna",
+  "meta_title": "Heart Rate High After a Sauna? Why It Stays Elevated",
+  "meta_description": "Heart rate usually settles within 30 minutes to two hours after a sauna. Why it stays high, what stretches it out, and when to see a clinician.",
+  "category": "recovery",
+  "pillar": "recovery",
+  "cluster": "Heat and Cold",
+  "format": "real-world-signal",
+  "primary_query": "Why Does My Heart Rate Stay High After a Sauna?",
+  "secondary_queries": [
+    "heart rate high after sauna",
+    "how long does heart rate stay elevated after sauna",
+    "resting heart rate higher after sauna",
+    "sleeping heart rate high after evening sauna",
+    "is 120 heart rate in sauna normal",
+    "infrared sauna heart rate overnight"
+  ],
+  "research_brief": "src/blog/_drafts/why-is-my-heart-rate-high-after-sauna/brief.md",
+  "body_markdown": "src/blog/_drafts/why-is-my-heart-rate-high-after-sauna/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11",
+    "S12"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "title": "Recovery from sauna bathing favorably modulates cardiac autonomic nervous system",
+      "authors": "Laukkanen T, Lipponen J, Kunutsor SK, Zaccardi F, Araújo CGS, Mäkikallio TH, Khan H, Willeit P, Lee E, Poikonen S, Tarvainen M, Laukkanen JA",
+      "year": 2019,
+      "journal": "Complementary Therapies in Medicine",
+      "citation": "2019;45:190-197",
+      "doi": "10.1016/j.ctim.2019.06.011",
+      "url": "https://doi.org/10.1016/j.ctim.2019.06.011",
+      "read_at": "Accepted manuscript PDF from the University of Jyväskylä repository (jyx.jyu.fi, record jyx_123456789_65064), text extracted locally; PubMed 31331560 abstract via NCBI E-utilities",
+      "evidence_type": "experimental (single-group pre-post)",
+      "sample_size": "93 adults with cardiovascular risk factors",
+      "access": "full text (accepted manuscript; Table 2 values read from the Results text, tables themselves extracted poorly)"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "title": "Human cardiovascular responses to passive heat stress",
+      "authors": "Crandall CG, Wilson TE",
+      "year": 2015,
+      "journal": "Comprehensive Physiology",
+      "citation": "2015;5(1):17-43",
+      "doi": "10.1002/cphy.c140015",
+      "url": "https://doi.org/10.1002/cphy.c140015",
+      "read_at": "NCBI E-utilities efetch (PMC4950975 full-text XML)",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "full text"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "title": "The blood pressure and heart rate during sauna bath correspond to cardiac responses during submaximal dynamic exercise",
+      "authors": "Ketelhut S, Ketelhut RG",
+      "year": 2019,
+      "journal": "Complementary Therapies in Medicine",
+      "citation": "2019;44:218-222",
+      "doi": "10.1016/j.ctim.2019.05.002",
+      "url": "https://doi.org/10.1016/j.ctim.2019.05.002",
+      "read_at": "NCBI E-utilities efetch (PubMed 31126559 abstract)",
+      "evidence_type": "experimental",
+      "sample_size": "19 healthy adults",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "title": "Sauna Health Benefits: Are saunas healthy or harmful?",
+      "authors": "Harvard Health Publishing",
+      "year": 2020,
+      "journal": null,
+      "citation": "May 14, 2020; accessed 2026-12-17",
+      "doi": null,
+      "url": "https://www.health.harvard.edu/staying-healthy/saunas-and-your-health",
+      "read_at": "Page read through the fetch tool; the URL redirected to www.harvardhealth.org/staying-healthy/saunas-and-your-health",
+      "evidence_type": "consumer health guidance (medical school publisher)",
+      "sample_size": null,
+      "access": "full page (read through the fetch tool, which returned verbatim quotations)"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "title": "Effects of sauna alone versus postexercise sauna baths on short-term heart rate variability in patients with untreated hypertension",
+      "authors": "Gayda M, Bosquet L, Paillard F, Garzon M, Sosner P, Juneau M, Bélanger M, Nigam A",
+      "year": 2012,
+      "journal": "Journal of Cardiopulmonary Rehabilitation and Prevention",
+      "citation": "2012;32(3):147-154",
+      "doi": "10.1097/HCR.0b013e318251ffeb",
+      "url": "https://doi.org/10.1097/HCR.0b013e318251ffeb",
+      "read_at": "NCBI E-utilities efetch (PubMed 22561416 abstract)",
+      "evidence_type": "randomised crossover trial",
+      "sample_size": "10 patients with untreated hypertension",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "title": "Fluid loss during exercise-heat stress reduces cardiac vagal autonomic modulation",
+      "authors": "Macartney MJ, Meade RD, Notley SR, Herry CL, Seely AJE, Kenny GP",
+      "year": 2020,
+      "journal": "Medicine & Science in Sports & Exercise",
+      "citation": "2020;52(2):362-369",
+      "doi": "10.1249/MSS.0000000000002136",
+      "url": "https://doi.org/10.1249/MSS.0000000000002136",
+      "read_at": "NCBI E-utilities efetch (PubMed 31469711 abstract)",
+      "evidence_type": "experimental (crossover)",
+      "sample_size": "11 young healthy men",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "title": "Benefits and risks of sauna bathing",
+      "authors": "Hannuksela ML, Ellahham S",
+      "year": 2001,
+      "journal": "The American Journal of Medicine",
+      "citation": "2001;110(2):118-126",
+      "doi": "10.1016/s0002-9343(00)00671-9",
+      "url": "https://doi.org/10.1016/s0002-9343(00)00671-9",
+      "read_at": "NCBI E-utilities efetch (PubMed 11165553 abstract)",
+      "evidence_type": "clinical review",
+      "sample_size": null,
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "title": "A post-exercise infrared sauna session improves recovery of neuromuscular performance and muscle soreness after resistance exercise training",
+      "authors": "Ahokas EK, Ihalainen JK, Hanstock HG, Savolainen E, Kyröläinen H",
+      "year": 2023,
+      "journal": "Biology of Sport",
+      "citation": "2023;40(3):681-689",
+      "doi": "10.5114/biolsport.2023.119289",
+      "url": "https://doi.org/10.5114/biolsport.2023.119289",
+      "read_at": "NCBI E-utilities efetch (PMC10286597 full-text XML)",
+      "evidence_type": "randomised crossover trial",
+      "sample_size": "16 male basketball players; 11 with nocturnal data",
+      "access": "full text"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "title": "Salivary cortisol response to post-exercise infrared sauna declines over time",
+      "authors": "Ahokas EK, Kyröläinen H, Ihalainen JK, Hanstock HG",
+      "year": 2025,
+      "journal": "Temperature (Austin)",
+      "citation": "2025;12(3):281-295",
+      "doi": "10.1080/23328940.2025.2493460",
+      "url": "https://doi.org/10.1080/23328940.2025.2493460",
+      "read_at": "NCBI E-utilities efetch (PMC12416168 full-text XML)",
+      "evidence_type": "controlled trial (pair-matched groups)",
+      "sample_size": "40 female team-sport athletes",
+      "access": "full text"
+    },
+    {
+      "source_id": "S10",
+      "ref_number": 10,
+      "title": "Effect of Sauna on RHF / HFV",
+      "authors": "WHOOP Community user",
+      "year": 2025,
+      "journal": null,
+      "citation": "Forum post, June 24, 2025",
+      "doi": null,
+      "url": "https://www.community.whoop.com/t/effect-of-sauna-on-rhf-hfv/3735",
+      "read_at": "community.whoop.com thread read through the fetch tool; only the original post was returned",
+      "evidence_type": "community anecdote",
+      "sample_size": null,
+      "access": "original post; anecdote only"
+    },
+    {
+      "source_id": "S11",
+      "ref_number": 11,
+      "title": "All About Heart Rate",
+      "authors": "American Heart Association",
+      "year": 2024,
+      "journal": null,
+      "citation": "Last reviewed May 13, 2024; accessed 2026-12-17",
+      "doi": null,
+      "url": "https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse",
+      "read_at": "heart.org page read through the fetch tool",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "full page"
+    },
+    {
+      "source_id": "S12",
+      "ref_number": 12,
+      "title": "Effect of sauna-based heat acclimation on plasma volume and heart rate variability",
+      "authors": "Stanley J, Halliday A, D'Auria S, Buchheit M, Leicht AS",
+      "year": 2015,
+      "journal": "European Journal of Applied Physiology",
+      "citation": "2015;115(4):785-794",
+      "doi": "10.1007/s00421-014-3060-1",
+      "url": "https://doi.org/10.1007/s00421-014-3060-1",
+      "read_at": "NCBI E-utilities efetch (PubMed 25432420 abstract)",
+      "evidence_type": "single-group longitudinal study",
+      "sample_size": "7 well-trained male cyclists",
+      "access": "abstract only"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-REC-057",
+      "claim": "average heart rate rose from 77 beats per minute before a 30-minute sauna to 120 at the end, was still 83 a few minutes afterward, and reached 68 after 30 minutes of seated rest",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1016/j.ctim.2019.06.011",
+      "evidence_type": "experimental (single-group pre-post)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text Results: \"Mean HR increased from pre-sauna 77 beats per minute (time 1) to 120 per minute values (time 4). Immediately after sauna, mean HR was 83 beats per minute (time 5), decreasing to 68 beats per minute (time 6) at the end of recovery phase\". Time 5 = 2-7 minutes after sauna. 93 participants. Participants were seated in a quiet lounge when measured. Note: resting HR at the screening visit was 64.8 ± 10.4 (Table 1), so the pre-sauna 77 was not a true resting value; the article does not call it resting."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-REC-057",
+      "claim": "the amount of blood the heart pumps per minute can rise up to twofold, mainly because the heart beats faster",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1002/cphy.c140015",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text abstract: \"during heat stress cardiac output increases up to twofold, by increases in heart rate and an active maintenance of stroke volume\"; body: \"Passive-heat stress increases heart rate, which is the primary driver behind the observed increases in cardiac output.\""
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-REC-057",
+      "claim": "heart rate rose about 7 beats per minute for each 1°C rise in internal temperature when nerve inputs to the heart were blocked with drugs",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1002/cphy.c140015",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text: \"Using anticholinergics and β-adrenergic antagonism to functionally remove various neural inputs, Jose et al. (100) identified an 7.15 ± 0.19 bpm increase per 1.0°C elevation in internal temperature in humans\". Primary study (Jose et al.) not opened; the article attributes the figure to the review."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-REC-057",
+      "claim": "a 25-minute sauna at 93°C (199°F) loaded the heart about as much as exercise at 60 to 100 watts, a moderate effort",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1016/j.ctim.2019.05.002",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract: 19 healthy adult volunteers, \"25-minute sauna session (93°C, 13 % humidity)\"; \"sauna bathing was equivalent to an exercise load of about 60-100 watts\"; \"corresponds to a moderate physical load of 60-100 watts\". Fahrenheit conversion by the drafting agent. Abstract only."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-REC-057",
+      "claim": "Harvard Health says the pulse rate jumps by 30% or more",
+      "source_id": "S4",
+      "url": "https://www.health.harvard.edu/staying-healthy/saunas-and-your-health",
+      "evidence_type": "consumer health guidance (medical school publisher)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: page quotation returned by the fetch tool: \"The pulse rate jumps by 30% or more, allowing the heart to nearly double the amount of blood it pumps each minute.\" Page dated May 14, 2020, no named author."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-REC-057",
+      "claim": "two 15-minute bouts at about 73°C (163°F), then sat in a 21°C (70°F) lounge with water to drink",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1016/j.ctim.2019.06.011",
+      "evidence_type": "experimental (single-group pre-post)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text: \"divided into two 15 minutes sessions with a short, two-minute warm (38°C) shower in-between\"; abstract \"temperature: 73 °C\"; Results say \"Mean temperature of sauna room was 72°C\" (the article says \"about 73\"); \"waiting lounge (mean temperature 21°C) for 30 minutes recovery\"; \"500 mL still water\". Fahrenheit conversions by the drafting agent."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-REC-057",
+      "claim": "Ear temperature averaged 36.4°C before, 38.4°C straight after and 36.6°C at 30 minutes",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1016/j.ctim.2019.06.011",
+      "evidence_type": "experimental (single-group pre-post)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text: \"36.4 (0.5) °C before sauna, 38.4 (0.7) °C immediately after sauna and 36.6 (0.4) °C at recovery (p<0.001)\"; measured \"by the tympanic method\"."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-REC-057",
+      "claim": "The 19-person study also saw heart rate fall steadily over a 30-minute rest",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1016/j.ctim.2019.05.002",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract: \"subsequent 30-minute rest period\"; \"After the end of the sauna session, both the BP and the HR decreased steadily (p<0.001)\". No bpm values in the abstract."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-REC-057",
+      "claim": "In ten adults with untreated high blood pressure, heart rate variability ... was back to normal within 15 to 120 minutes",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1097/HCR.0b013e318251ffeb",
+      "evidence_type": "randomised crossover trial",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract: \"Ten patients with untreated hypertension\"; \"These alterations were normalized within 15 to 120 minutes after sauna bathing.\" HRV spectral measures, not heart rate; measurements at 15 and 120 minutes only. Abstract only."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-REC-057",
+      "claim": "The 93-person study had no control group, and its participants had cardiovascular risk factors",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1016/j.ctim.2019.06.011",
+      "evidence_type": "experimental (single-group pre-post)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text limitations: \"single group intervention pre-post design (without a control group or crossover design)\"; abstract: \"participants ... with cardiovascular risk factors\"."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-REC-057",
+      "claim": "Together they suggest a typical recovery of 30 minutes to two hours when you rest somewhere cool. That range is our reading of three small studies, not a clinical threshold.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1016/j.ctim.2019.06.011",
+      "evidence_type": "experimental (single-group pre-post)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: synthesis by the drafting agent from S1, S3 and S5; labelled in the text as our reading. No source states this range."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-REC-057",
+      "claim": "Harvard Health says the average person loses about a pint of sweat in a short sauna",
+      "source_id": "S4",
+      "url": "https://www.health.harvard.edu/staying-healthy/saunas-and-your-health",
+      "evidence_type": "consumer health guidance (medical school publisher)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: page quotation returned by the fetch tool: \"The average person will pour out a pint of sweat during a short stint in a sauna.\""
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-REC-057",
+      "claim": "In 11 men who cycled for 90 minutes in 40°C heat, heart rate ran higher when fluid was not replaced than when it was",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1249/MSS.0000000000002136",
+      "evidence_type": "experimental (crossover)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract: \"Eleven young and healthy men performed 90 min of semi-recumbent cycling in dry heat (40°C ...)\"; \"Esophageal temperature and heart rate were elevated in No-FR relative to FR throughout exercise\". The finding is during exercise; recovery heart rate is not reported in the abstract. The article labels it indirect. Abstract only."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-REC-057",
+      "claim": "alcohol during sauna bathing increases the risk of low blood pressure, arrhythmia and sudden death, and should be avoided",
+      "source_id": "S7",
+      "url": "https://doi.org/10.1016/s0002-9343(00)00671-9",
+      "evidence_type": "clinical review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract: \"alcohol consumption during sauna bathing increases the risk of hypotension, arrhythmia, and sudden death, and should be avoided.\" Abstract only."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-REC-057",
+      "claim": "Sixteen male basketball players did resistance training followed by 20 minutes in an infrared sauna at about 43°C (109°F) or passive rest. Heart rate was higher in the sauna than during rest (85 versus 72 beats per minute), but heart rate that night did not differ (53 versus 52). Overnight data were available for 11 players",
+      "source_id": "S8",
+      "url": "https://doi.org/10.5114/biolsport.2023.119289",
+      "evidence_type": "randomised crossover trial",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text Table 3: during recovery HR 85 (6) IRS vs 72 (5) PAS; night after HR 53 (5) vs 52 (5); \"There was no significant time or treatment effect on nocturnal HR and HRV\"; \"nocturnal HRV data were analyzed from 11 participants\"; measured air temperature 43 ± 5°C (set to 50°C). Night window: four hours starting 30 min after bedtime. Time of day of the session not found in the text."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-REC-057",
+      "claim": "In the first week, night-time heart rate after the session was 61 beats per minute in the sauna group and 55 in the control group. By week six the groups no longer differed.",
+      "source_id": "S9",
+      "url": "https://doi.org/10.1080/23328940.2025.2493460",
+      "evidence_type": "controlled trial (pair-matched groups)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text Results: \"the IRS-group had higher (p = 0.019; 61 ± 8 bpm) HR compared to the CON-group (55 ± 6 bpm) post-EX1, but not pre-EX1 (p = 0.086 ...). In EX2, there were no differences between groups in pre (p = 0.177) and post (p = 0.120)\". Forty female team-sport athletes; IRS 10 min, 50°C; jumping exercises."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-REC-057",
+      "claim": "The study found no significant change from the night before to the night after, so some of that gap may reflect the groups themselves and not the sauna",
+      "source_id": "S9",
+      "url": "https://doi.org/10.1080/23328940.2025.2493460",
+      "evidence_type": "controlled trial (pair-matched groups)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text: \"A group effect was observed for HR in EX1 and EX2 ... There were no interaction or time effects for HR\". The second half of the sentence is the drafting agent's interpretation; the authors themselves describe the result as increased nocturnal heart rate following introduction of infrared sauna."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-REC-057",
+      "claim": "one user reported a resting heart rate of about 49 instead of 44 the day after a 15-minute sauna",
+      "source_id": "S10",
+      "url": "https://www.community.whoop.com/t/effect-of-sauna-on-rhf-hfv/3735",
+      "evidence_type": "community anecdote",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: forum post as returned by the fetch tool: resting heart rate \"from about 44 to 49\" and HRV from about 80 to under 60 after a 15 minute sauna session the day before. Anecdote; labelled as such."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-REC-057",
+      "claim": "The main studies above used chest-worn heart monitors, not optical sensors on a finger or wrist",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1016/j.ctim.2019.06.011",
+      "evidence_type": "experimental (single-group pre-post)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: S1: \"Polar V800 monitor ... using a chest strap transmitter\"; S8 and S9: Bodyguard2 sensor with two electrodes on the chest recording an electrocardiogram. The statement that no optical-sensor validation in a sauna was found describes this search only."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-REC-057",
+      "claim": "The American Heart Association gives 60 to 100 beats per minute as the normal resting range and notes that a rise in body temperature may increase heart rate",
+      "source_id": "S11",
+      "url": "https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: page quotations returned by the fetch tool: \"A normal resting heart rate is between 60 and 100 beats per minute.\"; \"an increase in body temperature may increase the heart rate.\""
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-REC-057",
+      "claim": "Harvard Health suggests two to four glasses of cool water after each sauna",
+      "source_id": "S4",
+      "url": "https://www.health.harvard.edu/staying-healthy/saunas-and-your-health",
+      "evidence_type": "consumer health guidance (medical school publisher)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: page quotation returned by the fetch tool: \"Drink two to four glasses of cool water after each sauna.\""
+    },
+    {
+      "claim_id": "C22",
+      "article_id": "VILO-REC-057",
+      "claim": "telling a healthcare professional if your heart rate has been faster than usual, and calling 911 if it is suddenly very high or very low for you, especially with chest pain, shortness of breath, dizziness or fainting",
+      "source_id": "S11",
+      "url": "https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: page quotations returned by the fetch tool: \"Tell your healthcare professional if you have noticed that your heart rate has been beating slower or faster than usual.\"; \"Call 911 if your heart rate is suddenly very high or very low for you\". Same wording as VILO-REC-040."
+    },
+    {
+      "claim_id": "C23",
+      "article_id": "VILO-REC-057",
+      "claim": "People with uncontrolled high blood pressure or heart disease should check with a doctor before using a sauna",
+      "source_id": "S4",
+      "url": "https://www.health.harvard.edu/staying-healthy/saunas-and-your-health",
+      "evidence_type": "consumer health guidance (medical school publisher)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: page quotation returned by the fetch tool: \"people with uncontrolled high blood pressure and heart disease should check with their doctors before taking a sauna.\""
+    },
+    {
+      "claim_id": "C24",
+      "article_id": "VILO-REC-057",
+      "claim": "the highest individual reading was 150 beats per minute",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1016/j.ctim.2019.06.011",
+      "evidence_type": "experimental (single-group pre-post)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text Discussion: \"the highest observed HR of a participant was 150 per minute\"."
+    },
+    {
+      "claim_id": "C25",
+      "article_id": "VILO-REC-057",
+      "claim": "Seven trained cyclists who took a 30-minute sauna after training for 10 days had a waking heart rate about 10% lower than at baseline, an effect the authors rated as trivial to moderate",
+      "source_id": "S12",
+      "url": "https://doi.org/10.1007/s00421-014-3060-1",
+      "evidence_type": "single-group longitudinal study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract: \"Seven, well-trained male cyclists\"; \"10 days training plus sauna\"; \"30 min (87 °C, 11 % relative humidity) immediately following normal training\"; \"reduction of HRwake by a trivial-to-moderate amount [-10.2 % (-15.9; -4.0)]\". Abstract only."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-REC-040",
+    "VILO-HRV-013",
+    "VILO-HRV-044",
+    "VILO-REC-020"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-REC-040",
+      "slug": "why-is-my-resting-heart-rate-higher-after-a-workout",
+      "url": "/blog/why-is-my-resting-heart-rate-higher-after-a-workout/",
+      "anchor": "why resting heart rate is higher after a workout",
+      "placement": "body and keep-reading",
+      "relation": "sibling (recovery)",
+      "target_status": "SCHEDULED 2027-01-15"
+    },
+    {
+      "article_id": "VILO-HRV-013",
+      "slug": "how-alcohol-affects-hrv-and-sleep",
+      "url": "/blog/how-alcohol-affects-hrv-and-sleep/",
+      "anchor": "how alcohol affects HRV and sleep",
+      "placement": "body and keep-reading",
+      "relation": "related (hrv)",
+      "target_status": "PUBLISHED"
+    },
+    {
+      "article_id": "VILO-HRV-044",
+      "slug": "what-is-a-normal-resting-heart-rate",
+      "url": "/blog/what-is-a-normal-resting-heart-rate/",
+      "anchor": "what is a normal resting heart rate",
+      "placement": "body and keep-reading",
+      "relation": "related (hrv)",
+      "target_status": "SCHEDULED 2027-01-21"
+    },
+    {
+      "article_id": "VILO-REC-020",
+      "slug": "what-to-track-to-understand-recovery",
+      "url": "/blog/what-to-track-to-understand-recovery/",
+      "anchor": "What to track to understand recovery",
+      "placement": "body and keep-reading",
+      "relation": "sibling (recovery)",
+      "target_status": "PUBLISHED"
+    }
+  ],
+  "internal_links_note": "All four targets are PUBLISHED or scheduled before 2027-02-10 in registry.json on 2026-12-17. Later articles that would fit once live: VILO-REC-061 (cold plunges), VILO-REC-076 (dehydration and recovery), VILO-HRV-098 (does heat affect HRV), VILO-HRV-051 is scheduled earlier (2027-02-01) but had no draft to read and is not linked.",
+  "knowledge_graph": {
+    "parent": null,
+    "role": "Long-tail question in the recovery pillar, Heat and Cold cluster",
+    "siblings": [
+      "VILO-REC-040",
+      "VILO-REC-061",
+      "VILO-HRV-098",
+      "VILO-REC-076"
+    ]
+  },
+  "faq": [
+    {
+      "question": "How long does heart rate stay elevated after a sauna?",
+      "answer": "In the studies we found, most of the rise was gone within 30 minutes of seated rest in a cool room, and HRV was back to normal within 15 to 120 minutes. Those studies were small and stopped measuring after two hours at most. Fluid loss, alcohol or a workout beforehand may lengthen it."
+    },
+    {
+      "question": "Is a heart rate of 120 in a sauna normal?",
+      "answer": "It was the average at the end of a 30-minute sauna in a study of 93 middle-aged adults, and the highest individual reading was 150 beats per minute. That describes one supervised study, not a safety limit. If you have a heart condition or take heart or blood pressure medication, ask your clinician what is appropriate for you."
+    },
+    {
+      "question": "Does regular sauna use lower resting heart rate?",
+      "answer": "Possibly, in the short term. Seven trained cyclists who took a 30-minute sauna after training for 10 days had a waking heart rate about 10% lower than at baseline, an effect the authors rated as trivial to moderate. The study was small, compared the cyclists only with their own baseline, and looked at athletes only."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessment by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure was checked against source text. Five of nine scientific sources were read as abstracts only. The 30-minute-to-two-hour range is a synthesis and is labelled as such."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "Acute response is well described but by small or uncontrolled studies. Overnight evidence exists only for infrared sauna after exercise in athletes. Fluid-loss evidence is indirect (exercise in heat)."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "States the cause, the measured recovery curve and when to seek care in the first 100 words."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Separates minutes-after from night-after, and says where the overnight evidence stops."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Short answer box, descriptive headings, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language, terms defined on first use, Fahrenheit given for sauna temperatures."
+      }
+    },
+    "total": 87,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "evidence_check_note": "All 25 ledger claims traced to source text on 2026-12-17. Three pages (Harvard Health, AHA, WHOOP forum) were read through a fetch tool that returns quotations, not raw page text.",
+    "safety_check_note": "No diagnosis from wearable data; clinician and 911 guidance quoted from the AHA; sauna cautions for heart disease and alcohol cited; water guidance is quoted from Harvard Health; no medication advice; no Vilo product claims; no claims about named competitor devices beyond one user's forum post labelled as anecdote.",
+    "body_word_count": 1072,
+    "known_weaknesses": [
+      "No controlled overnight study of a traditional sauna was found.",
+      "Harvard Health is a consumer health publisher, not an official guideline body.",
+      "The Jose et al. figure (7.15 bpm per °C) is taken from the review, not the primary study.",
+      "reddit.com was not searched; community context rests on one forum post."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-02-10",
+  "content_hash": "51372ebdd4701cf8fc1b390473df4c9dbf765ccd35401e0ebccaa342b2719305",
+  "versions": [],
+  "cover_image": "/images/blog/why-is-my-heart-rate-high-after-sauna.jpg"
+}

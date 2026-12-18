@@ -1,0 +1,444 @@
+{
+  "article_id": "VILO-HRV-059",
+  "title": "Can You Raise Your HRV?",
+  "slug": "how-to-improve-hrv",
+  "meta_title": "Can You Raise Your HRV? What the Evidence Supports",
+  "meta_description": "Regular exercise can raise resting HRV a little over about 12 weeks. What trials show, what lowers HRV, how to apply it, and what to track.",
+  "category": "hrv",
+  "pillar": "hrv",
+  "cluster": "Lifestyle and HRV",
+  "format": "action-lab",
+  "primary_query": "Can You Raise Your HRV?",
+  "secondary_queries": [
+    "how to improve HRV",
+    "how to increase heart rate variability",
+    "does exercise increase HRV",
+    "how long does it take to raise HRV",
+    "what exercise is best for HRV",
+    "why is my HRV low even though I exercise"
+  ],
+  "research_brief": "src/blog/_drafts/how-to-improve-hrv/brief.md",
+  "body_markdown": "src/blog/_drafts/how-to-improve-hrv/article.md",
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "sources": [
+    {
+      "source_id": 1,
+      "title": "Does Exercise Training Improve Cardiac-Parasympathetic Nervous System Activity in Sedentary People? A Systematic Review with Meta-Analysis",
+      "authors": "Casanova-Lizón A, Manresa-Rocamora A, Flatt AA, Sarabia JM, Moya-Ramón M",
+      "year": 2022,
+      "journal": "International Journal of Environmental Research and Public Health 19(21):13899",
+      "url": "https://doi.org/10.3390/ijerph192113899",
+      "evidence_type": "systematic review and meta-analysis of controlled studies",
+      "sample": "26 studies (20 randomized); 649 intervention and 389 control participants",
+      "access": "full text read (PMC9656115 XML via NCBI E-utilities); tables and supplement not read"
+    },
+    {
+      "source_id": 2,
+      "title": "Effects of Exercise Training on Heart Rate Variability in Healthy Adults: A Systematic Review and Meta-analysis of Randomized Controlled Trials",
+      "authors": "Amekran Y, El Hangouche AJ",
+      "year": 2024,
+      "journal": "Cureus 16(6):e62465",
+      "url": "https://doi.org/10.7759/cureus.62465",
+      "evidence_type": "meta-analysis of RCTs",
+      "sample": "16 RCTs, 623 healthy adults",
+      "access": "full text read (PMC11250637 XML)"
+    },
+    {
+      "source_id": 3,
+      "title": "Acute Effect of Alcohol Intake on Cardiovascular Autonomic Regulation During the First Hours of Sleep in a Large Real-World Sample of Finnish Employees: Observational Study",
+      "authors": "Pietilä J, Helander E, Korhonen I, Myllymäki T, Kujala UM, Lindholm H",
+      "year": 2018,
+      "journal": "JMIR Mental Health 5(1):e23",
+      "url": "https://doi.org/10.2196/mental.9519",
+      "evidence_type": "observational, within-person",
+      "sample": "4,098 employees",
+      "access": "full text read (PMC5878366 XML)"
+    },
+    {
+      "source_id": 4,
+      "title": "Effects of sleep deprivation on heart rate variability: a systematic review and meta-analysis",
+      "authors": "Zhang S, Niu X, Ma J, Wei X, Zhang J, Du W",
+      "year": 2025,
+      "journal": "Frontiers in Neurology 16:1556784",
+      "url": "https://doi.org/10.3389/fneur.2025.1556784",
+      "evidence_type": "meta-analysis of RCTs",
+      "sample": "11 RCTs, 549 participants; RMSSD from 4 RCTs (131 vs 152)",
+      "access": "full text read (PMC12394884 XML): abstract, RMSSD results, study table, limitations"
+    },
+    {
+      "source_id": 5,
+      "title": "Effects of weight loss through lifestyle changes on heart rate variability in overweight and obese patients: A systematic review",
+      "authors": "Mattos S, Rabello da Cunha M, Barreto Silva MI, Serfaty F, Tarvainen MP, Klein MRST, Neves MF",
+      "year": 2022,
+      "journal": "Clinical Nutrition 41(11):2577-2586",
+      "url": "https://doi.org/10.1016/j.clnu.2022.09.009",
+      "evidence_type": "systematic review",
+      "sample": "12 studies",
+      "access": "abstract only (PubMed)"
+    },
+    {
+      "source_id": 6,
+      "title": "Effects of voluntary slow breathing on heart rate and heart rate variability: A systematic review and a meta-analysis",
+      "authors": "Laborde S, Allen MS, Borges U, Dosseville F, Hosang TJ, Iskra M, Mosley E, Salvotti C, Spolverato L, Zammit N, Javelle F",
+      "year": 2022,
+      "journal": "Neuroscience & Biobehavioral Reviews 138:104711",
+      "url": "https://doi.org/10.1016/j.neubiorev.2022.104711",
+      "evidence_type": "systematic review and meta-analysis",
+      "sample": "223 studies",
+      "access": "abstract only (PubMed)"
+    },
+    {
+      "source_id": 7,
+      "title": "Adult Activity: An Overview",
+      "authors": "Centers for Disease Control and Prevention",
+      "year": 2023,
+      "journal": "CDC web page, dated December 20, 2023",
+      "url": "https://www.cdc.gov/physical-activity-basics/guidelines/adults.html",
+      "evidence_type": "guideline",
+      "sample": null,
+      "access": "page opened through the fetch tool; direct download for a second check was blocked"
+    },
+    {
+      "source_id": 8,
+      "title": "What Is behind Changes in Resting Heart Rate and Heart Rate Variability? A Large-Scale Analysis of Longitudinal Measurements Acquired in Free-Living",
+      "authors": "Altini M, Plews D",
+      "year": 2021,
+      "journal": "Sensors 21(23):7932",
+      "url": "https://doi.org/10.3390/s21237932",
+      "evidence_type": "observational (cross-sectional and longitudinal)",
+      "sample": "28,175 app users, about 9 million measurements",
+      "access": "full text (PMC8659706 XML): abstract, discussion 4.1, limitations read"
+    },
+    {
+      "source_id": 9,
+      "title": "Are Changes in Heart Rate Variability in Middle-Aged and Older People Normative or Caused by Pathological Conditions? Findings From a Large Population-Based Longitudinal Cohort Study",
+      "authors": "Jandackova VK, Scholes S, Britton A, Steptoe A",
+      "year": 2016,
+      "journal": "Journal of the American Heart Association 5(2):e002365",
+      "url": "https://doi.org/10.1161/JAHA.115.002365",
+      "evidence_type": "cohort",
+      "sample": "3,176 men and 1,238 women, 10 years",
+      "access": "full text (PMC4802439 XML): abstract, physical activity methods and results, discussion read"
+    },
+    {
+      "source_id": 10,
+      "title": "Heart rate variability and first cardiovascular event in populations without known cardiovascular disease: meta-analysis and dose-response meta-regression",
+      "authors": "Hillebrand S, Gast KB, de Mutsert R, Swenne CA, Jukema JW, Middeldorp S, Rosendaal FR, Dekkers OM",
+      "year": 2013,
+      "journal": "Europace 15(5):742-749",
+      "url": "https://doi.org/10.1093/europace/eus341",
+      "evidence_type": "meta-analysis of cohort studies",
+      "sample": "8 studies, 21,988 participants",
+      "access": "abstract only (PubMed)"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-HRV-059",
+      "claim": "In a meta-analysis of controlled studies in sedentary healthy adults, exercise programs averaging about 12 weeks produced a small increase in resting RMSSD, a common heart rate variability (HRV) measure.",
+      "source_id": 1,
+      "url": "https://doi.org/10.3390/ijerph192113899",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: abstract and results re-read. Mean intervention length 12.5 weeks (range 2 to 48) is across all 26 included studies, not only those in the RMSSD pool. 'Small' is the authors' own classification (SMD 0.2 to 0.6)."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-HRV-059",
+      "claim": "A second meta-analysis, of 16 randomized trials in healthy adults, points the same way.",
+      "source_id": 2,
+      "url": "https://doi.org/10.7759/cureus.62465",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: abstract and results re-read; 16 RCTs, RMSSD SMD 0.84 (0.36, 1.31)."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-HRV-059",
+      "claim": "A 2022 systematic review covered 26 controlled studies of sedentary healthy adults, 20 of them randomized. Programs averaged 12.5 weeks, most with three sessions a week. Pooling the studies with usable data, the reviewers found a small increase in resting RMSSD compared with non-exercising controls (standardized mean difference 0.57, 95% CI 0.23 to 0.91).",
+      "source_id": 1,
+      "url": "https://doi.org/10.3390/ijerph192113899",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: checked against results text: 26 studies, 20 (77%) randomized, 16 (62%) thrice weekly, SMD+ 0.57 [0.23, 0.91], I2 68%. 19 of 26 studies entered the quantitative synthesis; the number in the RMSSD pool itself was not extracted (forest plot not readable in XML) and is not stated."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-HRV-059",
+      "claim": "The authors concluded that moderate-intensity exercise for 30 minutes three times a week \"seems to be a sufficient stimulus\", and added that most of the studies were of poor or fair quality.",
+      "source_id": 1,
+      "url": "https://doi.org/10.3390/ijerph192113899",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: quotation checked against the conclusions section ('MIT-based exercise performed three times a week for 30 min seems to be a sufficient stimulus'); 'poor or fair quality' is in the discussion."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-HRV-059",
+      "claim": "A 2024 meta-analysis of 16 randomized trials (623 healthy adults, average program length 10.4 weeks) reported a larger pooled increase in RMSSD (0.84, 95% CI 0.36 to 1.31). Results varied widely between trials, and only three of the 16 were rated at low risk of bias.",
+      "source_id": 2,
+      "url": "https://doi.org/10.7759/cureus.62465",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: 623 participants, mean 10.4 weeks, SMD 0.84 (0.36, 1.31), I2 74%, RoB2: 3 low, 9 some concerns, 4 high; all re-read in full text. 'Larger' compares two different reviews with different inclusion rules; not a formal comparison. Programmes include yoga and Pilates trials. Cureus peer review is lighter than most journals."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-HRV-059",
+      "claim": "Among 4,098 Finnish employees who wore a heart recorder, RMSSD in the first three hours of sleep was 2.0, 5.7 and 12.9 ms lower after low, moderate and high alcohol intake than on the same person's alcohol-free nights. Being physically active did not protect against the effect.",
+      "source_id": 3,
+      "url": "https://doi.org/10.2196/mental.9519",
+      "evidence_type": "observational",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: figures re-read in results text; within-subject design and 'regular PA ... do not protect' confirmed in abstract and discussion. Consistent with VILO-HRV-013."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-HRV-059",
+      "claim": "A 2025 meta-analysis of 11 randomized trials of sleep deprivation (549 participants) found lower RMSSD after sleep loss. That result rested on four trials, and the effect was small and only just statistically significant.",
+      "source_id": 4,
+      "url": "https://doi.org/10.3389/fneur.2025.1556784",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: 11 studies, 549 participants; RMSSD from 4 studies (131 vs 152), SMD -0.24 (-0.47, -0.00), Z = 1.98, p < 0.05; re-read in section 3.4.2. 'Small' is the drafting agent's description of an SMD of 0.24. Populations include shift workers and astronauts; protocols range from short sleep to 72 h awake."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-HRV-059",
+      "claim": "A systematic review of 12 studies in adults with overweight or obesity found that most reported better HRV indices after weight loss through diet, or diet plus exercise. It did not pool the results into one estimate.",
+      "source_id": 5,
+      "url": "https://doi.org/10.1016/j.clnu.2022.09.009",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. 12 studies and 'most of the studies revealed ... beneficial effects on HRV' match the abstract. 'Did not pool' is inferred from the abstract describing a systematic review with no meta-analysis; a reviewer with full text should confirm."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-HRV-059",
+      "claim": "A meta-analysis of 223 studies found higher vagally mediated HRV during slow breathing, right after a session and after multi-session programs.",
+      "source_id": 6,
+      "url": "https://doi.org/10.1016/j.neubiorev.2022.104711",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; figure and three time points match the abstract. No effect size quoted. Consistent with VILO-STR-014."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-HRV-059",
+      "claim": "The CDC says adults need 150 minutes of moderate-intensity physical activity a week and at least two days of muscle-strengthening activity.",
+      "source_id": 7,
+      "url": "https://www.cdc.gov/physical-activity-basics/guidelines/adults.html",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Wording returned by the fetch tool from the CDC page dated Dec. 20, 2023; a direct download for a second check was blocked. Reviewer: confirm on the live page."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-HRV-059",
+      "claim": "Among 28,175 users of a phone app, HRV was only weakly related to physical activity level (r = 0.21), while resting heart rate was moderately related (r = 0.30).",
+      "source_id": 8,
+      "url": "https://doi.org/10.3390/s21237932",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: abstract and discussion 4.1 re-read; r values are reported as magnitudes with the authors' labels 'small' and 'moderate'. Self-reported activity level; first author develops the app."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-HRV-059",
+      "claim": "HRV was recorded by ECG or Polar heart rate monitors for five minutes to 24 hours.",
+      "source_id": 2,
+      "url": "https://doi.org/10.7759/cureus.62465",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: study characteristics paragraph re-read (ECG in 9 trials, Polar monitors in 7; 5 min to 24 h). The following sentence about ring averages is labelled in the text as the article's inference."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-HRV-059",
+      "claim": "In the Whitehall II cohort (3,176 men and 1,238 women followed for 10 years), HRV declined with age. Men who consistently met activity guidelines had higher average HRV, but the rate of decline did not differ significantly between activity groups.",
+      "source_id": 9,
+      "url": "https://doi.org/10.1161/JAHA.115.002365",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: results paragraph re-read: higher average SDNN, LF-HRV and HF-HRV in men meeting WHO guidelines at all three phases versus once or never; rate-of-change differences not significant for HRV in either sex. Consistent with VILO-HRV-024."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-HRV-059",
+      "claim": "Across eight cohort studies (21,988 adults), the group with the lowest SDNN, another HRV measure, had a 35% higher risk of a first cardiovascular event than the group with the highest.",
+      "source_id": 10,
+      "url": "https://doi.org/10.1093/europace/eus341",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; RR 1.35 (95% CI 1.10, 1.67), 8 studies, 21,988 participants match the abstract. 'Cohort studies' follows the sibling article VILO-HRV-004; the abstract says 'studies'. The causal-sounding last sentence of the abstract is deliberately not repeated."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-HRV-059",
+      "claim": "The app study's authors call it sensitive but not specific.",
+      "source_id": 8,
+      "url": "https://doi.org/10.3390/s21237932",
+      "evidence_type": "observational",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: abstract wording 'a more sensitive but not specific marker of stress'."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-HRV-059",
+      "claim": "In a review of sedentary adults, 24 of 34 training groups did aerobic training, mostly at moderate intensity for about 30 minutes, and the authors said resistance and combined training need more study.",
+      "source_id": 1,
+      "url": "https://doi.org/10.3390/ijerph192113899",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "FAQ. QA: 24 of 34 analysis units aerobic; 23 of 29 aerobic groups moderate-intensity; session length 30 to 90 min, mostly 30; conclusions call for study of resistance and combined training."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-HRV-004",
+    "VILO-HRV-024",
+    "VILO-HRV-013",
+    "VILO-STR-014"
+  ],
+  "parent_article": "VILO-HRV-004",
+  "sibling_article_ids": [
+    "VILO-HRV-024",
+    "VILO-HRV-013",
+    "VILO-HRV-038"
+  ],
+  "internal_links": [
+    {
+      "slug": "what-is-heart-rate-variability",
+      "url": "/blog/what-is-heart-rate-variability/",
+      "anchor": "what heart rate variability measures",
+      "placement": "body and Keep reading"
+    },
+    {
+      "slug": "what-is-a-good-hrv-by-age",
+      "url": "/blog/what-is-a-good-hrv-by-age/",
+      "anchor": "a good HRV for your age",
+      "placement": "body and Keep reading"
+    },
+    {
+      "slug": "how-alcohol-affects-hrv-and-sleep",
+      "url": "/blog/how-alcohol-affects-hrv-and-sleep/",
+      "anchor": "how alcohol affects HRV and sleep",
+      "placement": "body and Keep reading"
+    },
+    {
+      "slug": "slow-breathing-and-stress",
+      "url": "/blog/slow-breathing-and-stress/",
+      "anchor": "slow breathing and stress",
+      "placement": "body and Keep reading"
+    }
+  ],
+  "internal_links_note": "All four targets are PUBLISHED or scheduled before 2027-02-13 (what-is-a-good-hrv-by-age: 2026-12-22).",
+  "faq": [
+    {
+      "question": "How long does it take to raise HRV?",
+      "answer": "The trials do not establish a minimum. Exercise programs in the two meta-analyses averaged 10 to 12 weeks, with individual studies running from 2 to 48 weeks, and both found higher resting RMSSD in the exercise groups. Judge your own trend over months, not days."
+    },
+    {
+      "question": "What type of exercise is best for HRV?",
+      "answer": "Aerobic exercise has the most evidence. In a review of sedentary adults, 24 of 34 training groups did aerobic training, mostly at moderate intensity for about 30 minutes, and the authors said resistance and combined training need more study. The exercise you will keep doing matters more than the type."
+    },
+    {
+      "question": "Why is my HRV low even though I exercise?",
+      "answer": "Activity is only one influence. Among 28,175 app users, HRV fell with age and was only weakly related to activity level. Alcohol and short sleep also lower it, and healthy people of the same age differ widely. A low number with no symptoms is not a diagnosis; persistent symptoms are a reason to see a clinician."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "scheduled_for": "2027-02-13",
+  "quality_report": {
+    "label": "Self-assessment by the drafting agent; not a review.",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure re-checked against full text for sources 1, 2, 3, 4, 8 and 9 and against the abstract for 5, 6 and 10. No millisecond effect is claimed for exercise because the reviews report standardized differences only."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "Two meta-analyses carry the exercise claim, but their trials are mostly poor or fair quality and one is in Cureus. Sleep evidence rests on four small trials. Three sources are abstract only. No trial used overnight wearable HRV."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers yes or no and how in the first paragraph, then ranks the levers and gives steps."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Gives effect size and trial quality, separates a temporary rise from a baseline change, and states that a higher number is not a proven health gain; none of this appeared in the search summaries seen. The topic itself is heavily covered."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Direct answer in the first 100 words, descriptive headings, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; RMSSD, SDNN and standardized mean difference defined on first use. Two confidence intervals are kept for precision."
+      }
+    },
+    "total": 87,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "Every cited source was opened (full text or abstract, as labelled) and each citation supports its sentence as far as the agent could verify. QA pass 2026-12-17: reference 4 author list corrected from the XML; FAQ wording changed so it no longer labels the second review's effect size; 'chest-strap' changed to 'Polar heart rate monitors' to match the source; SDNN named in the risk claim; weight-loss heading softened. Caveats: sources 5, 6 and 10 abstract only; CDC wording seen through the fetch tool only.",
+    "safety_check": "pass",
+    "safety_check_note": "No diagnosis from wearable data; association not presented as causation; says a higher number is not a proven health gain; no supplement or medication advice and an explicit line not to change prescribed medication; symptom list with clinician referral; weight loss described as a study finding, not prescribed; no Vilo product claims; no named competitor device claims.",
+    "word_count": 975,
+    "word_count_note": "Article body from the short answer through the limits section, excluding headings, citation markers, FAQ and references. Format range 600 to 1,000.",
+    "known_gaps": [
+      "Community research on Reddit could not be done (reddit.com blocked for the tools); other forum threads were seen only as search summaries and are not cited.",
+      "Number of studies in the RMSSD pool of source 1 not extracted.",
+      "Sources 5, 6 and 10 read as abstracts only.",
+      "No evidence reviewed on sleep extension, diet, meditation or supplements; the article makes no claim about them.",
+      "Competing pages were assessed from search summaries, not opened in full."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "content_hash": "2bb05673ec2a692248d2b57f3aa1db9659fb02b6031a2297738003d9e253f5ef",
+  "versions": []
+}

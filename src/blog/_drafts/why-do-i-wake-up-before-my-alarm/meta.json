@@ -1,0 +1,459 @@
+{
+  "article_id": "VILO-SLP-056",
+  "title": "Why Do I Wake Up Before My Alarm?",
+  "slug": "why-do-i-wake-up-before-my-alarm",
+  "meta_title": "Why Do I Wake Up Before My Alarm?",
+  "meta_description": "Waking before your alarm is usually your body clock at work: cortisol rises toward morning and anticipation plays a part. When early waking needs a clinician.",
+  "category": "sleep",
+  "pillar": "sleep",
+  "cluster": "Sleep Disruption",
+  "format": "real-world-signal",
+  "primary_query": "Why do I wake up before my alarm?",
+  "secondary_queries": [
+    "why do I wake up a few minutes before my alarm",
+    "is waking up before your alarm a good sign",
+    "does cortisol wake you up in the morning",
+    "why do I wake up an hour before my alarm and can't go back to sleep",
+    "can you train yourself to wake up without an alarm"
+  ],
+  "research_brief": "src/blog/_drafts/why-do-i-wake-up-before-my-alarm/brief.md",
+  "body_markdown": "src/blog/_drafts/why-do-i-wake-up-before-my-alarm/article.md",
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "sources": [
+    {
+      "source_id": 1,
+      "citation": "National Heart, Lung, and Blood Institute. How Sleep Works: Your Sleep/Wake Cycle. Updated March 24, 2022",
+      "year": 2022,
+      "url": "https://www.nhlbi.nih.gov/health/sleep/sleep-wake-cycle",
+      "evidence_type": "guideline",
+      "access": "full page (fetch tool; quoted wording confirmed in raw HTML)"
+    },
+    {
+      "source_id": 2,
+      "citation": "Oster H, et al. The functional and clinical significance of the 24-hour rhythm of circulating glucocorticoids. Endocr Rev. 2017;38(1):3-45",
+      "year": 2017,
+      "url": "https://doi.org/10.1210/er.2015-1080",
+      "evidence_type": "narrative review",
+      "access": "full text (PMC5563520 via NCBI efetch)"
+    },
+    {
+      "source_id": 3,
+      "citation": "Born J, Hansen K, Marshall L, Mölle M, Fehm HL. Timing the end of nocturnal sleep. Nature. 1999;397(6714):29-30",
+      "year": 1999,
+      "url": "https://doi.org/10.1038/16166",
+      "evidence_type": "experimental",
+      "access": "opening summary paragraph only (nature.com preview, raw text); no PubMed abstract; full text paywalled"
+    },
+    {
+      "source_id": 4,
+      "citation": "Moorcroft WH, Kayser KH, Griggs AJ. Subjective and objective confirmation of the ability to self-awaken at a self-predetermined time without using external means. Sleep. 1997;20(1):40-45",
+      "year": 1997,
+      "url": "https://doi.org/10.1093/sleep/20.1.40",
+      "evidence_type": "cross-sectional (telephone survey) plus small actigraphy study",
+      "access": "abstract only"
+    },
+    {
+      "source_id": 5,
+      "citation": "National Heart, Lung, and Blood Institute. Insomnia: Symptoms. Updated March 24, 2022",
+      "year": 2022,
+      "url": "https://www.nhlbi.nih.gov/health/insomnia/symptoms",
+      "evidence_type": "guideline",
+      "access": "full page (fetch tool; quoted wording confirmed in raw HTML)"
+    },
+    {
+      "source_id": 6,
+      "citation": "Verga L, et al. Sleeping with time in mind? A literature review and a proposal for a screening questionnaire on self-awakening. PLoS One. 2023;18(3):e0283221",
+      "year": 2023,
+      "url": "https://doi.org/10.1371/journal.pone.0283221",
+      "evidence_type": "systematic review",
+      "access": "full text (PMC10035927 via NCBI efetch)"
+    },
+    {
+      "source_id": 7,
+      "citation": "Malloggi S, et al. Sleep and psychological characteristics in habitual self-awakeners and forced awakeners. Chronobiol Int. 2022;39(4):547-556",
+      "year": 2022,
+      "url": "https://doi.org/10.1080/07420528.2021.2003375",
+      "evidence_type": "cross-sectional",
+      "access": "abstract only"
+    },
+    {
+      "source_id": 8,
+      "citation": "Dijk DJ, Duffy JF, Czeisler CA. Contribution of circadian physiology and sleep homeostasis to age-related changes in human sleep. Chronobiol Int. 2000;17(3):285-311",
+      "year": 2000,
+      "url": "https://doi.org/10.1081/cbi-100101049",
+      "evidence_type": "review of laboratory studies",
+      "access": "abstract only"
+    },
+    {
+      "source_id": 9,
+      "citation": "Kecklund G, Åkerstedt T. Apprehension of the subsequent working day is associated with a low amount of slow wave sleep. Biol Psychol. 2004;66(2):169-176",
+      "year": 2004,
+      "url": "https://doi.org/10.1016/j.biopsycho.2003.10.004",
+      "evidence_type": "cross-sectional (polysomnography)",
+      "access": "abstract only"
+    },
+    {
+      "source_id": 10,
+      "citation": "Ebrahim IO, Shapiro CM, Williams AJ, Fenwick PB. Alcohol and sleep I: effects on normal sleep. Alcohol Clin Exp Res. 2013;37(4):539-549",
+      "year": 2013,
+      "url": "https://doi.org/10.1111/acer.12006",
+      "evidence_type": "qualitative review",
+      "access": "abstract only"
+    },
+    {
+      "source_id": 11,
+      "citation": "National Heart, Lung, and Blood Institute. What Is Insomnia? Updated March 24, 2022",
+      "year": 2022,
+      "url": "https://www.nhlbi.nih.gov/health/insomnia",
+      "evidence_type": "guideline",
+      "access": "full page (fetch tool; quoted wording confirmed in raw HTML)"
+    },
+    {
+      "source_id": 12,
+      "citation": "National Institute of Mental Health. Depression. NIH Publication No. 24-MH-8079. Revised 2024",
+      "year": 2024,
+      "url": "https://www.nimh.nih.gov/health/publications/depression",
+      "evidence_type": "guideline",
+      "access": "full page (fetch tool; quoted wording confirmed in raw HTML)"
+    },
+    {
+      "source_id": 13,
+      "citation": "Robbins R, et al. Accuracy of three commercial wearable devices for sleep tracking in healthy adults. Sensors. 2024;24(20):6532",
+      "year": 2024,
+      "url": "https://doi.org/10.3390/s24206532",
+      "evidence_type": "experimental (device validation vs PSG)",
+      "access": "full text (PMC11511193 via NCBI efetch)"
+    },
+    {
+      "source_id": 14,
+      "citation": "Khosla S, et al. Consumer sleep technology: an American Academy of Sleep Medicine position statement. J Clin Sleep Med. 2018;14(5):877-880",
+      "year": 2018,
+      "url": "https://doi.org/10.5664/jcsm.7128",
+      "evidence_type": "guideline (position statement)",
+      "access": "abstract only"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-SLP-056",
+      "claim": "Cortisol, a hormone that helps prepare the body to wake up",
+      "source_id": 1,
+      "url": "https://www.nhlbi.nih.gov/health/sleep/sleep-wake-cycle",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Raw page text: 'Cortisol naturally prepares your body to wake up.'"
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-SLP-056",
+      "claim": "Cortisol starts rising a few hours into sleep and reaches its daily peak in the early morning; cortisol and ACTH are lowest around midnight, begin their nightly rise roughly two to three hours after sleep starts, climb steeply during late sleep, and peak between about 6 and 10 AM; REM sleep becomes more likely over the same hours",
+      "source_id": 2,
+      "url": "https://doi.org/10.1210/er.2015-1080",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Full text verbatim: 'a quiescent period of minimal secretory activity usually centered around midnight, and an abrupt elevation during late sleep culminating in an early morning maximum'; 'the acrophase of pituitary-adrenal periodicity occurs between 6 and 10 AM and the nadir between 10 PM and 2 AM'; 'the circadian rise of ACTH and cortisol occurs roughly 2-3 hours after sleep onset, in parallel with an increased propensity for rapid eye movement (REM) sleep'. Same figures as VILO-SLP-002. 'A 6:30 alarm lands near the top of the climb' is the writer's reading of that timetable, flagged with 'by that timetable'."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-SLP-056",
+      "claim": "ACTH is the pituitary hormone that drives cortisol release",
+      "source_id": 2,
+      "url": "https://doi.org/10.1210/er.2015-1080",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Review refers to 'pituitary ACTH' and to the adrenals responding to ACTH; standard physiology, paraphrased."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-SLP-056",
+      "claim": "In a 1999 experiment, the expectation that sleep would end at a certain time produced a marked increase in ACTH in the blood one hour before waking; the authors concluded the rise is not confined to the daily rhythm and also reflects preparation for the end of sleep",
+      "source_id": 3,
+      "url": "https://doi.org/10.1038/16166",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: nature.com preview verbatim: 'the expectation that sleep will come to an end at a certain time induces a marked increase in the concentration of the hormone adrenocorticotropin in the blood one hour before waking. The regulation of adrenocorticotropin release during nocturnal sleep is therefore not confined to daily rhythms; it also reflects a preparatory process in anticipation of the end of sleep.' Only this paragraph was read; the article says so and gives no sample size or effect size. A reviewer with access should check the design against the full text."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-SLP-056",
+      "claim": "In a telephone survey of 269 adults, over half said they never use an alarm or always wake before it",
+      "source_id": 4,
+      "url": "https://doi.org/10.1093/sleep/20.1.40",
+      "evidence_type": "cross-sectional (telephone survey) plus small actigraphy study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Abstract verbatim: 'in a telephone survey of 269 unselected adults, over one-half said that they never use an alarm clock (or other external means) or always awaken before it.' Abstract only. The figure combines two answers (never use an alarm; always wake before it)."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-SLP-056",
+      "claim": "The ability was related to a consistent amount of nightly sleep but not to a consistent wake-up time, and rose with age",
+      "source_id": 4,
+      "url": "https://doi.org/10.1093/sleep/20.1.40",
+      "evidence_type": "cross-sectional (telephone survey) plus small actigraphy study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Abstract verbatim: 'this ability positively correlated with age and was related to consistency in the amount of nightly sleep but not consistency in wake-up time.'"
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-SLP-056",
+      "claim": "Waking up too early in the morning and not getting back to sleep is among the common symptoms of insomnia",
+      "source_id": 5,
+      "url": "https://www.nhlbi.nih.gov/health/insomnia/symptoms",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Raw page text: 'Waking up too early in the morning and not getting back to sleep is also common.' Page also lists feeling sleepy during the day."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-SLP-056",
+      "claim": "A 2023 systematic review of 17 papers counted 125 self-awakeners among 715 participants, or 17%; most studies defined success as waking within a 30-minute window around the planned time; the reviewers call their conclusions preliminary",
+      "source_id": 6,
+      "url": "https://doi.org/10.1371/journal.pone.0283221",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Full text verbatim: 'The literature review identified 17 studies'; 'Out of 715 total participants, 125 (17%) reported to be self-awakeners'; 'for most studies, this corresponded to awakening occurring in a time window of 30 minutes around the expected awakening time'; 'the conclusions that can be drawn from our systematic review are preliminary'. Note: the 125 come from the 11 papers that reported a count; per-study rates ranged from 10% to 90%."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-SLP-056",
+      "claim": "In one questionnaire study, 15.1% of the sample habitually woke without an alarm; they had more regular sleep schedules, were more often morning types and were more satisfied with their sleep, with no difference in anxiety or depression scores",
+      "source_id": 7,
+      "url": "https://doi.org/10.1080/07420528.2021.2003375",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Abstract verbatim: 'the prevalence of habitual self-awakeners was 15.1%'; 'more regular sleep/wake schedules and were more frequently morning types'; 'more satisfied about their sleep'; 'no differences between groups emerged for anxiety and depression levels'. Abstract only; sample size not stated there, and the article says so."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-SLP-056",
+      "claim": "Older adults usually sleep less and wake up earlier",
+      "source_id": 1,
+      "url": "https://www.nhlbi.nih.gov/health/sleep/sleep-wake-cycle",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Raw page text: 'As a result, older adults usually sleep less and wake up earlier.'"
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-SLP-056",
+      "claim": "Laboratory comparisons of people aged about 65 to 75 with people aged about 20 to 30 found body temperature and melatonin rhythms running about an hour earlier in the older group, along with less consolidated sleep",
+      "source_id": 8,
+      "url": "https://doi.org/10.1081/cbi-100101049",
+      "evidence_type": "review of laboratory studies",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Abstract verbatim: 'healthy young (approximately 20-30 years old) and older people (approximately 65-75 years old)'; 'an earlier wake time in older people is accompanied by about a 1 h advance of the rhythms of core body temperature and melatonin'; 'major age-related reductions in the consolidation and duration of sleep'. Abstract only."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-SLP-056",
+      "claim": "In sleep recordings from 37 adults, apprehension about the next working day was associated with less slow wave (deep) sleep and poorer rated sleep",
+      "source_id": 9,
+      "url": "https://doi.org/10.1016/j.biopsycho.2003.10.004",
+      "evidence_type": "cross-sectional (polysomnography)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Abstract verbatim: 'two different studies (n = 37, mean age: 37 years)'; 'apprehension of a difficult next day is associated with decreased amount of SWS, increased percentage of stage 2 sleep, bedtime state anxiety and subjectively poor sleep'. Abstract only. The connection to waking early is labelled in the text as our inference."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-SLP-056",
+      "claim": "At all doses, alcohol makes the first half of the night more consolidated and the second half more disrupted",
+      "source_id": 10,
+      "url": "https://doi.org/10.1111/acer.12006",
+      "evidence_type": "qualitative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Abstract verbatim: 'At all dosages, alcohol causes a reduction in sleep onset latency, a more consolidated first half sleep and an increase in sleep disruption in the second half of sleep.' Abstract only. Consistent with VILO-SLP-002."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-SLP-056",
+      "claim": "Chronic insomnia occurs three or more nights a week, lasts more than three months, and is not fully explained by another health problem",
+      "source_id": 11,
+      "url": "https://www.nhlbi.nih.gov/health/insomnia",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Raw page text: 'Chronic (long-term) insomnia occurs 3 or more nights a week, lasts more than 3 months, and cannot be fully explained by another health problem.'"
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-SLP-056",
+      "claim": "NIMH lists 'difficulty sleeping, waking too early in the morning, or oversleeping' among the signs of depression, and advises talking to a health care provider if signs persist",
+      "source_id": 12,
+      "url": "https://www.nimh.nih.gov/health/publications/depression",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Raw page text: 'Difficulty sleeping, waking too early in the morning, or oversleeping'; 'If you show signs or symptoms of depression and they persist or do not go away, talk to a health care provider.' The quotation in the article is verbatim apart from the lower-case first letter."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-SLP-056",
+      "claim": "In a lab study of 35 healthy adults, funded by a device maker, three consumer devices detected sleep with a sensitivity of 95% or more, but the authors note that wearables can score quiet wakefulness as sleep",
+      "source_id": 13,
+      "url": "https://doi.org/10.3390/s24206532",
+      "evidence_type": "experimental (device validation vs PSG)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Full text verbatim: 'Thirty-five participants (aged 20-50 years) without a sleep disorder'; 'For detecting sleep vs. wake, the sensitivity was >=95% for all devices'; 'wearables erroneously score quiet wakefulness'; 'This research was funded by Oura Ring Inc.' Devices are not named in the article. 'Lying still while you wait for the alarm may be logged as sleep' is labelled as our inference."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-SLP-056",
+      "claim": "Consumer sleep technology cannot be used to diagnose or treat sleep disorders, though it can support a conversation with a clinician",
+      "source_id": 14,
+      "url": "https://doi.org/10.5664/jcsm.7128",
+      "evidence_type": "guideline (position statement)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: Abstract verbatim: 'CSTs cannot be utilized for the diagnosis and/or treatment of sleep disorders at this time. However, CSTs may be utilized to enhance the patient-clinician interaction'. Abstract only. Statement dates from 2018."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-SLP-002",
+    "VILO-SLP-010",
+    "VILO-CIR-026",
+    "VILO-WEA-008"
+  ],
+  "parent_article": null,
+  "sibling_article_ids": [
+    "VILO-SLP-002",
+    "VILO-SLP-010",
+    "VILO-SLP-041",
+    "VILO-SLP-049"
+  ],
+  "internal_links": [
+    {
+      "slug": "why-do-i-wake-up-at-3am",
+      "anchor": "why you wake up at 3 AM",
+      "placement": "body, keep reading"
+    },
+    {
+      "slug": "how-to-build-a-consistent-sleep-schedule",
+      "anchor": "how to build a consistent sleep schedule",
+      "placement": "body, keep reading"
+    },
+    {
+      "slug": "what-is-a-chronotype",
+      "anchor": "what a chronotype is",
+      "placement": "body, keep reading"
+    },
+    {
+      "slug": "how-accurate-are-wearable-sleep-stages",
+      "anchor": "how accurate wearable sleep stages are",
+      "placement": "body, keep reading"
+    }
+  ],
+  "internal_links_note": "On 2026-12-17 three targets are PUBLISHED in registry.json; what-is-a-chronotype is SCHEDULED for 2026-12-25, earlier than this article's 2027-02-08.",
+  "faq": [
+    {
+      "question": "Is waking up before your alarm a good sign?",
+      "answer": "It can be. In one questionnaire study, people who habitually woke without an alarm reported more regular sleep schedules and more satisfaction with their sleep than people who needed one. That is an association from self-reports, not proof that waking early causes good sleep. If you wake a little early and feel rested, there is nothing to fix."
+    },
+    {
+      "question": "Does cortisol wake you up before your alarm?",
+      "answer": "That has not been shown. Cortisol climbs through the later part of sleep and peaks between about 6 and 10 AM whether or not you wake early. One experiment found that expecting to wake at a set time raised ACTH, a related hormone, an hour beforehand. Neither finding shows that the hormone causes the waking."
+    },
+    {
+      "question": "Why do I wake up before my alarm and can't go back to sleep?",
+      "answer": "Waking too early and not getting back to sleep is a common insomnia symptom, and waking too early is also listed among the signs of depression. If it happens three or more nights a week for more than three months, or comes with low mood or daytime impairment, talk to a clinician. A sleep tracker cannot diagnose either condition."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessed by the writing agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure and quotation matched to raw source text in the QA pass. Four statements are the writers' inferences and are labelled as such in the text (little sleep need left by morning; the 6:30 alarm on the cortisol timetable; apprehension and early waking; lying still logged as sleep)."
+      },
+      "evidence_quality": {
+        "score": 14,
+        "max": 20,
+        "note": "One systematic review, one full-text endocrine review, one full-text device validation, four official pages. The central anticipation experiment was read only as its published summary paragraph; six sources are abstract only; the self-awakening literature is small and its reviewers call it preliminary."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers both readers: the curious (minutes early) and the worried (far too early, cannot resume sleep)."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Separates measured from inferred, reports the 17% review figure beside the survey figure, and notes the survey found no link with wake-time consistency. Competing pages were assessed from search summaries only."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Answer starts at word 21 and its core sits inside the first 100 words; three self-contained FAQ answers; descriptive headings."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; cortisol, ACTH, circadian rhythm, REM and slow wave sleep defined or glossed on first use."
+      }
+    },
+    "total": 86,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "evidence_check_notes": "QA pass 2026-12-17. Sources 2, 6 and 13 checked against raw PMC XML text (NCBI efetch). Sources 4, 7, 8, 9, 10 and 14 checked against raw PubMed abstract text. Sources 1, 5, 11 and 12 checked against raw page HTML pulled with curl. Source 3 checked against the raw text of the nature.com preview paragraph; the full paper was not read, the article states this, and no sample size, wake time or effect size from secondary reports is used. No forum material is used. Figures seen only in a search-tool summary (for example a sample of 15 in source 3) were left out.",
+    "safety_check_notes": "No diagnosis from wearable data; early waking with inability to resume sleep, low mood or daytime impairment is referred to a clinician; insomnia and depression are described only in NHLBI and NIMH wording; correlation language used for the self-awakener and apprehension studies; cortisol explicitly not presented as the cause; no medication, supplement or dose advice; no Vilo product mention; competitor devices not named.",
+    "word_count": 1096,
+    "word_count_scope": "article body from the opening scenario to the end of 'What to observe for two weeks', including headings and citation markers; excludes title, dek, FAQ and references",
+    "known_gaps": [
+      "Born et al. 1999 full text not accessible; only the published summary paragraph was read",
+      "reddit.com blocked the fetch tool and a forum search found no relevant threads; the article has no community context",
+      "Sources 4, 7, 8, 9, 10, 14 abstract only; the sample size of source 7 is unknown",
+      "No study found that tests whether a fixed wake time causes waking before an alarm",
+      "Competing articles assessed from search summaries, not read in full",
+      "The two-process model review (Borbely 2016) could not be opened, so the sleep-need statement rests on NHLBI plus a labelled inference"
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "content_hash": "b84b86e46e17f8b2dad5a1ef874b2b720c4dac656bd4ca58b19ef08e4273ac99",
+  "versions": [],
+  "cover_image": "/images/blog/why-do-i-wake-up-before-my-alarm.jpg",
+  "scheduled_for": "2027-02-08"
+}

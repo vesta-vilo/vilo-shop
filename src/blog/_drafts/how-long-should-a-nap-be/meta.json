@@ -1,0 +1,526 @@
+{
+  "article_id": "VILO-SLP-060",
+  "title": "How Long Should a Nap Be?",
+  "slug": "how-long-should-a-nap-be",
+  "meta_title": "How Long Should a Nap Be? What the Studies Show",
+  "meta_description": "About 10 to 20 minutes of sleep in the early afternoon suits most adults. What nap-length studies found, why longer naps leave you groggy, and how to test it.",
+  "category": "sleep",
+  "pillar": "sleep",
+  "cluster": "Sleep Habits",
+  "format": "action-lab",
+  "primary_query": "How Long Should a Nap Be?",
+  "secondary_queries": [
+    "how long is a power nap",
+    "is a 20 minute or 90 minute nap better",
+    "why do I feel groggy after a nap",
+    "will a nap affect my sleep at night"
+  ],
+  "research_brief": "src/blog/_drafts/how-long-should-a-nap-be/brief.md",
+  "body_markdown": "src/blog/_drafts/how-long-should-a-nap-be/article.md",
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "sources": [
+    {
+      "source_id": 1,
+      "title": "A brief afternoon nap following nocturnal sleep restriction: which nap duration is most recuperative?",
+      "authors": "Brooks A, Lack L",
+      "year": 2006,
+      "journal": "Sleep 29(6):831-840",
+      "url": "https://doi.org/10.1093/sleep/29.6.831",
+      "evidence_type": "experimental (repeated measures)",
+      "sample": "24 healthy young adults",
+      "access": "abstract only (PubMed PMID 16796222, raw text via NCBI E-utilities)"
+    },
+    {
+      "source_id": 2,
+      "title": "Sleep Deprivation and Deficiency: Healthy Sleep Habits",
+      "authors": "National Heart, Lung, and Blood Institute",
+      "year": 2022,
+      "journal": "NHLBI web page, last updated March 24, 2022",
+      "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits",
+      "evidence_type": "guideline (official guidance)",
+      "sample": null,
+      "access": "full page text (downloaded; nap passage read as raw text)"
+    },
+    {
+      "source_id": 3,
+      "title": "Influence of mid-afternoon nap duration and sleep parameters on memory encoding, mood, processing speed, and vigilance",
+      "authors": "Leong RLF, Lau T, Dicom AR, Teo TB, Ong JL, Chee MWL",
+      "year": 2023,
+      "journal": "Sleep 46(4):zsad025",
+      "url": "https://doi.org/10.1093/sleep/zsad025",
+      "evidence_type": "experimental (randomized-order within-participant)",
+      "sample": "32 young adults with habitual short sleep",
+      "access": "full text (PMC10091091 XML via NCBI E-utilities)"
+    },
+    {
+      "source_id": 4,
+      "title": "A review of short naps and sleep inertia: do naps of 30 min or less really avoid sleep inertia and slow-wave sleep?",
+      "authors": "Hilditch CJ, Dorrian J, Banks S",
+      "year": 2017,
+      "journal": "Sleep Medicine 32:176-190",
+      "url": "https://doi.org/10.1016/j.sleep.2016.12.016",
+      "evidence_type": "literature review",
+      "sample": null,
+      "access": "abstract only (PubMed PMID 28366332, raw text)"
+    },
+    {
+      "source_id": 5,
+      "title": "NIOSH Training for Nurses on Shift Work and Long Work Hours. Module 7: Napping, an Important Fatigue Countermeasure. Nap Duration",
+      "authors": "National Institute for Occupational Safety and Health (CDC)",
+      "year": 2020,
+      "journal": "CDC archived web page, last reviewed March 31, 2020",
+      "url": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod7/05.html",
+      "evidence_type": "official training material",
+      "sample": null,
+      "access": "full page text (downloaded; read as raw text); the page's numbered references were not opened"
+    },
+    {
+      "source_id": 6,
+      "title": "The effects of napping on night-time sleep in healthy young adults",
+      "authors": "Mograss M, Abi-Jaoude J, Frimpong E, Chalati D, Moretto U, Tarelli L, Lim A, Dang-Vu TT",
+      "year": 2022,
+      "journal": "Journal of Sleep Research 31(5):e13578",
+      "url": "https://doi.org/10.1111/jsr.13578",
+      "evidence_type": "observational (actigraphy)",
+      "sample": "62 healthy young adults",
+      "access": "abstract only (PubMed PMID 35253300, raw text)"
+    },
+    {
+      "source_id": 7,
+      "title": "Effects of a Short Daytime Nap on the Cognitive Performance: A Systematic Review and Meta-Analysis",
+      "authors": "Dutheil F, Danini B, Bagheri R, Fantini ML, Pereira B, Moustafa F, Trousselard M, Navel V",
+      "year": 2021,
+      "journal": "International Journal of Environmental Research and Public Health 18(19):10212",
+      "url": "https://doi.org/10.3390/ijerph181910212",
+      "evidence_type": "systematic review and meta-analysis",
+      "sample": "11 studies, 381 participants",
+      "access": "full text (PMC8507757 XML)"
+    },
+    {
+      "source_id": 8,
+      "title": "Daytime Napping and the Risk of Cardiovascular Disease and All-Cause Mortality: A Prospective Study and Dose-Response Meta-Analysis",
+      "authors": "Yamada T, Hara K, Shojima N, Yamauchi T, Kadowaki T",
+      "year": 2015,
+      "journal": "Sleep 38(12):1945-1953",
+      "url": "https://doi.org/10.5665/sleep.5246",
+      "evidence_type": "meta-analysis of prospective cohort studies",
+      "sample": "11 cohort studies, 151,588 participants",
+      "access": "abstract only (PubMed PMID 26158892, raw text)"
+    },
+    {
+      "source_id": 9,
+      "title": "Exploring the nap paradox: are mid-day sleep bouts a friend or foe?",
+      "authors": "Mantua J, Spencer RMC",
+      "year": 2017,
+      "journal": "Sleep Medicine 37:88-97",
+      "url": "https://doi.org/10.1016/j.sleep.2017.01.019",
+      "evidence_type": "narrative review",
+      "sample": null,
+      "access": "full text (PMC5598771 XML)"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-SLP-060",
+      "claim": "In a laboratory comparison of 5-, 10-, 20- and 30-minute naps, the 10-minute nap improved alertness and performance straight away, while the 30-minute nap was followed by a spell of grogginess before its benefits showed",
+      "source_id": 1,
+      "url": "https://doi.org/10.1093/sleep/29.6.831",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only, raw text. '10-minute nap produced immediate improvements in all outcome measures'; '30-minute nap produced a period of impaired alertness and performance immediately after napping, indicative of sleep inertia, followed by improvements'."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-SLP-060",
+      "claim": "the National Heart, Lung, and Blood Institute says adults should nap for no more than 20 minutes",
+      "source_id": 2,
+      "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw page text: 'Adults should nap for no more than 20 minutes.' Page gives no reference for the figure."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-SLP-060",
+      "claim": "A 30-minute nap can still be worth it if you have half an hour afterwards to shake off the grogginess",
+      "source_id": 3,
+      "url": "https://doi.org/10.1093/sleep/zsad025",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. Inertia after 30- and 60-minute naps 'resolved within 30 min after waking'; authors call 30 min 'the best trade-off'. 'Worth it' is the article's wording."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-SLP-060",
+      "claim": "24 healthy young adults who were good sleepers and not regular nappers slept about five hours at night, then napped at 3 p.m.",
+      "source_id": 1,
+      "url": "https://doi.org/10.1093/sleep/29.6.831",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 'Twenty-four healthy, young adults who were good sleepers and not regular nappers'; 'restricted to about 5 hours'; 'naps at 3:00 PM'."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-SLP-060",
+      "claim": "5 minutes: few benefits. 10 minutes: immediate improvements in every measure, some lasting as long as 155 minutes. 20 minutes: improvements appeared 35 minutes after waking and lasted up to 125 minutes. 30 minutes: impaired alertness and performance right after waking, then improvements lasting up to 155 minutes",
+      "source_id": 1,
+      "url": "https://doi.org/10.1093/sleep/29.6.831",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract, all four figures (155, 35, 125, 155 minutes) match. The abstract's 'all outcome measures' lists sleep latency, subjective sleepiness, fatigue, vigor and cognitive performance."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-SLP-060",
+      "claim": "The authors judged the 10-minute nap the most effective of the four",
+      "source_id": 1,
+      "url": "https://doi.org/10.1093/sleep/29.6.831",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 'the 10-minute nap was overall the most effective afternoon nap duration of the nap lengths examined'."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-SLP-060",
+      "claim": "tested naps of 10, 30 and 60 minutes in 32 young adults who habitually slept only about six to six and a half hours in bed",
+      "source_id": 3,
+      "url": "https://doi.org/10.1093/sleep/zsad025",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: n = 32; 'habitual short nocturnal sleep of 6-6.5 hr TIB'."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-SLP-060",
+      "claim": "All three naps improved mood and self-rated sleepiness for up to four hours. Only the 30-minute nap improved the ability to form new memories. The 30- and 60-minute naps were followed by grogginess that cleared within 30 minutes",
+      "source_id": 3,
+      "url": "https://doi.org/10.1093/sleep/zsad025",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract and full text: benefits 'up to 240 min post-nap'; 'only naps of 30 min improved memory encoding'; inertia 'resolved within 30 min after waking'. Mood benefit is for positive mood."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-SLP-060",
+      "claim": "The authors found no clear \"winning\" duration and called 30 minutes the best trade-off",
+      "source_id": 3,
+      "url": "https://doi.org/10.1093/sleep/zsad025",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 'no clear \"winning\" nap duration, a 30 min nap appears to have the best trade-off between practicability and benefit'."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-SLP-060",
+      "claim": "Sleep inertia is the period of grogginess and impaired performance right after waking",
+      "source_id": 4,
+      "url": "https://doi.org/10.1016/j.sleep.2016.12.016",
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: 'the period of grogginess and impaired performance experienced after waking'."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-SLP-060",
+      "claim": "It tends to be worse when you wake from deep sleep, and sleep gets deeper the longer a nap runs",
+      "source_id": 5,
+      "url": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod7/05.html",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw page text: 'sleep becomes deeper the longer you sleep ... If you awaken after about 1 hour of sleep (when in deep sleep), your functioning might deteriorate considerably'. Source 4 reports mixed evidence on the link, which the next paragraph states."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-SLP-060",
+      "claim": "the 10-minute naps contained almost no deep sleep, and about 6% of them ended in it. The 30-minute naps averaged about eight and a half minutes of deep sleep, and about 55% ended in it",
+      "source_id": 3,
+      "url": "https://doi.org/10.1093/sleep/zsad025",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Table 1 and results: N3 0.31 min (10-min nap), 8.52 min (30-min nap); woke from N3 6.3% and 54.8%."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-SLP-060",
+      "claim": "A 2017 review of naps of 30 minutes or less found mixed results on whether they avoid deep sleep and sleep inertia, and put the differences down to how much people had slept beforehand and the time of day",
+      "source_id": 4,
+      "url": "https://doi.org/10.1016/j.sleep.2016.12.016",
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: 'mixed results regarding the onset of SWS and the duration and severity of sleep inertia'; 'likely due to differing sleep/wake profiles before the nap of interest and the time of the day at waking'."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-SLP-060",
+      "claim": "a very sleep-deprived brain may reach deep sleep more quickly, so even a short nap can leave you groggy",
+      "source_id": 5,
+      "url": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod7/05.html",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw page text: 'if you are very sleep deprived when you start your nap, your brain may progress to deep sleep more quickly ... even after a short time asleep'."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-SLP-060",
+      "claim": "Participants in the 2023 experiment took about 8 to 10 minutes on average to reach the lightest stage of sleep, and its authors suggest setting aside 40 to 45 minutes to get 30 minutes of sleep",
+      "source_id": 3,
+      "url": "https://doi.org/10.1093/sleep/zsad025",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Table 1: N1 latency 10.28, 7.70, 7.90 min. Conclusion: 'apportion ~40-45 min to obtain 30 min of sleep'."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-SLP-060",
+      "claim": "NIOSH recommends a brief nap of under 20 minutes for people on a daytime schedule, with an alarm set for 15 to 30 minutes",
+      "source_id": 5,
+      "url": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod7/05.html",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw page text: 'If you work a daytime schedule, a brief (<20-minute) nap is recommended. Set an alarm for 15 to 30 minutes to wake up.' The '25 minutes' that follows is labelled in the article as its own arithmetic."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-SLP-060",
+      "claim": "In a study that tracked 62 healthy young adults with motion sensors (actigraphy), naps taken less than seven hours before bedtime were associated with poorer night-time sleep than earlier naps",
+      "source_id": 6,
+      "url": "https://doi.org/10.1111/jsr.13578",
+      "evidence_type": "observational",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: n = 62; 'late' naps defined as <7 h before the night sleep episode; 'associated with poorer measures of night sleep quality versus early naps (all p <= 0.02)'."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-SLP-060",
+      "claim": "After a 30- or 60-minute nap in the 2023 experiment, grogginess had cleared 30 minutes after waking, and the authors expect it to be worse after severe sleep loss",
+      "source_id": 3,
+      "url": "https://doi.org/10.1093/sleep/zsad025",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'sleep inertia resolved within 30 min of waking'; 'where severe sleep restriction or total sleep deprivation precedes the nap, it is likely that sleep inertia would be more pronounced'. The advice to wait before driving is the article's own."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-SLP-060",
+      "claim": "NHLBI advises people who have trouble falling asleep at night to limit naps or take them earlier in the afternoon",
+      "source_id": 2,
+      "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw page text matches."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-SLP-060",
+      "claim": "A 2021 meta-analysis of 11 studies with 381 participants found that napping improved cognitive performance, especially alertness, and that nap duration did not influence the size of the benefit",
+      "source_id": 7,
+      "url": "https://doi.org/10.3390/ijerph181910212",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text and abstract: 11 studies, 381 participants; 'Duration of nap and time between nap and t1 did not influence cognitive performance'. Mean nap in the included studies was 55.4 minutes."
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-SLP-060",
+      "claim": "A meta-analysis of 11 cohort studies with 151,588 participants found that napping 60 minutes or more a day was associated with more cardiovascular disease (rate ratio 1.82) and death from any cause (1.27) than not napping; shorter napping was not",
+      "source_id": 8,
+      "url": "https://doi.org/10.5665/sleep.5246",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: RR 1.82 [1.22-2.71] and 1.27 [1.11-1.45]; <60 min/day not associated (P = 0.98, P = 0.08)."
+    },
+    {
+      "claim_id": "C22",
+      "article_id": "VILO-SLP-060",
+      "claim": "A 2017 review says the direction of that link is unknown, and that there is no direct evidence that napping is harmful",
+      "source_id": 9,
+      "url": "https://doi.org/10.1016/j.sleep.2017.01.019",
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'directionality is still unknown between napping and cardiac events'; 'there is no direct evidence suggesting that mid-day napping is detrimental' (written about older populations)."
+    },
+    {
+      "claim_id": "C23",
+      "article_id": "VILO-SLP-060",
+      "claim": "NIOSH says waking after about 20 minutes or about 90 minutes may bring less grogginess, because 90 minutes is predicted to be the end of a sleep cycle, and that waking from deep sleep after about an hour can leave you considerably impaired",
+      "source_id": 5,
+      "url": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod7/05.html",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw page text matches; the article labels the 90-minute figure as a prediction."
+    },
+    {
+      "claim_id": "C24",
+      "article_id": "VILO-SLP-060",
+      "claim": "NIOSH says a brief nap does not disrupt sleep that night",
+      "source_id": 5,
+      "url": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod7/05.html",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw page text: a brief nap 'does not disrupt subsequent sleep at night'."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-DSR-001",
+    "VILO-SLP-049",
+    "VILO-SLP-036",
+    "VILO-WEA-008"
+  ],
+  "parent_article_id": null,
+  "sibling_article_ids": [
+    "VILO-SLP-036",
+    "VILO-SLP-049"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-DSR-001",
+      "href": "/blog/what-happens-during-deep-sleep/",
+      "anchor": "what happens during deep sleep",
+      "placement": "body and Keep reading",
+      "relation": "explains the stage that drives sleep inertia"
+    },
+    {
+      "article_id": "VILO-SLP-049",
+      "href": "/blog/why-does-it-take-so-long-to-fall-asleep/",
+      "anchor": "why it can take so long to fall asleep",
+      "placement": "body and Keep reading",
+      "relation": "sibling (night-time sleep onset)"
+    },
+    {
+      "article_id": "VILO-WEA-008",
+      "href": "/blog/how-accurate-are-wearable-sleep-stages/",
+      "anchor": "how accurate wearable sleep stages are",
+      "placement": "body and Keep reading",
+      "relation": "limits of device nap and stage estimates"
+    },
+    {
+      "article_id": "VILO-SLP-036",
+      "href": "/blog/how-much-sleep-do-adults-need/",
+      "anchor": "how much sleep adults need",
+      "placement": "body and Keep reading",
+      "relation": "sibling (night sleep need)"
+    }
+  ],
+  "internal_links_note": "All four targets are PUBLISHED or scheduled before 2027-02-14 (VILO-SLP-036 on 2027-01-09, VILO-SLP-049 on 2027-01-29). Later articles on the afternoon dip (VILO-CIR-065), catching up on sleep (VILO-SLP-069) and sleep cycles (VILO-DSR-092) could be linked at a refresh.",
+  "faq": [
+    {
+      "question": "Is a 90-minute nap better than a 20-minute nap?",
+      "answer": "Not clearly. NIOSH says waking after about 20 minutes or about 90 minutes may bring less grogginess, because 90 minutes is predicted to be the end of a sleep cycle, and that waking from deep sleep after about an hour can leave you considerably impaired. The 90-minute figure is a prediction. The two experiments described here did not test a 90-minute nap."
+    },
+    {
+      "question": "Why do I feel worse after a nap?",
+      "answer": "Most likely sleep inertia, the grogginess that follows waking. It is more likely after longer naps, and when you are very short on sleep, because deep sleep arrives sooner. In one experiment it cleared within 30 minutes of waking from 30- and 60-minute naps."
+    },
+    {
+      "question": "Will a nap ruin my sleep tonight?",
+      "answer": "A short, early one probably will not. NIOSH says a brief nap does not disrupt sleep that night. Naps taken within seven hours of bedtime were associated with poorer night sleep in one observational study, and NHLBI advises limiting naps if you have trouble falling asleep at night."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessed by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure and quotation re-checked against raw abstract text, PMC XML or raw page text. Four sources are abstract only."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "Two direct nap-length experiments (n = 24 and n = 32), one review, two meta-analyses, one observational study, two official pages. The experiments are small and in young adults; the NIOSH page is archived training material."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "A number of minutes in the first sentence, then timing, grogginess and night sleep."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Sets the two head-to-head experiments side by side with their disagreement; separates minutes asleep from minutes lying down; reports that duration did not change the pooled benefit."
+      },
+      "geo_answer_clarity": {
+        "score": 13,
+        "max": 15,
+        "note": "Short answer block, descriptive headings, numbered steps, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; deep sleep and sleep inertia defined on first use; one sentence in the limitations carries two risk ratios."
+      }
+    },
+    "total": 86,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "Self-check only. All nine sources opened: three read in full text (3, 7, 9), two official pages read in full (2, 5), four abstract only (1, 4, 6, 8). One recommendation ('an alarm about 25 minutes out') is the article's own arithmetic and is labelled so in the text.",
+    "safety_check": "pass",
+    "safety_check_note": "Associations written as associations; no diagnosis from wearable or nap data; readers with persistent daytime sleepiness are pointed to a clinician; no medication, supplement or caffeine dose advice; no Vilo product capability claimed and no competitor device named.",
+    "word_count": 991,
+    "word_count_note": "Body from the short answer to the end of 'What this evidence cannot tell you'; excludes title, FAQ and references. Range for action-lab: 600-1,000.",
+    "known_gaps": [
+      "Four sources read as abstract only (1, 4, 6, 8).",
+      "No community posts: reddit.com blocked the fetch tool and two forum searches returned only publisher articles.",
+      "Source 5 is an archived CDC/NIOSH training page for nurses, no longer maintained.",
+      "No evidence reviewed for older adults or night-shift naps."
+    ],
+    "reviewer_priorities": [
+      "C11: 'It tends to be worse when you wake from deep sleep' rests on the NIOSH training page; the Hilditch review (source 4, abstract only) reports mixed evidence on that link. Check the wording against the full review.",
+      "C16 and the sentence after it: the '25 minutes' alarm is the article's own arithmetic from NIOSH's 15-to-30-minute alarm guidance and the 2023 study's sleep-onset times, not a published recommendation."
+    ],
+    "qa_pass": "2026-12-17: figures, sample sizes and quotations for C1-C24 checked against raw abstract text (NCBI E-utilities), PMC XML (sources 3, 7, 9) or downloaded page text (sources 2, 5). Corrections made during the pass: time to fall asleep restated from 'roughly 10 minutes' to the Table 1 range; 'week-long' removed from the Mograss description because the abstract does not state the recording length; 'the worst point' removed from the 90-minute FAQ; the Dutheil effect size for early naps left out because the abstract and results text print different values."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-02-14",
+  "content_hash": "2c1b1d133e69582967578672851bec2d1b318e42d08d1a0157dae6799f6b609a",
+  "versions": [],
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "cover_image": "/images/blog/how-long-should-a-nap-be.jpg"
+}

@@ -1,0 +1,494 @@
+{
+  "article_id": "VILO-HRV-051",
+  "title": "Why Is My Sleeping Heart Rate Higher Than Usual?",
+  "slug": "why-is-my-sleeping-heart-rate-high",
+  "meta_title": "Why Is My Sleeping Heart Rate Higher Than Usual?",
+  "meta_description": "Alcohol, late training, an infection, the luteal phase and stress can all raise sleeping heart rate. What studies measured, and when to see a clinician.",
+  "category": "hrv",
+  "pillar": "hrv",
+  "cluster": "Resting Heart Rate",
+  "format": "real-world-signal",
+  "primary_query": "Why is my sleeping heart rate higher than usual?",
+  "secondary_queries": [
+    "sleeping heart rate higher than normal",
+    "why was my heart rate high last night while sleeping",
+    "elevated resting heart rate overnight causes",
+    "sleeping heart rate higher after drinking",
+    "sleeping heart rate higher before period",
+    "does sleeping heart rate go up when you are getting sick"
+  ],
+  "research_brief": "src/blog/_drafts/why-is-my-sleeping-heart-rate-high/brief.md",
+  "body_markdown": "src/blog/_drafts/why-is-my-sleeping-heart-rate-high/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11",
+    "S12"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "authors": "Pietilä J, Helander E, Korhonen I, Myllymäki T, Kujala UM, Lindholm H",
+      "title": "Acute Effect of Alcohol Intake on Cardiovascular Autonomic Regulation During the First Hours of Sleep in a Large Real-World Sample of Finnish Employees: Observational Study",
+      "journal": "JMIR Mental Health",
+      "year": 2018,
+      "url": "https://doi.org/10.2196/mental.9519",
+      "evidence_type": "observational, within-subject",
+      "sample_size": "4,098 employees, 12,411 recording days",
+      "access": "full text (PMC5878366 XML via NCBI E-utilities)"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "authors": "Karjalainen J, Viitasalo M",
+      "title": "Fever and cardiac rhythm",
+      "journal": "Archives of Internal Medicine",
+      "year": 1986,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2424378/",
+      "evidence_type": "observational, within-subject (24-hour ECG during and after febrile infection)",
+      "sample_size": "27 young men",
+      "access": "abstract only (PubMed via NCBI E-utilities)"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "authors": "American Heart Association",
+      "title": "All About Heart Rate",
+      "journal": "heart.org (last reviewed May 13, 2024)",
+      "year": 2024,
+      "url": "https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "full page (raw HTML fetched 2026-12-17 and quoted sentences checked in the page text)"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "authors": "Quer G, Gouda P, Galarnyk M, Topol EJ, Steinhubl SR",
+      "title": "Inter- and intraindividual variability in daily resting heart rate and its associations with age, sex, sleep, BMI, and time of year: Retrospective, longitudinal cohort study of 92,457 adults",
+      "journal": "PLoS ONE",
+      "year": 2020,
+      "url": "https://doi.org/10.1371/journal.pone.0227709",
+      "evidence_type": "retrospective cohort",
+      "sample_size": "92,457 adults",
+      "access": "full text (PMC7001906 XML)"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "authors": "Blind (anonymous users)",
+      "title": "Drinking alcohol causes high heart rate at night",
+      "journal": "teamblind.com forum thread, February 2020",
+      "year": 2020,
+      "url": "https://www.teamblind.com/post/drinking-alcohol-causes-high-heart-rate-at-night-anjap546",
+      "evidence_type": "community anecdote (not evidence)",
+      "sample_size": null,
+      "access": "raw page fetched 2026-12-17; quoted comment checked in the page data"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "authors": "Leota J, Presby DM, Le F, Czeisler MÉ, Mascaro L, Capodilupo ER, Wiley JF, Drummond SPA, Rajaratnam SMW, Facer-Childs ER",
+      "title": "Dose-response relationship between evening exercise and sleep",
+      "journal": "Nature Communications",
+      "year": 2025,
+      "url": "https://doi.org/10.1038/s41467-025-58271-x",
+      "evidence_type": "observational cohort (wearable data)",
+      "sample_size": "14,689 adults, 4,084,354 person-nights",
+      "access": "full text (PMC12000559 XML)"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "authors": "Natarajan A, Su HW, Heneghan C",
+      "title": "Assessment of physiological signs associated with COVID-19 measured using wearable devices",
+      "journal": "NPJ Digital Medicine",
+      "year": 2020,
+      "url": "https://doi.org/10.1038/s41746-020-00363-7",
+      "evidence_type": "observational (wearable data plus survey)",
+      "sample_size": "2,745 PCR-confirmed COVID-19 cases",
+      "access": "full text (PMC7705652 XML)"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "authors": "Altini M, Plews D",
+      "title": "What Is behind Changes in Resting Heart Rate and Heart Rate Variability? A Large-Scale Analysis of Longitudinal Measurements Acquired in Free-Living",
+      "journal": "Sensors (Basel)",
+      "year": 2021,
+      "url": "https://doi.org/10.3390/s21237932",
+      "evidence_type": "observational, longitudinal (app data)",
+      "sample_size": "28,175 app users",
+      "access": "full text (PMC8659706 XML)"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "authors": "Goodale BM, Shilaih M, Falco L, Dammeier F, Hamvas G, Leeners B",
+      "title": "Wearable Sensors Reveal Menses-Driven Changes in Physiology and Enable Prediction of the Fertile Window: Observational Study",
+      "journal": "Journal of Medical Internet Research",
+      "year": 2019,
+      "url": "https://doi.org/10.2196/13404",
+      "evidence_type": "prospective observational",
+      "sample_size": "193 women, 708 cycles analyzed",
+      "access": "full text (PMC6495289 XML)"
+    },
+    {
+      "source_id": "S10",
+      "ref_number": 10,
+      "authors": "Hall M, Vasko R, Buysse D, Ombao H, Chen Q, Cashmere JD, Kupfer D, Thayer JF",
+      "title": "Acute stress affects heart rate variability during sleep",
+      "journal": "Psychosomatic Medicine",
+      "year": 2004,
+      "url": "https://doi.org/10.1097/01.psy.0000106884.58744.09",
+      "evidence_type": "randomized laboratory experiment",
+      "sample_size": "59 healthy adults",
+      "access": "abstract only (PubMed via NCBI E-utilities)"
+    },
+    {
+      "source_id": "S11",
+      "ref_number": 11,
+      "authors": "Dial MB, Hollander ME, Vatne EA, Emerson AM, Edwards NA, Hagen JA",
+      "title": "Validation of nocturnal resting heart rate and heart rate variability in consumer wearables",
+      "journal": "Physiological Reports",
+      "year": 2025,
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "evidence_type": "validation study",
+      "sample_size": "13 adults, 536 nights",
+      "access": "full text (PMC12367097 XML)"
+    },
+    {
+      "source_id": "S12",
+      "ref_number": 12,
+      "authors": "National Heart, Lung, and Blood Institute",
+      "title": "Sleep Apnea: Symptoms",
+      "journal": "nhlbi.nih.gov (last updated January 9, 2025)",
+      "year": 2025,
+      "url": "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "full page (raw HTML fetched 2026-12-17 and quoted sentences checked in the page text)"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-HRV-051",
+      "claim": "In 4,098 Finnish employees, heart rate in the first three hours of sleep was 1.4 to 8.7 beats per minute (bpm) higher on drinking nights, depending on the amount.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.2196/mental.9519",
+      "evidence_type": "observational, within-subject",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'HR was increased by 1.4 bpm with low, 4.0 bpm with moderate, and 8.7 bpm with high alcohol intake'; 4098 subjects; outcomes from 'a 3-hour period starting 30 min after the self-reported bedtime'. Figures match."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-HRV-051",
+      "claim": "Heart rate in the first three hours of sleep was 1.4 bpm higher after a low intake (about one drink on average), 4.0 bpm higher after a moderate intake and 8.7 bpm higher after a high one (about seven drinks). Drinks were self-reported and their timing was not recorded.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.2196/mental.9519",
+      "evidence_type": "observational, within-subject",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: average reported portions 1.1, 2.9 and 7.0 in low, moderate, high groups (1 portion = 12 g ethanol); 'The exact timing of alcohol intake ... not available'. Within-subject comparison with alcohol-free days confirmed. Recorder was the Firstbeat Bodyguard R-R device; article calls it a 'beat-to-beat heart recorder'."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-HRV-051",
+      "claim": "A 1986 study recorded 24-hour electrocardiograms in 27 young men during a feverish infection and again after recovery. Mean heart rate was 84.0 bpm while ill and 66.5 bpm afterwards. Heart rate rose by an average of 8.5 bpm for each 1 °C of temperature, and it stayed high during sleep.",
+      "source_id": "S2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2424378/",
+      "evidence_type": "observational, within-subject (24-hour ECG during and after febrile infection)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY. Abstract: 27 young men; 'mean heart rate during the febrile period was 84.0 beats per minute. After recovery, it was 66.5'; 'When the temperature rose by 1 degree C, the heart rate increased on the average by 8.5 beats per minute'; 'remained high, even during sleep'. Small, male-only, old study; no sleep-specific figure is given."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-HRV-051",
+      "claim": "Tell a clinician about a rate that stays above your usual, and treat chest pain, fainting or shortness of breath as urgent. / The American Heart Association advises telling a healthcare professional if your heart rate has been faster than usual, and calling 911 if it is suddenly very high or very low for you, especially with chest pain, shortness of breath, dizziness or fainting.",
+      "source_id": "S3",
+      "url": "https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page extracts: 'Tell your healthcare professional if you have noticed that your heart rate has been beating slower or faster than usual'; 'Call 911 if your heart rate is suddenly very high or very low for you' with chest pain, shortness of breath, dizziness, fainting."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-HRV-051",
+      "claim": "The normal range of 60 to 100 bpm describes resting while awake, and heart rate may be lower during sleep. Stress and anxiety can raise the pulse, as can a rise in body temperature.",
+      "source_id": "S3",
+      "url": "https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page extracts: 'A normal resting heart rate is between 60 and 100 beats per minute' (sitting or lying down, calm, feeling well); 'Heart rate may also be lower while sleeping'; 'an increase in body temperature may increase the heart rate'; 'Your pulse can increase if you are stressed, anxious, happy or sad'. 'While awake' is my paraphrase of the sitting/lying, calm condition."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-HRV-051",
+      "claim": "Among 92,457 US adults who wore a wrist tracker for a median of 320 days, most people's resting heart rate fluctuated by a median of 3 bpm within a week. For about 80%, the largest swing in any week was under 10 bpm.",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1371/journal.pone.0227709",
+      "evidence_type": "retrospective cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'Most subjects had a median weekly fluctuation in RHR of only 3 bpm ... the maximum weekly fluctuation for ~80% of individuals was <10 bpm'; 92,457 individuals, median 320 days. RHR came from a proprietary Fitbit formula, stated in the article. The follow-on sentence about larger jumps is labelled as our reading."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-HRV-051",
+      "claim": "On a Blind forum thread, one user wrote that their resting heart rate runs \"10-15 bpm higher\" after two or more drinks.",
+      "source_id": "S5",
+      "url": "https://www.teamblind.com/post/drinking-alcohol-causes-high-heart-rate-at-night-anjap546",
+      "evidence_type": "community anecdote (not evidence)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Anecdote only, labelled as such in the text. Raw page data: 'I track my resting heart rate daily and mine will be 10-15 bpm higher than normal any night I have 2+ drinks.' Thread dated Feb 2, 2020. Another replier in the thread disagreed that this is normal."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-HRV-051",
+      "claim": "In a year of wristband data from 14,689 active adults, every level of exercise strain was associated with a higher overnight resting heart rate than on non-exercise days. Compared with a light session, a maximal one was associated with a rate 3.9 bpm higher when it ended two hours before the person's usual sleep time, and 9.4 bpm higher when it ended two hours after. Two authors work for the device maker.",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1038/s41467-025-58271-x",
+      "evidence_type": "observational cohort (wearable data)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'All levels of exercise strain were associated with higher RHR compared to non-exercise days'; 'maximal exercise instead of light exercise is associated with a 6.8% (3.9 beats/min) increase in RHR if the exercise ended 2-h before habitual sleep onset, and a 15.0% (9.4 beats/min) increase ... 2-h after'. Competing interests: E.R.C. and D.M.P. affiliated with WHOOP. Observational."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-HRV-051",
+      "claim": "In a study of 2,745 Fitbit users with COVID-19 confirmed by a PCR test, nightly heart rate and breathing rate in those with symptoms were raised during illness, and the changes sometimes began a few days before symptoms. The authors were Fitbit employees.",
+      "source_id": "S7",
+      "url": "https://doi.org/10.1038/s41746-020-00363-7",
+      "evidence_type": "observational (wearable data plus survey)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: '2745 subjects diagnosed with COVID-19 using the active infection PCR swab test'; Fig. 2 legend (symptomatic individuals): 'respiration rate and heart rate are elevated during times of sickness ... These metrics may change a few days prior to the start of symptoms'; 'All authors are employed by Fitbit Inc.' Results are average z-scores, not bpm, so no magnitude is given. COVID-19 only; symptom dates self-recalled."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-HRV-051",
+      "claim": "A model built on those signals and heart rate variability caught about 44% of sick days when it was set to wrongly flag 5% of healthy days.",
+      "source_id": "S7",
+      "url": "https://doi.org/10.1038/s41746-020-00363-7",
+      "evidence_type": "observational (wearable data plus survey)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'The sensitivity at 95% specificity is 0.437 ± 0.037' for a classifier using respiration rate, heart rate, RMSSD and entropy over five days. 'About 44% of sick days' is my plain-language rendering of sensitivity; sick days were defined as D+1 to D+7."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-HRV-051",
+      "claim": "In a separate dataset of 28,175 phone-app users, heart rate measured on waking was 6% higher on self-reported sick days.",
+      "source_id": "S8",
+      "url": "https://doi.org/10.3390/s21237932",
+      "evidence_type": "observational, longitudinal (app data)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'heart rate increased by 6% with respect to when not sick'; 28,175 users; measurements 'upon waking'. This is a waking measurement, not sleeping heart rate, and the article says so. M.A. is a developer of the app; the article does not state this because the figure is a side comparison, and a reviewer may want it added."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-HRV-051",
+      "claim": "In 193 women who wore a wrist sensor during sleep across 708 cycles, nightly heart rate averaged 56.6 bpm in the follicular phase and 60.5 bpm in the late luteal phase. That is a gap of about 4 bpm, by our arithmetic. The women were aged 18 to 40, had regular cycles and were trying to conceive, and several authors worked for the sensor's maker.",
+      "source_id": "S9",
+      "url": "https://doi.org/10.2196/13404",
+      "evidence_type": "prospective observational",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: follicular 'mean 56.56 [SD 6.29]' bpm, late luteal 'mean 60.47 [SD 6.45]' bpm, menses 57.92, early luteal 59.98; n=193, 708 cycles; eligibility 18 to 40 years, regular cycles, trying to conceive; conflicts: five authors current or previous Ava AG employees. 60.47 - 56.56 = 3.91 (my arithmetic, labelled). The paper says the heart rate analysis used 'data drawn from the 30th percentile' of nightly observations; the article simplifies this to 'nightly heart rate'. The paper's tests compare each phase with menses, not follicular with late luteal directly."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-HRV-051",
+      "claim": "In one experiment, 59 healthy adults were randomly assigned to a control night or to a speech task just before sleep. The stressed group showed lower parasympathetic activity in heart rate variability during both non-REM and REM sleep.",
+      "source_id": "S10",
+      "url": "https://doi.org/10.1097/01.psy.0000106884.58744.09",
+      "evidence_type": "randomized laboratory experiment",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY. Abstract: N = 59 'randomly assigned to a control or stress condition', 'standard speech task paradigm ... in the immediate presleep period'; stress 'associated with decreased levels of parasympathetic modulation during NREM and REM sleep'. The abstract does not report heart rate; the article labels the link to sleeping heart rate as inference."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-HRV-051",
+      "claim": "Against an ECG chest strap over 536 nights in 13 healthy adults, four consumer devices had average errors of roughly 2% to 3% for overnight resting heart rate. Makers use their own algorithms, and some weight heart rate from early or late sleep.",
+      "source_id": "S11",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "evidence_type": "validation study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 13 adults, 536 nights; RHR MAPE 1.67%, 1.94%, 2.71%, 3.00% for the four devices analyzed (a fifth was excluded from RHR analysis); reference was a Polar H10 chest strap; 'each device implements proprietary algorithms ... others weight HR data collected during early or late-stage sleep'. 'Under two beats at 60 bpm' is my arithmetic (3% of 60 = 1.8), labelled."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-HRV-051",
+      "claim": "Breathing that starts and stops, frequent loud snoring and gasping for air during sleep are symptoms of sleep apnea. The National Heart, Lung, and Blood Institute advises talking to a healthcare provider about them.",
+      "source_id": "S12",
+      "url": "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page extracts: 'Breathing that starts and stops', 'Frequent loud snoring', 'Gasping for air'; 'Talk to your healthcare provider about your symptoms.' The article does not claim that sleep apnea raises sleeping heart rate."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-HRV-013",
+    "VILO-REC-040",
+    "VILO-HRV-044",
+    "VILO-WH-006"
+  ],
+  "parent_article_id": null,
+  "sibling_article_ids": [
+    "VILO-HRV-044",
+    "VILO-REC-040",
+    "VILO-HRV-013",
+    "VILO-HRV-038"
+  ],
+  "internal_links": [
+    {
+      "slug": "how-alcohol-affects-hrv-and-sleep",
+      "url": "/blog/how-alcohol-affects-hrv-and-sleep/",
+      "anchor": "how alcohol affects HRV and sleep",
+      "placement": "body and Keep reading",
+      "target_status": "PUBLISHED 2026-11-23"
+    },
+    {
+      "slug": "why-is-my-resting-heart-rate-higher-after-a-workout",
+      "url": "/blog/why-is-my-resting-heart-rate-higher-after-a-workout/",
+      "anchor": "why resting heart rate is higher the day after a workout",
+      "placement": "body and Keep reading",
+      "target_status": "SCHEDULED 2027-01-15 (earlier than this article)"
+    },
+    {
+      "slug": "how-hrv-changes-during-the-menstrual-cycle",
+      "url": "/blog/how-hrv-changes-during-the-menstrual-cycle/",
+      "anchor": "how HRV changes during the menstrual cycle",
+      "placement": "body and Keep reading",
+      "target_status": "PUBLISHED 2026-11-01"
+    },
+    {
+      "slug": "what-is-a-normal-resting-heart-rate",
+      "url": "/blog/what-is-a-normal-resting-heart-rate/",
+      "anchor": "what a normal resting heart rate is",
+      "placement": "body and Keep reading",
+      "target_status": "SCHEDULED 2027-01-21 (earlier than this article)"
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is a normal sleeping heart rate?",
+      "answer": "We found no official range for sleep. The American Heart Association gives 60 to 100 bpm as the normal resting range while awake and says heart rate may be lower while sleeping. As one illustration, women aged 18 to 40 in a wrist-sensor study averaged about 57 to 60 bpm at night, depending on cycle phase. Your own usual value is the more useful comparison."
+    },
+    {
+      "question": "How many beats above my usual is a concern?",
+      "answer": "None of the sources we read gives a cut-off for sleep. In a large tracker study, resting heart rate typically moved by about 3 bpm within a week. The American Heart Association advises telling a healthcare professional if your heart rate has been faster than usual, and calling 911 if it is suddenly very high for you with chest pain, shortness of breath, dizziness or fainting."
+    },
+    {
+      "question": "Can a higher sleeping heart rate mean I am getting sick?",
+      "answer": "It can, but it is not a reliable test. In Fitbit users with confirmed, symptomatic COVID-19, nightly heart rate and breathing rate were raised around the start of symptoms. A model built on those signals and heart rate variability caught about 44% of sick days when it was set to wrongly flag 5% of healthy days. Alcohol, training and stress raise the same number."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "self_assessed": true,
+    "note": "Writer's self-assessment, not a review. A human must verify the ledger.",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure re-checked against source text (full-text XML for 7 papers, PubMed abstracts for 2). Inferences and our own arithmetic are labelled in the text."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "No trial of the question itself; evidence is large observational wearable datasets (three written by or with device-maker staff), one small 1986 fever study and one randomized stress experiment, the last two read as abstracts. Only the alcohol, exercise and cycle studies report heart rate during sleep in bpm."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers the 'why last night' question in the first 100 words and gives a size for each cause."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Puts measured sizes for each cause side by side and states what was measured (sleep, waking, or HRV only). Overlaps by design with the alcohol and post-workout articles, which it links to."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Short answer box, descriptive headings, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Short sections; technical terms defined on first use."
+      }
+    },
+    "total": 86,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "evidence_check_notes": "All 12 sources opened on 2026-12-17. Two papers (Karjalainen 1986, Hall 2004) were read as abstracts only and are marked so in the text. The two official pages and the forum thread were fetched as raw HTML and the quoted sentences found in the page text. reddit.com was not used (known block); the Fitbit community threads found in search now redirect to a Google support page, so a Blind thread is the only anecdote.",
+    "safety_check_notes": "No diagnosis from wearable data; association language for observational studies; no medication or supplement advice; AHA and NHLBI guidance cited for when to seek care; no Vilo product claims; named devices mentioned only as the cited studies report.",
+    "body_word_count": 1075,
+    "reviewer_priorities": [
+      "C12: the cycle-phase heart rate figures come from an analysis the paper describes as using 'the 30th percentile' of nightly data, and the 4 bpm gap is our subtraction, not a contrast the paper tested.",
+      "C3 and C13: the fever and pre-sleep stress studies were read as abstracts only; the stress study reports HRV, not heart rate."
+    ]
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-02-01",
+  "content_hash": "3f1752912c9b840d99633a08fb3f9e57e3b9ad9c096761dc97479b10fce66a08",
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-17",
+      "reason": "Initial draft",
+      "sources_added": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "sources_removed": [],
+      "reviewer": null,
+      "approval_status": "DRAFT_READY"
+    }
+  ],
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "cover_image": "/images/blog/why-is-my-sleeping-heart-rate-high.jpg"
+}
