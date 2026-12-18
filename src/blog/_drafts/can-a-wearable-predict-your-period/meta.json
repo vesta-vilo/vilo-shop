@@ -1,0 +1,501 @@
+{
+  "article_id": "VILO-WH-084",
+  "title": "Can a Wearable Predict Your Period?",
+  "slug": "can-a-wearable-predict-your-period",
+  "meta_title": "Can a Wearable Predict Your Period?",
+  "meta_description": "A wearable can narrow a period estimate once it registers ovulation, but it cannot name the day ahead. What studies show, and why it is not contraception.",
+  "category": "womens-health",
+  "pillar": "womens-health",
+  "cluster": "Cycle Tracking",
+  "format": "real-world-signal",
+  "primary_query": "can a wearable predict your period",
+  "secondary_queries": [
+    "how accurate is smart ring period prediction",
+    "why is my period tracker wrong",
+    "can a smart ring predict ovulation",
+    "why does my predicted period date keep changing",
+    "can I use a wearable for birth control"
+  ],
+  "research_brief": "src/blog/_drafts/can-a-wearable-predict-your-period/brief.md",
+  "body_markdown": "src/blog/_drafts/can-a-wearable-predict-your-period/article.md",
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Real-world menstrual cycle characteristics of more than 600,000 menstrual cycles",
+      "authors": "Bull JR, Rowland SP, Berglund Scherwitzl E, Scherwitzl R, Gemzell Danielsson K, Harper J",
+      "year": 2019,
+      "journal": "npj Digital Medicine",
+      "url": "https://doi.org/10.1038/s41746-019-0152-7",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6710244/",
+      "evidence_type": "large retrospective cohort (self-tracked app data)",
+      "sample_size": "124,648 users; 612,613 ovulatory cycles",
+      "access": "full text (raw XML via NCBI E-utilities, including Tables 1 and 2). Funded by Natural Cycles Nordic AB; several authors are employees or founders."
+    },
+    {
+      "id": 2,
+      "title": "Oura Ring as a Tool for Ovulation Detection: Validation Analysis",
+      "authors": "Thigpen N, Patel S, Zhang X",
+      "year": 2025,
+      "journal": "Journal of Medical Internet Research",
+      "url": "https://doi.org/10.2196/60667",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11829181/",
+      "evidence_type": "retrospective validation analysis (consumer wearable vs home LH tests)",
+      "sample_size": "964 participants; 1,155 ovulatory cycles",
+      "access": "full text (raw XML via NCBI E-utilities). All authors are employees of Oura Health."
+    },
+    {
+      "id": 3,
+      "title": "Tracking of menstrual cycles and prediction of the fertile window via measurements of basal body temperature and heart rate as well as machine-learning algorithms",
+      "authors": "Yu JL, Su YF, Zhang C, Jin L, Lin XH, Chen LT, Huang HF, Wu YT",
+      "year": 2022,
+      "journal": "Reproductive Biology and Endocrinology",
+      "url": "https://doi.org/10.1186/s12958-022-00993-4",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9375297/",
+      "evidence_type": "prospective observational cohort with algorithm development",
+      "sample_size": "89 regular + 25 irregular menstruators; 305 + 77 cycles",
+      "access": "full text (raw XML via NCBI E-utilities, including the performance table). Supplementary methods not read."
+    },
+    {
+      "id": 4,
+      "title": "Innovative Approaches to Menstruation and Fertility Tracking Using Wearable Reproductive Health Technology: Systematic Review",
+      "authors": "Lyzwinski L, Elgendi M, Menon C",
+      "year": 2024,
+      "journal": "Journal of Medical Internet Research",
+      "url": "https://doi.org/10.2196/45139",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10905339/",
+      "evidence_type": "systematic review",
+      "sample_size": "13 studies",
+      "access": "full text (raw XML via NCBI E-utilities); abstract, results summary and discussion read, study tables not read in detail"
+    },
+    {
+      "id": 5,
+      "title": "Menstrual Cycle Length and Patterns in a Global Cohort of Women Using a Mobile Phone App: Retrospective Cohort Study",
+      "authors": "Grieger JA, Norman RJ",
+      "year": 2020,
+      "journal": "Journal of Medical Internet Research",
+      "url": "https://doi.org/10.2196/17109",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7381001/",
+      "evidence_type": "large retrospective cohort (self-entered app data)",
+      "sample_size": "1,579,819 women",
+      "access": "full text (raw XML via NCBI E-utilities)"
+    },
+    {
+      "id": 6,
+      "title": "Period tracker applications: What menstrual cycle information are they giving women?",
+      "authors": "Worsfold L, Marriott L, Johnson S, Harper JC",
+      "year": 2021,
+      "journal": "Women's Health",
+      "url": "https://doi.org/10.1177/17455065211049905",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8504278/",
+      "evidence_type": "bench test of apps with simulated profiles",
+      "sample_size": "10 apps, 5 simulated profiles, 6 cycles each",
+      "access": "full text (raw XML via NCBI E-utilities). Two authors are employees of SPD Development Company Ltd."
+    },
+    {
+      "id": 7,
+      "title": "A survey of women's experiences of using period tracker applications: Attitudes, ovulation prediction and how the accuracy of the app in predicting period start dates affects their feelings and behaviours",
+      "authors": "Broad A, Biswakarma R, Harper JC",
+      "year": 2022,
+      "journal": "Women's Health",
+      "url": "https://doi.org/10.1177/17455057221095246",
+      "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9047811/",
+      "evidence_type": "cross-sectional online survey (self-selected sample)",
+      "sample_size": "330 complete responses",
+      "access": "full text (raw XML via NCBI E-utilities)"
+    },
+    {
+      "id": 8,
+      "title": "Birth control methods",
+      "authors": "Office on Women's Health, U.S. Department of Health and Human Services",
+      "year": null,
+      "journal": null,
+      "url": "https://womenshealth.gov/a-z-topics/birth-control-methods",
+      "read_at": "https://womenshealth.gov/a-z-topics/birth-control-methods",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "page read through a fetch tool (extracted quotes), not raw text"
+    },
+    {
+      "id": 9,
+      "title": "De Novo Classification Request for Natural Cycles: Decision Summary (DEN170052; 21 CFR 884.5370)",
+      "authors": "U.S. Food and Drug Administration",
+      "year": 2018,
+      "journal": null,
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN170052.pdf",
+      "read_at": "https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN170052.pdf",
+      "evidence_type": "regulator document",
+      "sample_size": null,
+      "access": "First page of the PDF decoded to raw text locally (regulatory information, indications, limitations); remaining pages not read. Decision date (08/10/2018, granted) read from the FDA De Novo database record https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?id=DEN170052 through a fetch tool."
+    },
+    {
+      "id": 10,
+      "title": "Period problems",
+      "authors": "Office on Women's Health, U.S. Department of Health and Human Services",
+      "year": null,
+      "journal": null,
+      "url": "https://womenshealth.gov/menstrual-cycle/period-problems",
+      "read_at": "https://womenshealth.gov/menstrual-cycle/period-problems",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "page read through a fetch tool (extracted quotes), not raw text"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-WH-084",
+      "claim": "The basic method is calendar arithmetic, and cycle length shifts from month to month [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.1038/s41746-019-0152-7",
+      "evidence_type": "large retrospective cohort (self-tracked app data)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Table 2: mean per-user cycle length variation 2.6 ± 2.5 days (all cycles). The first half describes the calendar method and is not an empirical claim; sources 2 and 6 describe calendar-based prediction."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-WH-084",
+      "claim": "A night-time temperature sensor adds one thing: it can register the rise that follows ovulation, and the stretch from ovulation to the next period varies less than the stretch before it [1][2].",
+      "source_id": 1,
+      "url": "https://doi.org/10.1038/s41746-019-0152-7",
+      "evidence_type": "large retrospective cohort (self-tracked app data)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Source 1 Tables 1 and 2: follicular 16.9 ± 5.3 days, luteal 12.4 ± 2.4 days. Source 2 abstract and results: physiology (finger temperature) method detected 1113 of 1155 ovulations."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-WH-084",
+      "claim": "So an estimate is firmest in the second half of a cycle, and weaker when cycles are irregular [3][4].",
+      "source_id": 3,
+      "url": "https://doi.org/10.1186/s12958-022-00993-4",
+      "evidence_type": "prospective observational cohort with algorithm development",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "'Firmest in the second half' is an inference from sources 1 and 2, labelled as inference in the body. Irregular cycles: source 3 performance table (menses sensitivity 70.70% regular vs 36.30% irregular); source 4 discussion: 'wearables are less accurate for female individuals who experience menstrual cycle irregularity'."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-WH-084",
+      "claim": "An analysis of 612,613 cycles from 124,648 users of a fertility app found a mean cycle length of 29.3 days. Within a single user, cycle length varied with a standard deviation of 2.6 days on average [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.1038/s41746-019-0152-7",
+      "evidence_type": "large retrospective cohort (self-tracked app data)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: '612,613 ovulatory cycles with a mean length of 29.3 days from 124,648 users'. Methods: 'per-user cycle length variation was defined as one standard deviation of a user's cycle lengths'; Table 2 all cycles 2.6 ± 2.5. Only ovulatory cycles with enough temperature entries were included."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-WH-084",
+      "claim": "The app's maker funded the study, and its users may not represent everyone [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.1038/s41746-019-0152-7",
+      "evidence_type": "large retrospective cohort (self-tracked app data)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Competing interests: 'The study was funded by Natural Cycles Nordic AB'. Limitation paragraph: users 'may not be representative of the wider population'."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-WH-084",
+      "claim": "In a separate analysis of about 1.58 million users of a period-tracking app, 16% had a median cycle of 28 days [5].",
+      "source_id": 5,
+      "url": "https://doi.org/10.2196/17109",
+      "evidence_type": "large retrospective cohort (self-entered app data)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: '16.32% (257,889/1,579,819) of women had a 28-day median cycle length'. Rounded."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-WH-084",
+      "claim": "Researchers entered six cycles for each of five made-up profiles into 10 period apps. Every app got the constant 28-day profile right. For the other four, predicted cycle length was 0 to 8 days out. Two of the authors worked for a company that makes ovulation tests [6].",
+      "source_id": 6,
+      "url": "https://doi.org/10.1177/17455065211049905",
+      "evidence_type": "bench test of apps with simulated profiles",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 'the apps all predicted woman 1's cycles correctly but for women 2-5, the apps predicted 0 to 8 days shorter or longer than expected'. Conflicts: 'S.J. and L.M. are employees of SPD Development Company Ltd'; the paper uses Clearblue ovulation test data. That SPD makes ovulation tests is inferred from that context; reviewer should confirm the wording."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-WH-084",
+      "claim": "Most said their app was right most of the time. Even so, more than half said a period had at some point started earlier than predicted, and 72% said one had started later. The survey was promoted on social media and self-reported, so it describes experience, not accuracy [7].",
+      "source_id": 7,
+      "url": "https://doi.org/10.1177/17455057221095246",
+      "evidence_type": "cross-sectional online survey (self-selected sample)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Results: 'The majority of respondents said that their period tracker got it right most of the time'; '72.1% (238/330) said it had [started later]'. For 'earlier' the paper prints '54.9% (189/330)', which is internally inconsistent (189/330 is 57.3%, and 189+82+67 is 338, not 330), so the article says 'more than half', true of either figure, and gives no number. Limitations: promoted on social media."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-WH-084",
+      "claim": "In the 612,613-cycle analysis, the follicular phase averaged 16.9 days with a standard deviation of 5.3 days. The luteal phase averaged 12.4 days with a standard deviation of 2.4 days [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.1038/s41746-019-0152-7",
+      "evidence_type": "large retrospective cohort (self-tracked app data)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Table 1 'All cycles': 16.9 ± 5.3 and 12.4 ± 2.4 (mean ± std)."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-WH-084",
+      "claim": "In a study of 1,155 cycles from 964 users of a smart ring, a method based on finger temperature placed ovulation in 96.4% of cycles, with an average error of 1.26 days against home urine ovulation tests. Counting from past cycle lengths gave an average error of 3.44 days. All three authors were employees of the ring's maker, every cycle in the sample was ovulatory, and the study did not test period prediction [2].",
+      "source_id": 2,
+      "url": "https://doi.org/10.2196/60667",
+      "evidence_type": "retrospective validation analysis (consumer wearable vs home LH tests)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 'detected 1113 (96.4%) of 1155 ovulations with an average error of 1.26 days ... calendar method's average error of 3.44 days'. Conflicts: 'The authors are employees of Oura Health'. Limitations: 'dataset consisted solely of ovulatory cycles'. Reference was a self-reported LH test, with ovulation taken as the day after the last positive test."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-WH-084",
+      "claim": "The same large analysis gives a 95% interval of 7 to 17 days for luteal phase length [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.1038/s41746-019-0152-7",
+      "evidence_type": "large retrospective cohort (self-tracked app data)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 'mean luteal phase length was 12.4 days (95% CI: 7-17)'. The paper labels it a 95% CI; it reads as the spread of the distribution. Wording kept neutral ('95% interval')."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-WH-084",
+      "claim": "An algorithm built on both signals identified about 71% of actual period days (its sensitivity) in the 89 women with regular cycles. In the 25 women with irregular cycles it identified about 36% [3]. The temperature in this study did not come from the wearable.",
+      "source_id": 3,
+      "url": "https://doi.org/10.1186/s12958-022-00993-4",
+      "evidence_type": "prospective observational cohort with algorithm development",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Table: menstrual model 4 (BBT and HR), regular group sensitivity 70.70%, irregular group 36.30%. Methods: ear thermometer for BBT, Huawei Band 5 for HR; the model estimates whether a day falls in the phase. Reading sensitivity as 'share of actual period days identified' is my interpretation of a day-level model; supplementary methods were not read."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-WH-084",
+      "claim": "A 2024 systematic review of 13 studies concluded that wearables hold promise for identifying cycle phases, were less accurate in people with irregular cycles, and need more validation research [4].",
+      "source_id": 4,
+      "url": "https://doi.org/10.2196/45139",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Results: 'A total of 13 studies met the inclusion criteria'. Abstract: 'hold promise for predicting different stages of the menstrual cycle'; 'need for more studies to validate and confirm this research, given its scarcity'. Discussion: less accurate with cycle irregularity."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-WH-084",
+      "claim": "We did not find an independent, peer-reviewed study that reports how many days off a consumer ring or watch is when it predicts the start of a period.",
+      "source_id": null,
+      "url": null,
+      "evidence_type": "editorial statement",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Statement about our own search on 2026-12-17 (web search plus the reference lists of sources 2 and 4). Not proof that none exists. Manufacturer-reported figures were found and deliberately not used."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-WH-084",
+      "claim": "Variation in cycle length is attributed mainly to the timing of ovulation [1].",
+      "source_id": 1,
+      "url": "https://doi.org/10.1038/s41746-019-0152-7",
+      "evidence_type": "large retrospective cohort (self-tracked app data)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Introduction of source 1, which cites earlier work for this: 'The variation in cycle length is attributed mainly to the timing of ovulation.'"
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-WH-084",
+      "claim": "In the ring study, the temperature method detected fewer ovulations in short cycles. The authors caution that a cycle with no detected ovulation should not be read as a cycle without ovulation [2].",
+      "source_id": 2,
+      "url": "https://doi.org/10.2196/60667",
+      "evidence_type": "retrospective validation analysis (consumer wearable vs home LH tests)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 'detected fewer ovulations in short cycles (odds ratio 3.56 ...)'. Limitations: 'a lack of detected ovulation by the algorithm should not be interpreted as indicative of an anovulatory cycle'."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-WH-084",
+      "claim": "The same authors state that their method is not intended for people who do not ovulate because of hormonal contraceptives [2].",
+      "source_id": 2,
+      "url": "https://doi.org/10.2196/60667",
+      "evidence_type": "retrospective validation analysis (consumer wearable vs home LH tests)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Limitations: 'not intended for use in individuals who frequently experience anovulatory cycles or who do not ovulate due to factors such as hormonal contraceptives'."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-WH-084",
+      "claim": "The US Office on Women's Health lists 24 pregnancies per 100 women in the first year of typical use of natural family planning, which means avoiding sex or using another method on the days you estimate to be most fertile [8].",
+      "source_id": 8,
+      "url": "https://womenshealth.gov/a-z-topics/birth-control-methods",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Fetch-tool quotes: table value '24' for 'Natural family planning (rhythm method)' under 'Number of pregnancies per 100 women within their first year of typical use'; 'avoiding sex and/or using birth control only on the days when you are most fertile'. Not read as raw text; reviewer should open the page."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-WH-084",
+      "claim": "The Food and Drug Administration classifies a \"software application for contraception\" as a Class II medical device, a category it set out in a 2018 decision on one app [9].",
+      "source_id": 9,
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN170052.pdf",
+      "evidence_type": "regulator document",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Decision summary p.1 (decoded text): 'FDA identifies this generic type of device as: Software application for contraception ... NEW REGULATION NUMBER: 21 CFR 884.5370 CLASSIFICATION: Class II'. Decision date 08/10/2018 from the FDA De Novo database record. The article names no product in its prose and makes no statement about any wearable's regulatory status."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-WH-084",
+      "claim": "The Office on Women's Health advises seeing a doctor if your periods come more often than every 24 days or less often than every 38 days, if they become irregular after having been regular, if you go three months without a period and are not pregnant or breastfeeding, if a period lasts longer than eight days, or if you bleed between periods [10].",
+      "source_id": 10,
+      "url": "https://womenshealth.gov/menstrual-cycle/period-problems",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Fetch-tool quotes: 'Your period happens more often than every 24 days or less often than every 38 days'; 'You get irregular periods after having normal cycles'; 'gone three months without a period and are not pregnant or breastfeeding'; 'Your period lasts longer than eight days'; 'Spotting or bleeding anytime in the menstrual cycle other than during your period'. Not read as raw text."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-WH-025",
+    "VILO-WH-064",
+    "VILO-WH-006",
+    "VILO-WH-016"
+  ],
+  "internal_links": [
+    {
+      "slug": "body-temperature-and-the-menstrual-cycle",
+      "article_id": "VILO-WH-025",
+      "url": "/blog/body-temperature-and-the-menstrual-cycle/",
+      "anchor": "body temperature across the menstrual cycle",
+      "status_checked": "SCHEDULED 2026-12-24"
+    },
+    {
+      "slug": "does-birth-control-affect-hrv-and-temperature",
+      "article_id": "VILO-WH-064",
+      "url": "/blog/does-birth-control-affect-hrv-and-temperature/",
+      "anchor": "why temperature and HRV change after starting birth control",
+      "status_checked": "SCHEDULED 2027-02-20"
+    },
+    {
+      "slug": "how-hrv-changes-during-the-menstrual-cycle",
+      "article_id": "VILO-WH-006",
+      "url": "/blog/how-hrv-changes-during-the-menstrual-cycle/",
+      "anchor": "heart rate variability",
+      "status_checked": "PUBLISHED 2026-11-01"
+    },
+    {
+      "slug": "how-the-menstrual-cycle-affects-sleep",
+      "article_id": "VILO-WH-016",
+      "url": "/blog/how-the-menstrual-cycle-affects-sleep/",
+      "anchor": "How Does the Menstrual Cycle Affect Sleep? (Keep reading only)",
+      "status_checked": "PUBLISHED 2026-12-02"
+    }
+  ],
+  "knowledge_graph": {
+    "parent": "Women's Health pillar / Cycle Tracking cluster",
+    "siblings": [
+      "VILO-WH-025",
+      "VILO-WH-064"
+    ],
+    "later_related": [
+      "VILO-WH-094"
+    ]
+  },
+  "faq": [
+    {
+      "question": "How accurate are wearable period predictions?",
+      "answer": "There is no solid independent figure. One study using a morning ear thermometer and a heart rate wristband identified about 71% of actual period days in women with regular cycles and about 36% in women with irregular cycles [3]. A 2024 systematic review found wearables promising for identifying cycle phases, less accurate with irregular cycles, and short on validation studies [4]."
+    },
+    {
+      "question": "Can I use my wearable's cycle estimate as birth control?",
+      "answer": "No. A period or ovulation estimate from a wearable must not be used to prevent pregnancy. The Food and Drug Administration classifies software intended for contraception as a Class II medical device [9], and natural family planning as a method has 24 pregnancies per 100 women in the first year of typical use [8]. Talk with a clinician about contraception."
+    },
+    {
+      "question": "Why does my predicted period date keep changing?",
+      "answer": "Early in a cycle the estimate rests mostly on your past cycle lengths. The phase before ovulation varies more than the phase after it [1], so a device that registers ovulation from temperature has reason to revise its estimate at that point [2]. A date that moves mid-cycle reflects that uncertainty."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "Agent-checked on 2026-12-17; all claims pending human verification. 10 sources: 7 journal articles read in full text as raw XML, 1 FDA document (first page decoded to raw text), 2 official pages read through a fetch tool. Reddit not accessible; no community source cited.",
+  "quality_report": {
+    "label": "Self-assessment by the drafting agent; not a review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 21,
+        "max": 25,
+        "note": "Every figure checked against source text or tables. One printed figure in source 7 is internally inconsistent and was replaced with 'more than half'; the sensitivity reading in source 3 is my interpretation."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "One systematic review, two large app cohorts, one small prospective cohort, one manufacturer-authored validation, one bench test, one survey, three official documents. I found no independent study of consumer-wearable period-start accuracy; the article says so."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers the yes/no question in the first 100 words and addresses the 'why was mine wrong' follow-up."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Separates ovulation-dating evidence from period-prediction evidence."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Short answer block, descriptive headings, three self-contained FAQs."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; statistics terms (standard deviation, sensitivity) appear with brief glosses or in context."
+      }
+    },
+    "total": 86,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "safety_notes": "States that a wearable's period or ovulation estimate must not be used for contraception or to plan or avoid pregnancy (short answer, note block, FAQ). No diagnosis from wearable data. Clinician guidance from the Office on Women's Health. Regulatory statement limited to the FDA's own classification document; no product's regulatory status is described and no competitor is named in the prose (reference titles 2 and 9 name products). No Vilo product claims.",
+    "body_word_count": 1082,
+    "known_gaps": [
+      "Reddit blocked; no community anecdote cited. The opening scenario is illustrative, not a quoted post.",
+      "No independent peer-reviewed accuracy figure found for period-start prediction by a consumer ring or watch.",
+      "FDA press release of 2018-08-10 returned 404; the decision summary PDF and database record were used instead.",
+      "ACOG fertility-awareness FAQ returned HTTP 402 and was not used."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-03-22",
+  "content_hash": "b3852b4e76f5806f2e9058eccfc132ca73a716892c35080173e960b7944eac37",
+  "versions": [],
+  "cover_image": "/images/blog/can-a-wearable-predict-your-period.jpg"
+}

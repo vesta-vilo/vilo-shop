@@ -1,0 +1,496 @@
+{
+  "article_id": "VILO-CIR-085",
+  "title": "How Can You Adjust to a New Time Zone Faster?",
+  "slug": "how-to-adjust-to-a-new-time-zone",
+  "meta_title": "How Can You Adjust to a New Time Zone Faster?",
+  "meta_description": "Your body clock shifts about an hour a day. How timed light, a pre-trip sleep shift, short naps and local-time routines can speed up adjusting to a new time zone.",
+  "category": "circadian",
+  "pillar": "circadian",
+  "cluster": "Jet Lag and Travel",
+  "format": "action-lab",
+  "primary_query": "How Can You Adjust to a New Time Zone Faster?",
+  "secondary_queries": [
+    "how to get over jet lag faster",
+    "how long does it take to adjust to a new time zone",
+    "is jet lag worse flying east or west",
+    "should you get morning sunlight after flying east",
+    "how to prepare for jet lag before a flight"
+  ],
+  "research_brief": "src/blog/_drafts/how-to-adjust-to-a-new-time-zone/brief.md",
+  "body_markdown": "src/blog/_drafts/how-to-adjust-to-a-new-time-zone/article.md",
+  "source_ids": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+  ],
+  "sources": [
+    {
+      "id": "1",
+      "title": "Jet Lag Disorder. CDC Yellow Book: Health Information for International Travel, 2026 edition",
+      "authors": "Riedy SM, Williams SG",
+      "year": 2025,
+      "journal": "Centers for Disease Control and Prevention",
+      "citation": "page updated April 23, 2025",
+      "url": "https://www.cdc.gov/yellow-book/hcp/travel-air-sea/jet-lag-disorder.html",
+      "evidence_type": "guideline (official clinician reference)",
+      "sample_size": null,
+      "access": "full page text read in a browser; figure text not read"
+    },
+    {
+      "id": "2",
+      "title": "How to travel the world without jet lag",
+      "authors": "Eastman CI, Burgess HJ",
+      "year": 2009,
+      "journal": "Sleep Medicine Clinics",
+      "citation": "2009;4(2):241-255",
+      "url": "https://doi.org/10.1016/j.jsmc.2009.02.006",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "full text (PMC2829880 XML via NCBI E-utilities)"
+    },
+    {
+      "id": "3",
+      "title": "Interventions to minimize jet lag after westward and eastward flight",
+      "authors": "Roach GD, Sargent C",
+      "year": 2019,
+      "journal": "Frontiers in Physiology",
+      "citation": "2019;10:927",
+      "url": "https://doi.org/10.3389/fphys.2019.00927",
+      "evidence_type": "narrative review / perspective",
+      "sample_size": null,
+      "access": "full text (PMC6684967 XML)"
+    },
+    {
+      "id": "4",
+      "title": "Preflight adjustment to eastward travel: 3 days of advancing sleep with and without morning bright light",
+      "authors": "Burgess HJ, Crowley SJ, Gazda CJ, Fogg LF, Eastman CI",
+      "year": 2003,
+      "journal": "Journal of Biological Rhythms",
+      "citation": "2003;18(4):318-328",
+      "url": "https://doi.org/10.1177/0748730403253585",
+      "evidence_type": "experimental (laboratory, three groups)",
+      "sample_size": "28",
+      "access": "abstract only (PMC1262683 record)"
+    },
+    {
+      "id": "5",
+      "title": "Melatonin for the prevention and treatment of jet lag",
+      "authors": "Herxheimer A, Petrie KJ",
+      "year": 2002,
+      "journal": "Cochrane Database of Systematic Reviews",
+      "citation": "2002;(2):CD001520",
+      "url": "https://doi.org/10.1002/14651858.CD001520",
+      "evidence_type": "systematic review",
+      "sample_size": "10 trials",
+      "access": "abstract only (PubMed PMID 12076414)"
+    },
+    {
+      "id": "6",
+      "title": "Insights about travel-related sleep disruption from 1.5 million nights of data",
+      "authors": "Willoughby AR, Vallat R, Ong JL, Chee MWL",
+      "year": 2025,
+      "journal": "Sleep",
+      "citation": "2025;48(7):zsaf077",
+      "url": "https://doi.org/10.1093/sleep/zsaf077",
+      "evidence_type": "cohort (observational wearable data)",
+      "sample_size": "64,847 trips; 57,240 users",
+      "access": "abstract only (PubMed PMID 40127035)"
+    },
+    {
+      "id": "7",
+      "title": "Jet Lag",
+      "authors": "American Academy of Sleep Medicine",
+      "year": null,
+      "journal": "Sleep Education",
+      "citation": null,
+      "url": "https://sleepeducation.org/healthy-sleep/jet-lag/",
+      "evidence_type": "guideline (official patient guidance)",
+      "sample_size": null,
+      "access": "page read directly"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-CIR-085",
+      "claim": "The body clock adjusts by about 1 hour a day after flying east and 1.5 hours a day after flying west",
+      "source_id": "1",
+      "url": "https://www.cdc.gov/yellow-book/hcp/travel-air-sea/jet-lag-disorder.html",
+      "evidence_type": "guideline (official clinician reference)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'an average rate of adaptation of 1.5 hrs/day for westward travel and 1 hr/day for eastward travel'."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-CIR-085",
+      "claim": "move your sleep an hour a day toward destination time for two or three days before you leave",
+      "source_id": "1",
+      "url": "https://www.cdc.gov/yellow-book/hcp/travel-air-sea/jet-lag-disorder.html",
+      "evidence_type": "guideline (official clinician reference)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'shifting sleep 1 hour later (for westward travel) or earlier (for eastward travel) per day in the 2-3 days prior to the trip may reduce the amount of time required to adjust'. Source says 'may'."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-CIR-085",
+      "claim": "After a long eastward flight, that can mean avoiding bright light early in the local morning at first",
+      "source_id": "3",
+      "url": "https://doi.org/10.3389/fphys.2019.00927",
+      "evidence_type": "narrative review / perspective",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Roach full text: after 8 h east 'avoid sunlight before midday and maximize exposure to sunlight in the 3-6 h after midday'. Eastman & Burgess [2] full text supports the mechanism (bright light before the temperature minimum can cause re-entrainment in the wrong direction); their explicit morning-avoidance instruction is in a figure I did not read."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-CIR-085",
+      "claim": "The clock's natural cycle runs slightly longer than 24 hours, so stretching a day (flying west) is easier than shortening one (flying east)",
+      "source_id": "1",
+      "url": "https://www.cdc.gov/yellow-book/hcp/travel-air-sea/jet-lag-disorder.html",
+      "evidence_type": "guideline (official clinician reference)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'easier to delay than advance the circadian rhythm since the average period of the intrinsic circadian rhythm is slightly longer than 24 hours'."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-CIR-085",
+      "claim": "the body's daily low point, about 2 to 4 hours before your usual wake time. Bright light after that point moves the clock earlier. Light in the evening generally moves it later",
+      "source_id": "1",
+      "url": "https://www.cdc.gov/yellow-book/hcp/travel-air-sea/jet-lag-disorder.html",
+      "evidence_type": "guideline (official clinician reference)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'Exposure to bright light in the morning following the circadian nadir (approximately 2-4 hours prior to habitual wake time) promotes phase advances ... while exposure in the evening generally promotes phase delays'. 'Low point' is my plain-language term for circadian nadir / core temperature minimum. 'Light is the main signal' paraphrases 'light can play a key role' and Roach 'Sunlight is the most powerful zeitgeber'."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-CIR-085",
+      "claim": "after flying eight time zones east, from Los Angeles to London, the low point of someone who sleeps 11 p.m. to 7 a.m. falls at midday in London ... avoiding sunlight before midday and seeking it in the 3 to 6 hours after",
+      "source_id": "3",
+      "url": "https://doi.org/10.3389/fphys.2019.00927",
+      "evidence_type": "narrative review / perspective",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'CBTmin occurs at 04:00 Los Angeles time, which is midday in London'; 'avoid sunlight before midday and maximize exposure to sunlight in the 3-6 h after midday'. 23:00-07:00 sleeper is the review's stated assumption."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-CIR-085",
+      "claim": "After westward flights, they write, getting plenty of daylight generally works",
+      "source_id": "3",
+      "url": "https://doi.org/10.3389/fphys.2019.00927",
+      "evidence_type": "narrative review / perspective",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: maximizing sunlight 'In general ... will work quite well after westward travel'."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-CIR-085",
+      "claim": "28 healthy young adults moved their sleep one hour earlier a day for three days. With bright light in the first 3.5 hours after waking, their clocks moved 1.5 to 2.1 hours earlier. In dim indoor light, they moved 0.6 hours",
+      "source_id": "4",
+      "url": "https://doi.org/10.1177/0748730403253585",
+      "evidence_type": "experimental (laboratory, three groups)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: 'Twenty-eight healthy young subjects'; 'mean DLMO phase advances in the dim, intermittent, and continuous light groups were 0.6, 1.5, and 2.1 h'; light for 'the 1st 3.5 h after waking'. Three separate groups, not a crossover. Bright light was over 3,000 lux from light boxes."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-CIR-085",
+      "claim": "Time sleep, meals and light by the destination, and avoid excess alcohol",
+      "source_id": "1",
+      "url": "https://www.cdc.gov/yellow-book/hcp/travel-air-sea/jet-lag-disorder.html",
+      "evidence_type": "guideline (official clinician reference)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Table 7.4.2 text: 'Time activities (e.g., meals, sleep, light exposure) based on the destination time zone'; 'avoid excess alcohol'."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-CIR-085",
+      "claim": "staying awake through the local day builds the pressure to sleep at local night",
+      "source_id": "1",
+      "url": "https://www.cdc.gov/yellow-book/hcp/travel-air-sea/jet-lag-disorder.html",
+      "evidence_type": "guideline (official clinician reference)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'staying awake during the local day will increase the homeostatic drive for sleep and help facilitate sleep during the local night'."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-CIR-085",
+      "claim": "the 2019 review's examples put the turning point at about 7 a.m. local time after three zones east, 10 a.m. after six and 1 p.m. after nine",
+      "source_id": "3",
+      "url": "https://doi.org/10.3389/fphys.2019.00927",
+      "evidence_type": "narrative review / perspective",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 3 h east 'CBTmin will occur at 07:00 local time'; 6 h east '10:00'; 9 h east '13:00'. Assumption 1 covers adjusting for other sleep times. Sunglasses for unavoidable outdoor light are also from this review. These are model assumptions, not measurements."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-CIR-085",
+      "claim": "naps of 20 to 30 minutes can sustain alertness, while longer ones may interfere with night sleep",
+      "source_id": "1",
+      "url": "https://www.cdc.gov/yellow-book/hcp/travel-air-sea/jet-lag-disorder.html",
+      "evidence_type": "guideline (official clinician reference)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'Short daytime naps (20-30 minutes) can be utilized to help sustain alertness during the local day, while longer daytime naps may interfere with subsequent nighttime sleep'."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-CIR-085",
+      "claim": "It puts caffeine's half-life at about five hours and advises avoiding it in the hours before bed",
+      "source_id": "1",
+      "url": "https://www.cdc.gov/yellow-book/hcp/travel-air-sea/jet-lag-disorder.html",
+      "evidence_type": "guideline (official clinician reference)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: half-lives 'approximately 5 hours and 12 hours, respectively' (caffeine, modafinil); 'Use of these stimulants in the hours before bed should be avoided'. Caffeine dosing from the page's figure was not used."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-CIR-085",
+      "claim": "lists keeping home-based sleep hours as an option for short trips",
+      "source_id": "1",
+      "url": "https://www.cdc.gov/yellow-book/hcp/travel-air-sea/jet-lag-disorder.html",
+      "evidence_type": "guideline (official clinician reference)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text lists, as AASM standard treatment for frequent travelers, 'Maintaining home-base (local) sleep hours during short-trips where adaptation would be limited'. No day threshold stated in the article."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-CIR-085",
+      "claim": "A Cochrane review found that it reduced jet lag in nine of ten trials after flights across five or more time zones",
+      "source_id": "5",
+      "url": "https://doi.org/10.1002/14651858.CD001520",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: 'Nine of the ten trials found that melatonin ... decreased jet-lag from flights crossing five or more time zones'. The abstract's dose and clock-time statements are deliberately not repeated."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-CIR-085",
+      "claim": "taken at the wrong time it can increase the mismatch. It advises against doses above 5 mg and notes that the amount in a product may differ from the label",
+      "source_id": "1",
+      "url": "https://www.cdc.gov/yellow-book/hcp/travel-air-sea/jet-lag-disorder.html",
+      "evidence_type": "guideline (official clinician reference)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'taking it at the wrong time can increase misalignment'; 'It is not recommended to take high-dose melatonin (>5mg)'; 'the amount of melatonin may vary from what is printed on the label'. Quoted official guidance only; the article gives no dose or timing advice of its own. 'Hormone the brain releases in darkness' is from the same page."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-CIR-085",
+      "claim": "Sleepiness is strongest in the hours around the body's low point",
+      "source_id": "2",
+      "url": "https://doi.org/10.1016/j.jsmc.2009.02.006",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'the traveler will be sleepy in the hours surrounding the Tmin'. The following clause (a slump that moves suggests the clock is moving) is my inference and is labeled in the text as a clue, not a measurement."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-CIR-085",
+      "claim": "In ring data from 64,847 trips, sleep duration was back within about 12 minutes of baseline after about two days, while sleep timing had not returned to baseline after 15 days",
+      "source_id": "6",
+      "url": "https://doi.org/10.1093/sleep/zsaf077",
+      "evidence_type": "cohort (observational wearable data)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: '64 847 trips from 57 240 Oura Ring users'; 'returned to within ~12 minutes of baseline after ~2 days'; 'sleep timing not returning to baseline after 15 days'. The article says 'ring data' without naming the brand."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-CIR-085",
+      "claim": "calls the few field studies of light for jet lag \"equivocal\" and says combined light and melatonin plans had not been tested in travelers",
+      "source_id": "3",
+      "url": "https://doi.org/10.3389/fphys.2019.00927",
+      "evidence_type": "narrative review / perspective",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text; quotation checked: 'Only a few field studies ... and their results are equivocal'; 'the efficacy of combined light/melatonin interventions has not been assessed in field-based settings' (as of 2019)."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-CIR-085",
+      "claim": "how fast the clock shifts varies from person to person ... the 2009 review warned that the schemes available then could give opposite instructions",
+      "source_id": "2",
+      "url": "https://doi.org/10.1016/j.jsmc.2009.02.006",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'the exact magnitude of the phase shift will vary depending on the individual and the timing and intensity of bright light'; schemes 'differ in ways which can result in completely opposite, and often incorrect, instructions'. CDC [1] suggests considering a jet lag calculator."
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-CIR-085",
+      "claim": "most people get over jet lag on their own. It advises talking to a sleep provider before using light therapy or melatonin, and seeing a sleep doctor if you travel often and keep struggling or suspect another sleep disorder",
+      "source_id": "7",
+      "url": "https://sleepeducation.org/healthy-sleep/jet-lag/",
+      "evidence_type": "guideline (official patient guidance)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'You should be able to adjust your sleep schedule and overcome jet lag on your own'; 'talk to your sleep provider before using light therapy' / 'before taking melatonin'; 'A visit to a sleep doctor is not necessary unless you travel often and continue to struggle, or suspect you have another sleep disorder'. 'Most people' is my wording for the general 'you'."
+    },
+    {
+      "claim_id": "C22",
+      "article_id": "VILO-CIR-085",
+      "claim": "The American Academy of Sleep Medicine estimates about one day per time zone crossed",
+      "source_id": "7",
+      "url": "https://sleepeducation.org/healthy-sleep/jet-lag/",
+      "evidence_type": "guideline (official patient guidance)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'It is estimated that it takes one day per time zone for your body clock to fully adjust to local time'."
+    },
+    {
+      "claim_id": "C23",
+      "article_id": "VILO-CIR-085",
+      "claim": "one review describes a study in which seven of eight people who flew 11 time zones east adjusted by drifting later instead",
+      "source_id": "2",
+      "url": "https://doi.org/10.1016/j.jsmc.2009.02.006",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'subjects flew 11 time zones east ... Seven of the 8 subjects re-entrained by phase delaying instead of phase advancing'. Primary study not opened; attributed to the review."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-CIR-017",
+    "VILO-CIR-035",
+    "VILO-CIR-055",
+    "VILO-SLP-060"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-CIR-017",
+      "href": "/blog/why-does-my-sleep-score-change-after-traveling/",
+      "anchor": "why your sleep score changes after traveling",
+      "placement": "body and Keep reading",
+      "relation": "parent (same cluster; PUBLISHED)"
+    },
+    {
+      "article_id": "VILO-CIR-035",
+      "href": "/blog/morning-light-and-circadian-rhythm/",
+      "anchor": "how much morning light your body clock needs",
+      "placement": "body and Keep reading",
+      "relation": "related action lab (scheduled 2027-01-08)"
+    },
+    {
+      "article_id": "VILO-CIR-055",
+      "href": "/blog/does-melatonin-work-for-sleep/",
+      "anchor": "does melatonin actually help you sleep",
+      "placement": "body and Keep reading",
+      "relation": "related evidence brief (scheduled 2027-02-07)"
+    },
+    {
+      "article_id": "VILO-SLP-060",
+      "href": "/blog/how-long-should-a-nap-be/",
+      "anchor": "how long a nap should be",
+      "placement": "body and Keep reading",
+      "relation": "related action lab (scheduled 2027-02-14)"
+    }
+  ],
+  "parent_article_id": "VILO-CIR-017",
+  "sibling_article_ids": [
+    "VILO-CIR-035",
+    "VILO-CIR-055",
+    "VILO-CIR-075"
+  ],
+  "future_link_candidates": [
+    "VILO-CIR-095 (how-shift-work-affects-sleep; scheduled after this article)",
+    "VILO-CIR-075 (why-daylight-saving-time-affects-sleep; earlier, not linked to stay within four links)"
+  ],
+  "faq": [
+    {
+      "question": "How long does it take to adjust to a new time zone?",
+      "answer": "The CDC travel medicine reference gives an average of about 1 hour a day after eastward travel and 1.5 hours a day after westward travel. The American Academy of Sleep Medicine estimates about one day per time zone crossed. These are averages, and individuals vary."
+    },
+    {
+      "question": "Is it harder to adjust after flying east or west?",
+      "answer": "East, for most people. The body clock's natural cycle is slightly longer than 24 hours, so it is easier to move it later, as westward travel requires, than earlier. It can also go the wrong way: one review describes a study in which seven of eight people who flew 11 time zones east adjusted by drifting later instead."
+    },
+    {
+      "question": "Should you get morning sunlight after flying east?",
+      "answer": "It depends on how far you flew. Light moves the clock earlier only after the body's daily low point, which is still on home time. For someone who sleeps 11 p.m. to 7 a.m., a review's examples put that point at about 7 a.m. local time after three zones east, so morning light helps. After eight or nine zones it falls around midday or early afternoon, and light before then works against you at first."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessed by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure and the one quoted word re-checked on 2026-12-17 against the source's own text (CDC page text in a browser, two PMC full texts, three PubMed abstracts, AASM page)."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "Official CDC guidance, two full-text expert reviews, one small laboratory experiment, one Cochrane review and one large wearable dataset. Three of seven read as abstract only. Field trials of light timing are few, and the article says so."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Practical steps by phase of the trip and direction of travel; answer inside the first 100 words."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Turning-point times after 3, 6 and 9 zones east explain why generic morning-sun advice can backfire; states the limits of the evidence. No original data."
+      },
+      "geo_answer_clarity": {
+        "score": 13,
+        "max": 15,
+        "note": "Short answer, numbered steps, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; circadian rhythm, jet lag and the body's low point explained on first use."
+      }
+    },
+    "total": 86,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_notes": "No figure is left that I believe may be wrong. Not used because I could not verify them in source text: the CDC figure's caffeine dosing and 'less than 2 days' short-trip threshold, AASM practice-parameter grades, and all melatonin dose and clock-time figures from the reviews. The 7-of-8 result is attributed to the review that reports it. Two sentences are my own inference and are worded as such (a moving daytime slump as a clue; 'most people' for the AASM's general 'you').",
+    "safety_check": "pass",
+    "safety_check_notes": "No diagnosis from wearable data; the wearable is described as estimating sleep times only. No dose or timing advice for melatonin or caffeine of our own: melatonin statements are quoted from the CDC Yellow Book and a Cochrane abstract, with 'ask a clinician'. Light-avoidance advice is attributed to a review and flagged as model-based. Tells readers when to see a sleep doctor. No Vilo product feature is mentioned; no competitor device is named in the body.",
+    "body_word_count": 997,
+    "word_count_note": "Short answer through the clinician note; excludes title, dek, FAQ and references. Target for this format is 600 to 1,000.",
+    "reviewer_first_look": [
+      "Step 4: turning-point times of about 7 a.m., 10 a.m. and 1 p.m. after 3, 6 and 9 zones east, and the advice to keep light low before them, come from one review's model assumptions (Roach & Sargent 2019), not from field trials.",
+      "Melatonin paragraph: the CDC statement 'advises against doses above 5 mg' is quoted guidance; confirm the editorial line is comfortable printing any dose figure."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-03-24",
+  "content_hash": "39221bee3649e30a68ac339520665549b40bc2c8318bb1a1b274d17bb3127ccd",
+  "versions": [],
+  "cover_image": "/images/blog/how-to-adjust-to-a-new-time-zone.jpg"
+}

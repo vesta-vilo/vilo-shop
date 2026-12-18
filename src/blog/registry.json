@@ -1488,12 +1488,13 @@
       "primary_query": "What Is Active Recovery, and Does It Work?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 9,
       "scheduled_for": "2027-03-18",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/does-active-recovery-work.jpg"
     },
     {
       "article_id": "VILO-STR-082",
@@ -1505,12 +1506,13 @@
       "primary_query": "What Is Vagal Tone, and Can You Change It?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 9,
       "scheduled_for": "2027-03-19",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/what-is-vagal-tone.jpg"
     },
     {
       "article_id": "VILO-HRV-083",
@@ -1522,12 +1524,13 @@
       "primary_query": "Why Does My Heart Rate Jump After Coffee?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 9,
       "scheduled_for": "2027-03-21",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/why-does-my-heart-rate-rise-after-coffee.jpg"
     },
     {
       "article_id": "VILO-WH-084",
@@ -1539,12 +1542,13 @@
       "primary_query": "Can a Wearable Predict Your Period?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 9,
       "scheduled_for": "2027-03-22",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/can-a-wearable-predict-your-period.jpg"
     },
     {
       "article_id": "VILO-CIR-085",
@@ -1556,12 +1560,13 @@
       "primary_query": "How Can You Adjust to a New Time Zone Faster?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 9,
       "scheduled_for": "2027-03-24",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/how-to-adjust-to-a-new-time-zone.jpg"
     },
     {
       "article_id": "VILO-WEA-086",
@@ -1573,12 +1578,13 @@
       "primary_query": "How Should You Read Trends Instead of Single Nights?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 9,
       "scheduled_for": "2027-03-25",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/how-to-read-wearable-trends.jpg"
     },
     {
       "article_id": "VILO-REC-087",
@@ -1590,12 +1596,13 @@
       "primary_query": "Why Is My Respiratory Rate Higher Than Usual at Night?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 9,
       "scheduled_for": "2027-03-27",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/why-is-my-respiratory-rate-higher-at-night.jpg"
     },
     {
       "article_id": "VILO-SLP-088",
@@ -1607,12 +1614,13 @@
       "primary_query": "Does Magnesium Help You Sleep?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 9,
       "scheduled_for": "2027-03-28",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/does-magnesium-help-sleep.jpg"
     },
     {
       "article_id": "VILO-REC-089",
@@ -1624,12 +1632,13 @@
       "primary_query": "Why Is My Recovery Score High When I Feel Exhausted?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 9,
       "scheduled_for": "2027-03-30",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/why-is-my-recovery-score-high-when-i-feel-exhausted.jpg"
     },
     {
       "article_id": "VILO-STR-090",
@@ -1641,12 +1650,13 @@
       "primary_query": "Why Does a Bad Night's Sleep Make Stress Feel Worse?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 9,
       "scheduled_for": "2027-03-31",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/why-does-poor-sleep-make-stress-worse.jpg"
     },
     {
       "article_id": "VILO-HRV-091",

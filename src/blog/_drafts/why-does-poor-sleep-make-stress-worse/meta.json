@@ -1,0 +1,476 @@
+{
+  "article_id": "VILO-STR-090",
+  "title": "Why Does a Bad Night's Sleep Make Stress Feel Worse?",
+  "slug": "why-does-poor-sleep-make-stress-worse",
+  "meta_title": "Why Does a Bad Night's Sleep Make Stress Feel Worse?",
+  "meta_description": "After short sleep, small demands are more likely to feel stressful and a hard day costs more of your good mood. See what the experiments and daily studies show.",
+  "category": "stress",
+  "pillar": "stress",
+  "cluster": "Stress and Sleep",
+  "format": "real-world-signal",
+  "primary_query": "Why does a bad night's sleep make stress feel worse?",
+  "secondary_queries": [
+    "why am I more stressed when I'm tired",
+    "does lack of sleep make stress worse",
+    "why am I irritable after a bad night's sleep",
+    "why does everything feel overwhelming when I haven't slept",
+    "does poor sleep raise cortisol",
+    "does stress cause poor sleep or poor sleep cause stress"
+  ],
+  "research_brief": "src/blog/_drafts/why-does-poor-sleep-make-stress-worse/brief.md",
+  "body_markdown": "src/blog/_drafts/why-does-poor-sleep-make-stress-worse/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "authors": "Minkel JD, Banks S, Htaik O, Moreta MC, Jones CW, McGlinchey EL, Simpson NS, Dinges DF",
+      "title": "Sleep deprivation and stressors: evidence for elevated negative affect in response to mild stressors when sleep deprived",
+      "journal": "Emotion",
+      "year": 2012,
+      "url": "https://doi.org/10.1037/a0026871",
+      "evidence_type": "randomized laboratory experiment (two experiments combined)",
+      "sample_size": "53 healthy adults aged 22-45 (29 sleep deprived, 24 control)",
+      "access": "full text (PMC3964364 author manuscript, raw XML via NCBI E-utilities)",
+      "main_findings": "After one night of total sleep deprivation, participants reported more subjective stress (d=0.61), anger (d=0.91) and anxiety (d=0.81) than rested controls after a low-stressor task set; no group differences after the high-stressor set.",
+      "limitations": "Low-stressor set always came first; group-by-stressor interaction significant only for anger; total sleep deprivation, not a short night; self-report outcomes."
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "authors": "Yap Y, Slavish DC, Taylor DJ, Bei B, Wiley JF",
+      "title": "Bi-directional relations between stress and self-reported and actigraphy-assessed sleep: a daily intensive longitudinal study",
+      "journal": "Sleep",
+      "year": 2020,
+      "url": "https://doi.org/10.1093/sleep/zsz250",
+      "evidence_type": "daily intensive longitudinal (observational) study",
+      "sample_size": "326 young adults, >2,500 nights",
+      "access": "abstract only (PubMed abstract via NCBI E-utilities, PMID 31608395; PMC7066487 XML returned no body text)",
+      "main_findings": "Within persons, higher evening stress predicted shorter actigraphic and self-reported total sleep time; shorter total sleep time and lower sleep efficiency predicted higher next-day stress.",
+      "limitations": "Observational; young adults (mean age 23); temporal order, not causation; abstract only."
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "authors": "Sin NL, Wen JH, Klaiber P, Buxton OM, Almeida DM",
+      "title": "Sleep duration and affective reactivity to stressors and positive events in daily life",
+      "journal": "Health Psychology",
+      "year": 2020,
+      "url": "https://doi.org/10.1037/hea0001033",
+      "evidence_type": "daily diary (observational) study, National Study of Daily Experiences II",
+      "sample_size": "1,982 US adults aged 33-84, 8 consecutive days",
+      "access": "full text (PMC7704897 author manuscript, raw XML via NCBI E-utilities)",
+      "main_findings": "Prior-night sleep duration moderated positive-affect (not negative-affect) reactivity to daily stressors: simple slope -0.17 after sleeping 1 h less than usual vs -0.10 after 1 h more (0-4 scale). Reactivity did not predict subsequent sleep duration.",
+      "limitations": "Self-reported sleep duration only; sleep quality not assessed; 85% White sample; observational."
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "authors": "Palmer CA, Bower JL, Cho KW, Clementi MA, Lau S, Oosterhoff B, Alfano CA",
+      "title": "Sleep loss and emotion: a systematic review and meta-analysis of over 50 years of experimental research",
+      "journal": "Psychological Bulletin",
+      "year": 2024,
+      "url": "https://doi.org/10.1037/bul0000410",
+      "evidence_type": "systematic review and meta-analysis of experiments",
+      "sample_size": "154 studies, N = 5,717, ages 7-79",
+      "access": "abstract only (PubMed abstract via NCBI E-utilities, PMID 38127505)",
+      "main_findings": "All forms of sleep loss reduced positive affect (SMD -0.27 to -1.14) and increased anxiety symptoms (SMD 0.57-0.63); findings for negative affect and depressive symptoms were mixed and depended on type of sleep loss.",
+      "limitations": "Abstract only; includes children and adolescents; healthy populations; lab manipulations."
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "authors": "National Heart, Lung, and Blood Institute",
+      "title": "Sleep Deprivation and Deficiency: How Sleep Affects Your Health",
+      "journal": "NIH web page (updated June 15, 2022)",
+      "year": 2022,
+      "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "full page text",
+      "main_findings": "Studies show sleep deficiency changes activity in some parts of the brain; you may have trouble making decisions, solving problems, controlling your emotions and behavior, and coping with change.",
+      "limitations": "Patient-level guidance without citations."
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "authors": "Minkel J, Moreta M, Muto J, Htaik O, Jones C, Basner M, Dinges D",
+      "title": "Sleep deprivation potentiates HPA axis stress reactivity in healthy adults",
+      "journal": "Health Psychology",
+      "year": 2014,
+      "url": "https://doi.org/10.1037/a0034219",
+      "evidence_type": "randomized laboratory experiment",
+      "sample_size": "26 adults aged 22-49 (12 sleep deprived, 14 control)",
+      "access": "abstract only (PubMed abstract via NCBI E-utilities, PMID 24818608)",
+      "main_findings": "Sleep deprivation was associated with higher baseline cortisol and an amplified cortisol response to the Trier Social Stress Test; no effect on alpha-amylase.",
+      "limitations": "26 people; one night of total sleep deprivation; abstract only."
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "authors": "Zhang S, Niu X, Ma J, Wei X, Zhang J, Du W",
+      "title": "Effects of sleep deprivation on heart rate variability: a systematic review and meta-analysis",
+      "journal": "Frontiers in Neurology",
+      "year": 2025,
+      "url": "https://doi.org/10.3389/fneur.2025.1556784",
+      "evidence_type": "systematic review and meta-analysis of RCTs",
+      "sample_size": "11 studies, 549 participants; RMSSD pooled from 4 studies (131 vs 152)",
+      "access": "full text (PMC12394884 raw XML via NCBI E-utilities)",
+      "main_findings": "RMSSD SMD -0.24 (95% CI -0.47 to -0.00, p<0.05); SDNN SMD -0.06 (95% CI -0.30 to 0.18, not significant); LF and LF/HF increased.",
+      "limitations": "Few studies per outcome, small samples, deprivation protocols from under 7 h of sleep to 72 h awake, wide age range, English and Chinese publications only."
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "authors": "National Heart, Lung, and Blood Institute",
+      "title": "What Is Insomnia?",
+      "journal": "NIH web page (updated March 24, 2022)",
+      "year": 2022,
+      "url": "https://www.nhlbi.nih.gov/health/insomnia",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "full page text",
+      "main_findings": "Chronic insomnia occurs 3 or more nights a week and lasts more than 3 months.",
+      "limitations": "Patient-level guidance."
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-STR-090",
+      "claim": "an easy task as more stressful than rested adults did, while a hard task felt about equally stressful to both groups",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1037/a0026871",
+      "evidence_type": "randomized laboratory experiment (two experiments combined)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Results: low-stressor condition, subjective stress F(1,52)=5.48, p=.02, d=0.61; high-stressor condition F(1,50)=0.78, p=.38. Full text."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-STR-090",
+      "claim": "Of 53 healthy adults aged 22 to 45, 29 were kept awake all night in the lab and 24 were given nine hours in bed",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1037/a0026871",
+      "evidence_type": "randomized laboratory experiment (two experiments combined)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Combined sample: 53 adults, 22-45 y, 29 sleep-deprived, 24 control; control had 9-hr sleep opportunity 11 p.m.-8 a.m. Tasks (counting backward by 2; subtraction, time pressure, bottom-25th-percentile feedback given regardless of performance) checked in Method. \"University of Pennsylvania\" from affiliation and IRB statement. Full text."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-STR-090",
+      "claim": "the sleep-deprived group reported more stress, anxiety and anger than the rested group. After the hard set, the two groups did not differ",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1037/a0026871",
+      "evidence_type": "randomized laboratory experiment (two experiments combined)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Anger-Hostility d=0.91, Tension-Anxiety d=0.81, stress d=0.61 after low stressor; after high stressor all F<1.19, p>.28. Depression subscale was only a trend (p=.07) and is not claimed. Full text."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-STR-090",
+      "claim": "sleep loss \"primarily lowers the threshold\" at which a person experiences an event as stressful",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1037/a0026871",
+      "evidence_type": "randomized laboratory experiment (two experiments combined)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Discussion verbatim: \"sleep loss primarily lowers the threshold at which a person experiences an event as a stressful\". Quoted fragment is exact."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-STR-090",
+      "claim": "Everyone did the easy set first ... significant only for anger, which they think reflects limited statistical power",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1037/a0026871",
+      "evidence_type": "randomized laboratory experiment (two experiments combined)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Discussion, limitations paragraph: order not counterbalanced; interactions \"mostly not significant (with the exception of anger)\"; \"likely reflects a relative lack of statistical power\". Full text."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-STR-090",
+      "claim": "326 young adults covering more than 2,500 nights ... slept less than usual, or with lower sleep efficiency ... higher stress the next day",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1093/sleep/zsz250",
+      "evidence_type": "daily intensive longitudinal (observational) study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 326 young adults, >2,500 nights, actigraphy and diaries; shorter actigraphic and self-reported TST predicted higher next-day stress (both p<.001); lower actigraphic (p<.01) and self-reported SE predicted higher next-day stress. Within-person effects. Abstract only."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-STR-090",
+      "claim": "higher evening stress also predicted shorter sleep that night",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1093/sleep/zsz250",
+      "evidence_type": "daily intensive longitudinal (observational) study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: \"higher evening stress predicted shorter actigraphic and self-reported TST (both p < .01)\". Abstract only."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-STR-090",
+      "claim": "1,982 adults aged 33 to 84 were phoned on eight consecutive evenings",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1037/hea0001033",
+      "evidence_type": "daily diary (observational) study, National Study of Daily Experiences II",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract and Measures: N=1,982, ages 33-84, telephone interviews on 8 consecutive evenings. Full text."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-STR-090",
+      "claim": "by 0.17 points on a 0-to-4 scale when a person had slept an hour less than their usual, against 0.10 points when they had slept an hour more",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1037/hea0001033",
+      "evidence_type": "daily diary (observational) study, National Study of Daily Experiences II",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Results: simple slopes Est. = -0.17 (1 h less than usual) vs -0.10 (1 h more); affect rated 0-4. These are model estimates of the stressor-day difference in positive affect. Full text."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-STR-090",
+      "claim": "Negative mood on stressor days did not depend on the previous night's sleep",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1037/hea0001033",
+      "evidence_type": "daily diary (observational) study, National Study of Daily Experiences II",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: sleep duration moderated the link between events and positive affect \"but not negative affect\". The following sentence (\"took away more of the good mood\") paraphrases the authors' conclusion that sleep loss may amplify loss of positive affect on days with stressors."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-STR-090",
+      "claim": "The national study found no such effect on sleep duration",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1037/hea0001033",
+      "evidence_type": "daily diary (observational) study, National Study of Daily Experiences II",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Results: no significant main effects of daily affect, stressors or positive events on subsequent sleep duration; reactivity interactions not significant. Full text."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-STR-090",
+      "claim": "pooled 154 experiments (5,717 participants) ... All three kinds of sleep loss reduced positive mood and increased anxiety symptoms. Results for negative mood were mixed",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1037/bul0000410",
+      "evidence_type": "systematic review and meta-analysis of experiments",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 154 studies, N=5,717; total deprivation, partial restriction, fragmentation in healthy populations; reduced positive affect, increased anxiety symptoms; negative affect findings mixed. Participants were aged 7-79, which the article does not state. Abstract only."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-STR-090",
+      "claim": "sleep deficiency changes activity in some parts of the brain, and that you may have trouble controlling your emotions and behavior and coping with change",
+      "source_id": "S5",
+      "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text checked 2026-12-17 (raw HTML): \"Studies also show that sleep deficiency changes activity in some parts of the brain. If you're sleep deficient, you may have trouble making decisions, solving problems, controlling your emotions and behavior, and coping with change.\""
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-STR-090",
+      "claim": "12 adults who had been kept awake for a night had higher levels of the stress hormone cortisol before a public-speaking and arithmetic test than 14 who had slept, and a larger cortisol rise in response to it",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1037/a0034219",
+      "evidence_type": "randomized laboratory experiment",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 26 participants, 12 sleep deprived, 14 not; higher cortisol at baseline (p<.0001) and amplified cortisol response to the Trier Social Stress Test (p interaction=.0039). Abstract only; flagged in the text."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-STR-090",
+      "claim": "11 randomized trials (549 participants) found a small reduction in RMSSD ... rests on four trials and sits at the edge of statistical significance, and a second measure, SDNN, did not change",
+      "source_id": "S7",
+      "url": "https://doi.org/10.3389/fneur.2025.1556784",
+      "evidence_type": "systematic review and meta-analysis of RCTs",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 11 studies, 549 participants; RMSSD from 4 studies, SMD -0.24, 95% CI (-0.47, -0.00), Z=1.98; SDNN SMD -0.06 (-0.30, 0.18), p=0.62. \"Small\" is our description of SMD -0.24. Included protocols range from under 7 h sleep to 72 h awake."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-STR-090",
+      "claim": "It is our inference, not a tested finding, that a heart-based stress number could look worse after a short night whatever the day brings.",
+      "source_id": "S7",
+      "url": "https://doi.org/10.3389/fneur.2025.1556784",
+      "evidence_type": "systematic review and meta-analysis of RCTs",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Editorial inference, labelled as such in the text. No cited study tested a consumer stress score after sleep loss."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-STR-090",
+      "claim": "three or more nights a week for more than three months",
+      "source_id": "S8",
+      "url": "https://www.nhlbi.nih.gov/health/insomnia",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text checked 2026-12-17: \"occurs 3 or more nights a week, lasts more than 3 months\"."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-STR-037",
+    "VILO-STR-023",
+    "VILO-STR-043",
+    "VILO-SLP-036",
+    "VILO-STR-031"
+  ],
+  "parent_article_id": "VILO-STR-037",
+  "sibling_article_ids": [
+    "VILO-STR-043",
+    "VILO-STR-023"
+  ],
+  "internal_links": [
+    {
+      "slug": "how-stress-affects-sleep",
+      "url": "/blog/how-stress-affects-sleep/",
+      "anchor": "how stress affects sleep",
+      "placement": "body and Keep reading",
+      "target_status": "SCHEDULED 2027-01-11"
+    },
+    {
+      "slug": "what-does-a-wearable-stress-score-measure",
+      "url": "/blog/what-does-a-wearable-stress-score-measure/",
+      "anchor": "wearable stress score",
+      "placement": "body and Keep reading",
+      "target_status": "SCHEDULED 2026-12-21"
+    },
+    {
+      "slug": "why-am-i-wired-but-tired-at-night",
+      "url": "/blog/why-am-i-wired-but-tired-at-night/",
+      "anchor": "why you can feel wired but tired at night",
+      "placement": "body and Keep reading",
+      "target_status": "SCHEDULED 2027-01-20"
+    },
+    {
+      "slug": "how-much-sleep-do-adults-need",
+      "url": "/blog/how-much-sleep-do-adults-need/",
+      "anchor": "how much sleep adults need",
+      "placement": "body and Keep reading",
+      "target_status": "SCHEDULED 2027-01-09"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does one bad night of sleep raise cortisol?",
+      "answer": "It can after a whole night awake. In one experiment with 26 healthy adults, the 12 who were kept awake for a night had higher cortisol before a stress test and a larger cortisol response to it than the 14 who slept. The study did not test an ordinary short night, and a wearable does not measure cortisol."
+    },
+    {
+      "question": "Why am I more anxious after a poor night's sleep?",
+      "answer": "Experiments consistently find it. A meta-analysis of 154 sleep-loss experiments found that total sleep deprivation, shortened sleep and broken sleep all increased anxiety symptoms and reduced positive mood in healthy people. If anxiety persists on well-rested days or disrupts daily life, talk to a clinician."
+    },
+    {
+      "question": "Does stress cause poor sleep, or does poor sleep cause stress?",
+      "answer": "Probably both. In a daily study of 326 young adults, higher evening stress predicted shorter sleep that night, and shorter sleep predicted higher stress the next day. These are links in time within the same person, not proof of cause."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "self_assessed": true,
+    "note": "Writer's self-assessment, not a review. A human must verify the ledger.",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure re-checked against raw PMC XML, the PubMed abstract or the NHLBI page HTML. One inference (heart-based stress numbers after a short night) is labelled in the text."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "One meta-analysis of experiments, two randomized lab experiments, two large daily studies, one HRV meta-analysis. Lab experiments use total sleep deprivation and are small; three sources read as abstracts only."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers the question in the opening and addresses direction of effect and cortisol."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Leads with the threshold finding (small stressors grow, big ones do not) and the positive-mood result; competing pages mostly assert an amygdala or cortisol story."
+      },
+      "geo_answer_clarity": {
+        "score": 13,
+        "max": 15,
+        "note": "Short answer, descriptive headings, three self-contained FAQs."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Technical terms defined on first use; body 1,046 words."
+      }
+    },
+    "total": 87,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "evidence_check_notes": "All 17 ledger rows traced to source text. Full text: S1, S3, S5, S7, S8. Abstract only: S2, S4, S6. A commonly cited brain-imaging study (Yoo et al. 2007) was left out because its full text could not be opened and it has no abstract.",
+    "safety_check_notes": "No diagnosis from wearable data; no medication or supplement advice; associations described as order in time, not cause; chronic insomnia threshold and a pointer to a clinician for persistent anxiety or low mood included; no Vilo product features mentioned; no named competitor devices.",
+    "body_word_count": 1046,
+    "known_gaps": [
+      "reddit.com blocked the fetch tool (one attempt); no community thread is quoted or cited",
+      "Lab experiments used a full night without sleep; no cited experiment tests an ordinary short night against a stressor",
+      "No study of a consumer wearable stress score after sleep loss was found",
+      "Yoo et al. 2007 (amygdala reactivity) not opened, so not cited"
+    ]
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-03-31",
+  "content_hash": "d16e07c3ce281e4e4e09651ce1fcc4f615b1d0c1e5d7f02a3fe7316aeb497dd4",
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-17",
+      "reason": "Initial draft",
+      "sources_added": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "sources_removed": [],
+      "reviewer": null,
+      "approval_status": "DRAFT_READY"
+    }
+  ],
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "cover_image": "/images/blog/why-does-poor-sleep-make-stress-worse.jpg"
+}

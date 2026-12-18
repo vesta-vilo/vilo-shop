@@ -1,0 +1,481 @@
+{
+  "article_id": "VILO-WEA-086",
+  "title": "How Should You Read Trends Instead of Single Nights?",
+  "slug": "how-to-read-wearable-trends",
+  "meta_title": "How Should You Read Trends Instead of Single Nights?",
+  "meta_description": "One night of wearable data is one data point. How many nights make an average worth reading, and three checks to run before acting on a change.",
+  "category": "wearables",
+  "pillar": "wearables",
+  "cluster": "Interpretation",
+  "format": "action-lab",
+  "primary_query": "How Should You Read Trends Instead of Single Nights?",
+  "secondary_queries": [
+    "how to read wearable trends",
+    "how many nights of sleep data do I need",
+    "should I ignore one bad sleep score",
+    "7 day vs 30 day average sleep tracker",
+    "how to tell if an HRV change is meaningful",
+    "wearable baseline vs single night"
+  ],
+  "research_brief": "src/blog/_drafts/how-to-read-wearable-trends/brief.md",
+  "body_markdown": "src/blog/_drafts/how-to-read-wearable-trends/article.md",
+  "body_word_count": 978,
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "title": "Minimum number of nights for reliable estimation of habitual sleep using a consumer sleep tracker",
+      "authors": "Lau T, Ong JL, Ng BKL, Chan LF, Koek D, Tan CS, Müller-Riemenschneider F, Cheong K, Massar SAA, Chee MWL",
+      "year": 2022,
+      "journal": "Sleep Advances",
+      "citation": "2022;3(1):zpac026",
+      "doi": "10.1093/sleepadvances/zpac026",
+      "url": "https://doi.org/10.1093/sleepadvances/zpac026",
+      "read_at": "PMC10104388 via NCBI BioC API",
+      "evidence_type": "observational reliability analysis (ICC) of consumer-tracker data",
+      "sample_size": "1,041 adults, 107,144 nights",
+      "access": "full text",
+      "notes": "Young office workers in Singapore, one wrist tracker brand. Conclusion paragraph gives '5–6 nights for a 1-month period', inconsistent with abstract and results (5 and 10); abstract and results figures used."
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "title": "Monitoring training status with HR measures: do all roads lead to Rome?",
+      "authors": "Buchheit M",
+      "year": 2014,
+      "journal": "Frontiers in Physiology",
+      "citation": "2014;5:73",
+      "doi": "10.3389/fphys.2014.00073",
+      "url": "https://doi.org/10.3389/fphys.2014.00073",
+      "read_at": "PMC3936188 via NCBI BioC API",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "full text",
+      "notes": "Athletes; short morning recordings."
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "title": "Evaluating the Typical Day-to-Day Variability of WHOOP-Derived Heart Rate Variability in Olympic Water Polo Athletes",
+      "authors": "Bellenger CR, Miller D, Halson SL, Roach GD, Maclennan M, Sargent C",
+      "year": 2022,
+      "journal": "Sensors (Basel)",
+      "citation": "2022;22(18):6723",
+      "doi": "10.3390/s22186723",
+      "url": "https://doi.org/10.3390/s22186723",
+      "read_at": "PMC9505647 via NCBI E-utilities (full-text XML)",
+      "evidence_type": "observational study; figure used is its summary of earlier studies",
+      "sample_size": "11 athletes (own data)",
+      "access": "full text",
+      "notes": "The 3% to 13% range is the authors' summary of earlier athlete studies, on log-transformed RMSSD."
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "title": "Inter- and intraindividual variability in daily resting heart rate and its associations with age, sex, sleep, BMI, and time of year: Retrospective, longitudinal cohort study of 92,457 adults",
+      "authors": "Quer G, Gouda P, Galarnyk M, Topol EJ, Steinhubl SR",
+      "year": 2020,
+      "journal": "PLOS ONE",
+      "citation": "2020;15(2):e0227709",
+      "doi": "10.1371/journal.pone.0227709",
+      "url": "https://doi.org/10.1371/journal.pone.0227709",
+      "read_at": "PMC7001906 via NCBI BioC API",
+      "evidence_type": "retrospective longitudinal cohort (wearable data)",
+      "sample_size": "92,457 US adults",
+      "access": "full text",
+      "notes": "Device owners; commercial wrist tracker; no clinical data."
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "title": "Regression to the mean: what it is and how to deal with it",
+      "authors": "Barnett AG, van der Pols JC, Dobson AJ",
+      "year": 2005,
+      "journal": "International Journal of Epidemiology",
+      "citation": "2005;34(1):215-220",
+      "doi": "10.1093/ije/dyh299",
+      "url": "https://doi.org/10.1093/ije/dyh299",
+      "read_at": "PubMed 15333621 abstract via NCBI E-utilities; publisher page abstract",
+      "evidence_type": "methods paper (statistics)",
+      "sample_size": null,
+      "access": "abstract only",
+      "notes": "General statistics, not about wearables."
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "title": "Monitoring training with heart rate-variability: how much compliance is needed for valid assessment?",
+      "authors": "Plews DJ, Laursen PB, Le Meur Y, Hausswirth C, Kilding AE, Buchheit M",
+      "year": 2014,
+      "journal": "International Journal of Sports Physiology and Performance",
+      "citation": "2014;9(5):783-790",
+      "doi": "10.1123/ijspp.2013-0455",
+      "url": "https://doi.org/10.1123/ijspp.2013-0455",
+      "read_at": "PubMed 24334285 abstract via NCBI E-utilities",
+      "evidence_type": "observational analysis in trained triathletes",
+      "sample_size": "not stated in abstract",
+      "access": "abstract only",
+      "notes": "Trained triathletes during overload training."
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "title": "HRV in mid-2026... Still A Big Deal?",
+      "authors": "TrainerRoad Forum users",
+      "year": 2026,
+      "journal": "TrainerRoad Forum",
+      "citation": "July 2026",
+      "doi": null,
+      "url": "https://www.trainerroad.com/forum/t/hrv-in-mid-2026-still-a-big-deal/114320",
+      "read_at": "forum thread page",
+      "evidence_type": "community discussion (anecdote)",
+      "sample_size": null,
+      "access": "full text",
+      "notes": "Anecdote only; read through the fetch tool."
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "title": "Consumer Sleep Technology: An American Academy of Sleep Medicine Position Statement",
+      "authors": "Khosla S, Deak MC, Gault D, et al.; American Academy of Sleep Medicine Board of Directors",
+      "year": 2018,
+      "journal": "Journal of Clinical Sleep Medicine",
+      "citation": "2018;14(5):877-880",
+      "doi": "10.5664/jcsm.7128",
+      "url": "https://doi.org/10.5664/jcsm.7128",
+      "read_at": "PMC5940440 page (fetch tool); abstract text via NCBI E-utilities",
+      "evidence_type": "guideline (official position statement)",
+      "sample_size": null,
+      "access": "full text",
+      "notes": "Dated 2018. Quoted position checked word for word in the abstract text."
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "title": "Orthosomnia: Are Some Patients Taking the Quantified Self Too Far?",
+      "authors": "Baron KG, Abbott S, Jao N, Manalo N, Mullen R",
+      "year": 2017,
+      "journal": "Journal of Clinical Sleep Medicine",
+      "citation": "2017;13(2):351-354",
+      "doi": "10.5664/jcsm.6472",
+      "url": "https://doi.org/10.5664/jcsm.6472",
+      "read_at": "PMC5263088 full-text page (raw page text)",
+      "evidence_type": "case series",
+      "sample_size": "3 patients",
+      "access": "full text",
+      "notes": "Three cases; no prevalence; cause not shown ('we do not know ... whether the tracker caused the sleep problem')."
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-WEA-086",
+      "claim": "In 1,041 adults wearing a consumer sleep tracker, five nights were enough to estimate a week's average sleep duration with \"very good\" reliability",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1093/sleepadvances/zpac026",
+      "evidence_type": "observational reliability analysis (ICC) of consumer-tracker data",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract and results re-read in the full text 2026-12-17: 107,144 nights from 1,041 adults; weekly mean TST 'very good' (ICC 0.80) at 5 nights."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-WEA-086",
+      "claim": "In athletes, heart rate variability (HRV) tracked performance only when at least three to four days were averaged",
+      "source_id": "S2",
+      "url": "https://doi.org/10.3389/fphys.2014.00073",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: correlations with running performance 'could only be observed using the average of at least 3–4 days of HR and HRV data'. Endurance athletes; the source cites Plews and Le Meur for it."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-WEA-086",
+      "claim": "HRV ... typically moves 3% to 13% from day to day in athletes, measured as a coefficient of variation",
+      "source_id": "S3",
+      "url": "https://doi.org/10.3390/s22186723",
+      "evidence_type": "observational study; figure used is its summary of earlier studies",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'typical day-to-day variability in ... lnRMSSD ranges between 3 and 13% measured via coefficient of variation'. Log-transformed RMSSD; the article does not say 'log', sibling VILO-HRV-038 explains it."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-WEA-086",
+      "claim": "In 92,457 US adults who wore a wrist tracker for at least 35 weeks, resting heart rate typically fluctuated by about 3 beats per minute (bpm) within a week, and 20% of people had at least one week with a swing of 10 bpm or more",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1371/journal.pone.0227709",
+      "evidence_type": "retrospective longitudinal cohort (wearable data)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'Most subjects had a median weekly fluctuation in RHR of only 3 bpm'; abstract: '20% experienced at least 1 week in which their RHR fluctuated by 10 bpm or more'. 'Typically' paraphrases 'most subjects had a median'."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-WEA-086",
+      "claim": "Regression to the mean is a statistical effect in which unusually large or small measurements tend to be followed by ones closer to the average, so natural variation can look like real change",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1093/ije/dyh299",
+      "evidence_type": "methods paper (statistics)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; wording follows the abstract closely. The application to wearable scores in the next sentence is our inference and is labelled in the text."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-WEA-086",
+      "claim": "A review of heart rate monitoring in athletes notes that averaging four readings halves the random noise",
+      "source_id": "S2",
+      "url": "https://doi.org/10.3389/fphys.2014.00073",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'using 4 tests halves the noise'."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-WEA-086",
+      "claim": "A study of trained triathletes concluded that at least three valid HRV readings per week are needed to monitor training",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1123/ijspp.2013-0455",
+      "evidence_type": "observational analysis in trained triathletes",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: 'should use a minimum of 3 (randomly selected) valid data points per week'."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-WEA-086",
+      "claim": "one person's normal resting heart rate differed from another's by as much as 70 bpm, while each person's own values were much more consistent over time",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1371/journal.pone.0227709",
+      "evidence_type": "retrospective longitudinal cohort (wearable data)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text abstract/conclusion: 'can differ from another individual's normal by as much as 70 bpm'; 'Within individuals, RHR was much more consistent over time'."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-WEA-086",
+      "claim": "For sleep duration, three nights gave a \"good\" estimate of the week's average and five a \"very good\" one. A month's average needed five and ten nights. How variable your sleep is takes longer to pin down: five to six nights for a week and 11 to 18 for a month",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1093/sleepadvances/zpac026",
+      "evidence_type": "observational reliability analysis (ICC) of consumer-tracker data",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text abstract: 3 and 5 (weekly mean TST), 5 and 10 (monthly), variability 5 and 6 (weekly), 11 and 18 (monthly). The paper's conclusion paragraph says '5–6 nights for a 1-month period', which conflicts; abstract/results used."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-WEA-086",
+      "claim": "That study analysed weekdays and weekends separately",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1093/sleepadvances/zpac026",
+      "evidence_type": "observational reliability analysis (ICC) of consumer-tracker data",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text results (Table 4 text). The following sentence about comparing weeks is our inference, labelled."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-WEA-086",
+      "claim": "there is \"no evidence that changes greater than any fraction of the CV would actually be meaningful in practice\"",
+      "source_id": "S2",
+      "url": "https://doi.org/10.3389/fphys.2014.00073",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Quotation checked word for word in the full text. Context: athletes, training status and performance."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-WEA-086",
+      "claim": "In a 2026 TrainerRoad forum thread, two endurance athletes said HRV has to stay low for several days or nights before they read anything into it",
+      "source_id": "S7",
+      "url": "https://www.trainerroad.com/forum/t/hrv-in-mid-2026-still-a-big-deal/114320",
+      "evidence_type": "community discussion (anecdote)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Anecdote. Thread read through the fetch tool's paraphrase (two posters, 15 July 2026); labelled as anecdote in the text."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-WEA-086",
+      "claim": "The sleep study followed office workers aged 21 to 40 in Singapore using one brand of wrist tracker",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1093/sleepadvances/zpac026",
+      "evidence_type": "observational reliability analysis (ICC) of consumer-tracker data",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text methods and limitations."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-WEA-086",
+      "claim": "The American Academy of Sleep Medicine's 2018 position statement says consumer sleep technology cannot be used to diagnose or treat sleep disorders, although it may add to a conversation with a clinician",
+      "source_id": "S8",
+      "url": "https://doi.org/10.5664/jcsm.7128",
+      "evidence_type": "guideline (official position statement)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract text: 'CSTs cannot be utilized for the diagnosis and/or treatment of sleep disorders at this time. However, CSTs may be utilized to enhance the patient-clinician interaction'. Statement is from 2018."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-WEA-086",
+      "claim": "A case report from sleep clinicians describes three patients preoccupied with perfecting their tracker data, a pattern the authors named orthosomnia. Three cases cannot show how common this is or whether trackers cause it",
+      "source_id": "S9",
+      "url": "https://doi.org/10.5664/jcsm.6472",
+      "evidence_type": "case series",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text re-read in raw page text 2026-12-17: 'These three cases'; 'patients are preoccupied or concerned with improving or perfecting their wearable sleep data'; limitation on cause stated by the authors."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-HRV-038",
+    "VILO-WEA-067",
+    "VILO-REC-020",
+    "VILO-REC-021"
+  ],
+  "internal_links": [
+    {
+      "slug": "why-does-my-hrv-change-every-day",
+      "url": "/blog/why-does-my-hrv-change-every-day/",
+      "anchor": "why HRV is different every day",
+      "placement": "body and Keep reading",
+      "relation": "sibling (day-to-day HRV variation)"
+    },
+    {
+      "slug": "why-do-two-wearables-show-different-data",
+      "url": "/blog/why-do-two-wearables-show-different-data/",
+      "anchor": "why a ring and a watch disagree",
+      "placement": "body and Keep reading",
+      "relation": "sibling (one device per metric)"
+    },
+    {
+      "slug": "what-to-track-to-understand-recovery",
+      "url": "/blog/what-to-track-to-understand-recovery/",
+      "anchor": "what to track to understand recovery",
+      "placement": "body and Keep reading",
+      "relation": "related (which signals to log)"
+    },
+    {
+      "slug": "what-is-a-readiness-score",
+      "url": "/blog/what-is-a-readiness-score/",
+      "anchor": "what a readiness score is",
+      "placement": "body and Keep reading",
+      "relation": "related (composite scores)"
+    }
+  ],
+  "internal_links_note": "Checked against registry.json on 2026-12-17: VILO-REC-020 is PUBLISHED; VILO-REC-021 (2026-12-18), VILO-HRV-038 (2027-01-12) and VILO-WEA-067 (2027-02-25) are scheduled before this article (2027-03-25).",
+  "knowledge_graph": {
+    "parent": "VILO-WEA-008",
+    "siblings": [
+      "VILO-HRV-038",
+      "VILO-WEA-067",
+      "VILO-WEA-047",
+      "VILO-REC-020"
+    ],
+    "future_link_candidates": [
+      "VILO-HRV-091 best-time-to-measure-hrv",
+      "VILO-REC-089 why-is-my-recovery-score-high-when-i-feel-exhausted"
+    ]
+  },
+  "faq": [
+    {
+      "question": "How many nights of data do I need before a trend means something?",
+      "answer": "It depends on the metric. In one study of a consumer sleep tracker, three to five nights gave a reliable estimate of a week's average sleep duration, and five to six nights were needed for how variable sleep was [1]. For HRV, athlete studies suggest averaging at least three to four readings in a week [2][6]."
+    },
+    {
+      "question": "Should I ignore a single bad night completely?",
+      "answer": "Treat it as one data point, not as nothing. Unusually extreme measurements tend to be followed by ones closer to the average [5], so one low score is weak evidence of a change. If you also feel unwell or have symptoms, act on those and do not wait for the data."
+    },
+    {
+      "question": "Is a 7-day or a 30-day average better?",
+      "answer": "They answer different questions. A weekly average reacts faster and needs fewer nights; in one tracker study, five nights were enough for a week's average sleep duration and ten for a month's [1]. Use the week to see what is changing now and the month as the baseline to compare it with. That split is our suggestion, not a research finding."
+    },
+    {
+      "question": "How big does a change have to be to matter?",
+      "answer": "No validated cut-off exists. A review of heart rate monitoring in athletes says there is no evidence that a change larger than any fixed fraction of a person's normal variation is meaningful in practice [2]. A change that is outside your usual range, lasts several days and matches another signal is more convincing than one that only clears a size threshold."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "scheduled_for": "2027-03-25",
+  "quality_report": {
+    "self_assessed": true,
+    "note": "Writer's self-assessment, not an independent review.",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure and the Buchheit quotation were re-read in source text on 2026-12-17. Three inferences and three suggestions of ours are labelled in the text."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "One direct consumer-tracker reliability study, one large wearable cohort, athlete HRV work, a statistics paper (abstract), an official position statement and a three-patient case series. No trial tests whether reading trends improves outcomes; the article says so."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers in the first 100 words and gives a six-step procedure."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Combines minimum-nights data, regression to the mean and the absence of a validated threshold. Competing pages seen only as search summaries."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Short answer box, numbered steps, four self-contained FAQs, terms defined on first use."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; body near the top of the format range."
+      }
+    },
+    "total": 87,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "evidence_check_note": "Nine sources opened: six peer-reviewed or official sources in full text, two by abstract only (labelled), one forum thread as anecdote (read through the fetch tool). Reddit blocked the fetch tool and is not cited. No figure is left that the writer believes may be wrong.",
+    "safety_check_note": "No diagnosis from wearable data; no wearable-pattern-to-disease association is reported; says a trend is not a diagnosis, that an average is slow, and lists symptoms that need a clinician whatever the data show. The orthosomnia case series is given with its limits (three cases, no prevalence, no cause). No claim about Vilo's ring or app. No named competitor device in the body; brand names appear only in two reference titles.",
+    "open_points": [
+      "Lau 2022: the paper's conclusion paragraph ('5–6 nights for a 1-month period') conflicts with its abstract and results (5 and 10 nights); the article uses the abstract and results.",
+      "Body word count is close to the 1,000-word ceiling for Action Lab.",
+      "'Resting heart rate typically fluctuated by about 3 bpm within a week' paraphrases Quer 2020's 'most subjects had a median weekly fluctuation in RHR of only 3 bpm'; check the wording is acceptable."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "content_hash": "0d8cef89d7c9fd6d30480a127d15ecd33ec07136e971fcf30b73acbbb9e21b93",
+  "content_hash_algorithm": "sha256 of article.md",
+  "versions": [],
+  "cover_image": "/images/blog/how-to-read-wearable-trends.jpg"
+}

@@ -1,0 +1,489 @@
+{
+  "article_id": "VILO-REC-081",
+  "title": "What Is Active Recovery, and Does It Work?",
+  "slug": "does-active-recovery-work",
+  "meta_title": "What Is Active Recovery, and Does It Work?",
+  "meta_description": "Active recovery is easy movement after or between hard workouts. It clears lactate faster and may ease soreness briefly, but it does not replace rest.",
+  "category": "recovery",
+  "pillar": "recovery",
+  "cluster": "Training Recovery",
+  "format": "action-lab",
+  "primary_query": "What Is Active Recovery, and Does It Work?",
+  "secondary_queries": [
+    "does active recovery work",
+    "active recovery vs rest day",
+    "does active recovery reduce soreness",
+    "what counts as active recovery",
+    "is a cool-down necessary after exercise",
+    "how long should an active recovery session be"
+  ],
+  "research_brief": "src/blog/_drafts/does-active-recovery-work/brief.md",
+  "body_markdown": "src/blog/_drafts/does-active-recovery-work/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "title": "Do We Need a Cool-Down After Exercise? A Narrative Review of the Psychophysiological Effects and the Effects on Performance, Injuries and the Long-Term Adaptive Response",
+      "authors": "Van Hooren B, Peake JM",
+      "year": 2018,
+      "journal": "Sports Medicine",
+      "citation": "2018;48(7):1575-1595",
+      "doi": "10.1007/s40279-018-0916-2",
+      "url": "https://doi.org/10.1007/s40279-018-0916-2",
+      "read_at": "PMC5999142 full-text XML via NCBI E-utilities",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "full text (key points, introduction, next-day performance, lactate, soreness, glycogen, psychological and conclusion sections read; not read end to end)"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "title": "An Evidence-Based Approach for Choosing Post-exercise Recovery Techniques to Reduce Markers of Muscle Damage, Soreness, Fatigue, and Inflammation: A Systematic Review With Meta-Analysis",
+      "authors": "Dupuy O, Douzi W, Theurot D, Bosquet L, Dugue B",
+      "year": 2018,
+      "journal": "Frontiers in Physiology",
+      "citation": "2018;9:403",
+      "doi": "10.3389/fphys.2018.00403",
+      "url": "https://doi.org/10.3389/fphys.2018.00403",
+      "read_at": "PMC5932411 full-text XML via NCBI E-utilities",
+      "evidence_type": "meta-analysis",
+      "sample_size": "99 studies; active recovery and DOMS: 8 experimental groups, 90 participants",
+      "access": "full text (abstract, results, Table 1, active recovery discussion and limitations read; not read end to end)"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "title": "Active Recovery After High-Intensity Interval-Training Does Not Attenuate Training Adaptation",
+      "authors": "Wiewelhove T, Schneider C, Schmidt A, Doweling A, Meyer T, Kellmann M, Pfeiffer M, Ferrauti A",
+      "year": 2018,
+      "journal": "Frontiers in Physiology",
+      "citation": "2018;9:415",
+      "doi": "10.3389/fphys.2018.00415",
+      "url": "https://doi.org/10.3389/fphys.2018.00415",
+      "read_at": "PMC5916096 full-text XML via NCBI E-utilities",
+      "evidence_type": "RCT (matched groups)",
+      "sample_size": "26 men",
+      "access": "full text (abstract, introduction, methods passage on the recovery protocol, discussion and limitations read; not read end to end)"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "title": "Light concentric exercise has a temporarily analgesic effect on delayed-onset muscle soreness, but no effect on recovery from eccentric exercise",
+      "authors": "Zainuddin Z, Sacco P, Newton M, Nosaka K",
+      "year": 2006,
+      "journal": "Applied Physiology, Nutrition, and Metabolism",
+      "citation": "2006;31(2):126-134",
+      "doi": "10.1139/h05-010",
+      "url": "https://doi.org/10.1139/h05-010",
+      "read_at": "PubMed record PMID 16604130 (NCBI E-utilities)",
+      "evidence_type": "experimental (within-subject, arm-to-arm comparison)",
+      "sample_size": "14 subjects",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "title": "Repeatability of the Individual Response to the Use of Active Recovery the Day After High-Intensity Interval Training: A Double-Crossover Trial",
+      "authors": "Wiewelhove T, Thase C, Glahn M, Hessel A, Schneider C, Hottenrott L, Meyer T, Kellmann M, Pfeiffer M, Ferrauti A",
+      "year": 2021,
+      "journal": "International Journal of Sports Physiology and Performance",
+      "citation": "2021;16(8):1160-1168",
+      "doi": "10.1123/ijspp.2020-0671",
+      "url": "https://doi.org/10.1123/ijspp.2020-0671",
+      "read_at": "PubMed record PMID 33607623 (NCBI E-utilities)",
+      "evidence_type": "crossover trial",
+      "sample_size": "11 men",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "title": "Upper-Body Resistance Exercise Reduces Time to Recover After a High-Volume Bench Press Protocol in Resistance-Trained Men",
+      "authors": "Bartolomei S, Totti V, Griggio F, Malerba C, Ciacci S, Semprini G, Di Michele R",
+      "year": 2021,
+      "journal": "Journal of Strength and Conditioning Research",
+      "citation": "2021;35(Suppl 1):S180-S187",
+      "doi": "10.1519/JSC.0000000000002960",
+      "url": "https://doi.org/10.1519/JSC.0000000000002960",
+      "read_at": "PubMed record PMID 30844990 (NCBI E-utilities)",
+      "evidence_type": "RCT",
+      "sample_size": "25 men (11 active, 14 passive)",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "title": "A Systematic Review on the Effectiveness of Active Recovery Interventions on Athletic Performance of Professional-, Collegiate-, and Competitive-Level Adult Athletes",
+      "authors": "Ortiz RO Jr, Sinclair Elder AJ, Elder CL, Dawes JJ",
+      "year": 2019,
+      "journal": "Journal of Strength and Conditioning Research",
+      "citation": "2019;33(8):2275-2287",
+      "doi": "10.1519/JSC.0000000000002589",
+      "url": "https://doi.org/10.1519/JSC.0000000000002589",
+      "read_at": "PubMed record PMID 29742750 (NCBI E-utilities)",
+      "evidence_type": "systematic review",
+      "sample_size": "26 studies, 471 subjects",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "title": "Rest day vs Recovery ride",
+      "authors": "TrainerRoad Forum members",
+      "year": 2021,
+      "journal": "TrainerRoad Forum (user forum thread, anecdotal)",
+      "citation": "September 2021",
+      "doi": null,
+      "url": "https://www.trainerroad.com/forum/t/rest-day-vs-recovery-ride/63439",
+      "read_at": "thread JSON at the same forum (/t/63439.json)",
+      "evidence_type": "community anecdote",
+      "sample_size": null,
+      "access": "first 13 of 21 posts read"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "title": "Delayed-Onset Muscle Soreness (DOMS)",
+      "authors": "Cleveland Clinic",
+      "year": 2026,
+      "journal": "Cleveland Clinic (patient information page)",
+      "citation": "Accessed December 17, 2026",
+      "doi": null,
+      "url": "https://my.clevelandclinic.org/health/symptoms/delayed-onset-muscle-soreness",
+      "read_at": "page HTML fetched and text searched",
+      "evidence_type": "official patient guidance",
+      "sample_size": null,
+      "access": "full page text"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-REC-081",
+      "claim": "It clears lactate from the blood faster than resting / A low- to moderate-intensity cool-down generally removes lactate from the blood faster than sitting. But blood lactate returns to resting levels within roughly 20 to 120 minutes with no activity at all, so the reviewers call the practical relevance questionable",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1007/s40279-018-0916-2",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. 'an active cool-down generally leads to a faster removal of blood lactate when the intensity of the exercise is low to moderate. However, the practical relevance of this effect is questionable'; 'Blood lactate returns to resting levels after high-intensity exercise within approximately 20-120 min, even without any post-exercise activity'. The review notes some conflicting studies. Passive comparison in the review is sitting, lying or standing; the article says 'sitting'."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-REC-081",
+      "claim": "a 2018 review found that it generally does not reduce muscle soreness or improve performance the next day / most studies found no significant effect of an active cool-down on soreness up to 96 hours later",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1007/s40279-018-0916-2",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. 'an active cool-down is generally not effective for reducing delayed-onset muscle soreness'; 'has likely no substantial effects on next-day(s) sports performance, but can potentially enhance next-day(s) performance in some individuals'; soreness assessed 'up to 96 h after exercise'. Narrative, not systematic, review. Review first: the short answer compresses 'likely no substantial effect, some benefits observed' to 'generally does not improve'."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-REC-081",
+      "claim": "Five to 15 minutes of low- to moderate-intensity exercise within about an hour of training. The main review treats \"active recovery\" as another name for this",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1007/s40279-018-0916-2",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, introduction: 'the active cool-down, which is also known as an active recovery or warm-down'; '5-15 min of low- to moderate-intensity exercises within approximately 1 h after their practice and competition'."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-REC-081",
+      "claim": "One meta-analysis did find less soreness with active recovery, based on only eight study groups / standardized mean difference −0.94, 95% CI −1.61 to −0.28 ... eight study groups with 90 participants, the authors note the effect is only significant for a short period after exercise, and they warn that publication bias may have inflated their estimates",
+      "source_id": "S2",
+      "url": "https://doi.org/10.3389/fphys.2018.00403",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Table 1 (read from the XML table cells): Active recovery, subjects 90, experimental groups 8, SMD -0.94, CI -1.61; -0.28, significant. Discussion: 'the impact of AR is only significant during a short period after exercise (Zainuddin et al., 2006)'. Limitations: 'Both publication and language restriction bias may have inflated estimates of the effect.' Matches the figures sibling VILO-REC-029 gives for massage (-2.26). The meta-analysis found no effect of active recovery on perceived fatigue (0.64, CI -0.43 to 1.70; 4 groups); not stated in the article."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-REC-081",
+      "claim": "Researchers usually describe active recovery as whole-body aerobic exercise such as running, cycling or swimming, at 30 to 60% of maximal oxygen uptake, for at least 15 minutes",
+      "source_id": "S3",
+      "url": "https://doi.org/10.3389/fphys.2018.00415",
+      "evidence_type": "RCT (introduction)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, introduction: 'aerobic-type, whole-body activities (e.g., running, biking, or swimming), performed at loads between 30 and 60% of the individual's maximal oxygen consumption and lasting for at least 15 min', citing Nedelec 2013 and Wiewelhove 2016. Attributed to this paper; the cited primaries were not opened. 'Usually' is the paper's word."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-REC-081",
+      "claim": "In a study of 14 people, one arm did 600 light movements on each of the four days after a damaging workout. Soreness fell by about 40% immediately after each light bout, yet the arm recovered no faster than the untreated arm over seven days",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1139/h05-010",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. 14 subjects; 600 elbow flexion and extension actions with minimal force 1, 2, 3 and 4 days after 60 maximal eccentric actions; soreness and tenderness down approximately 40% immediately after the light bouts; 'No significant differences in the changes in the measures following Max-ECC were observed between the arms' over 7 days. One muscle group (elbow flexors), small sample. The light bouts also reduced strength by about 15% immediately afterwards; not stated in the article."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-REC-081",
+      "claim": "Eleven well-trained male athletes did 60 minutes of moderate cycling 24 hours after high-intensity intervals, or rested, twice each. There was no overall effect of the recovery strategy on strength, jump height, soreness or a blood marker of muscle damage. Only two athletes responded the same way both times",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1123/ijspp.2020-0671",
+      "evidence_type": "crossover trial",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. 11 well-trained male intermittent-sport athletes; 4 HIIT sessions, 2 followed by passive recovery and 2 by 60 min of moderate biking 24 h post-exercise; 'No significant main effect of recovery strategy was detected' (MVIC, CMJ, tensiomyography, CK, soreness, perceived stress); 'a consistent and repeatable positive or negative response to ACT was found in 2 individuals'. The two consistent responders could be positive or negative; the article says only 'the same way'. Review first: full text not seen."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-REC-081",
+      "claim": "In 25 resistance-trained men, light bench press sessions 6 and 30 hours after a high-volume bench workout were followed by faster recovery of strength and power than rest. Soreness did not differ",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1519/JSC.0000000000002960",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. 25 men, AR n=11, PR n=14; light bench press 6 h and 30 h after 8 x 10 at 70% 1RM; bench throw power and isometric bench press reduced at 15 min and 24 h in PR, at 15 min only in AR; no significant interaction for muscle soreness. The load of the 'light' sessions is not given in the abstract, so the article gives none."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-REC-081",
+      "claim": "A systematic review of 26 studies in 471 competitive athletes found consistently positive effects on performance from active recovery lasting 6 to 10 minutes, but rated the overall evidence as weak",
+      "source_id": "S7",
+      "url": "https://doi.org/10.1519/JSC.0000000000002589",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. 'Twenty-six articles involving 471 subjects'; 'AR interventions lasting 6-10 minutes revealed consistently positive effects on performance'; 'weak evidence regarding the efficacy of postexercise AR, particularly relating to performance'. Studies published 1998-2014. The abstract does not say how soon after the intervention performance was retested, so the article does not either. QA: the bullet label was changed from 'Short gaps' to 'Short sessions' to match what the abstract supports."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-REC-081",
+      "claim": "In a four-week trial of 26 well-trained male athletes, jogging for 15 minutes after each of 12 interval sessions did not reduce training gains compared with resting",
+      "source_id": "S3",
+      "url": "https://doi.org/10.3389/fphys.2018.00415",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. 26 well-trained male intermittent sport athletes, 4 weeks, 12 HIIT sessions, 15 min moderate jogging or passive recovery; no significant between-group differences except a higher anaerobic lactate threshold in the active group (not stated in the article). Groups were matched, and the authors list the parallel design as a limitation."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-REC-081",
+      "claim": "Participants usually rated an active cool-down as more beneficial than a passive one, even when measured recovery was no different. The reviewers say this could partly be a placebo effect",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1007/s40279-018-0916-2",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'the participants usually perceived an active cool-down as more beneficial than a passive cool-down'; 'the perceived benefit could also reflect a placebo effect'. 'Partly' is the drafter's softening; the review also offers relaxation and socializing as reasons."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-REC-081",
+      "claim": "low to moderate intensity, so that you add blood flow without adding fatigue / staying under about 30 minutes, because longer sessions may interfere with restoring glycogen / The review recommends individualizing",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1007/s40279-018-0916-2",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, conclusion: '(1) involve dynamic activities performed at a low to moderate metabolic intensity to increase blood flow, but prevent development of substantial additional fatigue; (2) involve low to moderate mechanical impact ...; (3) be shorter than approximately 30 min to prevent substantial interference with glycogen resynthesis; and (4) involve exercise that is preferred by the individual athlete'. These are the review's guidelines for cool-downs; applying them to an easy day is the article's extension. Note S5 used 60 minutes."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-REC-081",
+      "claim": "In one study a running cool-down was followed by more soreness right afterwards; the reviewers suspect the running added muscle damage, and say this needs more research",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1007/s40279-018-0916-2",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: netball study, 'greater muscle soreness immediately after the active cool-down compared with a passive cool-down, but there was no significant difference 24 h after the match'; 'The running cool-down itself may have caused extra muscle damage ... more research is required'. The primary study was not opened; attributed to the review."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-REC-081",
+      "claim": "On a cycling forum, one rider said their legs seize up after a full rest day and feel better after a very easy ride, while another said some recovery rides left them feeling worse",
+      "source_id": "S8",
+      "url": "https://www.trainerroad.com/forum/t/rest-day-vs-recovery-ride/63439",
+      "evidence_type": "anecdote",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Anecdote only. Post 12 (2021-10-11): legs 'completely seize up' on a full rest day, better after a sub-50% FTP ride. Post 2 (2021-09-24): has done proper recovery rides and 'felt worse after'. Not used as evidence. Same thread as sibling VILO-REC-072, different posts."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-REC-081",
+      "claim": "Cleveland Clinic advises seeing a healthcare provider for pain that lasts more than a week or feels sharp and constant, for severe swelling around a muscle, or for unusually dark urine",
+      "source_id": "S9",
+      "url": "https://my.clevelandclinic.org/health/symptoms/delayed-onset-muscle-soreness",
+      "evidence_type": "official patient guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'See a provider if: The pain lasts more than a week; The pain feels sharp and constant; You have severe swelling around a muscle; Your pee is unusually dark or has blood in it'. Consistent with sibling VILO-REC-029."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-REC-081",
+      "claim": "Our rule of thumb: you should be able to hold a conversation throughout / Heart rate from a wearable can show whether the easy session stayed easy by your own standards. No wearable measures muscle repair / Stop exercising and seek medical care for chest pain, fainting or unusual shortness of breath",
+      "source_id": null,
+      "url": null,
+      "evidence_type": "editorial (no source)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "No source attached. The conversation check and the heart-rate suggestion are labelled or phrased as the article's own practical advice. The stop-exercising line is standard safety wording also used in sibling VILO-REC-072. No Vilo product capability is claimed."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-REC-061",
+    "VILO-REC-072",
+    "VILO-REC-042",
+    "VILO-REC-029"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-REC-061",
+      "slug": "do-cold-plunges-help-recovery",
+      "url": "/blog/do-cold-plunges-help-recovery/",
+      "anchor": "cold plunges after strength training",
+      "placement": "body and keep-reading",
+      "relation": "sibling (recovery methods)",
+      "target_status_on_2026_12_17": "SCHEDULED 2027-02-16"
+    },
+    {
+      "article_id": "VILO-REC-072",
+      "slug": "how-many-rest-days-per-week",
+      "url": "/blog/how-many-rest-days-per-week/",
+      "anchor": "how many rest days you need",
+      "placement": "body and keep-reading",
+      "relation": "sibling (planning rest)",
+      "target_status_on_2026_12_17": "SCHEDULED 2027-03-04"
+    },
+    {
+      "article_id": "VILO-REC-042",
+      "slug": "why-do-i-feel-tired-after-a-rest-day",
+      "url": "/blog/why-do-i-feel-tired-after-a-rest-day/",
+      "anchor": "why you can feel tired after a rest day",
+      "placement": "body and keep-reading",
+      "relation": "sibling (rest days)",
+      "target_status_on_2026_12_17": "SCHEDULED 2027-01-18"
+    },
+    {
+      "article_id": "VILO-REC-029",
+      "slug": "why-am-i-still-sore-days-after-a-workout",
+      "url": "/blog/why-am-i-still-sore-days-after-a-workout/",
+      "anchor": "why you can still be sore three days after a workout",
+      "placement": "body and keep-reading",
+      "relation": "sibling (soreness)",
+      "target_status_on_2026_12_17": "SCHEDULED 2026-12-30"
+    }
+  ],
+  "internal_links_note": "All four targets are scheduled before this article's date (2027-03-18) in registry.json on 2026-12-17.",
+  "knowledge_graph": {
+    "parent": "VILO-REC-072",
+    "role": "Method article of the recovery pillar: what easy movement after or between hard sessions does and does not do",
+    "siblings": [
+      "VILO-REC-061",
+      "VILO-REC-042",
+      "VILO-REC-029"
+    ],
+    "later_related": [
+      "VILO-REC-096"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Is active recovery better than a rest day?",
+      "answer": "There is no good evidence that it is. In a trial of 11 well-trained athletes, 60 minutes of moderate cycling the day after hard intervals did not improve strength, jump height or soreness compared with rest. Choose by how you feel and by what your week needs. A full day off is a legitimate choice."
+    },
+    {
+      "question": "Does active recovery reduce muscle soreness?",
+      "answer": "It can ease soreness for a short time. In one study, light movement cut soreness by about 40% immediately afterwards but did not speed recovery over the following days. A review of cool-down studies concluded that active cool-downs generally do not reduce delayed-onset soreness."
+    },
+    {
+      "question": "What counts as active recovery?",
+      "answer": "Easy, low-impact movement: walking, relaxed cycling, swimming. Researchers typically define it as aerobic exercise at 30 to 60% of maximal oxygen uptake for at least 15 minutes. If the session leaves you tired, it was training, not recovery."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessment by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure matched to source text; four of the seven scientific sources are abstract-only; the two reviews disagree on soreness and the article reports both."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "One narrative review, one meta-analysis, one systematic review, three small trials and one small within-subject experiment. Only one trial tests the easy day directly, in 11 men."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Defines the term and gives the verdict in the first three sentences."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Separates the cool-down from the easy day and relief from repair; no original data."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Direct answer block, descriptive headings, labelled bullets, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; one confidence interval and one standardized mean difference."
+      }
+    },
+    "total": 87,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "Self-assessed after an evidence QA pass on 2026-12-17. Every cited source was opened (PMC full-text XML for S1, S2, S3; PubMed abstracts for S4, S5, S6, S7; forum thread JSON for S8; page HTML for S9) and each figure was matched to the source's own text by text search, not a tool summary. Corrections in QA: Dupuy Table 1 was first misread from flattened text and re-read cell by cell (active recovery -0.94, CI -1.61 to -0.28, 8 groups, 90 participants); 'most participants were young, trained men' was replaced with a statement limited to the trials cited, because S1 says most cool-down studies used untrained or recreationally trained people; Van Hooren volume, issue and pages checked against the PMC record. Open for a human: full texts of S4, S5, S6, S7.",
+    "safety_check": "pass",
+    "safety_check_note": "Self-assessed. No diagnosis from wearable data; pain lasting over a week, sharp constant pain, swelling, dark urine and warning symptoms during exercise are sent to a clinician; no medication or supplement advice; no Vilo product claims; no named competitor devices; the forum posts are labelled as anecdote.",
+    "word_count": 992,
+    "word_count_note": "Body from the short answer to the end of the limits section, whitespace split of article.md with Markdown markers included. Dek, FAQ and references excluded. Close to the 1,000-word ceiling for Action Lab.",
+    "known_gaps": [
+      "Only one trial of an easy session the day after hard training was found (S5, 11 men, abstract only).",
+      "S4, S5, S6 and S7 were read as abstracts; no open full text was found for them.",
+      "The Physical Activity Guidelines for Americans PDF was downloaded but could not be converted to text in this environment, so it is not cited.",
+      "Nothing specific to women, older adults or beginners; S1 itself asks for research in other populations.",
+      "Reddit blocked the fetch tool (one attempt). Community context is one TrainerRoad thread, the same one sibling VILO-REC-072 uses.",
+      "Competing articles were seen only as search-result summaries. No search volume or difficulty data was available; none is stated.",
+      "No source on heart rate variability after active recovery was reviewed, so the article makes no HRV claim."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "content_hash": "4b436e5c7bc7ac0af419f9a874413fcb918e40e5dab76aa3621eaa229b7a392a",
+  "versions": [],
+  "cover_image": "/images/blog/does-active-recovery-work.jpg",
+  "scheduled_for": "2027-03-18"
+}

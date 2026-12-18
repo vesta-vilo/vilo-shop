@@ -1,0 +1,576 @@
+{
+  "article_id": "VILO-REC-089",
+  "title": "Why Is My Recovery Score High When I Feel Exhausted?",
+  "slug": "why-is-my-recovery-score-high-when-i-feel-exhausted",
+  "meta_title": "Why Is My Recovery Score High When I Feel Exhausted?",
+  "meta_description": "A recovery score reads overnight heart signals and sleep, not how tired you feel. Why the two can disagree, what the research shows, and when to see a clinician.",
+  "category": "recovery",
+  "pillar": "recovery",
+  "cluster": "Recovery Scores",
+  "format": "real-world-signal",
+  "primary_query": "Why Is My Recovery Score High When I Feel Exhausted?",
+  "secondary_queries": [
+    "high readiness score but feel tired",
+    "recovery score green but exhausted",
+    "can a recovery score be wrong",
+    "high HRV but feel tired",
+    "should I train if my recovery is high but I feel tired",
+    "does a high recovery score mean I am not sick"
+  ],
+  "research_brief": "src/blog/_drafts/why-is-my-recovery-score-high-when-i-feel-exhausted/brief.md",
+  "body_markdown": "src/blog/_drafts/why-is-my-recovery-score-high-when-i-feel-exhausted/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11",
+    "S12"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "title": "Readiness, recovery, and strain: an evaluation of composite health scores in consumer wearables",
+      "authors": "Doherty C, Baldwin M, Lambe R, Burke D, Altini M",
+      "year": 2025,
+      "journal": "Translational Exercise Biomedicine",
+      "citation": "2025;2(2):128-144",
+      "doi": "10.1515/teb-2025-0001",
+      "url": "https://doi.org/10.1515/teb-2025-0001",
+      "read_at": "Crossref API record (abstract)",
+      "evidence_type": "systematic review of manufacturer documentation and literature",
+      "sample_size": "14 composite health scores, 10 manufacturers",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "title": "Disconnection Between Self-Reported Wellbeing and Heart Rate Variability from Wearables",
+      "authors": "Ungaro CT, Wolfe AS, Isaacs ZJ, De Chavez PJD, Freese EC",
+      "year": 2026,
+      "journal": "Sensors",
+      "citation": "2026;26(4):1325",
+      "doi": "10.3390/s26041325",
+      "url": "https://doi.org/10.3390/s26041325",
+      "read_at": "NCBI E-utilities efetch, PMC12944331 (raw full-text XML)",
+      "evidence_type": "observational (3-month free-living study)",
+      "sample_size": "39 adults",
+      "access": "full text (raw XML, including Tables 2 and 3)"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "title": "Does Wearable-Measured Heart Rate Variability During Sleep Predict Perceived Morning Mental and Physical Fitness?",
+      "authors": "de Vries H, Oldenhuis H, van der Schans C, Sanderman R, Kamphuis W",
+      "year": 2023,
+      "journal": "Applied Psychophysiology and Biofeedback",
+      "citation": "2023;48(2):247-257",
+      "doi": "10.1007/s10484-022-09578-8",
+      "url": "https://doi.org/10.1007/s10484-022-09578-8",
+      "read_at": "NCBI E-utilities efetch, PMC10195711 (raw full-text XML)",
+      "evidence_type": "observational (repeated measures, linear mixed models)",
+      "sample_size": "63 military personnel, 571 observations",
+      "access": "full text (raw XML; abstract, methods and results passages read)"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "title": "Associations Between Daily Heart Rate Variability and Self-Reported Wellness: A 14-Day Observational Study in Healthy Adults",
+      "authors": "Hannon J, O'Hagan A, Lambe R, O'Grady B, Doherty C",
+      "year": 2025,
+      "journal": "Sensors",
+      "citation": "2025;25(14):4415",
+      "doi": "10.3390/s25144415",
+      "url": "https://doi.org/10.3390/s25144415",
+      "read_at": "NCBI E-utilities efetch, PMC12300306 (raw full-text XML)",
+      "evidence_type": "observational (14-day repeated measures)",
+      "sample_size": "41 adults, 424 daily observations",
+      "access": "full text (raw XML; abstract, results and discussion passages read)"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "title": "Monitoring the athlete training response: subjective self-reported measures trump commonly used objective measures: a systematic review",
+      "authors": "Saw AE, Main LC, Gastin PB",
+      "year": 2016,
+      "journal": "British Journal of Sports Medicine",
+      "citation": "2016;50(5):281-291",
+      "doi": "10.1136/bjsports-2015-094758",
+      "url": "https://doi.org/10.1136/bjsports-2015-094758",
+      "read_at": "NCBI E-utilities efetch, PMC4789708 (raw full-text XML)",
+      "evidence_type": "systematic review",
+      "sample_size": "56 studies",
+      "access": "full text (raw XML; abstract and discussion passages read)"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "title": "The Effects of Mental Fatigue on Physical Performance: A Systematic Review",
+      "authors": "Van Cutsem J, Marcora S, De Pauw K, Bailey S, Meeusen R, Roelands B",
+      "year": 2017,
+      "journal": "Sports Medicine",
+      "citation": "2017;47(8):1569-1588",
+      "doi": "10.1007/s40279-016-0672-0",
+      "url": "https://doi.org/10.1007/s40279-016-0672-0",
+      "read_at": "Europe PMC record, PMID 28044281 (abstract)",
+      "evidence_type": "systematic review",
+      "sample_size": "11 studies",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "title": "A performance validation of six commercial wrist-worn wearable sleep-tracking devices for sleep stage scoring compared to polysomnography",
+      "authors": "Schyvens AM, Peters B, Van Oost NC, et al.",
+      "year": 2025,
+      "journal": "Sleep Advances",
+      "citation": "2025;6(2):zpaf021",
+      "doi": "10.1093/sleepadvances/zpaf021",
+      "url": "https://doi.org/10.1093/sleepadvances/zpaf021",
+      "read_at": "Europe PMC record, PMC12038347 (abstract)",
+      "evidence_type": "experimental (device validation against polysomnography)",
+      "sample_size": "62 adults, one laboratory night",
+      "access": "abstract only for this article (open full text exists at PMC; sibling VILO-SLP-009 read it)"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "title": "Sleep inertia: current insights",
+      "authors": "Hilditch CJ, McHill AW",
+      "year": 2019,
+      "journal": "Nature and Science of Sleep",
+      "citation": "2019;11:155-165",
+      "doi": "10.2147/NSS.S188911",
+      "url": "https://doi.org/10.2147/NSS.S188911",
+      "read_at": "NCBI E-utilities efetch, PMC6710480 (raw full-text XML)",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "full text (raw XML; time-course and sleep-loss sections read)"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "title": "Readiness Contributors",
+      "authors": "Oura",
+      "year": 2026,
+      "journal": "Oura Help (manufacturer documentation)",
+      "citation": "accessed 2026-12-17",
+      "doi": null,
+      "url": "https://support.ouraring.com/hc/en-us/articles/360057791533",
+      "read_at": "same URL (raw HTML)",
+      "evidence_type": "manufacturer documentation, not scientific evidence",
+      "sample_size": null,
+      "access": "full page"
+    },
+    {
+      "source_id": "S10",
+      "ref_number": 10,
+      "title": "97 % recovery and 92 % sleep ... after a terrible night?",
+      "authors": "WHOOP Community user",
+      "year": 2025,
+      "journal": "WHOOP Community forum thread",
+      "citation": "posted 2025-07-04",
+      "doi": null,
+      "url": "https://www.community.whoop.com/t/97-recovery-and-92-sleep-after-a-terrible-night/4336",
+      "read_at": "same URL (.json of the thread)",
+      "evidence_type": "community anecdote, not evidence",
+      "sample_size": "1 user",
+      "access": "full thread (2 posts)"
+    },
+    {
+      "source_id": "S11",
+      "ref_number": 11,
+      "title": "Evidence of parasympathetic hyperactivity in functionally overreached athletes",
+      "authors": "Le Meur Y, Pichon A, Schaal K, Schmitt L, Louis J, Gueneron J, Vidal PP, Hausswirth C",
+      "year": 2013,
+      "journal": "Medicine & Science in Sports & Exercise",
+      "citation": "2013;45(11):2061-2071",
+      "doi": "10.1249/MSS.0b013e3182980125",
+      "url": "https://doi.org/10.1249/MSS.0b013e3182980125",
+      "read_at": "Europe PMC record, PMID 24136138 (abstract)",
+      "evidence_type": "randomized controlled experiment",
+      "sample_size": "21 trained male triathletes (13 overload, 8 control)",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S12",
+      "ref_number": 12,
+      "title": "Fatigue",
+      "authors": "MedlinePlus Medical Encyclopedia, US National Library of Medicine",
+      "year": 2025,
+      "journal": "MedlinePlus (official health information)",
+      "citation": "reviewed 2025-05-19",
+      "doi": null,
+      "url": "https://medlineplus.gov/ency/article/003088.htm",
+      "read_at": "same URL (raw HTML)",
+      "evidence_type": "official health guidance",
+      "sample_size": null,
+      "access": "full page"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-REC-089",
+      "claim": "A recovery score is built mostly from overnight heart rate variability, resting heart rate and sleep [1], typically judged against your own recent baseline.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1515/teb-2025-0001",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY. Crossref abstract: 'heart rate variability (86 %), resting heart rate (79 %), physical activity (71 %), and sleep duration (71 %)'. The citation is placed before the baseline clause because the abstract does not mention baselines; that clause is general background, supported for one brand by S9 and consistent with siblings VILO-REC-003 and VILO-REC-021. The catalogue also includes strain and stress scores."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-REC-089",
+      "claim": "In studies that asked people how they felt each day, overnight heart data explained little of the answer [2][3].",
+      "source_id": "S2,S3",
+      "url": "https://doi.org/10.3390/s26041325",
+      "evidence_type": "observational",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Summary of C4 and C5. S2: no lower HRV on 'not energized' days. S3: fixed effects explained 3.1% of variance in perceived physical fitness, HRV not a predictor of mental fitness. Two small studies; 'little' is the writer's wording."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-REC-089",
+      "claim": "A 2025 review of 14 composite scores from 10 wearable manufacturers found HRV in 86% of them and resting heart rate in 79% [1].",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1515/teb-2025-0001",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY. Checked against Crossref abstract text: '14 CHS across 10 major wearable manufacturers'; 86 % and 79 %. Same figures as siblings VILO-REC-003 and VILO-REC-021."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-REC-089",
+      "claim": "In a three-month study of 39 adults wearing a wrist tracker, overnight HRV was not lower on days people said they did not feel energized. It was slightly higher (66.9 vs. 64.1 ms) [2].",
+      "source_id": "S2",
+      "url": "https://doi.org/10.3390/s26041325",
+      "evidence_type": "observational",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, raw XML. Results: 'Energized HRV 64.1 ± 0.4 vs. Not Energized 66.9 ± 0.8 ms, p < 0.01'; Table 2 gives the same means (marked p < 0.05). 39 participants, three months, wrist-worn tracker, nightly average RMSSD. Limitations checked in the paper: binary True/False questions; 'The sample size was small, lacked diversity, and skewed towards younger adults'; no multivariable modelling, each entry tested independently; 'All authors are employed by PepsiCo R&D'; funded by the Gatorade Sports Science Institute, a division of PepsiCo. Single small study: the article says it is not a rule about the reader's own numbers. The paper names the device brand; the article does not."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-REC-089",
+      "claim": "Among 63 military personnel who wore a wrist wearable for up to 46 days, sleep HRV, sleep time and resting heart rate together explained about 3% of the variation in how physically fit people felt the next morning. HRV did not predict how mentally fit they felt [3].",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1007/s10484-022-09578-8",
+      "evidence_type": "observational",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, raw XML. Abstract: 'up to 46 days', '571 complete observations in 63 participants', 'Resting HRV during sleep was a small predictor of perceived physical fitness (marginal R2 = .031), but not of mental fitness'. Results: 'The explained variance of the fixed effects in the full model that included HRV ... increased with 1.2% to a total of 3.1%' (fixed effects = HRV, total sleep time, resting heart rate). Military sample; single-item morning questionnaire."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-REC-089",
+      "claim": "Over 14 days in 41 adults, higher morning HRV, measured with a chest strap, went with lower self-rated fatigue. The authors call the effects modest and the differences between individuals substantial [4].",
+      "source_id": "S4",
+      "url": "https://doi.org/10.3390/s25144415",
+      "evidence_type": "observational",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, raw XML. Abstract: 14-day period, 41 participants, daily five-minute recordings with a chest sensor under standardised morning conditions; 'lower fatigue (β = 0.281, 95% HDI: 0.020 to 0.562)'; 'the effect sizes were modest and individual variability remained substantial'. Coefficient omitted from the article (ordinal model, not meaningful to readers). Mostly young adults; morning chest-strap HRV, not an overnight wearable. Funding includes Google Ireland; shares authors with S1."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-REC-089",
+      "claim": "In athletes, a systematic review of 56 studies concluded that subjective and objective measures of well-being \"generally did not correlate\" [5].",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1136/bjsports-2015-094758",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, raw XML. Abstract: 'Fifty-six original studies'; 'Subjective and objective measures of athlete well-being generally did not correlate.' Quotation checked verbatim. Objective measures in the review are broader than HRV (blood markers, heart rate, performance)."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-REC-089",
+      "claim": "A systematic review of 11 studies found that it made endurance exercise feel harder and reduced endurance performance, while heart rate, blood lactate and oxygen uptake were unaffected [6].",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1007/s40279-016-0672-0",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY (Europe PMC). Abstract: 'A total of 11 articles were included'; 'decline in endurance performance ... associated with a higher than normal perceived exertion'; 'Physiological variables traditionally associated with endurance performance (heart rate, blood lactate, oxygen uptake, cardiac output, maximal aerobic capacity) were unaffected by mental fatigue.' Measured during exercise; the article states the support is indirect. The definition of mental fatigue paraphrases the abstract ('prolonged periods of demanding cognitive activity')."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-REC-089",
+      "claim": "In a sleep laboratory study of 62 adults, six wrist-worn devices detected more than 90% of sleep periods but only 29% to 52% of wake periods, compared with polysomnography, the clinical sleep test [7].",
+      "source_id": "S7",
+      "url": "https://doi.org/10.1093/sleepadvances/zpaf021",
+      "evidence_type": "experimental (device validation)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY for this draft (Europe PMC). Abstract: 'Sixty-two adults ... single night in the sleep laboratory'; 'All devices detected >90% of sleep epochs (ie, sensitivity), but showed lower specificity (29.39%-52.15%)'. 'Periods' stands for 30-second epochs. Each participant wore two to four of the six devices. Watches and bands, not rings. Consistent with sibling VILO-SLP-009, which read the full text. The next sentence in the article is labelled as inference."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-REC-089",
+      "claim": "Sleep inertia, the grogginess after waking, is worse after prior sleep loss [8].",
+      "source_id": "S8",
+      "url": "https://doi.org/10.2147/NSS.S188911",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, raw XML: 'Sleep inertia is worse under conditions of prior sleep loss.' Step 2 ('within about an hour'): 'return to these levels within 30 mins of awakening ... full recovery does not appear to be complete until at least an hour after awakening'. Same wording as siblings VILO-SLP-009 and VILO-REC-042."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-REC-089",
+      "claim": "Oura, for example, says its app can take up to two weeks to learn them, and that \"long-term\" means your past two months of data [9].",
+      "source_id": "S9",
+      "url": "https://support.ouraring.com/hc/en-us/articles/360057791533",
+      "evidence_type": "manufacturer documentation",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page read in raw HTML on 2026-12-17: 'It can take up to two weeks for the Oura App to learn your average values for each contributor'; 'Keep in mind that \"long-term\" refers to personal data collected over the past two months.' Manufacturer's own description; the page changes often. The following paragraph on a drifting baseline is labelled in the text as inference with no study behind it."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-REC-089",
+      "claim": "On WHOOP's community forum, one new user described a 94% recovery after a first night in which they woke five times and felt exhausted [10].",
+      "source_id": "S10",
+      "url": "https://www.community.whoop.com/t/97-recovery-and-92-sleep-after-a-terrible-night/4336",
+      "evidence_type": "community anecdote",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Thread read as JSON. Post of 2025-07-04: first night with the band, 'woke up 5 times', 'Now I feel exhausted', '94 % recovered and had a 92 % sleep' (the thread title says 97 %; the article uses the figure in the post body). Anecdote only; labelled as one person's report. A reply claiming two weeks of calibration is another user's statement and is not cited."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-REC-089",
+      "claim": "In a controlled study, 13 trained male triathletes did three weeks of overload training. Their running performance fell by about 9%, and their weekly-average HRV went up, not down [11].",
+      "source_id": "S11",
+      "url": "https://doi.org/10.1249/MSS.0b013e3182980125",
+      "evidence_type": "randomized controlled experiment",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY (Europe PMC). Abstract: 21 trained male triathletes randomly assigned, intensified training n = 13; 3-wk overload; 'decrease in maximal incremental running test performance ... (-9.0% ± 2.1% of baseline value)'; weekly mean Ln RMSSD showed a 96% chance of a positive effect (supine); 'During the taper, theses responses were reversed.' Same description as sibling VILO-HRV-078. Morning HRV recordings, not a consumer wearable score."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-REC-089",
+      "claim": "the 14-day study found no association between HRV and muscle soreness [4].",
+      "source_id": "S4",
+      "url": "https://doi.org/10.3390/s25144415",
+      "evidence_type": "observational",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, raw XML: 'No association was found between RMSSD and perceived muscle soreness'; discussion: 'RMSSD was not credibly associated with body soreness (β = 0.172, 95% HDI: −0.051 to 0.396)'."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-REC-089",
+      "claim": "MedlinePlus, the US National Library of Medicine's health reference, lists anemia, depression, sleep disorders, thyroid problems and some medicines among them [12].",
+      "source_id": "S12",
+      "url": "https://medlineplus.gov/ency/article/003088.htm",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page read in raw HTML (review date 5/19/2025). Causes list includes 'Anemia', 'Depression or grief', 'Medicines, such as sedatives or antidepressants', 'Sleep disorders such as insomnia, obstructive sleep apnea, or narcolepsy', 'Thyroid gland that is underactive or overactive'."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-REC-089",
+      "claim": "few manufacturers have published evidence validating the composite score itself [1].",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1515/teb-2025-0001",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY. Abstract: 'few provided empirical validation or peer-reviewed evidence supporting the accuracy or clinical relevance of their scores'."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-REC-089",
+      "claim": "MedlinePlus advises having fatigue evaluated when enough sleep, good nutrition and a low-stress environment do not relieve it, and contacting a provider for unexplained fatigue with fever or unintentional weight loss, or if you feel sad or depressed [12].",
+      "source_id": "S12",
+      "url": "https://medlineplus.gov/ency/article/003088.htm",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'When fatigue is not relieved by enough sleep, good nutrition, or a low-stress environment, it should be evaluated by your health care provider'; 'Contact your provider for an appointment if you have any of the following: Unexplained weakness or fatigue, especially if you also have a fever, unintentional weight loss, or regular sweats ... Feel sad or depressed'. The page also lists 'right away' signs (confusion or dizziness, blurred vision, little or no urine, recent swelling and weight gain, thoughts of self-harm) that the article does not reproduce; an editor may want to add them."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-REC-089",
+      "claim": "A review of 56 athlete studies found that self-reported measures reflected training load more sensitively and consistently than objective ones [5]",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1136/bjsports-2015-094758",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 'Subjective measures reflected acute and chronic training loads with superior sensitivity and consistency than objective measures.' The step from this to 'how you feel deserves weight' on a single day is the writer's; the FAQ says no study settles it."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-REC-089",
+      "claim": "In one study, overnight HRV was only slightly lower on average on days people reported feeling sick [2].",
+      "source_id": "S2",
+      "url": "https://doi.org/10.3390/s26041325",
+      "evidence_type": "observational",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, raw XML: 'Feeling sick HRV 59.3 ± 1.1 vs. Not Feeling Sick 61.9 ± 0.3 ms, p < 0.05'. Figures left out of the FAQ; 'slightly' is the writer's reading of a 2.6 ms difference. Used only to support that a score cannot rule out illness."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-REC-021",
+    "VILO-REC-003",
+    "VILO-SLP-009",
+    "VILO-HRV-078"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-REC-021",
+      "slug": "what-is-a-readiness-score",
+      "url": "/blog/what-is-a-readiness-score/",
+      "anchor": "what a readiness score is",
+      "placement": "body and keep-reading",
+      "relation": "parent (recovery, Recovery Scores hub)",
+      "target_status": "SCHEDULED 2026-12-18"
+    },
+    {
+      "article_id": "VILO-SLP-009",
+      "slug": "why-am-i-tired-after-9-hours-of-sleep",
+      "url": "/blog/why-am-i-tired-after-9-hours-of-sleep/",
+      "anchor": "why you can feel tired after nine hours of sleep",
+      "placement": "body and keep-reading",
+      "relation": "related (sleep), unrefreshing sleep",
+      "target_status": "PUBLISHED 2026-11-10"
+    },
+    {
+      "article_id": "VILO-HRV-078",
+      "slug": "is-high-hrv-always-good",
+      "url": "/blog/is-high-hrv-always-good/",
+      "anchor": "is a higher HRV always better",
+      "placement": "body and keep-reading",
+      "relation": "related (hrv), high HRV during overload",
+      "target_status": "SCHEDULED 2027-03-13"
+    },
+    {
+      "article_id": "VILO-REC-003",
+      "slug": "why-is-my-recovery-score-low-after-good-sleep",
+      "url": "/blog/why-is-my-recovery-score-low-after-good-sleep/",
+      "anchor": "why a recovery score can be low after good sleep",
+      "placement": "body and keep-reading",
+      "relation": "sibling (recovery), the opposite mismatch",
+      "target_status": "PUBLISHED 2026-10-22"
+    }
+  ],
+  "internal_links_note": "All four targets are PUBLISHED or scheduled before 2027-03-30 in registry.json as read on 2026-12-17.",
+  "knowledge_graph": {
+    "parent": "VILO-REC-021",
+    "role": "Long-tail mismatch question in the Recovery Scores cluster; mirror of VILO-REC-003",
+    "siblings": [
+      "VILO-REC-003",
+      "VILO-REC-048",
+      "VILO-REC-042"
+    ],
+    "related": [
+      "VILO-SLP-009",
+      "VILO-HRV-078",
+      "VILO-REC-053",
+      "VILO-REC-020"
+    ],
+    "later_related": [
+      "VILO-REC-100"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Can a recovery score be wrong?",
+      "answer": "It can be right about your heart signals and still not match how you feel. The score is built mainly from heart rate variability, resting heart rate and sleep. In one three-month study, overnight HRV was not lower on days people said they did not feel energized. Sensor error is a separate issue: wrist devices often miss time spent awake at night."
+    },
+    {
+      "question": "Should I train hard when my score is high but I feel exhausted?",
+      "answer": "No study settles this for a single day. A review of 56 athlete studies found that self-reported measures reflected training load more sensitively and consistently than objective ones, so how you feel deserves weight. An easier session is a reasonable choice. With symptoms of illness, rest, and see a clinician if they persist."
+    },
+    {
+      "question": "Does a high recovery score mean I am not getting sick?",
+      "answer": "No. In one study, overnight HRV was only slightly lower on average on days people reported feeling sick. A score cannot diagnose an illness or rule one out."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessment by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 21,
+        "max": 25,
+        "note": "Every figure checked against source text; four sources abstract-only; inferences labelled in the text."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "No study tests the exact question (high composite score with reported exhaustion). Support comes from small observational studies of HRV against self-report, two reviews, and indirect evidence. The article says so."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers the mismatch in the first paragraph and lists the likely explanations."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Sets three HRV-versus-feeling studies side by side and adds the baseline and training-block explanations; no original data."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Short answer block, descriptive headings, numbered steps, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; the evidence list is dense with study details."
+      }
+    },
+    "total": 86,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "Self-assessed after an evidence QA pass on 2026-12-17. Every cited source was opened. S2, S3, S4, S5 and S8 were checked in raw PMC full-text XML; S9, S10 and S12 in raw page text; S1, S6, S7 and S11 against their abstract text. Corrections made in QA: the [1] citation in the short answer was moved so it no longer covers the baseline clause; 'each morning' changed to 'each day' (S2 does not say when entries were made); the FAQ sentence on S2 was reworded from 'did not track' to match the result; the forum figure uses the post body (94%), not the thread title (97%).",
+    "safety_check": "pass",
+    "safety_check_note": "Self-assessed. No diagnosis from wearable data; the article states a high score cannot rule out illness; persistent fatigue is directed to a clinician using MedlinePlus wording; single-study results are framed as not applying to the reader's own numbers; no medication or supplement advice; no Vilo product claims; statements about named brands are limited to what the cited manufacturer page and forum post say.",
+    "word_count": 947,
+    "word_count_note": "Body from the short answer to the end of 'What to observe', counted by whitespace split of article.md (Markdown markers included). Scenario line, dek, FAQ and references excluded.",
+    "known_gaps": [
+      "No study was found that examines days with a high composite recovery score and reported exhaustion directly; the evidence is HRV against self-report.",
+      "Doherty 2025 (S1), Van Cutsem 2017 (S6), Schyvens 2025 (S7) and Le Meur 2013 (S11) were read as abstracts only.",
+      "The baseline-drift explanation is the writer's inference from one manufacturer's description of a rolling baseline; no study tests it.",
+      "Ibrahim et al. 2024 (qualitative interviews with users of readiness scores, cited inside S2) was seen as an abstract and not used.",
+      "reddit.com returned HTTP 403; community context is one WHOOP Community thread.",
+      "Oura's help page changes often; the two-week and two-month statements need a re-check at publication.",
+      "No search volume or difficulty data was available; none is stated."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "content_hash": "76456e098e7af63acd304244311005a0d35d61d67d7ede549cf6496097b49692",
+  "versions": [],
+  "cover_image": "/images/blog/why-is-my-recovery-score-high-when-i-feel-exhausted.jpg",
+  "scheduled_for": "2027-03-30"
+}

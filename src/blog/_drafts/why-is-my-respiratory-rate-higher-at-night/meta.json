@@ -1,0 +1,455 @@
+{
+  "article_id": "VILO-REC-087",
+  "title": "Why Is My Respiratory Rate Higher Than Usual at Night?",
+  "slug": "why-is-my-respiratory-rate-higher-at-night",
+  "meta_title": "Why Is My Respiratory Rate Higher Than Usual at Night?",
+  "meta_description": "Nightly breathing rate is steady, so a rise usually has a cause: illness, alcohol, the cycle, altitude or sensor error. What studies show and when to get care.",
+  "category": "recovery",
+  "pillar": "recovery",
+  "cluster": "Illness Signals",
+  "format": "real-world-signal",
+  "primary_query": "Why is my respiratory rate higher than usual at night?",
+  "secondary_queries": [
+    "respiratory rate higher than normal during sleep",
+    "breathing rate elevated overnight on wearable",
+    "what is a normal respiratory rate while sleeping",
+    "does respiratory rate go up when you are getting sick",
+    "does alcohol raise sleeping respiratory rate",
+    "how accurate is wearable respiratory rate"
+  ],
+  "research_brief": "src/blog/_drafts/why-is-my-respiratory-rate-higher-at-night/brief.md",
+  "body_markdown": "src/blog/_drafts/why-is-my-respiratory-rate-higher-at-night/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "authors": "Miller DJ, Capodilupo JV, Lastella M, Sargent C, Roach GD, Lee VH, Capodilupo ER",
+      "title": "Analyzing changes in respiratory rate to predict the risk of COVID-19 infection",
+      "journal": "PLoS ONE",
+      "year": 2020,
+      "url": "https://doi.org/10.1371/journal.pone.0243693",
+      "evidence_type": "observational (wearable data); model development and validation",
+      "sample_size": "25,000 users x 30 nights for the stability analysis; 271 people with COVID-19 symptoms for the model",
+      "access": "full text (PMC7728254 XML via NCBI E-utilities)"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "authors": "MedlinePlus, National Library of Medicine",
+      "title": "Rapid shallow breathing",
+      "journal": "medlineplus.gov medical encyclopedia (review date April 1, 2025)",
+      "year": 2025,
+      "url": "https://medlineplus.gov/ency/article/007198.htm",
+      "evidence_type": "official health information",
+      "sample_size": null,
+      "access": "raw HTML downloaded 2026-12-17 and the quoted passages found by text search"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "authors": "Natarajan A, Su HW, Heneghan C, Blunt L, O'Connor C, Niehaus L",
+      "title": "Measurement of respiratory rate using wearable devices and applications to COVID-19 detection",
+      "journal": "NPJ Digital Medicine",
+      "year": 2021,
+      "url": "https://doi.org/10.1038/s41746-021-00493-6",
+      "evidence_type": "observational (wearable data) with a sleep-lab validation",
+      "sample_size": "10,000 users for the population data; 28 participants (52 measurements) for validation; 3,236 users in the COVID-19 dataset",
+      "access": "full text (PMC8443549 XML)"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "authors": "Jensen MM, Kellett JG, Hallas P, Brabrand M",
+      "title": "Fever increases heart rate and respiratory rate; a prospective observational study of acutely admitted medical patients",
+      "journal": "Acute Medicine",
+      "year": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31536050/",
+      "evidence_type": "observational cohort (hospital vital signs)",
+      "sample_size": "4,493 patients",
+      "access": "abstract only (PubMed). The earlier conference abstract of the same data (Scand J Trauma Resusc Emerg Med 2015;23 Suppl 1:A12, PMC4511462) was also read in full and gives the same 1.4 figure"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "authors": "Goodale BM, Shilaih M, Falco L, Dammeier F, Hamvas G, Leeners B",
+      "title": "Wearable Sensors Reveal Menses-Driven Changes in Physiology and Enable Prediction of the Fertile Window: Observational Study",
+      "journal": "Journal of Medical Internet Research",
+      "year": 2019,
+      "url": "https://doi.org/10.2196/13404",
+      "evidence_type": "prospective observational cohort (wrist sensor)",
+      "sample_size": "193 women, 708 cycles analyzed (237 recruited)",
+      "access": "full text (PMC6495289 XML)"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "authors": "Centers for Disease Control and Prevention",
+      "title": "High-Altitude Travel and Altitude Illness (CDC Yellow Book)",
+      "journal": "cdc.gov (page dated April 23, 2025)",
+      "year": 2025,
+      "url": "https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html",
+      "evidence_type": "official guidance for clinicians",
+      "sample_size": null,
+      "access": "page opened with WebFetch on 2026-12-17; sentences returned as verbatim quotes by the fetch tool. Not checked in the page source (cdc.gov refuses direct downloads)"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "authors": "Jung H, Kim D, Choi J, Joo EY",
+      "title": "Validating a Consumer Smartwatch for Nocturnal Respiratory Rate Measurements in Sleep Monitoring",
+      "journal": "Sensors (Basel)",
+      "year": 2023,
+      "url": "https://doi.org/10.3390/s23187976",
+      "evidence_type": "device validation against polysomnography",
+      "sample_size": "195 sleep clinic patients",
+      "access": "full text (PMC10536355 XML)"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "authors": "Garmin Forums (two users)",
+      "title": "Sudden change in respiration rate....January 18 Me or the watch????",
+      "journal": "forums.garmin.com thread, April 5, 2025",
+      "year": 2025,
+      "url": "https://forums.garmin.com/sports-fitness/running-multisport/f/forerunner-255-series/408495/sudden-change-in-respiration-rate-january-18-me-or-the-watch",
+      "evidence_type": "community anecdote (not evidence)",
+      "sample_size": null,
+      "access": "raw page fetched 2026-12-17; quotation checked in the page text"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "authors": "MedlinePlus, National Library of Medicine",
+      "title": "Breathing difficulty",
+      "journal": "medlineplus.gov medical encyclopedia (review date April 1, 2025)",
+      "year": 2025,
+      "url": "https://medlineplus.gov/ency/article/003075.htm",
+      "evidence_type": "official health information",
+      "sample_size": null,
+      "access": "raw HTML downloaded 2026-12-17 and the passages found by text search"
+    },
+    {
+      "source_id": "S10",
+      "ref_number": 10,
+      "authors": "National Heart, Lung, and Blood Institute",
+      "title": "Sleep Apnea: Symptoms",
+      "journal": "nhlbi.nih.gov (last updated January 9, 2025)",
+      "year": 2025,
+      "url": "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms",
+      "evidence_type": "official guidance",
+      "sample_size": null,
+      "access": "page opened with WebFetch on 2026-12-17; list returned as verbatim quotes by the fetch tool, not checked in the page source. Same wording as cited in VILO-HRV-051"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-REC-087",
+      "claim": "In 25,000 wristband users, it varied by about half a breath per minute from night to night. / researchers took 30 consecutive nights from each of 25,000 randomly chosen users. The average person's nightly rate had a standard deviation, a measure of spread, of 0.51 breaths per minute. Four of the seven authors were employed or funded by the device maker.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1371/journal.pone.0243693",
+      "evidence_type": "observational (wearable data); model development and validation",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'A total of 25,000 WHOOP members were randomly selected (n = 750,000 nights); the only inclusion criteria was having respiratory rate recorded on all 30 consecutive nights'; Table 1 respiratory rate intraindividual SD 0.51 ± 0.20 rpm, coefficient of variation 3.28%. Competing interests: two authors are shareholders and employees, one is an employee, one holds a position sponsored by the maker (4 of 7). 'Varied by about half a breath' is my plain rendering of a mean within-person SD of 0.51. Users who recorded 30 straight nights may be steadier than average. Health status of the 25,000 was not checked."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-REC-087",
+      "claim": "If you are breathing fast and have chest pain, a fever or labored breathing, get emergency care. / MedlinePlus says to call 911 or go to the emergency room if you are breathing rapidly and have chest pain, a fever, labored breathing, bluish or grayish skin or lips, or symptoms that are getting worse.",
+      "source_id": "S2",
+      "url": "https://medlineplus.gov/ency/article/007198.htm",
+      "evidence_type": "official health information",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw page text: 'Call 911 or the local emergency number, or go to the emergency room if you are breathing rapidly and you have: Bluish or grayish color to the skin, nails, gums, lips, or the area around the eyes (cyanosis); Chest pain; Chest wall is pulling in with each breath; Fever; Labored or difficult breathing; Never had rapid breathing before; Symptoms that are getting more severe'. The article lists five of the seven items. The page is about breathing a person can notice, not a wearable reading; the article words it that way."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-REC-087",
+      "claim": "MedlinePlus, the US National Library of Medicine's health site, gives 12 to 20 breaths per minute as normal for an adult at rest. / The 12 to 20 range describes breaths counted at rest, not a sleep estimate from a sensor.",
+      "source_id": "S2",
+      "url": "https://medlineplus.gov/ency/article/007198.htm",
+      "evidence_type": "official health information",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw page text: 'A normal breathing rate for an adult at rest is 12 to 20 breaths per minute.' The page does not say how the rate is measured; 'breaths counted' and the contrast with a sensor estimate are my wording."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-REC-087",
+      "claim": "Across 10,000 users of another wrist tracker, aged 20 to 69, 90% of nightly values fell between 11.8 and 19.2 breaths per minute, with a mean of 15.4.",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1038/s41746-021-00493-6",
+      "evidence_type": "observational (wearable data) with a sleep-lab validation",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: '90% of values fall in the range 11.8−19.2 min−1 ... The mean of the distribution is 15.4 min−1 and the standard deviation is 2.35'; '10,000 participants, ranging in age from 20 to 69 years'. Values are from deep sleep, or light sleep when deep sleep data were missing. Users were assumed healthy without evidence, and people with sleep apnea were not excluded (authors' stated limitations). All authors affiliated with the device maker."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-REC-087",
+      "claim": "Breathing tends to be faster at higher body temperatures. In 4,493 patients admitted to a Danish hospital, respiratory rate was 1.4 breaths per minute higher for each 1 °C of body temperature, a link the authors called modest.",
+      "source_id": "S4",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31536050/",
+      "evidence_type": "observational cohort (hospital vital signs)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY. Abstract: 'Vital parameters from 4,493 patients'; 'ΔRR/°C was ... 1.4 ±0.1 (1.2 to 1.62) breaths per minute'; adjusted 1.2; 2.3 in patients above 38 °C; 'We only found a modest association between fever and changes in heart rate and respiratory rate.' 'Danish hospital' comes from the author affiliations and from the 2015 conference abstract, which names the admission unit in Esbjerg. The abstract calls the study prospective but says data were 'retrospectively extracted'. Cross-sectional association across patients at admission, not a within-person change; the article words it as 'tends to be faster at higher body temperatures'. Hospital patients, not healthy sleepers (stated in the text)."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-REC-087",
+      "claim": "Among tracker users with COVID-19 and symptoms, 36.4% had at least one night 3 or more breaths per minute above their usual rate, in the week from the day before symptoms began. Most did not. All of that study's authors worked for the device maker.",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1038/s41746-021-00493-6",
+      "evidence_type": "observational (wearable data) with a sleep-lab validation",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'In a 7 day window from D−1 to D+5 (where D0 is the date when symptoms first present ...), we find that 36.4% (23.7%) of symptomatic (asymptomatic) individuals had at least one measurement of respiratory rate 3 min−1 higher than the regular rate'; 'All authors are affiliated with Fitbit and acknowledge funding from Fitbit.' COVID-19 status and symptom dates were self-reported in a survey. FAQ 2 renders 36.4% as 'about a third'."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-REC-087",
+      "claim": "In 193 women who wore a wrist sensor at night, drinking alcohol or eating a large meal in the three hours before sleep was associated with a higher nightly breathing rate. This is an observational result, and drinks and meals were self-reported.",
+      "source_id": "S5",
+      "url": "https://doi.org/10.2196/13404",
+      "evidence_type": "prospective observational cohort (wrist sensor)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'Eating a large meal (t=5.39; P<.001) or consuming alcohol (1 to 4 units, t=8.86; P<.001; ≥5 units, t=12.56; P<.001) in the 3 hours preceding sleep was associated with a significant increase in nightly respiratory rate, over and above the effects of the menstrual phase.' Final sample 193 participants. The size of the increase in breaths per minute is in a table I did not extract, so no figure is given. Women aged 18 to 40 trying to conceive; five authors current or former employees of the sensor maker, one on its advisory board."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-REC-087",
+      "claim": "The same study followed 708 menstrual cycles. Breathing rate was lowest in the fertile window, at 16.40 breaths per minute, and highest in the late luteal phase (the days before the next period), at 17.04. That is a gap of about 0.6, by our arithmetic. The study analyzed each night's 90th-percentile reading, not the nightly average. The women were aged 18 to 40 and trying to conceive, and several authors worked for the sensor's maker.",
+      "source_id": "S5",
+      "url": "https://doi.org/10.2196/13404",
+      "evidence_type": "prospective observational cohort (wrist sensor)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'Examining data from the 90th percentile of nightly observations, respiratory rate was ... follicular phase (mean 16.57), fertile window (mean 16.40), early luteal phase (mean 16.68) ... menses (mean 16.86) ... late luteal phase ... (mean 17.04)'. 17.04 − 16.40 = 0.64 (my arithmetic, labelled). 708 of 1,194 recorded cycles met inclusion criteria. Consistent with VILO-HRV-051, which cites the same study for heart rate."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-REC-087",
+      "claim": "The CDC's travel health guide says ventilation increases on ascent to high altitude. Above about 2,700 m (9,000 ft), periodic breathing during sleep, in which breathing waxes and wanes in cycles, becomes nearly universal.",
+      "source_id": "S6",
+      "url": "https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html",
+      "evidence_type": "official guidance for clinicians",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "WebFetch quotes: 'Because of the key role of increased ventilation on ascent to high altitudes'; 'The acute phase is associated with a steady increase in ventilation'; 'Above approximately 2,700 m (9,000 ft), some degree of periodic breathing becomes nearly universal and can interrupt sleep.' Checked through the fetch tool's quotes only. The description of periodic breathing ('waxes and wanes in cycles') is my own gloss, not the page's. Increased ventilation is not the same as a higher breaths-per-minute count; the article labels the link to a wearable reading as something that 'fits' the guidance, and says the page does not discuss wearables."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-REC-087",
+      "claim": "Trackers do not count breaths. One maker's method reads the small speeding and slowing of the pulse that breathing causes, called respiratory sinus arrhythmia, and computes a rate from deep or light sleep.",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1038/s41746-021-00493-6",
+      "evidence_type": "observational (wearable data) with a sleep-lab validation",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'Respiration modulates the heart rate creating excess power in the heart rate variability at a frequency equal to the respiratory rate, a phenomenon known as respiratory sinus arrhythmia'; 'we ignore REM sleep, and estimate the respiratory rate primarily during deep sleep ... and during light sleep' otherwise. 'Trackers do not count breaths' is a generalisation from this one method; S7's watch uses an accelerometer as well as an optical sensor."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-REC-087",
+      "claim": "In 195 sleep clinic patients, a smartwatch's overnight average had a root mean squared error of 1.13 breaths per minute against the sleep lab's airflow sensor. The error was 0.46 in people without severe sleep apnea and 1.74 in those with it. Two authors worked for the watch's maker.",
+      "source_id": "S7",
+      "url": "https://doi.org/10.3390/s23187976",
+      "evidence_type": "device validation against polysomnography",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'The RMSE calculated across all subjects was 1.13 bpm with a bias of 0.39 bpm. However, accuracy improved to an RMSE of 0.46 bpm ... for the subgroup of participants with an AHI < 30'; 'In the severe OSA group, the RMSE increased to 1.74 bpm'; reference was a nasal thermocouple during polysomnography. Conflict statement: H.J. and J.C. are affiliated with the manufacturer, which funded the study. The preceding sentence ('Errors can be as large as the change you are looking at') is my reading. One night in a sleep lab; clinic patients, not the general public."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-REC-087",
+      "claim": "On a device forum, one user wrote that their sleeping rate had been level at 12 for months, then turned higher and erratic. They wondered \"whether something changed in my health, or whether my watch changed\".",
+      "source_id": "S8",
+      "url": "https://forums.garmin.com/sports-fitness/running-multisport/f/forerunner-255-series/408495/sudden-change-in-respiration-rate-january-18-me-or-the-watch",
+      "evidence_type": "community anecdote (not evidence)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Anecdote only, labelled as such. Raw page: 'My respiration rate during sleep had been very level, 12 brpm, for months. Suddenly, starting January 18, the rate became higher, and fluctuating, daily. ... I wonder whether something changed in my health, or whether my watch changed'. Posted 2025-04-05. A reply reports a similar change and suspects an update; neither is verified."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-REC-087",
+      "claim": "It advises seeing a provider for breathing difficulty with wheezing, or shortness of breath at rest or that wakes you at night.",
+      "source_id": "S9",
+      "url": "https://medlineplus.gov/ency/article/003075.htm",
+      "evidence_type": "official health information",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw page text: 'See your provider if any of the following occur with breathing difficulties: ... Shortness of breath after only slight activity or while at rest. Shortness of breath that wakes you up at night or requires you to sleep propped up to breathe. ... Wheezing.' The article gives three of the nine items. The same page says to go to the emergency room or call 911 if breathing difficulty comes on suddenly or seriously interferes with breathing and talking, or if someone stops breathing; the article relies on S2 for the emergency list and does not repeat these two."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-REC-087",
+      "claim": "Breathing that starts and stops, frequent loud snoring and gasping for air during sleep are symptoms of sleep apnea to raise with a healthcare provider.",
+      "source_id": "S10",
+      "url": "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "WebFetch quotes: 'Breathing that starts and stops', 'Frequent loud snoring (more common in men)', 'Gasping for air'; 'Talk to your healthcare provider about your symptoms.' Checked through the fetch tool's quotes only. Same wording as VILO-HRV-051."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-REC-068",
+    "VILO-HRV-051",
+    "VILO-HRV-013",
+    "VILO-WEA-067"
+  ],
+  "parent_article_id": null,
+  "sibling_article_ids": [
+    "VILO-REC-068",
+    "VILO-HRV-051",
+    "VILO-REC-003",
+    "VILO-REC-020"
+  ],
+  "internal_links": [
+    {
+      "slug": "why-does-recovery-drop-before-getting-sick",
+      "url": "/blog/why-does-recovery-drop-before-getting-sick/",
+      "anchor": "why recovery can drop before you feel sick",
+      "placement": "body and Keep reading",
+      "target_status": "SCHEDULED 2027-02-26 (earlier than this article)"
+    },
+    {
+      "slug": "how-alcohol-affects-hrv-and-sleep",
+      "url": "/blog/how-alcohol-affects-hrv-and-sleep/",
+      "anchor": "how alcohol affects HRV and sleep",
+      "placement": "body and Keep reading",
+      "target_status": "PUBLISHED 2026-11-23"
+    },
+    {
+      "slug": "why-do-two-wearables-show-different-data",
+      "url": "/blog/why-do-two-wearables-show-different-data/",
+      "anchor": "why two wearables show different numbers",
+      "placement": "body and Keep reading",
+      "target_status": "SCHEDULED 2027-02-25 (earlier than this article)"
+    },
+    {
+      "slug": "why-is-my-sleeping-heart-rate-high",
+      "url": "/blog/why-is-my-sleeping-heart-rate-high/",
+      "anchor": "why sleeping heart rate runs higher than usual",
+      "placement": "body and Keep reading",
+      "target_status": "SCHEDULED 2027-02-01 (earlier than this article)"
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is a normal respiratory rate during sleep?",
+      "answer": "We found no official range for sleep. MedlinePlus gives 12 to 20 breaths per minute as normal for an adult at rest. In one study of 10,000 wrist tracker users, 90% of nightly values fell between 11.8 and 19.2 breaths per minute. Your own usual value is the more useful comparison."
+    },
+    {
+      "question": "Can a higher respiratory rate mean I am getting sick?",
+      "answer": "It can, but it is not a test. Among tracker users with symptomatic COVID-19, about a third had a night 3 or more breaths per minute above their usual around the start of symptoms, so most did not. Alcohol, altitude and sensor error can raise the number too. A wearable cannot detect or rule out an infection."
+    },
+    {
+      "question": "How big a rise in nightly breathing rate matters?",
+      "answer": "None of the sources we read gives a cut-off for wearable readings. In one large dataset, the typical night-to-night spread was about half a breath per minute. Symptoms matter more than the size of the rise. Fast breathing with chest pain, fever or labored breathing needs emergency care."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "self_assessed": true,
+    "note": "Writer's self-assessment, not a review. A human must verify the ledger.",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure re-checked against the sources' own text (full-text XML for 4 papers, abstract for 1, raw HTML for 2 MedlinePlus pages and the forum thread). Our arithmetic and our readings are labelled in the text. The fever figure rests on a cross-sectional hospital abstract and is worded as an association."
+      },
+      "evidence_quality": {
+        "score": 14,
+        "max": 20,
+        "note": "No systematic review or trial addresses night-to-night changes in wearable respiratory rate. Evidence is observational wearable datasets, three of four written by device-maker staff, plus one hospital cohort read as an abstract and official guidance. Alcohol, meal and altitude causes rest on one association and one guidance page. No sourced evidence was found for stress or exercise, so they are not listed."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers why the number is up and whether to worry, inside the opening box."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Gives the measured night-to-night spread, sets device error next to the size of a typical change, and states how often the illness signal is absent. Overlaps VILO-REC-068 and VILO-HRV-051 on illness by design and links to both."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Short answer box, descriptive headings, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Short sections; terms defined on first use. 'Root mean squared error' is used without a full definition."
+      }
+    },
+    "total": 86,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "evidence_check_notes": "All 10 sources opened on 2026-12-17. Four papers read as full-text XML from PMC and figures matched by text search; Jensen 2019 read as abstract only and marked so in the text (its 2015 conference abstract, same data, was read in full). Both MedlinePlus pages and the forum thread were downloaded as raw HTML and the passages found in the text. The CDC Yellow Book and NHLBI pages were opened with WebFetch and its verbatim quotes used, not checked in page source. reddit.com was not used; a public device forum supplied the anecdote. Vendor blog posts found in search were read for the question only and are not cited.",
+    "safety_check_notes": "States in the short answer, the limits list and two FAQ answers that the number cannot detect or rule out an illness, and that a normal reading does not mean the lungs or heart are fine. Emergency and see-a-provider guidance for breathing symptoms is quoted from MedlinePlus and sleep apnea symptoms from NHLBI, with the instruction to act on symptoms whatever the reading says. The COVID-19 figure is presented with its miss rate. The sleep apnea validation result is used only as a measurement-error figure, not as a way to spot apnea. No medication or supplement advice. No Vilo product claims. No device brand is named in the body; brands appear only in reference titles.",
+    "body_word_count": 986,
+    "reviewer_priorities": [
+      "C5: the fever figure (1.4 breaths per minute per 1 °C) comes from a hospital study read as an abstract only, and compares patients with each other at admission; it is not a measure of how one person's sleeping rate changes with a fever.",
+      "C9: the altitude paragraph infers a higher wearable reading from CDC statements about increased ventilation and periodic breathing; the CDC wording came from the fetch tool's quotes, not the page source."
+    ]
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-03-27",
+  "content_hash": "ddc29da21733a4cc7bb568465226c7606caf603be327bba326a561dc645ad303",
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-17",
+      "reason": "Initial draft",
+      "sources_added": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+      ],
+      "sources_removed": [],
+      "reviewer": null,
+      "approval_status": "DRAFT_READY"
+    }
+  ],
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "cover_image": "/images/blog/why-is-my-respiratory-rate-higher-at-night.jpg"
+}

@@ -1,0 +1,521 @@
+{
+  "article_id": "VILO-HRV-083",
+  "title": "Why Does My Heart Rate Jump After Coffee?",
+  "slug": "why-does-my-heart-rate-rise-after-coffee",
+  "meta_title": "Why Does My Heart Rate Jump After Coffee?",
+  "meta_description": "In controlled studies caffeine tends to raise blood pressure more than heart rate. What can push your pulse up after coffee, and when to get help.",
+  "category": "hrv",
+  "pillar": "hrv",
+  "cluster": "Lifestyle and HRV",
+  "format": "real-world-signal",
+  "primary_query": "Why does my heart rate jump after coffee?",
+  "secondary_queries": [
+    "does caffeine raise heart rate",
+    "heart rate goes up after drinking coffee",
+    "why does coffee make my heart pound",
+    "how long does caffeine affect heart rate",
+    "heart palpitations after coffee",
+    "wearable shows high heart rate after coffee"
+  ],
+  "research_brief": "src/blog/_drafts/why-does-my-heart-rate-rise-after-coffee/brief.md",
+  "body_markdown": "src/blog/_drafts/why-does-my-heart-rate-rise-after-coffee/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "authors": "Grant SS, Kim K, Friedman BH",
+      "title": "How Long Is Long Enough? Controlling for Acute Caffeine Intake in Cardiovascular Research",
+      "journal": "Brain Sciences",
+      "year": 2023,
+      "url": "https://doi.org/10.3390/brainsci13020224",
+      "evidence_type": "within-subject laboratory experiment with narrative literature overview",
+      "sample_size": "39 healthy regular caffeine consumers aged 18-24 (36 in heart rate analyses)",
+      "access": "full text (PMC9954082 XML via NCBI E-utilities)"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "authors": "Miles-Chan JL, Charrière N, Grasser EK, Montani JP, Dulloo AG",
+      "title": "The blood pressure-elevating effect of Red Bull energy drink is mimicked by caffeine but through different hemodynamic pathways",
+      "journal": "Physiological Reports",
+      "year": 2015,
+      "url": "https://doi.org/10.14814/phy2.12290",
+      "evidence_type": "randomized placebo-controlled crossover trial",
+      "sample_size": "8 young healthy men",
+      "access": "full text (PMC4393199 XML via NCBI E-utilities)"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "authors": "Robertson D, Frölich JC, Carr RK, Watson JT, Hollifield JW, Shand DG, Oates JA",
+      "title": "Effects of caffeine on plasma renin activity, catecholamines and blood pressure",
+      "journal": "New England Journal of Medicine",
+      "year": 1978,
+      "url": "https://doi.org/10.1056/NEJM197801262980403",
+      "evidence_type": "double-blind randomized crossover experiment",
+      "sample_size": "9 healthy young non-coffee drinkers",
+      "access": "abstract only (PubMed 339084)"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "authors": "Passmore AP, Kondowe GB, Johnston GD",
+      "title": "Renal and cardiovascular effects of caffeine: a dose-response study",
+      "journal": "Clinical Science",
+      "year": 1987,
+      "url": "https://doi.org/10.1042/cs0720749",
+      "evidence_type": "dose-response experiment",
+      "sample_size": "8 healthy male volunteers",
+      "access": "abstract only (PubMed 3297472)"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "authors": "U.S. Food and Drug Administration",
+      "title": "Spilling the Beans: How Much Caffeine Is Too Much?",
+      "journal": "fda.gov",
+      "year": 2024,
+      "url": "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much",
+      "evidence_type": "guideline (official consumer guidance)",
+      "sample_size": null,
+      "access": "full page (raw HTML), accessed 2026-12-17"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "authors": "Robertson D, Wade D, Workman R, Woosley RL, Oates JA",
+      "title": "Tolerance to the humoral and hemodynamic effects of caffeine in man",
+      "journal": "Journal of Clinical Investigation",
+      "year": 1981,
+      "url": "https://doi.org/10.1172/jci110124",
+      "evidence_type": "double-blind experiment",
+      "sample_size": "not stated in abstract",
+      "access": "abstract only (PubMed 7009653)"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "authors": "Marcus GM, Rosenthal DG, Nah G, Vittinghoff E, Fang C, Ogomori K, Joyce S, Yilmaz D, Yang V, Kessedjian T, Wilson E, Yang M, Chang K, Wall G, Olgin JE",
+      "title": "Acute Effects of Coffee Consumption on Health among Ambulatory Adults",
+      "journal": "New England Journal of Medicine",
+      "year": 2023,
+      "url": "https://doi.org/10.1056/NEJMoa2204737",
+      "evidence_type": "randomized case-crossover trial (unblinded)",
+      "sample_size": "100 adults; step data from 86",
+      "access": "full text (author manuscript, PMC10167887 XML via NCBI E-utilities)"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "authors": "MedlinePlus Medical Encyclopedia, US National Library of Medicine",
+      "title": "Heart palpitations",
+      "journal": "medlineplus.gov",
+      "year": 2026,
+      "url": "https://medlineplus.gov/ency/article/003081.htm",
+      "evidence_type": "guideline (official patient guidance)",
+      "sample_size": null,
+      "access": "full page (raw HTML), accessed 2026-12-17"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "authors": "Schlichtiger J, Brunner S, Strüven A, Hoppe JM, Stremmel C",
+      "title": "Effects of Caffeine Intake on Self-Administered Sleeping Quality and Wearable Monitoring of Sleep in a Cohort of Young Healthy Adults",
+      "journal": "Nutrients",
+      "year": 2025,
+      "url": "https://doi.org/10.3390/nu17091503",
+      "evidence_type": "observational before-and-after cohort, no control group",
+      "sample_size": "40 enrolled; 37 completed the coffee arm",
+      "access": "full text (PMC12073117 XML via NCBI E-utilities)"
+    },
+    {
+      "source_id": "S10",
+      "ref_number": 10,
+      "authors": "American Heart Association",
+      "title": "Tachycardia: Fast Heart Rate",
+      "journal": "heart.org",
+      "year": 2024,
+      "url": "https://www.heart.org/en/health-topics/arrhythmia/about-arrhythmia/tachycardia--fast-heart-rate",
+      "evidence_type": "guideline (official guidance)",
+      "sample_size": null,
+      "access": "full page (raw HTML), accessed 2026-12-17"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-HRV-083",
+      "claim": "In controlled studies, a moderate dose commonly raises blood pressure for a while, and resting heart rate usually stays the same or dips slightly.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3390/brainsci13020224",
+      "evidence_type": "within-subject laboratory experiment with narrative literature overview",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, introduction: 'Acute cardiovascular effects of caffeine commonly include significant transient post-consumption elevations in resting systolic and diastolic blood pressure'; 'Studies typically report either small decreases ... or no change in resting heart rate (HR) with acute consumption of moderate doses of caffeine'. This is a narrative overview inside an experimental paper, not a systematic review."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-HRV-083",
+      "claim": "Caffeine blocks receptors for adenosine, a signalling molecule, and its effects mostly resemble activation of the body's \"speed up\" nerves. / The explanation it gives is the baroreflex.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3390/brainsci13020224",
+      "evidence_type": "within-subject laboratory experiment with narrative literature overview",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'antagonism of A1 and A2 subtypes of the adenosine receptor, which causes primarily sympathomimetic effects'; 'In response to caffeine-induced pressor increases, baroreflex responses mediate HR activity in a compensatory fashion'. The plain-language definition of the baroreflex is ours."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-HRV-083",
+      "claim": "Thirty-nine young adults who consumed caffeine regularly had 8 ounces of hot coffee containing 230 mg of caffeine on one day and decaf on another, without being told which. Thirty minutes later, heart rate was lower on the caffeinated day: it averaged 70 and 73 bpm across two test blocks, against 74 and 76 on the decaf day (heart rate data from 36 people).",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3390/brainsci13020224",
+      "evidence_type": "within-subject laboratory experiment with narrative literature overview",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: n = 39, age 18-24; 'eight ounces of either hot caffeinated coffee (230 mg caffeine) or ... decaffeinated coffee (5 mg caffeine)'; 'subjects were blind to the condition'; 'significant Condition × Phase interaction with greatest reduction in HR at phase 2 in the Caffeine condition'. Table 3 (Phase 2): HR 70.19 and 73.22 caffeinated day, 73.78 and 75.50 decaffeinated day, N = 36; rounded by us. Table 3 is stratified by task (memory, cold pressor); 'test blocks' is our wording."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-HRV-083",
+      "claim": "A second trial gave eight young men 120 mg of caffeine in water. Over the next two hours their blood pressure rose by 3 to 4 mmHg compared with placebo. Their heart rate did not rise compared with placebo.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.14814/phy2.12290",
+      "evidence_type": "randomized placebo-controlled crossover trial",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'RB, sugar-free RB, and water + caffeine increased BP equally (3-4 mmHg) in comparison to water + placebo'; 'RB was the only treatment to increase HR, SV, CO, DP, IC'; monitoring 'for 2 h following ingestion'; n = 8."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-HRV-083",
+      "claim": "In a study of eight healthy men given 45, 90, 180 and 360 mg, the abstract reports a late increase in heart rate with the 360 mg dose.",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1042/cs0720749",
+      "evidence_type": "dose-response experiment",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: 'A 360 mg dose of caffeine produced a late increase in heart rate.' No figures; results at lower doses not stated explicitly."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-HRV-083",
+      "claim": "The FDA lists 113 to 247 mg for 12 fluid ounces of regular brewed coffee, and names increased heart rate and heart palpitations among the signs of too much caffeine.",
+      "source_id": "S5",
+      "url": "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much",
+      "evidence_type": "guideline (official consumer guidance)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw page text: 'coffee, regular brewed non-specialty 113 to 247 milligrams' (12-fluid-ounce table); 'Too much caffeine can cause a variety of symptoms: increased heart rate heart palpitations high blood pressure ...'."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-HRV-083",
+      "claim": "Nine young adults who did not drink coffee, and had gone three weeks without coffee, tea or cola, took 250 mg. One hour later blood pressure was up by 14/10 mmHg, the adrenal hormone epinephrine roughly tripled, and heart rate fell slightly and then rose.",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1056/NEJM197801262980403",
+      "evidence_type": "double-blind randomized crossover experiment",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: 'nine healthy, young, non-coffee drinkers'; 'no coffee, tea or cola in the previous three weeks'; 'plasma epinephrine by 207 per cent'; 'Mean blood pressure rose 14/10 mm Hg one hour after caffeine ingestion. There was a slight fall and then a rise in heart rate.' 'Roughly tripled' is our wording for +207%. Subjects were supine and fasted."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-HRV-083",
+      "claim": "The same group later reported that these responses largely disappeared within one to four days of regular intake.",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1172/jci110124",
+      "evidence_type": "double-blind experiment",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: 'Near complete tolerance, in terms of both humoral and hemodynamic variables, developed over the first 1-4 d of caffeine.' Sample size not in abstract."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-HRV-083",
+      "claim": "Tolerance is not guaranteed: the 2023 paper says research shows it is incomplete.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3390/brainsci13020224",
+      "evidence_type": "within-subject laboratory experiment with narrative literature overview",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'extensive research demonstrates insufficient tolerance to caffeine's cardiovascular effects'. The underlying studies concern blood pressure more than heart rate."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-HRV-083",
+      "claim": "In the eight-man trial, a sugared energy drink with a comparable amount of caffeine raised heart rate. The sugar-free version and plain caffeine did not. The authors speculate that sugar and caffeine act together.",
+      "source_id": "S2",
+      "url": "https://doi.org/10.14814/phy2.12290",
+      "evidence_type": "randomized placebo-controlled crossover trial",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'RB was the only treatment to increase HR'; discussion: 'tempting to speculate that the differential hemodynamic effects of RB are predominately due to a synergistic response to sugar in combination with caffeine or any other RB components'. Extension to sweetened coffee drinks is labelled as our inference in the article."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-HRV-083",
+      "claim": "In the 39-person study, average heart rate was lower after caffeine, but it climbed more in response to the test tasks.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3390/brainsci13020224",
+      "evidence_type": "within-subject laboratory experiment with narrative literature overview",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'Significant main effects occurred for HR reactivity, both for Condition and for Phase ... Greatest HR reactivity occurred in the caffeine condition, specifically at Phase 2'; discussion: 'at caffeinated Phase 2, results showed significantly decreased mean HR, but increased HR reactivity'."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-HRV-083",
+      "claim": "In a 14-day randomized trial, 100 adults were told by daily text message either to drink coffee or to avoid caffeine. They took about 1,000 more steps on coffee days (10,646 versus 9,665). The trial did not report heart rate.",
+      "source_id": "S7",
+      "url": "https://doi.org/10.1056/NEJMoa2204737",
+      "evidence_type": "randomized case-crossover trial (unblinded)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: '10,646 steps ... as compared with 9665 steps ... (mean difference, 1058; 95% CI, 441 to 1675)'; step data from 86 participants. No heart rate outcome in the paper. The step-to-heart-rate link is labelled as our inference."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-HRV-083",
+      "claim": "Palpitations are feelings that the heart is pounding, racing or skipping beats. MedlinePlus lists caffeine among their causes and says most are not serious.",
+      "source_id": "S8",
+      "url": "https://medlineplus.gov/ency/article/003081.htm",
+      "evidence_type": "guideline (official patient guidance)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw page text: 'Palpitations are feelings or sensations that your heart is pounding or racing'; 'Feel like your heart skipped or stopped beats'; causes include 'Caffeine intake'; 'Palpitations are not serious most of the time.'"
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-HRV-083",
+      "claim": "Continuous heart monitors recorded more premature ventricular contractions on coffee days than on caffeine-free days: 154 versus 102 per day. Early beats from the upper chambers did not differ significantly. The trial was not blinded, and the authors call these secondary findings hypothesis-generating.",
+      "source_id": "S7",
+      "url": "https://doi.org/10.1056/NEJMoa2204737",
+      "evidence_type": "randomized case-crossover trial (unblinded)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: PVCs 154 vs 102 (rate ratio 1.51; 95% CI 1.18 to 1.94); PACs 58 vs 53 (rate ratio 1.09; 0.98 to 1.20; P = 0.10); 'The trial was not blinded'; 'Findings from secondary analyses that should be interpreted as hypothesis-generating'. As-treated analysis suggested the PVC relationship in people drinking more than one coffee per day."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-HRV-083",
+      "claim": "Thirty-seven healthy adults who chose the coffee arm of a before-and-after study drank coffee containing 240 mg of caffeine three hours before bed for three nights. Average heart rate in their smartwatch sleep data was 62.2 bpm, against 62.1 in the three reference nights. The study had no control group.",
+      "source_id": "S9",
+      "url": "https://doi.org/10.3390/nu17091503",
+      "evidence_type": "observational before-and-after cohort, no control group",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: self-assignment to arms; '93% (n = 37) completed Intervention 1' (coffee); days 1-3 reference, days 4-6 intervention; Table 2A 'Average heart rate [bpm] 62.2 ± 8.5 | 62.1 ± 10.2 | 0.650'; 'lack of a control group'. The paper does not define the averaging window for heart rate."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-HRV-083",
+      "claim": "Caffeine's average half-life, the time to clear half a dose, is about six hours, and it varies between people.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3390/brainsci13020224",
+      "evidence_type": "within-subject laboratory experiment with narrative literature overview",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'average elimination half-life of six hours'. FDA page (S5): 'wide variation in ... how fast they eliminate it from the body'."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-HRV-083",
+      "claim": "MedlinePlus advises calling 911 for palpitations with chest pain, shortness of breath, loss of consciousness, unusual sweating, dizziness or lightheadedness. It advises contacting a provider right away about new or different palpitations, or a pulse above 100 bpm without exercise, anxiety or fever.",
+      "source_id": "S8",
+      "url": "https://medlineplus.gov/ency/article/003081.htm",
+      "evidence_type": "guideline (official patient guidance)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw page text, 'When to Contact a Medical Professional' section; each item found. The page lists further criteria (frequent extra beats, heart disease or risk factors) not repeated in the article."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-HRV-083",
+      "claim": "The American Heart Association defines tachycardia as a resting heart rate over 100 bpm.",
+      "source_id": "S10",
+      "url": "https://www.heart.org/en/health-topics/arrhythmia/about-arrhythmia/tachycardia--fast-heart-rate",
+      "evidence_type": "guideline (official guidance)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw page text: 'Tachycardia is when the heart beats too fast when at rest — at a rate of more than 100 beats per minute.'"
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-HRV-083",
+      "claim": "The FDA says some conditions and medications make people more sensitive to caffeine, and recommends asking a health care provider if that concerns you or if you are pregnant or breastfeeding.",
+      "source_id": "S5",
+      "url": "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much",
+      "evidence_type": "guideline (official consumer guidance)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw page text: 'Certain conditions tend to make people more sensitive to caffeine's effects, as can some medications. If you are concerned about a condition or medication, or if you're pregnant, trying to become pregnant, or breastfeeding, we recommend talking to your health care provider'."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-HRV-083",
+      "claim": "In one study of 39 regular coffee drinkers, heart rate six hours after a 230 mg coffee was not significantly different from before the coffee.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3390/brainsci13020224",
+      "evidence_type": "within-subject laboratory experiment with narrative literature overview",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'no significant difference between Phases 1 and 3 (p = 0.88)' for mean HR; absorption 'within approximately 30-45 min'."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-STR-005",
+    "VILO-STR-050",
+    "VILO-WEA-028",
+    "VILO-CIR-007"
+  ],
+  "parent_article_id": null,
+  "sibling_article_ids": [
+    "VILO-HRV-044",
+    "VILO-HRV-051",
+    "VILO-HRV-013",
+    "VILO-HRV-038"
+  ],
+  "internal_links": [
+    {
+      "slug": "why-does-my-wearable-show-stress-after-eating",
+      "url": "/blog/why-does-my-wearable-show-stress-after-eating/",
+      "anchor": "digestion raises heart rate too",
+      "placement": "body and Keep reading",
+      "target_status": "PUBLISHED 2026-10-29"
+    },
+    {
+      "slug": "why-does-my-heart-rate-spike-during-meetings",
+      "url": "/blog/why-does-my-heart-rate-spike-during-meetings/",
+      "anchor": "the rise a meeting already causes",
+      "placement": "body and Keep reading",
+      "target_status": "SCHEDULED 2027-01-30 (earlier than this article)"
+    },
+    {
+      "slug": "how-wearables-measure-heart-rate",
+      "url": "/blog/how-wearables-measure-heart-rate/",
+      "anchor": "how wearables measure heart rate",
+      "placement": "body and Keep reading",
+      "target_status": "SCHEDULED 2026-12-28 (earlier than this article)"
+    },
+    {
+      "slug": "when-to-stop-drinking-coffee-before-bed",
+      "url": "/blog/when-to-stop-drinking-coffee-before-bed/",
+      "anchor": "when to stop drinking coffee before bed",
+      "placement": "body and Keep reading",
+      "target_status": "PUBLISHED 2026-11-04"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is it normal for heart rate to go up after coffee?",
+      "answer": "It happens, but it is not the typical lab result. Studies of moderate doses usually find no change or a small decrease in resting heart rate, alongside a temporary rise in blood pressure. Rises have been reported with a sugared caffeine drink, in people new to caffeine and after a large dose. Food, movement and stress around the coffee can add to it."
+    },
+    {
+      "question": "How long does coffee affect heart rate?",
+      "answer": "Caffeine is absorbed within about 30 to 45 minutes and has an average half-life of about six hours. In one study of 39 regular coffee drinkers, heart rate six hours after a 230 mg coffee was not significantly different from before the coffee. The FDA notes that people vary widely in how fast they clear caffeine."
+    },
+    {
+      "question": "Why does my heart pound after coffee when the number looks normal?",
+      "answer": "A pounding or skipping sensation is a palpitation, and the heart's rhythm may be normal while you have one. Caffeine raises blood pressure for a while, and one unblinded trial recorded more early beats from the lower chambers on coffee days. Neither has been shown to explain the feeling. If palpitations are new or changing, MedlinePlus advises contacting a provider."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "self_assessed": true,
+    "note": "Writer's self-assessment, not a review. A human must verify the ledger.",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure re-read in source text (full-text XML for 4 papers, PubMed abstracts for 3, raw HTML for 3 official pages). Inferences (sweetened coffee, steps and heart rate) are labelled in the text."
+      },
+      "evidence_quality": {
+        "score": 14,
+        "max": 20,
+        "note": "No meta-analysis of caffeine and resting heart rate was found. The central claim rests on a narrative overview plus one 39-person experiment and one 8-person trial. Three older studies (1978, 1981, 1987) were read as abstracts only. The 100-person trial did not report heart rate."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers the question in the first 100 words and covers palpitations and when to get help."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Sets the lab finding (blood pressure up, heart rate flat) against the usual assumption, and lists the documented situations and confounders that do raise heart rate."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Short answer box, descriptive headings, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Short labelled paragraphs; technical terms defined on first use."
+      }
+    },
+    "total": 86,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "evidence_check_notes": "All 10 sources opened on 2026-12-17. S3, S4 and S6 were read as PubMed abstracts only; the article says so for S3 and S6 and words S4 as what the abstract reports. reddit.com could not be fetched and two forum threads found in search now redirect to generic support pages, so no community post is cited.",
+    "safety_check_notes": "No diagnosis from wearable data; no caffeine dose advice beyond FDA figures; MedlinePlus, AHA and FDA guidance cited for when to seek care; extra-beat findings reported as an unblinded trial's secondary result without applying them to the reader; no Vilo product claims; the one named product (an energy drink) appears only in a reference title, and the smartwatch study is described without naming the device.",
+    "body_word_count": 1078,
+    "reviewer_priorities": [
+      "C1: the claim that moderate caffeine leaves resting heart rate flat or slightly lower rests on a narrative overview (S1) and small experiments; confirm it fairly reflects the wider literature.",
+      "C5 and C7/C8: the 1987, 1978 and 1981 studies were read as abstracts only; check full texts, especially whether heart rate rose only at 360 mg."
+    ]
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-03-21",
+  "content_hash": "a8f86ba750f23c8298ddf53f3026aac6b4c61ece56e6398c0205c3095bd4c397",
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-17",
+      "reason": "Initial draft",
+      "sources_added": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+      ],
+      "sources_removed": [],
+      "reviewer": null,
+      "approval_status": "DRAFT_READY"
+    }
+  ],
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "cover_image": "/images/blog/why-does-my-heart-rate-rise-after-coffee.jpg"
+}

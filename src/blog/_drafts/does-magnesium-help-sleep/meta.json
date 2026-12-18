@@ -1,0 +1,480 @@
+{
+  "article_id": "VILO-SLP-088",
+  "title": "Does Magnesium Help You Sleep?",
+  "slug": "does-magnesium-help-sleep",
+  "meta_title": "Does Magnesium Help You Sleep?",
+  "meta_description": "Trials of magnesium for sleep are few, small and mostly low quality. What they found, plus the NIH upper limit, side effects and drug interactions.",
+  "category": "sleep",
+  "pillar": "sleep",
+  "cluster": "Sleep Habits",
+  "format": "evidence-brief",
+  "primary_query": "Does Magnesium Help You Sleep?",
+  "secondary_queries": [
+    "does magnesium work for insomnia",
+    "which form of magnesium is best for sleep",
+    "is it safe to take magnesium every night",
+    "magnesium vs melatonin for sleep",
+    "can low magnesium cause poor sleep",
+    "magnesium upper limit supplements"
+  ],
+  "research_brief": "src/blog/_drafts/does-magnesium-help-sleep/brief.md",
+  "body_markdown": "src/blog/_drafts/does-magnesium-help-sleep/article.md",
+  "body_word_count": 1157,
+  "source_ids": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "sources": [
+    {
+      "id": "1",
+      "title": "In the news: magnesium supplements for sleep disorders",
+      "authors": "National Center for Complementary and Integrative Health",
+      "year": null,
+      "journal": "National Institutes of Health",
+      "citation": null,
+      "url": "https://www.nccih.nih.gov/health/in-the-news-magnesium-supplements-for-sleep-disorders",
+      "evidence_type": "guideline (official health information)",
+      "sample_size": null,
+      "access": "full page (downloaded, text read directly)"
+    },
+    {
+      "id": "2",
+      "title": "Oral magnesium supplementation for insomnia in older adults: a systematic review & meta-analysis",
+      "authors": "Mah J, Pitre T",
+      "year": 2021,
+      "journal": "BMC Complementary Medicine and Therapies",
+      "citation": "2021;21:125",
+      "url": "https://doi.org/10.1186/s12906-021-03297-z",
+      "evidence_type": "meta-analysis",
+      "sample_size": "3 trials, 151 participants; sleep-time outcomes from 2 trials, 55 participants",
+      "access": "full text (Europe PMC XML, read directly)",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8053283/"
+    },
+    {
+      "id": "3",
+      "title": "Magnesium: fact sheet for health professionals",
+      "authors": "National Institutes of Health, Office of Dietary Supplements",
+      "year": 2026,
+      "journal": "NIH Office of Dietary Supplements",
+      "citation": "Updated January 6, 2026",
+      "url": "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/",
+      "evidence_type": "guideline (official health information)",
+      "sample_size": null,
+      "access": "full page, expanded text read in a browser (the site returns 403 to fetch tools)"
+    },
+    {
+      "id": "4",
+      "title": "The role of magnesium in sleep health: a systematic review of available literature",
+      "authors": "Arab A, Rafie N, Amani R, Shirani F",
+      "year": 2023,
+      "journal": "Biological Trace Element Research",
+      "citation": "2023;201(1):121-128",
+      "url": "https://doi.org/10.1007/s12011-022-03162-1",
+      "evidence_type": "systematic review",
+      "sample_size": "9 studies, 7,582 participants",
+      "access": "abstract only (NCBI E-utilities, PMID 35184264)"
+    },
+    {
+      "id": "5",
+      "title": "Magnesium bisglycinate supplementation in healthy adults reporting poor sleep: a randomized, placebo-controlled trial",
+      "authors": "Schuster J, Cycelskij I, Lopresti A, Hahn A",
+      "year": 2025,
+      "journal": "Nature and Science of Sleep",
+      "citation": "2025;17:2027-2040",
+      "url": "https://doi.org/10.2147/NSS.S524348",
+      "evidence_type": "RCT",
+      "sample_size": "155 randomized (77 magnesium, 78 placebo)",
+      "access": "full text (NCBI E-utilities PMC XML, read directly)",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12412596/"
+    },
+    {
+      "id": "6",
+      "title": "Clinical practice guideline for the pharmacologic treatment of chronic insomnia in adults: an American Academy of Sleep Medicine clinical practice guideline",
+      "authors": "Sateia MJ, Buysse DJ, Krystal AD, Neubauer DN, Heald JL",
+      "year": 2017,
+      "journal": "Journal of Clinical Sleep Medicine",
+      "citation": "2017;13(2):307-349",
+      "url": "https://doi.org/10.5664/jcsm.6470",
+      "evidence_type": "guideline",
+      "sample_size": null,
+      "access": "abstract only (NCBI E-utilities, PMID 27998379)"
+    },
+    {
+      "id": "7",
+      "title": "Behavioral and psychological treatments for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline",
+      "authors": "Edinger JD, Arnedt JT, Bertisch SM, Carney CE, Harrington JJ, Lichstein KL, Sateia MJ, Troxel WM, Zhou ES, Kazmi U, Heald JL, Martin JL",
+      "year": 2021,
+      "journal": "Journal of Clinical Sleep Medicine",
+      "citation": "2021;17(2):255-262",
+      "url": "https://doi.org/10.5664/jcsm.8986",
+      "evidence_type": "guideline",
+      "sample_size": null,
+      "access": "abstract only (NCBI E-utilities, PMID 33164742)"
+    },
+    {
+      "id": "8",
+      "title": "Questions and answers on dietary supplements",
+      "authors": "US Food and Drug Administration",
+      "year": null,
+      "journal": "FDA",
+      "citation": null,
+      "url": "https://www.fda.gov/food/information-consumers-using-dietary-supplements/questions-and-answers-dietary-supplements",
+      "evidence_type": "guideline (official regulatory information)",
+      "sample_size": null,
+      "access": "full page (downloaded, text read directly)"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-SLP-088",
+      "claim": "NCCIH says there isn't enough rigorous evidence to determine whether magnesium supplements work for insomnia",
+      "source_id": "1",
+      "url": "https://www.nccih.nih.gov/health/in-the-news-magnesium-supplements-for-sleep-disorders",
+      "evidence_type": "guideline (official health information)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'there is very little research on magnesium supplements for insomnia and other sleep disorders, so there isn't enough rigorous scientific evidence to determine whether they are effective.' Checked against downloaded page."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-SLP-088",
+      "claim": "One pooled analysis in older adults with insomnia found they fell asleep about 17 minutes sooner than with placebo, based on two small trials that its authors rated low quality",
+      "source_id": "2",
+      "url": "https://doi.org/10.1186/s12906-021-03297-z",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: SOL 17.36 min less (95% CI -27.27 to -7.44, p = 0.0006); summary-of-findings row '55 (2)', certainty Low."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-SLP-088",
+      "claim": "The NIH upper limit for magnesium from supplements and medications is 350 mg a day for adults",
+      "source_id": "3",
+      "url": "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/",
+      "evidence_type": "guideline (official health information)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ODS Table 3: 350 mg for all adult groups including pregnant and lactating; 'The ULs only include magnesium from dietary supplements and medications'. Read in browser."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-SLP-088",
+      "claim": "A cofactor in more than 300 enzyme systems, with roles in muscle and nerve function, blood glucose control and blood pressure regulation",
+      "source_id": "3",
+      "url": "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/",
+      "evidence_type": "guideline (official health information)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ODS introduction, wording checked."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-SLP-088",
+      "claim": "48% of Americans of all ages got less magnesium from food and drink than their Estimated Average Requirement (2013 to 2016)",
+      "source_id": "3",
+      "url": "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/",
+      "evidence_type": "guideline (official health information)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ODS: NHANES 2013-2016, '48% of Americans of all ages ingest less magnesium from food and beverages than their respective EARs'. EAR definition from the same page."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-SLP-088",
+      "claim": "Symptomatic magnesium deficiency is uncommon in healthy people, and blood levels do not accurately reflect how much is stored in cells and bone",
+      "source_id": "3",
+      "url": "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/",
+      "evidence_type": "guideline (official health information)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ODS: 'uncommon in healthy people'; 'serum levels do not accurately reflect total body magnesium levels or concentrations in specific tissues'."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-SLP-088",
+      "claim": "Three randomized, placebo-controlled trials with 151 older adults; total sleep time 16.06 minutes longer, not statistically significant",
+      "source_id": "2",
+      "url": "https://doi.org/10.1186/s12906-021-03297-z",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 3 RCTs, 151 older adults; TST +16.06 min (95% CI -5.99 to 38.12; p = 0.15)."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-SLP-088",
+      "claim": "All three trials at moderate to high risk of bias; evidence low to very low quality; 'debateable'; 'substandard for physicians to make well-informed recommendations'",
+      "source_id": "2",
+      "url": "https://doi.org/10.1186/s12906-021-03297-z",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Both quotations copied from the full text (source spelling 'debateable'). The authors' dose suggestion in the same conclusion is deliberately not repeated."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-SLP-088",
+      "claim": "Nine studies with 7,582 adults; observational studies linked magnesium status with sleep quality; randomized trials 'reported contradictory findings'",
+      "source_id": "4",
+      "url": "https://doi.org/10.1007/s12011-022-03162-1",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; figures and quotation match the abstract."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-SLP-088",
+      "claim": "155 adults aged 18 to 65; four weeks; ISI fell 3.9 points with magnesium and 2.3 with placebo (p = 0.049); effect small; no other questionnaire significant; all outcomes self-reported; about 1.5 g glycine a day",
+      "source_id": "5",
+      "url": "https://doi.org/10.2147/NSS.S524348",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 155 randomized; -3.9 [95% CI -5.8 to -2.0] vs -2.3 [-4.1 to -0.4], p = 0.049, Cohen's d = 0.2; ISI 'seven items'; 'exclusive reliance on self-reported data'; glycine approx 1.54 g per 250 mg elemental magnesium. Single trial; reviewer should confirm the framing is cautious enough."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-SLP-088",
+      "claim": "The AASM pharmacologic guideline makes recommendations on melatonin, tryptophan and valerian; magnesium is not among them",
+      "source_id": "6",
+      "url": "https://doi.org/10.5664/jcsm.6470",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. Claim of absence checked against the abstract's full list of 14 agents; the full text was not open access through the API. Reviewer should confirm against the full guideline."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-SLP-088",
+      "claim": "The AASM's strong recommendation for chronic insomnia is CBT-I",
+      "source_id": "7",
+      "url": "https://doi.org/10.5664/jcsm.8986",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 'We recommend that clinicians use multicomponent cognitive behavioral therapy for insomnia ... (STRONG)'. The one-line description of CBT-I is the writer's own wording."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-SLP-088",
+      "claim": "The upper limit counts only magnesium from supplements and medications; NCCIH says not to exceed it 'unless recommended by a health care provider'",
+      "source_id": "1",
+      "url": "https://www.nccih.nih.gov/health/in-the-news-magnesium-supplements-for-sleep-disorders",
+      "evidence_type": "guideline (official health information)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "NCCIH page text; quotation checked."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-SLP-088",
+      "claim": "Two of the three older-adult trials gave 500 mg and 729 mg of elemental magnesium a day",
+      "source_id": "2",
+      "url": "https://doi.org/10.1186/s12906-021-03297-z",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Table 1 of the review: Abbasi 500 mg, Held 729 mg, Nielsen 320 mg elemental magnesium daily. The comparison with the 350 mg UL is the writer's own and is labelled 'for comparison'."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-SLP-088",
+      "claim": "High doses often cause diarrhea with nausea and cramping; very large doses of laxatives and antacids associated with toxicity, irregular heartbeat and cardiac arrest",
+      "source_id": "3",
+      "url": "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/",
+      "evidence_type": "guideline (official health information)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ODS 'Health Risks from Excessive Magnesium'; wording checked. The >5,000 mg/day figure in the source is not repeated."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-SLP-088",
+      "claim": "The risk of toxicity 'increases with impaired renal function or kidney failure'",
+      "source_id": "3",
+      "url": "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/",
+      "evidence_type": "guideline (official health information)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Direct quotation from ODS."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-SLP-088",
+      "claim": "Magnesium can reduce absorption of oral bisphosphonates and bind tetracycline and quinolone antibiotics; some diuretics and long-term PPIs change magnesium levels; people on regular medication 'should discuss their magnesium intakes with their health care providers'",
+      "source_id": "3",
+      "url": "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/",
+      "evidence_type": "guideline (official health information)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ODS 'Interactions with Medications'; quotation checked. The source's spacing-in-hours statements are not repeated, to avoid timing advice."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-SLP-088",
+      "claim": "The FDA does not have the authority to approve dietary supplements before they are marketed",
+      "source_id": "8",
+      "url": "https://www.fda.gov/food/information-consumers-using-dietary-supplements/questions-and-answers-dietary-supplements",
+      "evidence_type": "guideline (official regulatory information)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "FDA page: 'Under DSHEA, FDA does not have the authority to approve dietary supplements before they are marketed.'"
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-SLP-088",
+      "claim": "Trials lasted 20 days to 8 weeks; the 2023 review calls for trials longer than 12 weeks; the 2021 review had no adverse-event data",
+      "source_id": "2",
+      "url": "https://doi.org/10.1186/s12906-021-03297-z",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "[2] follow-up 20 days to 8 weeks and summary table 'Adverse Events: No data'; [5] four weeks; [4] abstract 'more than 12 weeks'."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-SLP-088",
+      "claim": "Carbonate, chloride, gluconate and oxide are the forms most commonly reported to cause diarrhea; absorption varies by form",
+      "source_id": "3",
+      "url": "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/",
+      "evidence_type": "guideline (official health information)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ODS wording checked. No form is recommended."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-SLP-049",
+    "VILO-SLP-010",
+    "VILO-CIR-055",
+    "VILO-WEA-008"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-SLP-049",
+      "href": "/blog/why-does-it-take-so-long-to-fall-asleep/",
+      "anchor": "why it takes so long to fall asleep",
+      "placement": "body and Keep reading",
+      "relation": "sibling (sleep pillar); scheduled 2027-01-29"
+    },
+    {
+      "article_id": "VILO-SLP-010",
+      "href": "/blog/how-to-build-a-consistent-sleep-schedule/",
+      "anchor": "building a consistent sleep schedule",
+      "placement": "body and Keep reading",
+      "relation": "sibling (sleep pillar, Sleep Habits cluster); published 2026-11-13"
+    },
+    {
+      "article_id": "VILO-CIR-055",
+      "href": "/blog/does-melatonin-work-for-sleep/",
+      "anchor": "whether melatonin helps",
+      "placement": "body and Keep reading",
+      "relation": "related (the other sleep supplement article); scheduled 2027-02-07"
+    },
+    {
+      "article_id": "VILO-WEA-008",
+      "href": "/blog/how-accurate-are-wearable-sleep-stages/",
+      "anchor": "how accurate wearable sleep stages are",
+      "placement": "body and Keep reading",
+      "relation": "related (limits of tracker estimates); published 2026-11-07"
+    }
+  ],
+  "parent_article_id": "VILO-SLP-010",
+  "sibling_article_ids": [
+    "VILO-SLP-049",
+    "VILO-CIR-055"
+  ],
+  "future_link_candidates": [
+    "VILO-SLP-093 how-to-wind-down-before-bed (scheduled 2027-04-05, later than this article; link from there to here, not from here)"
+  ],
+  "faq": [
+    {
+      "question": "Which form of magnesium is best for sleep?",
+      "answer": "That has not been established. The older-adult trials used magnesium oxide or citrate and the 2025 trial used bisglycinate, and the reviews we read do not compare forms for sleep. ODS says absorption varies by form, and that carbonate, chloride, gluconate and oxide are the forms most commonly reported to cause diarrhea."
+    },
+    {
+      "question": "Is it safe to take magnesium every night?",
+      "answer": "Ask a clinician, because it depends on your health and medications. The NIH upper limit for magnesium from supplements and medications is 350 mg a day for adults, and NCCIH says not to exceed it unless a health care provider recommends it. The risk of toxicity rises with impaired kidney function."
+    },
+    {
+      "question": "Is magnesium better than melatonin for sleep?",
+      "answer": "No trial we found compares them directly. Neither is among the treatments the AASM recommends for chronic insomnia: its guideline suggests that clinicians not use melatonin, and it makes no recommendation on magnesium. Its strong recommendation is for CBT-I."
+    },
+    {
+      "question": "Can low magnesium cause poor sleep?",
+      "answer": "Observational studies link magnesium status with sleep quality, but randomized trials of supplements have given contradictory results. An association in observational data cannot show that one causes the other. Blood tests do not accurately reflect the body's total magnesium, so a clinician is the right person to assess a suspected deficiency."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessed by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 23,
+        "max": 25,
+        "note": "Every figure and quotation checked against source text on 2026-12-17. The AASM 'no recommendation on magnesium' statement rests on the guideline abstract's list of agents, not the full text."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "Two systematic reviews, one RCT, two AASM guidelines and NIH/FDA pages. Three journal sources were abstract only. The underlying trial base is small and low quality, which the article says."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers the question in the first sentence; covers form, nightly use, melatonin comparison and deficiency in the FAQ."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "States the size of the pooled sample, that two of three trials exceeded the NIH upper limit, and the glycine confound; gives no dose advice."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Direct answer block, descriptive headings, labelled guidance paragraphs, four self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; technical terms defined on first use."
+      }
+    },
+    "total": 88,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "evidence_check_notes": "All eight sources opened. No community source is cited (reddit.com returned 403; recorded as a gap in brief.md).",
+    "safety_check_notes": "No dose, form or timing advice; doses appear only as descriptions of trials and as the NIH upper limit. Clinician referral stated, with kidney disease, pregnancy, breastfeeding and medication named. No diagnosis from wearable data. Observational evidence labelled as association. No Vilo product or feature mentioned.",
+    "reviewer_priorities": [
+      "C11: AASM guideline makes no recommendation on magnesium (checked against the abstract only)",
+      "C10: framing of the single 2025 trial (ISI -3.9 vs -2.3, p = 0.049)"
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-03-28",
+  "content_hash": "f863e69f42365cc6713c0a47c6223402b2d7158a874380b4b6d4eec8ba056c7e",
+  "versions": [],
+  "cover_image": "/images/blog/does-magnesium-help-sleep.jpg"
+}

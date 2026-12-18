@@ -1,0 +1,482 @@
+{
+  "article_id": "VILO-STR-082",
+  "title": "What Is Vagal Tone, and Can You Change It?",
+  "slug": "what-is-vagal-tone",
+  "meta_title": "What Is Vagal Tone, and Can You Change It?",
+  "meta_description": "Vagal tone is the vagus nerve's ongoing influence on the heart, estimated from HRV. Exercise raises the estimate slightly; a lasting change is unproven.",
+  "category": "stress",
+  "pillar": "stress",
+  "cluster": "Stress Physiology",
+  "format": "evidence-brief",
+  "primary_query": "What Is Vagal Tone, and Can You Change It?",
+  "secondary_queries": [
+    "what is vagal tone",
+    "how to improve vagal tone",
+    "is vagal tone the same as HRV",
+    "can a wearable measure vagal tone",
+    "do vagus nerve exercises work",
+    "does cold water improve vagal tone"
+  ],
+  "research_brief": "src/blog/_drafts/what-is-vagal-tone/brief.md",
+  "body_markdown": "src/blog/_drafts/what-is-vagal-tone/article.md",
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "sources": [
+    {
+      "source_id": 1,
+      "title": "Heart Rate Variability and Cardiac Vagal Tone in Psychophysiological Research – Recommendations for Experiment Planning, Data Analysis, and Data Reporting",
+      "authors": "Laborde S, Mosley E, Thayer JF",
+      "year": 2017,
+      "journal": "Frontiers in Psychology 8:213",
+      "url": "https://doi.org/10.3389/fpsyg.2017.00213",
+      "evidence_type": "methodological review / recommendations",
+      "sample": "n/a",
+      "access": "full text (PMC5316555)"
+    },
+    {
+      "source_id": 2,
+      "title": "Does Exercise Training Improve Cardiac-Parasympathetic Nervous System Activity in Sedentary People? A Systematic Review with Meta-Analysis",
+      "authors": "Casanova-Lizón A, Manresa-Rocamora A, Flatt AA, Sarabia JM, Moya-Ramón M",
+      "year": 2022,
+      "journal": "International Journal of Environmental Research and Public Health 19(21):13899",
+      "url": "https://doi.org/10.3390/ijerph192113899",
+      "evidence_type": "systematic review and meta-analysis",
+      "sample": "26 controlled studies (20 randomized), sedentary healthy adults",
+      "access": "full text (PMC9656115)"
+    },
+    {
+      "source_id": 3,
+      "title": "Effects of voluntary slow breathing on heart rate and heart rate variability: A systematic review and a meta-analysis",
+      "authors": "Laborde S, Allen MS, Borges U, Dosseville F, Hosang TJ, Iskra M, Mosley E, Salvotti C, Spolverato L, Zammit N, Javelle F",
+      "year": 2022,
+      "journal": "Neuroscience & Biobehavioral Reviews 138:104711",
+      "url": "https://doi.org/10.1016/j.neubiorev.2022.104711",
+      "evidence_type": "systematic review and meta-analysis",
+      "sample": "223 studies",
+      "access": "abstract only (Europe PMC, PMID 35623448)"
+    },
+    {
+      "source_id": 4,
+      "title": "Neuroanatomy, Cranial Nerve 10 (Vagus Nerve)",
+      "authors": "Kenny BJ, Bordoni B",
+      "year": 2022,
+      "journal": "StatPearls (StatPearls Publishing)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537171/",
+      "evidence_type": "reference text",
+      "sample": "n/a",
+      "access": "summary only (Europe PMC record, PMID 30725856; Bookshelf page returned a browser check)"
+    },
+    {
+      "source_id": 5,
+      "title": "An Overview of Heart Rate Variability Metrics and Norms",
+      "authors": "Shaffer F, Ginsberg JP",
+      "year": 2017,
+      "journal": "Frontiers in Public Health 5:258",
+      "url": "https://doi.org/10.3389/fpubh.2017.00258",
+      "evidence_type": "narrative review",
+      "sample": "n/a",
+      "access": "full text (PMC5624990)"
+    },
+    {
+      "source_id": 6,
+      "title": "Direct measurement of vagal tone in rats does not show correlation to HRV",
+      "authors": "Marmerstein JT, McCallum GA, Durand DM",
+      "year": 2021,
+      "journal": "Scientific Reports 11:1210",
+      "url": "https://doi.org/10.1038/s41598-020-79808-8",
+      "evidence_type": "animal experiment",
+      "sample": "8 rats (6 anesthetized, 4 awake, 2 in both)",
+      "access": "full text (PMC7807082); author correction not read"
+    },
+    {
+      "source_id": 7,
+      "title": "Toward understanding respiratory sinus arrhythmia: relations to cardiac vagal tone, evolution and biobehavioral functions",
+      "authors": "Grossman P, Taylor EW",
+      "year": 2007,
+      "journal": "Biological Psychology 74(2):263-285",
+      "url": "https://doi.org/10.1016/j.biopsycho.2005.11.014",
+      "evidence_type": "narrative review",
+      "sample": "n/a",
+      "access": "abstract only (Europe PMC, PMID 17081672)"
+    },
+    {
+      "source_id": 8,
+      "title": "The Effects of Mindfulness and Meditation on Vagally Mediated Heart Rate Variability: A Meta-Analysis",
+      "authors": "Brown L, Rando AA, Eichel K, Van Dam NT, Celano CM, Huffman JC, Morris ME",
+      "year": 2021,
+      "journal": "Psychosomatic Medicine 83(6):631-640",
+      "url": "https://doi.org/10.1097/PSY.0000000000000900",
+      "evidence_type": "meta-analysis of randomized trials",
+      "sample": "19 RCTs",
+      "access": "abstract only (Europe PMC, PMID 33395216)"
+    },
+    {
+      "source_id": 9,
+      "title": "Does transcutaneous auricular vagus nerve stimulation affect vagally mediated heart rate variability? A living and interactive Bayesian meta-analysis",
+      "authors": "Wolf V, Kühnel A, Teckentrup V, Koenig J, Kroemer NB",
+      "year": 2021,
+      "journal": "Psychophysiology 58(11):e13933",
+      "url": "https://doi.org/10.1111/psyp.13933",
+      "evidence_type": "Bayesian meta-analysis",
+      "sample": "16 single-blind studies, healthy participants",
+      "access": "abstract only (Europe PMC, PMID 34473846)"
+    },
+    {
+      "source_id": 10,
+      "title": "Effects of Cold Stimulation on Cardiac-Vagal Activation in Healthy Participants: Randomized Controlled Trial",
+      "authors": "Jungmann M, Vencatachellum S, Van Ryckeghem D, Vögele C",
+      "year": 2018,
+      "journal": "JMIR Formative Research 2(2):e10257",
+      "url": "https://doi.org/10.2196/10257",
+      "evidence_type": "randomized within-participant experiment",
+      "sample": "61 participants analyzed",
+      "access": "abstract only (Europe PMC, PMID 30684416)"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-STR-082",
+      "claim": "In research it nearly always means cardiac vagal tone: how much the parasympathetic (\"rest and digest\") nervous system is contributing to the control of your heart.",
+      "source_id": 1,
+      "url": "https://doi.org/10.3389/fpsyg.2017.00213",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. Source: cardiac vagal tone 'represents the contribution of the parasympathetic nervous system to cardiac regulation'. 'Nearly always' is the writer's summary of usage, not a counted figure."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-STR-082",
+      "claim": "The vagus nerve is the longest cranial nerve. It carries sensory fibers toward the brain and motor fibers away from it, and it reaches the tongue, throat, heart and digestive tract.",
+      "source_id": 4,
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537171/",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Summary only (Europe PMC record of the StatPearls chapter). Wording matches: longest cranial nerve; afferent sensory and efferent motor fibers; tongue, pharynx, heart, gastrointestinal tract. Evidence type is a reference text, not a guideline."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-STR-082",
+      "claim": "That influence slows the heart.",
+      "source_id": 2,
+      "url": "https://doi.org/10.3390/ijerph192113899",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text introduction: 'Vagal stimulation reduces HR.' Background statement, not a finding of the review."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-STR-082",
+      "claim": "Your heart speeds up slightly as you breathe in and slows as you breathe out. This is respiratory sinus arrhythmia, and it is produced through the vagus nerve.",
+      "source_id": 5,
+      "url": "https://doi.org/10.3389/fpubh.2017.00258",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'RSA refers to the respiration-driven speeding and slowing of the heart via the vagus nerve.' Narrative review."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-STR-082",
+      "claim": "A widely used set of research recommendations treats both as reflecting vagal tone.",
+      "source_id": 1,
+      "url": "https://doi.org/10.3389/fpsyg.2017.00213",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text Table 1 and text: RMSSD and HF listed with physiological origin 'vagal tone'. 'Widely used' is the writer's characterisation; no citation count was checked."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-STR-082",
+      "claim": "The more direct laboratory test is to block vagal signals to the heart and see how much the heart rate rises.",
+      "source_id": 6,
+      "url": "https://doi.org/10.1038/s41598-020-79808-8",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text discussion: 'parasympathetic control of heart rate (measured by the degree of HR increase occurring after vagal blockade)'. Cited from this paper's summary of earlier work; primary studies not opened."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-STR-082",
+      "claim": "HF power is considered a valid stand-in only when you breathe between 9 and 24 times a minute.",
+      "source_id": 1,
+      "url": "https://doi.org/10.3389/fpsyg.2017.00213",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'HF corresponds to vagal tone when between 0.15 and 0.40 Hz, which means between 9 and 24 cycles per minute'."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-STR-082",
+      "claim": "A review of HRV metrics goes further: shifts in breathing rate and depth can markedly change HF power and RMSSD \"without actually affecting vagal tone.\" Breathe at 6 breaths a minute and your heart rate swings get larger, yet your average heart rate should barely move.",
+      "source_id": 5,
+      "url": "https://doi.org/10.3389/fpubh.2017.00258",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, section 'HF Power and RSA do not Represent Vagal Tone'. Quotation checked verbatim. Source lists HF power, RSA, pNN50, RMSSD. The 6 breaths example is described as an experiment proposed by Grossman; mean HR 'should not appreciably change'. Narrative review; source 1 describes RMSSD as less affected by respiration."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-STR-082",
+      "claim": "A 2007 review listed the caveats: breathing confounds the measure, links between it and vagal control are often strong within a person but can be modest between people, physical activity biases it, and the two can separate under some conditions. Its authors still concluded that respiratory sinus arrhythmia often gives \"a reasonable reflection of cardiac vagal tone\" when those complexities are taken into account.",
+      "source_id": 7,
+      "url": "https://doi.org/10.1016/j.biopsycho.2005.11.014",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. Caveats 1, 2, 3 and 5 of the abstract paraphrased; quotation checked verbatim against the abstract. Narrative review."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-STR-082",
+      "claim": "In a 2021 experiment, researchers implanted electrodes in the neck portion of the vagus nerve of eight rats and recorded its electrical activity alongside the heartbeat, with and without anesthesia. Overall nerve activity did not correlate with any of six HRV measures.",
+      "source_id": 6,
+      "url": "https://doi.org/10.1038/s41598-020-79808-8",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. Methods: 4 animals anesthetized only, 2 awake only, 2 both (8 total; 6 anesthetized, 4 awake). Tables 1 to 4: none of six HRV metrics correlated significantly, for tonic activity or respiration-linked activity. Animal study."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-STR-082",
+      "claim": "The authors point out that most vagal fibers carry signals toward the brain, and suggest that HRV is tied to only a subset of the nerve's fibers. They add that the term \"vagal tone\" may be misleading.",
+      "source_id": 6,
+      "url": "https://doi.org/10.1038/s41598-020-79808-8",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text discussion: 'most being afferent fibers'; 'HRV is associated with the activity of a subset of vagal fibers'; 'and/or that the term \"vagal tone\" is misleading'."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-STR-082",
+      "claim": "A 2022 systematic review pooled 26 controlled studies of sedentary healthy adults whose programs averaged 12.5 weeks. Resting RMSSD rose slightly more in the exercise groups than in non-exercising controls (standardized mean difference 0.57, 95% CI 0.23 to 0.91), although results were inconsistent from study to study.",
+      "source_id": 2,
+      "url": "https://doi.org/10.3390/ijerph192113899",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. 12.5 weeks, SMD 0.57 [0.23, 0.91] and 'inconsistent' re-read. The total of 26 is derived from reported percentages (16 = 62%, 22 = 85%) and matches VILO-HRV-059; a reviewer should confirm it in the paper's flow diagram. Not every one of the 26 necessarily contributed to the RMSSD pool."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-STR-082",
+      "claim": "The authors' wording is careful: training increases vagal \"modulation\" of the heart, while its effect on \"tone requires future study\".",
+      "source_id": 2,
+      "url": "https://doi.org/10.3390/ijerph192113899",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract, last sentence: 'Exercise training increases cardiac PNS modulation in sedentary people, while its effect on PNS tone requires future study.' The article writes 'vagal' for the source's 'cardiac PNS'."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-STR-082",
+      "claim": "A meta-analysis of 223 studies found higher vagally mediated HRV during slow breathing, right after a session and after multi-session programs.",
+      "source_id": 3,
+      "url": "https://doi.org/10.1016/j.neubiorev.2022.104711",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; 223 studies and the three time windows match. Same wording as VILO-STR-014 and VILO-HRV-059."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-STR-082",
+      "claim": "Across 19 randomized trials, mindfulness and meditation programs did not significantly raise resting vagally mediated HRV compared with control conditions (Hedges g = 0.38, 95% CI −0.014 to 0.77).",
+      "source_id": 8,
+      "url": "https://doi.org/10.1097/PSY.0000000000000900",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; figures match. Same as VILO-STR-062."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-STR-082",
+      "claim": "A Bayesian meta-analysis of 16 single-blind studies in healthy people found that a session of transcutaneous auricular vagus nerve stimulation, a mild current applied to the outer ear, did not alter vagally mediated HRV compared with sham stimulation (g = 0.014).",
+      "source_id": 9,
+      "url": "https://doi.org/10.1111/psyp.13933",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; 16 single-blind studies, healthy participants, acute effect, g = 0.014, BF01 = 24.678. The description 'a mild current applied to the outer ear' is the writer's gloss. A later single study (Kaduk 2025) reported lower HRV with stimulation; not cited."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-STR-082",
+      "claim": "In a laboratory trial analyzing 61 healthy participants, 16-second bursts of cold applied to the side of the neck produced higher HRV and a lower heart rate than a control condition.",
+      "source_id": 10,
+      "url": "https://doi.org/10.2196/10257",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. 61 participants after exclusion of outliers; 16-second intervals, 4 trials per location; effect significant at the lateral neck. Within-participant design; effect sizes not available in the abstract."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-STR-082",
+      "claim": "Resting vagal tone is described as reasonably stable over time and partly heritable.",
+      "source_id": 1,
+      "url": "https://doi.org/10.3389/fpsyg.2017.00213",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'resting levels of HRV and particularly of vagal tone are reasonably stable in time and finally cardiac vagal control is partially heritable'."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-STR-082",
+      "claim": "Researchers ask participants to avoid alcohol for 24 hours, caffeine and meals for two hours, and hard training the day before a recording, and to keep a normal sleep routine.",
+      "source_id": 1,
+      "url": "https://doi.org/10.3389/fpsyg.2017.00213",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text table of transient variables: checked item by item."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-HRV-004",
+    "VILO-HRV-059",
+    "VILO-STR-014",
+    "VILO-STR-062"
+  ],
+  "parent_article": "VILO-HRV-004",
+  "sibling_article_ids": [
+    "VILO-STR-014",
+    "VILO-STR-062",
+    "VILO-STR-023"
+  ],
+  "internal_links": [
+    {
+      "slug": "what-is-heart-rate-variability",
+      "url": "/blog/what-is-heart-rate-variability/",
+      "anchor": "what heart rate variability measures",
+      "placement": "body and Keep reading"
+    },
+    {
+      "slug": "how-to-improve-hrv",
+      "url": "/blog/how-to-improve-hrv/",
+      "anchor": "how to improve HRV",
+      "placement": "body and Keep reading"
+    },
+    {
+      "slug": "slow-breathing-and-stress",
+      "url": "/blog/slow-breathing-and-stress/",
+      "anchor": "slow breathing and stress",
+      "placement": "body and Keep reading"
+    },
+    {
+      "slug": "does-meditation-change-hrv",
+      "url": "/blog/does-meditation-change-hrv/",
+      "anchor": "does meditation change HRV",
+      "placement": "body and Keep reading"
+    }
+  ],
+  "internal_links_note": "All four targets are PUBLISHED or scheduled before 2027-03-19 (how-to-improve-hrv 2027-02-13; does-meditation-change-hrv 2027-02-17).",
+  "faq": [
+    {
+      "question": "Is vagal tone the same as HRV?",
+      "answer": "No. Vagal tone is the vagus nerve's ongoing influence on the heart. HRV is a measurement of beat-to-beat timing, and some HRV measures, such as RMSSD and high-frequency power, are used to estimate that influence. Breathing pattern and other factors can change those measures without a change in vagal tone."
+    },
+    {
+      "question": "Can a wearable measure vagal tone?",
+      "answer": "Not directly. A device that reports RMSSD is reporting a proxy that researchers use for cardiac vagal tone. That proxy shifts with breathing and body position, and in a rat study it did not track activity in the nerve as a whole. Treat it as a trend to watch, not a diagnosis."
+    },
+    {
+      "question": "Does cold water or humming improve vagal tone?",
+      "answer": "There is little to go on. One laboratory trial found higher HRV and a lower heart rate while cold was applied to the side of the neck. It did not test lasting effects. We did not find randomized trials showing a lasting change from humming or gargling."
+    },
+    {
+      "question": "What is a normal vagal tone?",
+      "answer": "There is no standard value. Vagal tone is not reported as its own clinical number. It is inferred from HRV measures, so any \"normal\" depends on which measure was used and how it was recorded."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "scheduled_for": "2027-03-19",
+  "quality_report": {
+    "label": "Self-assessment by the drafting agent; not a review.",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure and quotation re-read in the source text. Sources 1 and 5 differ on how far RMSSD is affected by breathing; the article reports the stricter view and attributes it."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "Four meta-analyses and two methodological reviews, but six of ten sources were read as abstracts only, the direct-recording study is in eight rats, and the cold trial is a formative lab study."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Defines the term and answers 'can you change it' inside the short answer."
+      },
+      "originality": {
+        "score": 14,
+        "max": 15,
+        "note": "Separates nerve, cardiac influence and HRV proxy, and includes null results absent from the competing pages seen."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Direct answer first, descriptive headings, four self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 8,
+        "max": 10,
+        "note": "Terms defined on first use; the proxy section is dense."
+      }
+    },
+    "total": 87,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "Every cited source was opened as full text or abstract, as labelled, and each citation supports its sentence as far as the agent could verify. QA pass 2026-12-17: removed 'with a drug' (source says 'vagal blockade'); reworded the rat study interpretation to the authors' own terms; replaced 'most consistent trial support' for exercise; removed an unsupported statement about ECG recordings and an uncited age claim; softened the meta description. Caveats: sources 3, 4, 7, 8, 9, 10 abstract or summary only; the count of 26 studies in source 2 is derived from reported percentages.",
+    "safety_check": "pass",
+    "safety_check_note": "No diagnosis from wearable data; symptom list with clinician referral; no claim that any technique or device stimulates the vagus nerve (the ear stimulation result is reported as a null HRV finding and the cold trial as a momentary heart rhythm response); HRV changes not presented as health gains; no medication or supplement advice; no Vilo product claims; no named competitor devices.",
+    "word_count": 1065,
+    "word_count_note": "Article body from the short answer through the last section before the FAQ, excluding headings, citation markers, FAQ and references. Format range 800 to 1,200.",
+    "known_gaps": [
+      "reddit.com returned 403; no community thread was read and the article contains no anecdote.",
+      "Sources 3, 4, 7, 8, 9 and 10 read as abstracts or summaries only.",
+      "No human direct-recording study of vagal activity was found.",
+      "The statement that no randomized trials of humming or gargling were found rests on a brief search, and is worded as such.",
+      "Author correction to source 6 not read.",
+      "Competing pages assessed from search summaries only."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "content_hash": "18026c506b2dcfc465234cd5624484e505e05b03c076ee3143b569ea7166d106",
+  "versions": []
+}
