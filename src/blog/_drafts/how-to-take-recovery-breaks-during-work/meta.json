@@ -1,0 +1,405 @@
+{
+  "article_id": "VILO-STR-097",
+  "title": "How Should You Take Breaks During the Workday?",
+  "slug": "how-to-take-recovery-breaks-during-work",
+  "meta_title": "How to Take Breaks During the Workday: What Studies Show",
+  "meta_description": "Short breaks of 10 minutes or less modestly reduce fatigue; performance gains depend on the task. How often to pause, what to do, and what to track.",
+  "category": "stress",
+  "pillar": "stress",
+  "cluster": "Stress Regulation",
+  "format": "action-lab",
+  "primary_query": "How should you take breaks during the workday?",
+  "secondary_queries": [
+    "how often should you take breaks at work",
+    "how long should a work break be",
+    "do breaks make you more productive",
+    "what to do during a work break",
+    "are micro-breaks effective",
+    "best time to take a break at work",
+    "does a lunch break reduce stress"
+  ],
+  "research_brief": "src/blog/_drafts/how-to-take-recovery-breaks-during-work/brief.md",
+  "body_markdown": "src/blog/_drafts/how-to-take-recovery-breaks-during-work/article.md",
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "sources": [
+    {
+      "source_id": 1,
+      "title": "\"Give me a break!\" A systematic review and meta-analysis on the efficacy of micro-breaks for increasing well-being and performance",
+      "authors": "Albulescu P, Macsinga I, Rusu A, Sulea C, Bodnaru A, Tulbure BT",
+      "year": 2022,
+      "journal": "PLOS ONE 17(8):e0272460",
+      "url": "https://doi.org/10.1371/journal.pone.0272460",
+      "evidence_type": "systematic review and meta-analysis",
+      "sample": "19 records, 22 samples, N = 2,335",
+      "access": "full text read (PMC9432722 XML via NCBI E-utilities)"
+    },
+    {
+      "source_id": 2,
+      "title": "Give me a better break: Choosing workday break activities to maximize resource recovery",
+      "authors": "Hunter EM, Wu C",
+      "year": 2016,
+      "journal": "Journal of Applied Psychology 101(2):302-311",
+      "url": "https://doi.org/10.1037/apl0000045",
+      "evidence_type": "observational experience-sampling study",
+      "sample": "95 employees, 5 workdays",
+      "access": "abstract only (PubMed, PMID 26375961)"
+    },
+    {
+      "source_id": 3,
+      "title": "Micro-break activities at work to recover from daily work demands",
+      "authors": "Kim S, Park Y, Niu Q",
+      "year": 2017,
+      "journal": "Journal of Organizational Behavior 38(1):28-44",
+      "url": "https://doi.org/10.1002/job.2109",
+      "evidence_type": "observational daily diary study",
+      "sample": "86 South Korean office workers, 10 workdays, 842 data points",
+      "access": "abstract only (publisher abstract via Crossref; Wiley page returned HTTP 403)"
+    },
+    {
+      "source_id": 4,
+      "title": "Enhancing daily well-being at work through lunchtime park walks and relaxation exercises: Recovery experiences as mediators",
+      "authors": "Sianoja M, Syrek CJ, de Bloom J, Korpela K, Kinnunen U",
+      "year": 2018,
+      "journal": "Journal of Occupational Health Psychology 23(3):428-442",
+      "url": "https://doi.org/10.1037/ocp0000083",
+      "evidence_type": "intervention study, within-person analysis",
+      "sample": "park walk n = 51, relaxation n = 46",
+      "access": "abstract only (Europe PMC, PMID 28358570)"
+    },
+    {
+      "source_id": 5,
+      "title": "Computer Workstations eTool: Work Process and Recognition",
+      "authors": "Occupational Safety and Health Administration, US Department of Labor",
+      "year": null,
+      "journal": "osha.gov (accessed 2026-12-17)",
+      "url": "https://www.osha.gov/etools/computer-workstations/work-process",
+      "evidence_type": "official guidance",
+      "sample": "n/a",
+      "access": "page read through the fetch tool; direct request blocked"
+    },
+    {
+      "source_id": 6,
+      "title": "Effects of Acute Prolonged Sitting and Interrupting Prolonged Sitting on Heart Rate Variability and Heart Rate in Adults: A Meta-Analysis",
+      "authors": "Bates LC, Alansare A, Gibbs BB, Hanson ED, Stoner L",
+      "year": 2021,
+      "journal": "Frontiers in Physiology 12:664628",
+      "url": "https://doi.org/10.3389/fphys.2021.664628",
+      "evidence_type": "meta-analysis",
+      "sample": "21 articles, 27 trials, n = 537",
+      "access": "full text read (PMC8126673 XML)"
+    },
+    {
+      "source_id": 7,
+      "title": "Role of work breaks in well-being and performance: A systematic review and future research agenda",
+      "authors": "Lyubykh Z, Gulseren D, Premji Z, Wingate TG, Deng C, Bélanger LJ, Turner N",
+      "year": 2022,
+      "journal": "Journal of Occupational Health Psychology 27(5):470-487",
+      "url": "https://doi.org/10.1037/ocp0000337",
+      "evidence_type": "systematic review",
+      "sample": "83 observational and intervention studies",
+      "access": "abstract only (Europe PMC, PMID 35980721)"
+    },
+    {
+      "source_id": 8,
+      "title": "I'm So Stressed Out! Fact Sheet",
+      "authors": "National Institute of Mental Health",
+      "year": null,
+      "journal": "NIH Publication No. 20-MH-8125 (accessed 2026-12-17)",
+      "url": "https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet",
+      "evidence_type": "official guidance",
+      "sample": "n/a",
+      "access": "full page read (raw page text)"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-STR-097",
+      "claim": "A 2022 meta-analysis of 22 study samples (2,335 participants) found that breaks of 10 minutes or less produced small improvements in vigor and fatigue.",
+      "source_id": 1,
+      "url": "https://doi.org/10.1371/journal.pone.0272460",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text checked: '19 records, which resulted in 22 independent study samples (N = 2335)'; micro-breaks defined as 'no longer than 10 minutes'; 'statistically significant but small effect'."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-STR-097",
+      "claim": "The effect on performance was not statistically significant overall, and longer breaks helped performance more. The authors suggest that recovering from highly draining work may need more than 10 minutes.",
+      "source_id": 1,
+      "url": "https://doi.org/10.1371/journal.pone.0272460",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Results text: d = 0.16, 95% CI [-0.04, .37]; meta-regression b = .07, p = .006; abstract: 'recovering from highly depleting tasks may need more than 10-minute breaks'. The paper prints p = .116 in the abstract and p = .17 in the results; no p-value is quoted in the article. 'Draining' paraphrases 'depleting'."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-STR-097",
+      "claim": "The pooled effects were d = 0.36 for vigor and d = 0.35 for fatigue, about a third of a standard deviation. The breaks ranged from 8 seconds to 10 minutes. Vigor and fatigue were measured only by self-report.",
+      "source_id": 1,
+      "url": "https://doi.org/10.1371/journal.pone.0272460",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Results text: vigor d = 0.36 [.16, .55], fatigue d = 0.35 [.19, .50]; 'ranging between 8 seconds and 10 minutes'; 'vigor and fatigue were exclusively assessed with self-report scales'. 'A third of a standard deviation' is the plain reading of Cohen's d."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-STR-097",
+      "claim": "There was a small benefit for creative tasks and a medium one for clerical tasks, which rested on only two studies. For cognitive tasks there was no measurable benefit.",
+      "source_id": 1,
+      "url": "https://doi.org/10.1371/journal.pone.0272460",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Results text: cognitive d = -.09, p = .541; creative d = .38, p = .006; clerical d = .56, p = .047, 'based only on two studies'. The printed CI for cognitive tasks differs between text and table; not quoted."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-STR-097",
+      "claim": "In a diary study, 95 employees reported on their breaks across five workdays. Preferred activities and breaks earlier in the shift were followed by more recovery. Longer breaks and frequent short breaks were both associated with more recovery than infrequent short ones.",
+      "source_id": 2,
+      "url": "https://doi.org/10.1037/apl0000045",
+      "evidence_type": "observational",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; wording follows the abstract ('preferred and earlier in the work shift related to more resource recovery following the break'; 'longer breaks and frequent short breaks were associated with more resources than infrequent short breaks'). 'Recovery' stands for the paper's 'resources'; a reviewer with the full text should confirm how resources were measured."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-STR-097",
+      "claim": "Over 10 workdays, 86 office workers in South Korea: relaxation or social activity during afternoon micro-breaks weakened the link between work demands and end-of-day negative mood; snacks and drinks made no significant difference overall; cognitive activities made the link stronger.",
+      "source_id": 3,
+      "url": "https://doi.org/10.1002/job.2109",
+      "evidence_type": "observational",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only (publisher abstract via Crossref): 86 South Korean office workers, 10 consecutive workdays; relaxation and social activities 'reduced the effects of work demands on end-of-workday negative affect'; nutrition intake no significant moderating effect; cognitive activities 'aggravated'. The post hoc caffeine finding is deliberately left out. The abstract does not define the cognitive activities and the article says so."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-STR-097",
+      "claim": "51 employees took a 15-minute park walk and 46 did a 15-minute relaxation exercise during lunch on 10 consecutive working days. Walk days: better concentration and less fatigue in the afternoon, through enjoyment. Relaxation: better concentration through detachment, and directly less strain and fatigue.",
+      "source_id": 4,
+      "url": "https://doi.org/10.1037/ocp0000083",
+      "evidence_type": "intervention study (within-person)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; group sizes, duration and mediation pattern match the abstract. The abstract measures well-being 'at the end of a working day' and also calls it 'afternoon well-being'; the article says 'afternoon'. The main trial report (de Bloom et al. 2017) could not be opened; a reviewer should check whether its between-group results temper this."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-STR-097",
+      "claim": "OSHA's guidance for computer work says: \"Every hour, take a five-minute break from computer tasks,\" and encourages people to stand, stretch and move around.",
+      "source_id": 5,
+      "url": "https://www.osha.gov/etools/computer-workstations/work-process",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Quotation returned identically by two separate fetch-tool reads; a direct request for the page was blocked, so it was not checked against raw HTML. Reviewer: confirm the quotation on the live page."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-STR-097",
+      "claim": "A meta-analysis of sitting trials found that walking interruptions raised heart rate by about 7 beats per minute compared with before sitting. Only two trials measured HRV with interruptions, too few to draw a conclusion.",
+      "source_id": 6,
+      "url": "https://doi.org/10.3389/fphys.2021.664628",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract and full text checked: walking interruptions WMD = 7 bpm (95% CI 3, 11) vs pre-sitting baseline; 'only two HRV trials reported interruption conditions'. The next sentence in the article (a reading after moving may be higher) is labeled as our inference."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-STR-097",
+      "claim": "Most of the micro-break experiments were run in laboratories, half used students, and only four of the 22 were rated at low risk of bias.",
+      "source_id": 1,
+      "url": "https://doi.org/10.1371/journal.pone.0272460",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: laboratory n = 13 of 22; 'Eleven studies used samples of students'; 'only four out of twenty-two studies were assessed with a low risk of bias'."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-STR-097",
+      "claim": "Researchers have not agreed on the best length for a short break.",
+      "source_id": 1,
+      "url": "https://doi.org/10.1371/journal.pone.0272460",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'a consensus was not reached on the optimal duration of a micro-break'."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-STR-097",
+      "claim": "A systematic review of 83 studies in knowledge workers describes breaks by five features: who initiates them, duration, frequency, activities and experiences.",
+      "source_id": 7,
+      "url": "https://doi.org/10.1037/ocp0000337",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: N = 83; 'initiator, duration, frequency, activities, and experiences'. The following sentence about fixed ratios is a statement about the studies cited in this article, not a claim from the review."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-STR-097",
+      "claim": "The National Institute of Mental Health advises talking to a professional if you are struggling to cope or if symptoms of stress or anxiety will not go away, and calling or texting 988 if you are in immediate distress.",
+      "source_id": 8,
+      "url": "https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Checked against the raw page text."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-STR-077",
+    "VILO-STR-014",
+    "VILO-STR-023",
+    "VILO-STR-058"
+  ],
+  "parent_article": null,
+  "sibling_article_ids": [
+    "VILO-STR-077",
+    "VILO-STR-014",
+    "VILO-STR-062"
+  ],
+  "internal_links": [
+    {
+      "slug": "does-walking-reduce-stress",
+      "url": "/blog/does-walking-reduce-stress/",
+      "anchor": "whether a short walk lowers stress",
+      "placement": "body and Keep reading",
+      "target_status": "SCHEDULED 2027-03-12"
+    },
+    {
+      "slug": "slow-breathing-and-stress",
+      "url": "/blog/slow-breathing-and-stress/",
+      "anchor": "how slow breathing affects perceived stress",
+      "placement": "body and Keep reading",
+      "target_status": "PUBLISHED 2026-11-26"
+    },
+    {
+      "slug": "what-does-a-wearable-stress-score-measure",
+      "url": "/blog/what-does-a-wearable-stress-score-measure/",
+      "anchor": "what a wearable stress score measures",
+      "placement": "body and Keep reading",
+      "target_status": "SCHEDULED 2026-12-21"
+    },
+    {
+      "slug": "why-is-my-stress-high-when-sitting-still",
+      "url": "/blog/why-is-my-stress-high-when-sitting-still/",
+      "anchor": "why a reading can be high when you are sitting still",
+      "placement": "body and Keep reading",
+      "target_status": "SCHEDULED 2027-02-11"
+    }
+  ],
+  "internal_links_note": "All four targets are PUBLISHED or scheduled before 2027-04-11 in registry.json as read on 2026-12-17.",
+  "faq": [
+    {
+      "question": "How long should a work break be?",
+      "answer": "There is no proven best length. A meta-analysis found that breaks of 10 minutes or less produced small improvements in vigor and fatigue, and that longer breaks helped performance more. Its authors suggest that recovering from highly draining work may take more than 10 minutes."
+    },
+    {
+      "question": "How often should you take breaks at work?",
+      "answer": "There is no established ideal interval. OSHA's guidance for computer work recommends a five-minute break from computer tasks every hour. In a diary study of 95 employees, frequent short breaks were associated with more recovery than infrequent short breaks."
+    },
+    {
+      "question": "Do breaks make you more productive?",
+      "answer": "Sometimes. Across 15 study samples, the average effect of short breaks on performance was small and not statistically significant. Benefits appeared after creative and clerical tasks, but not after cognitive ones."
+    },
+    {
+      "question": "What should you do during a break?",
+      "answer": "Something you like that is not work. In diary studies, preferred activities were followed by more recovery, and relaxation and social activities were linked to a better mood at the end of demanding days. In an intervention study, a 15-minute park walk or relaxation exercise at lunch was followed by better concentration in the afternoon."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "label": "Self-assessment by the drafting agent; not a review.",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 21,
+        "max": 25,
+        "note": "Every figure re-checked against full text (sources 1, 6) or the abstract (2, 3, 4, 7). Four of six research sources were read as abstracts only, so nothing beyond the abstracts is stated."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "One meta-analysis of experiments with mostly unclear risk of bias, two diary studies, one intervention study analyzed within person. Stress itself is rarely the outcome; the article reports vigor, fatigue, mood and concentration as such."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers how often, how long, when and doing what in the first paragraph, then gives five steps."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "States that output gains were not significant overall and absent for cognitive tasks, separates experiments from diary studies, and says no fixed ratio was tested."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Direct answer in the first 100 words, descriptive headings, four self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; Cohen's d explained once; detachment and HRV defined."
+      }
+    },
+    "total": 85,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "All 8 sources were opened on 2026-12-17 and each citation supports its sentence as far as the agent could verify. QA pass: 'do not wait until you are depleted' replaced with the diary finding; 'cognitively demanding' changed to the paper's 'cognitive'; 'no study has established' softened and tied to the meta-analysis's own statement; de Bloom 2017 and all productivity-vendor figures left out because they could not be opened or verified. Caveat: sources 2, 3, 4 and 7 were read as abstracts only, and the OSHA quotation was seen only through the fetch tool.",
+    "safety_check": "pass",
+    "safety_check_note": "No diagnosis from wearable data; breaks presented as coping, not treatment; NIMH guidance on when to see a professional and the 988 line included; no medication, supplement or caffeine advice; no Vilo product claims; no named competitor device.",
+    "word_count": 875,
+    "word_count_note": "Article body from the short answer through the limits section, excluding headings, citation markers, FAQ and references. Format range 600 to 1,000.",
+    "known_gaps": [
+      "Reddit could not be opened (blocked for the fetch tool, tried once). Community context comes from search summaries of productivity blogs and one forum; used only to frame the question, not cited.",
+      "Sources 2, 3, 4 and 7 read as abstracts only.",
+      "The main report of the lunchtime trial (de Bloom et al. 2017, J Environ Psychol 51:14-30) was blocked on the publisher site and three repositories; not cited.",
+      "OSHA page quotation not checked against raw HTML (direct request blocked).",
+      "No source on phone or social media breaks was opened; the article does not address them.",
+      "Competing pages were assessed from search results, not read in full.",
+      "The draft page was not previewed in a browser."
+    ],
+    "qa_pass": [
+      "Albulescu et al. effect sizes, sample counts, break-length range, task subgroups and risk-of-bias count checked against the PMC full text.",
+      "Bates et al. walking-interruption figure and the HRV limitation checked against abstract and full text; consistent with VILO-STR-058.",
+      "Abstract-only claims worded to stay within the abstracts.",
+      "NIMH wording checked against raw page text."
+    ]
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "content_hash": "785b62c50fa92e06882a5d9de891cfee626e6b25bbec207f8a7260bbc0fae8ab",
+  "versions": [],
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "cover_image": "/images/blog/how-to-take-recovery-breaks-during-work.jpg",
+  "scheduled_for": "2027-04-11"
+}

@@ -1,0 +1,639 @@
+{
+  "article_id": "VILO-CIR-095",
+  "title": "How Does Shift Work Affect Sleep and Health?",
+  "slug": "how-shift-work-affects-sleep",
+  "meta_title": "How Shift Work Affects Sleep and Health: The Evidence",
+  "meta_description": "Night and rotating shifts shorten sleep because the body clock rarely adjusts. What studies link shift work to, how big the associations are, and what may help.",
+  "category": "circadian",
+  "pillar": "circadian",
+  "cluster": "Shift Work",
+  "format": "evidence-brief",
+  "primary_query": "How Does Shift Work Affect Sleep and Health?",
+  "secondary_queries": [
+    "does your body get used to night shift",
+    "night shift health risks",
+    "what is shift work disorder",
+    "how much sleep do night shift workers get",
+    "is night shift bad for your heart",
+    "how to sleep when working night shifts"
+  ],
+  "research_brief": "src/blog/_drafts/how-shift-work-affects-sleep/brief.md",
+  "body_markdown": "src/blog/_drafts/how-shift-work-affects-sleep/article.md",
+  "source_ids": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+  ],
+  "sources": [
+    {
+      "id": "1",
+      "title": "Disturbance of the circadian system in shift work and its health impact",
+      "authors": "Boivin DB, Boudreau P, Kosmadopoulos A",
+      "year": 2022,
+      "journal": "Journal of Biological Rhythms",
+      "citation": "2022;37(1):3-28",
+      "url": "https://doi.org/10.1177/07487304211064218",
+      "evidence_type": "narrative review",
+      "sample_size": null,
+      "access": "full text (PMC8832572 XML; cited passages read directly)"
+    },
+    {
+      "id": "2",
+      "title": "Do permanent night workers show circadian adjustment? A review based on the endogenous melatonin rhythm",
+      "authors": "Folkard S",
+      "year": 2008,
+      "journal": "Chronobiology International",
+      "citation": "2008;25(2):215-224",
+      "url": "https://doi.org/10.1080/07420520802106835",
+      "evidence_type": "review",
+      "sample_size": "6 studies",
+      "access": "abstract only (PubMed PMID 18533325)"
+    },
+    {
+      "id": "3",
+      "title": "Health consequences of shift work and insufficient sleep",
+      "authors": "Kecklund G, Axelsson J",
+      "year": 2016,
+      "journal": "BMJ",
+      "citation": "2016;355:i5210",
+      "url": "https://doi.org/10.1136/bmj.i5210",
+      "evidence_type": "review of 38 meta-analyses and 24 systematic reviews",
+      "sample_size": null,
+      "access": "abstract only (PubMed PMID 27803010)"
+    },
+    {
+      "id": "4",
+      "title": "Shift work and the risk of cardiovascular disease. A systematic review and meta-analysis including dose-response relationship",
+      "authors": "Torquati L, Mielke GI, Brown WJ, Kolbe-Alexander T",
+      "year": 2018,
+      "journal": "Scandinavian Journal of Work, Environment & Health",
+      "citation": "2018;44(3):229-238",
+      "url": "https://doi.org/10.5271/sjweh.3700",
+      "evidence_type": "systematic review and meta-analysis",
+      "sample_size": "21 studies, 173,010 participants",
+      "access": "abstract only (PubMed PMID 29247501; journal abstract page)"
+    },
+    {
+      "id": "5",
+      "title": "Job Flexibilities and Work Schedules Summary (2024-25 data)",
+      "authors": "US Bureau of Labor Statistics",
+      "year": 2026,
+      "journal": "BLS news release",
+      "citation": "Released September 24, 2026",
+      "url": "https://www.bls.gov/news.release/flex2.nr0.htm",
+      "evidence_type": "official statistics",
+      "sample_size": "national survey (American Time Use Survey module)",
+      "access": "page read through the fetch tool only (two reads); bls.gov refused a direct download"
+    },
+    {
+      "id": "6",
+      "title": "Association between rotating night shift work and risk of coronary heart disease among women",
+      "authors": "Vetter C, Devore EE, Wegrzyn LR, Massa J, Speizer FE, Kawachi I, Rosner B, Stampfer MJ, Schernhammer ES",
+      "year": 2016,
+      "journal": "JAMA",
+      "citation": "2016;315(16):1726-1734",
+      "url": "https://doi.org/10.1001/jama.2016.4454",
+      "evidence_type": "cohort",
+      "sample_size": "189,158",
+      "access": "full text (PMC5102147 author manuscript XML)"
+    },
+    {
+      "id": "7",
+      "title": "IARC Monographs Volume 124: Night Shift Work",
+      "authors": "International Agency for Research on Cancer",
+      "year": 2020,
+      "journal": "IARC news item",
+      "citation": "June 2, 2020",
+      "url": "https://www.iarc.who.int/news-events/iarc-monographs-volume-124-night-shift-work/",
+      "evidence_type": "official hazard classification",
+      "sample_size": null,
+      "access": "page text read directly"
+    },
+    {
+      "id": "8",
+      "title": "Shift Work",
+      "authors": "American Academy of Sleep Medicine",
+      "year": 2020,
+      "journal": "Sleep Education",
+      "citation": "Reviewed November 2020",
+      "url": "https://sleepeducation.org/sleep-disorders/shift-work/",
+      "evidence_type": "guideline (official patient guidance)",
+      "sample_size": null,
+      "access": "page text read directly"
+    },
+    {
+      "id": "9",
+      "title": "Prevalence of shift work disorder: a systematic review and meta-analysis",
+      "authors": "Pallesen S, Bjorvatn B, Waage S, Harris A, Sagoe D",
+      "year": 2021,
+      "journal": "Frontiers in Psychology",
+      "citation": "2021;12:638252",
+      "url": "https://doi.org/10.3389/fpsyg.2021.638252",
+      "evidence_type": "systematic review and meta-analysis",
+      "sample_size": "29 studies",
+      "access": "full text (PMC8021760 XML)"
+    },
+    {
+      "id": "10",
+      "title": "Person-directed, non-pharmacological interventions for sleepiness at work and sleep disturbances caused by shift work",
+      "authors": "Slanger TE, Gross JV, Pinger A, Morfeld P, Bellinger M, Duhme AL, Reichardt Ortega RA, Costa G, Driscoll TR, Foster RG, Fritschi L, Sallinen M, Liira J, Erren TC",
+      "year": 2016,
+      "journal": "Cochrane Database of Systematic Reviews",
+      "citation": "2016;(8):CD010641",
+      "url": "https://doi.org/10.1002/14651858.CD010641.pub2",
+      "evidence_type": "systematic review of RCTs",
+      "sample_size": "17 trials, 556 participants",
+      "access": "abstract only (PubMed PMID 27549931)"
+    },
+    {
+      "id": "11",
+      "title": "NIOSH Training for Nurses on Shift Work and Long Work Hours, Module 9: Coping with the Night and Evening Shifts, Sleep (continued)",
+      "authors": "National Institute for Occupational Safety and Health",
+      "year": null,
+      "journal": "CDC/NIOSH training module",
+      "citation": null,
+      "url": "https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod9/06.html",
+      "evidence_type": "guideline (official guidance)",
+      "sample_size": null,
+      "access": "page read through the fetch tool only (live page and archive.cdc.gov copy); cdc.gov refused a direct download"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-CIR-095",
+      "claim": "In most night workers the clock never fully adjusts",
+      "source_id": "2",
+      "url": "https://doi.org/10.1080/07420520802106835",
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: fewer than 3% of permanent night workers show complete adjustment of the melatonin rhythm. Also supported by source 1 full text. Abstract only."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-CIR-095",
+      "claim": "day sleep after a night shift typically ends after 4 to 6 hours",
+      "source_id": "1",
+      "url": "https://doi.org/10.1177/07487304211064218",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'the daytime sleep periods of night-shift workers end prematurely after 4 to 6 h'. The review cites primary studies I did not open."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-CIR-095",
+      "claim": "Over years, studies link shift work to modestly higher rates of heart disease and type 2 diabetes",
+      "source_id": "3",
+      "url": "https://doi.org/10.1136/bmj.i5210",
+      "evidence_type": "review of 38 meta-analyses and 24 systematic reviews",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: relative risks 1.09-1.40 (type 2 diabetes) and 1.23 (coronary heart disease). 'Modestly' is my wording for those sizes. Source 4 abstract also supports the cardiovascular part."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-CIR-095",
+      "claim": "15% of wage and salary workers usually worked something other than a daytime schedule: 5% worked evenings, 3% worked nights, and the rest had rotating, split, irregular or other schedules",
+      "source_id": "5",
+      "url": "https://www.bls.gov/news.release/flex2.nr0.htm",
+      "evidence_type": "official statistics",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Fetch tool quoted: 'Fifteen percent of workers usually worked a non-daytime schedule, including 5 percent of workers who worked evenings' and '3 percent who worked nights'; release dated September 24, 2026, data 2024-25. Two tool reads agreed. I could not download the raw page; a human should confirm against bls.gov."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-CIR-095",
+      "claim": "fewer than 3% showed complete adjustment of their melatonin rhythm, and fewer than one in four adjusted enough to benefit from it",
+      "source_id": "2",
+      "url": "https://doi.org/10.1080/07420520802106835",
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 'only a very small minority (<3%) ... \"complete\" adjustment ... less than one in four ... sufficiently \"substantial\" adjustment to derive any benefit from it'; six studies. Abstract only."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-CIR-095",
+      "claim": "most night workers are unlikely to show substantial adaptation within three night shifts in a row. Offshore oil-rig workers are the main exception",
+      "source_id": "1",
+      "url": "https://doi.org/10.1177/07487304211064218",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'most night workers are unlikely to demonstrate signs of substantial adaptation in melatonin or cortisol rhythms within three consecutive night shifts'; 'the largest rates of adaptation to night work have consistently been reported in offshore oil-rig workers'."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-CIR-095",
+      "claim": "late types tend to tolerate night work better and to lose more sleep on early shifts",
+      "source_id": "1",
+      "url": "https://doi.org/10.1177/07487304211064218",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: late chronotypes 'are more resilient to the consequences of night work (higher shift work tolerance), and obtain less sleep when engaging in morning shifts'."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-CIR-095",
+      "claim": "permanent night workers reported 6.6 hours of sleep against 7.0 for permanent day workers, and workers on fast-rotating schedules averaged 5.7 hours after night shifts",
+      "source_id": "1",
+      "url": "https://doi.org/10.1177/07487304211064218",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text matches (7.0 h, 6.6 h, 5.7 h for rapid rotating schedules after night shifts). The underlying meta-analysis was not opened; the figure is attributed to the review in the text."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-CIR-095",
+      "claim": "Early morning shifts can restrict sleep to a similar degree",
+      "source_id": "1",
+      "url": "https://doi.org/10.1177/07487304211064218",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'Early day shifts can be associated with similar levels of sleep restriction'."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-CIR-095",
+      "claim": "In a study of 54 truck drivers, the odds of severe sleepiness were nine times higher on the first night shift than on day and evening shifts",
+      "source_id": "1",
+      "url": "https://doi.org/10.1177/07487304211064218",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text matches (Karolinska sleepiness scale of 7 or more). Primary study not opened."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-CIR-095",
+      "claim": "Commuting home after a night shift has been associated with a higher risk of excessive sleepiness and accidents",
+      "source_id": "1",
+      "url": "https://doi.org/10.1177/07487304211064218",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text matches."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-CIR-095",
+      "claim": "A 2016 BMJ review drew on 38 meta-analyses and 24 systematic reviews. It reported relative risks of 1.09 to 1.40 for type 2 diabetes, 1.23 for coronary heart disease, 1.05 for stroke and 1.01 to 1.32 for cancer, and added that \"the original studies showed mixed results\"",
+      "source_id": "3",
+      "url": "https://doi.org/10.1136/bmj.i5210",
+      "evidence_type": "review of 38 meta-analyses and 24 systematic reviews",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: every figure and the quotation match. Abstract only."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-CIR-095",
+      "claim": "A meta-analysis of 21 studies and 173,010 people found a 17% higher risk of any cardiovascular event in shift workers. The association seemed to appear only after the first five years of shift work",
+      "source_id": "4",
+      "url": "https://doi.org/10.5271/sjweh.3700",
+      "evidence_type": "systematic review and meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: '21 studies with a total of 173 010 unique participants'; '17% higher'; 'seems to appear only after the first five years of exposure'. The abstract gives no confidence interval for the 17% figure; heterogeneity was high (I2 67%). Abstract only."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-CIR-095",
+      "claim": "Among 189,158 women followed for 24 years, ten or more years of rotating night shifts was associated with a hazard ratio for coronary heart disease of 1.18 in the older cohort and 1.15 in the younger one, after adjusting for other risk factors",
+      "source_id": "6",
+      "url": "https://doi.org/10.1001/jama.2016.4454",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: NHS multivariable HR 1.18 (95% CI 1.10-1.26); NHS2 1.15 (1.01-1.32); mean baseline ages 54.5 and 34.8. Exposure was years of rotating night work reported at baseline."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-CIR-095",
+      "claim": "The authors called this a \"statistically significant but small absolute increase\"",
+      "source_id": "6",
+      "url": "https://doi.org/10.1001/jama.2016.4454",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "PubMed abstract wording: 'statistically significant but small absolute increase in CHD risk'. The PMC manuscript has a comma after 'significant'."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-CIR-095",
+      "claim": "classifies night shift work as \"probably carcinogenic to humans\", citing \"limited evidence of cancer in humans\" for breast, prostate, colon and rectal cancer",
+      "source_id": "7",
+      "url": "https://www.iarc.who.int/news-events/iarc-monographs-volume-124-night-shift-work/",
+      "evidence_type": "official hazard classification",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: '\"probably carcinogenic to humans\" (Group 2A), on the basis of limited evidence of cancer in humans (for cancers of the breast, prostate, colon, and rectum), sufficient evidence of cancer in experimental animals, and strong mechanistic evidence in experimental animals'."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-CIR-095",
+      "claim": "Some recent meta-analyses found little or no effect of shift work on cancer risk",
+      "source_id": "1",
+      "url": "https://doi.org/10.1177/07487304211064218",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'A couple of recent meta-analyses found that shift work had little to no effect on breast cancer or other types of cancer risk'. Those meta-analyses were not opened."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-CIR-095",
+      "claim": "adjusting for known risk factors cut the estimate for ten or more years of shift work in the older cohort from 1.36 to 1.18",
+      "source_id": "6",
+      "url": "https://doi.org/10.1001/jama.2016.4454",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text tables: NHS age-adjusted HR 1.36 (1.27-1.46), multivariable 1.18 (1.10-1.26). 'Unmeasured factors may account for more' is my inference and is worded as a possibility."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-CIR-095",
+      "claim": "it \"remains difficult to establish clear causal relationships\" and that no clear limit on the duration or type of shift work can yet be set",
+      "source_id": "1",
+      "url": "https://doi.org/10.1177/07487304211064218",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'it remains difficult to establish clear causal relationships between shift work and health outcomes'; 'difficult to set clear limits as to specific parameters of shift work exposure, more specifically its intensity, duration, or type of rosters'."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-CIR-095",
+      "claim": "\"Not everyone who does shift work has shift work disorder\"",
+      "source_id": "8",
+      "url": "https://sleepeducation.org/sleep-disorders/shift-work/",
+      "evidence_type": "guideline (official patient guidance)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text matches verbatim."
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-CIR-095",
+      "claim": "insomnia or excessive sleepiness with reduced total sleep time, tied to a work schedule that overlaps the usual sleep period, lasting at least three months, documented with a sleep log or motion-sensor recording for at least 14 days, and not better explained by another condition",
+      "source_id": "9",
+      "url": "https://doi.org/10.3389/fpsyg.2021.638252",
+      "evidence_type": "systematic review and meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text describes ICSD-2 criteria and the three ICSD-3 amendments (reduced total sleep time, at least 3 months, log or actigraphy for at least 14 days including work and free days). I did not open ICSD-3 itself. Clinically sensitive: please check."
+    },
+    {
+      "claim_id": "C22",
+      "article_id": "VILO-CIR-095",
+      "claim": "A meta-analysis of 29 studies pooled a prevalence of 26.5% among shift workers, with very large differences between studies. In one Finnish hospital sample the figure was 24.1% under the older criteria and 7.3% under the current, stricter ones",
+      "source_id": "9",
+      "url": "https://doi.org/10.3389/fpsyg.2021.638252",
+      "evidence_type": "systematic review and meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 26.5% (95% CI 21.0-32.8), I2 98.5%; table row Finland, hospital, n=4,814, 'ICSD-2: 24.1; ICSD-3: 7.3'. Most included studies used questionnaires, not clinical diagnosis."
+    },
+    {
+      "claim_id": "C23",
+      "article_id": "VILO-CIR-095",
+      "claim": "if, after several weeks, you still have trouble falling or staying asleep, or feel tired even after seven to eight hours of sleep, you may have shift work disorder",
+      "source_id": "8",
+      "url": "https://sleepeducation.org/sleep-disorders/shift-work/",
+      "evidence_type": "guideline (official patient guidance)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'If after several weeks you continue to have difficulty falling asleep or staying asleep, or if you feel tired even after sleeping 7-8 hours, you may have shift work disorder.' The advice to see a clinician is the article's own safety guidance."
+    },
+    {
+      "claim_id": "C24",
+      "article_id": "VILO-CIR-095",
+      "claim": "A Cochrane review of 17 trials with 556 participants, mostly of bright light and naps, rated most of the evidence low or very low quality and could not determine whether these measures reduce shift workers' sleepiness or improve their sleep",
+      "source_id": "10",
+      "url": "https://doi.org/10.1002/14651858.CD010641.pub2",
+      "evidence_type": "systematic review of RCTs",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 17 trials, 556 participants, 10 bright light and 4 napping; 'Most of the comparisons yielded low to very low quality evidence'; 'it is not possible to determine whether shift workers' sleepiness can be reduced or if their sleep length or quality can be improved'. Abstract only; searches ran to August 2015."
+    },
+    {
+      "claim_id": "C25",
+      "article_id": "VILO-CIR-095",
+      "claim": "NIOSH, the US workplace health agency, suggests sleeping as soon as you get home from a night shift, and on days off staying up until 3 or 4 a.m. and sleeping until noon or 1 p.m.",
+      "source_id": "11",
+      "url": "https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod9/06.html",
+      "evidence_type": "guideline (official guidance)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Fetch tool quoted: 'try to stay up until the middle of the night (3-4 a.m.), and sleep until noon or 1 p.m.' and 'you should sleep as soon as you get home (for example, 8 a.m.) and sleep as long as you can'. Raw page not downloadable; a human should confirm."
+    },
+    {
+      "claim_id": "C26",
+      "article_id": "VILO-CIR-095",
+      "claim": "NIOSH warns that this raises the short-term risk of accidents and injuries",
+      "source_id": "11",
+      "url": "https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod9/06.html",
+      "evidence_type": "guideline (official guidance)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Fetch tool quoted: 'this will increase your risk for accidents and injuries in the short term'. Raw page not downloadable."
+    },
+    {
+      "claim_id": "C27",
+      "article_id": "VILO-CIR-095",
+      "claim": "AASM says 20 to 30 minutes can improve alertness",
+      "source_id": "8",
+      "url": "https://sleepeducation.org/sleep-disorders/shift-work/",
+      "evidence_type": "guideline (official patient guidance)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'Even a nap of just 20 to 30 minutes can improve your alertness on the job.'"
+    },
+    {
+      "claim_id": "C28",
+      "article_id": "VILO-CIR-095",
+      "claim": "AASM advises moderate caffeine that stops in the later part of the shift, and a ride, bus or cab home after a night shift",
+      "source_id": "8",
+      "url": "https://sleepeducation.org/sleep-disorders/shift-work/",
+      "evidence_type": "guideline (official patient guidance)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'Use moderate amounts of caffeine ... Stop drinking coffee in the later portions of your shift'; 'Arrange for someone to pick you up after a night shift or take a bus or cab home.'"
+    },
+    {
+      "claim_id": "C29",
+      "article_id": "VILO-CIR-095",
+      "claim": "AASM also lists bright light therapy, melatonin and prescription sleep medicines as options to discuss with a doctor",
+      "source_id": "8",
+      "url": "https://sleepeducation.org/sleep-disorders/shift-work/",
+      "evidence_type": "guideline (official patient guidance)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page lists bright light therapy, sleep medications and melatonin under treatment and says to talk to a medical provider. No dose is given in the article."
+    },
+    {
+      "claim_id": "C30",
+      "article_id": "VILO-CIR-095",
+      "claim": "some link rotating schedules to more diabetes and high blood pressure than other schedules, while another links permanent nights to more obesity",
+      "source_id": "1",
+      "url": "https://doi.org/10.1177/07487304211064218",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "FAQ. Full text: rotating schedule 'associated with an increased risk of diabetes and hypertension compared with other types of shift schedules, even fixed night shifts ... whereas another analysis indicated permanent night-shift workers had a greater risk of developing obesity'."
+    },
+    {
+      "claim_id": "C31",
+      "article_id": "VILO-CIR-095",
+      "claim": "longer time since quitting shift work was associated with lower coronary heart disease risk",
+      "source_id": "6",
+      "url": "https://doi.org/10.1001/jama.2016.4454",
+      "evidence_type": "cohort",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "FAQ. Abstract: 'Longer time since quitting shift work was associated with decreased CHD risk among ever shift workers in the NHS2 (P<.001 for trend)'."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-CIR-046",
+    "VILO-CIR-026",
+    "VILO-SLP-060",
+    "VILO-CIR-055"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-CIR-046",
+      "href": "/blog/what-is-social-jet-lag/",
+      "anchor": "social jet lag",
+      "placement": "body and Keep reading",
+      "relation": "sibling concept: mismatch between schedule and body clock"
+    },
+    {
+      "article_id": "VILO-CIR-026",
+      "href": "/blog/what-is-a-chronotype/",
+      "anchor": "chronotype",
+      "placement": "body and Keep reading",
+      "relation": "parent concept (Body Clock)"
+    },
+    {
+      "article_id": "VILO-SLP-060",
+      "href": "/blog/how-long-should-a-nap-be/",
+      "anchor": "how long a nap should be",
+      "placement": "body and Keep reading",
+      "relation": "practical follow-up"
+    },
+    {
+      "article_id": "VILO-CIR-055",
+      "href": "/blog/does-melatonin-work-for-sleep/",
+      "anchor": "what the evidence says about melatonin",
+      "placement": "body and Keep reading",
+      "relation": "practical follow-up; no dose given here"
+    }
+  ],
+  "parent_article_id": "VILO-CIR-026",
+  "sibling_article_ids": [
+    "VILO-CIR-046",
+    "VILO-CIR-035",
+    "VILO-CIR-017",
+    "VILO-CIR-085"
+  ],
+  "future_link_candidates": [],
+  "faq": [
+    {
+      "question": "Does your body ever get used to night shifts?",
+      "answer": "Usually only partly. In a review of six studies, fewer than 3% of permanent night workers showed complete adjustment of their melatonin rhythm, and fewer than one in four showed enough adjustment to benefit. Workers in isolated settings such as offshore oil rigs adapt more often."
+    },
+    {
+      "question": "Is a permanent night shift healthier than rotating shifts?",
+      "answer": "It is not clear. Permanent night workers rarely adjust fully. Meta-analyses summarized in a 2022 review point both ways: some link rotating schedules to more diabetes and high blood pressure than other schedules, while another links permanent nights to more obesity. All of these are observational associations."
+    },
+    {
+      "question": "Do the health risks go away if you stop working shifts?",
+      "answer": "One large study suggests the association fades. Among US nurses in the younger of two cohorts, longer time since quitting shift work was associated with lower coronary heart disease risk. This is an observational finding in women who worked as registered nurses, so it may not apply to everyone."
+    },
+    {
+      "question": "Is being tired after night shifts the same as shift work disorder?",
+      "answer": "No. Short sleep and sleepiness after nights are common. Shift work disorder is a clinical diagnosis that requires insomnia or excessive sleepiness with reduced sleep for at least three months, tied to the work schedule and documented over at least 14 days. Only a clinician can make it."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessed by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure and quotation re-checked on 2026-12-17 against PMC full text (three sources), PubMed abstracts (four) or page text. BLS and NIOSH wording could only be checked through the fetch tool."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "A review of reviews, two meta-analyses, a large cohort, a Cochrane review and official sources. Health outcomes are observational; several figures come through a narrative review; four sources abstract only."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers both halves of the question (sleep, health) in the first 100 words."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Adds effect sizes with caveats, the adjusted versus age-adjusted contrast, the criteria-dependent prevalence of shift work disorder and the Cochrane verdict on interventions."
+      },
+      "geo_answer_clarity": {
+        "score": 13,
+        "max": 15,
+        "note": "Short answer, descriptive headings, four self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; relative risk, circadian clock and melatonin defined on first use."
+      }
+    },
+    "total": 86,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_notes": "No figure is left that I believe may be wrong. Figures taken from the Boivin review are attributed to it in the text. The Torquati 17% figure is given without a confidence interval because the abstract has none.",
+    "safety_check": "pass",
+    "safety_check_notes": "No diagnosis from wearable data; shift work disorder is described as a clinical diagnosis with a prompt to see a clinician; associations are worded as associations and group figures are explicitly separated from individual risk; no medication or supplement dose; no Vilo product claim; no competitor device named.",
+    "body_word_count": 1188,
+    "word_count_note": "Short answer through the practical section; excludes title, dek, FAQ and references.",
+    "reviewer_first_look": [
+      "Shift work disorder criteria (ICSD-3) are given as described by Pallesen 2021, not from ICSD-3 itself.",
+      "BLS 2024-25 figures (15% non-daytime, 5% evenings, 3% nights) and the NIOSH days-off schedule were read only through the fetch tool."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-04-08",
+  "content_hash": "db77113e45174ae2a94d094c30422faf3437f5a7ad52010a3ede10b1233c09b1",
+  "versions": [],
+  "cover_image": "/images/blog/how-shift-work-affects-sleep.jpg"
+}

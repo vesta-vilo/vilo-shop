@@ -1,0 +1,560 @@
+{
+  "article_id": "VILO-REC-100",
+  "title": "Why Does a Stressful Work Week Lower My Recovery Score?",
+  "slug": "why-does-work-stress-lower-recovery",
+  "meta_title": "Why Does a Stressful Work Week Lower My Recovery Score?",
+  "meta_description": "A hard work week can lower a recovery score through bedtime stress, shorter sleep and changed habits. What the research shows, and what the score cannot tell you.",
+  "category": "recovery",
+  "pillar": "recovery",
+  "cluster": "Recovery Scores",
+  "format": "real-world-signal",
+  "primary_query": "Why Does a Stressful Work Week Lower My Recovery Score?",
+  "secondary_queries": [
+    "does work stress lower HRV",
+    "low recovery score during a stressful week",
+    "can mental stress lower a readiness score",
+    "why is my HRV low during a busy work week",
+    "does a low recovery score mean burnout",
+    "how long does recovery take after a stressful week"
+  ],
+  "research_brief": "src/blog/_drafts/why-does-work-stress-lower-recovery/brief.md",
+  "body_markdown": "src/blog/_drafts/why-does-work-stress-lower-recovery/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11",
+    "S12",
+    "S13"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "title": "Readiness, recovery, and strain: an evaluation of composite health scores in consumer wearables",
+      "authors": "Doherty C, Baldwin M, Lambe R, Burke D, Altini M",
+      "year": 2025,
+      "journal": "Translational Exercise Biomedicine",
+      "citation": "2025;2(2):128-144",
+      "doi": "10.1515/teb-2025-0001",
+      "url": "https://doi.org/10.1515/teb-2025-0001",
+      "read_at": "Crossref API record (abstract)",
+      "evidence_type": "systematic review of manufacturer documentation and literature",
+      "sample_size": "14 composite health scores, 10 manufacturers",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "title": "Acute stress affects heart rate variability during sleep",
+      "authors": "Hall M, Vasko R, Buysse D, Ombao H, Chen Q, Cashmere JD, Kupfer D, Thayer JF",
+      "year": 2004,
+      "journal": "Psychosomatic Medicine",
+      "citation": "2004;66(1):56-62",
+      "doi": "10.1097/01.psy.0000106884.58744.09",
+      "url": "https://doi.org/10.1097/01.psy.0000106884.58744.09",
+      "read_at": "Europe PMC record, PMID 14747638 (abstract)",
+      "evidence_type": "randomized controlled experiment",
+      "sample_size": "59 healthy adults",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "title": "Bi-directional relations between stress and self-reported and actigraphy-assessed sleep: a daily intensive longitudinal study",
+      "authors": "Yap Y, Slavish DC, Taylor DJ, Bei B, Wiley JF",
+      "year": 2020,
+      "journal": "Sleep",
+      "citation": "2020;43(3):zsz250",
+      "doi": "10.1093/sleep/zsz250",
+      "url": "https://doi.org/10.1093/sleep/zsz250",
+      "read_at": "Europe PMC record, PMID 31608395 (abstract)",
+      "evidence_type": "observational (daily intensive longitudinal)",
+      "sample_size": "326 young adults, more than 2,500 nights",
+      "access": "abstract only (open full text exists at PMC7066487; not read for this draft)"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "title": "Effects of work stress on work-related rumination, restful sleep, and nocturnal heart rate variability experienced on workdays and weekends",
+      "authors": "Vahle-Hinz T, Bamberg E, Dettmers J, Friedrich N, Keller M",
+      "year": 2014,
+      "journal": "Journal of Occupational Health Psychology",
+      "citation": "2014;19(2):217-230",
+      "doi": "10.1037/a0036009",
+      "url": "https://doi.org/10.1037/a0036009",
+      "read_at": "Europe PMC record, PMID 24635734 (abstract)",
+      "evidence_type": "observational (diary study)",
+      "sample_size": "50 employees",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "title": "Daily worry is related to low heart rate variability during waking and the subsequent nocturnal sleep period",
+      "authors": "Brosschot JF, Van Dijk E, Thayer JF",
+      "year": 2007,
+      "journal": "International Journal of Psychophysiology",
+      "citation": "2007;63(1):39-47",
+      "doi": "10.1016/j.ijpsycho.2006.07.016",
+      "url": "https://doi.org/10.1016/j.ijpsycho.2006.07.016",
+      "read_at": "Europe PMC record, PMID 17020787 (abstract)",
+      "evidence_type": "observational (one day and night, ambulatory ECG)",
+      "sample_size": "52 healthy subjects",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "title": "Physiological concomitants of perseverative cognition: A systematic review and meta-analysis",
+      "authors": "Ottaviani C, Thayer JF, Verkuil B, Lonigro A, Medea B, Couyoumdjian A, Brosschot JF",
+      "year": 2016,
+      "journal": "Psychological Bulletin",
+      "citation": "2016;142(3):231-259",
+      "doi": "10.1037/bul0000036",
+      "url": "https://doi.org/10.1037/bul0000036",
+      "read_at": "Europe PMC record, PMID 26689087 (abstract)",
+      "evidence_type": "systematic review and meta-analysis",
+      "sample_size": "60 studies",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "title": "Wearable derived cardiovascular responses to stressors in free-living conditions",
+      "authors": "Presby DM, Jasinski SR, Capodilupo ER",
+      "year": 2023,
+      "journal": "PLOS ONE",
+      "citation": "2023;18(6):e0285332",
+      "doi": "10.1371/journal.pone.0285332",
+      "url": "https://doi.org/10.1371/journal.pone.0285332",
+      "read_at": "NCBI E-utilities efetch, PMC10237460 (raw full-text XML)",
+      "evidence_type": "observational (wearable user data)",
+      "sample_size": "1,778 adults, 8,928 high-stress work periods",
+      "access": "full text (raw XML; methods, results, Table 3, discussion and competing interests read)"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "title": "Effects of sleep deprivation on heart rate variability: a systematic review and meta-analysis",
+      "authors": "Zhang S, Niu X, Ma J, Wei X, Zhang J, Du W",
+      "year": 2025,
+      "journal": "Frontiers in Neurology",
+      "citation": "2025;16:1556784",
+      "doi": "10.3389/fneur.2025.1556784",
+      "url": "https://doi.org/10.3389/fneur.2025.1556784",
+      "read_at": "Europe PMC record, PMID 40895095 (abstract)",
+      "evidence_type": "systematic review and meta-analysis of RCTs",
+      "sample_size": "11 studies, 549 participants",
+      "access": "abstract only (open full text exists at PMC12394884; not read for this draft)"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "title": "Acute Effect of Alcohol Intake on Cardiovascular Autonomic Regulation During the First Hours of Sleep in a Large Real-World Sample of Finnish Employees: Observational Study",
+      "authors": "Pietilä J, Helander E, Korhonen I, Myllymäki T, Kujala UM, Lindholm H",
+      "year": 2018,
+      "journal": "JMIR Mental Health",
+      "citation": "2018;5(1):e23",
+      "doi": "10.2196/mental.9519",
+      "url": "https://doi.org/10.2196/mental.9519",
+      "read_at": "Europe PMC record, PMID 29549064 (abstract)",
+      "evidence_type": "observational (within-subject)",
+      "sample_size": "4,098 employees",
+      "access": "abstract only for this draft (sibling VILO-REC-003 cites figures from the full text)"
+    },
+    {
+      "source_id": "S10",
+      "ref_number": 10,
+      "title": "Heart rate variability and occupational stress: systematic review",
+      "authors": "Järvelin-Pasanen S, Sinikallio S, Tarvainen MP",
+      "year": 2018,
+      "journal": "Industrial Health",
+      "citation": "2018;56(6):500-511",
+      "doi": "10.2486/indhealth.2017-0190",
+      "url": "https://doi.org/10.2486/indhealth.2017-0190",
+      "read_at": "NCBI E-utilities efetch, PMC6258751 (raw full-text XML)",
+      "evidence_type": "systematic review",
+      "sample_size": "10 studies (samples of 19 to 653)",
+      "access": "full text (raw XML; abstract, study table, limitations and conclusions read)"
+    },
+    {
+      "source_id": "S11",
+      "ref_number": 11,
+      "title": "Alignment Between Heart Rate Variability From Fitness Trackers and Perceived Stress: Perspectives From a Large-Scale In Situ Longitudinal Study of Information Workers",
+      "authors": "Martinez GJ, Grover T, Mattingly SM, Mark G, D'Mello S, Aledavood T, Akbar F, Robles-Granda P, Striegel A",
+      "year": 2022,
+      "journal": "JMIR Human Factors",
+      "citation": "2022;9(3):e33754",
+      "doi": "10.2196/33754",
+      "url": "https://doi.org/10.2196/33754",
+      "read_at": "NCBI E-utilities efetch, PMC9389384 (raw full-text XML)",
+      "evidence_type": "observational (8-week longitudinal, ecological momentary assessment)",
+      "sample_size": "657 information workers, 14,695 assessments",
+      "access": "full text (raw XML; abstract, methods, limitations and conclusions read)"
+    },
+    {
+      "source_id": "S12",
+      "ref_number": 12,
+      "title": "A Meta-Analysis on Antecedents and Outcomes of Detachment from Work",
+      "authors": "Wendsche J, Lohmann-Haislah A",
+      "year": 2017,
+      "journal": "Frontiers in Psychology",
+      "citation": "2017;7:2072 (published January 13, 2017; volume 7 is dated 2016)",
+      "doi": "10.3389/fpsyg.2016.02072",
+      "url": "https://doi.org/10.3389/fpsyg.2016.02072",
+      "read_at": "NCBI E-utilities efetch, PMC5233687 (raw full-text XML)",
+      "evidence_type": "meta-analysis",
+      "sample_size": "86 publications, 91 samples, 38,124 employees",
+      "access": "full text (raw XML; abstract, results and discussion passages on health and physiological indicators read)"
+    },
+    {
+      "source_id": "S13",
+      "ref_number": 13,
+      "title": "I'm So Stressed Out! Fact Sheet",
+      "authors": "National Institute of Mental Health",
+      "year": null,
+      "journal": "NIH Publication No. 20-MH-8125 (official health information)",
+      "citation": "accessed 2026-12-17",
+      "doi": null,
+      "url": "https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet",
+      "read_at": "same URL (raw HTML)",
+      "evidence_type": "official health guidance",
+      "sample_size": null,
+      "access": "full page"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-REC-100",
+      "claim": "a recovery score is built mostly from overnight heart rate variability (HRV), resting heart rate and sleep [1].",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1515/teb-2025-0001",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY (Crossref). Abstract: 'heart rate variability (86 %), resting heart rate (79 %), physical activity (71 %), and sleep duration (71 %)'. 'Mostly' and 'overnight' are the writer's summary, consistent with siblings VILO-REC-003, VILO-REC-021 and VILO-REC-089. The catalogue also includes strain and stress scores."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-REC-100",
+      "claim": "A 2025 review of 14 composite scores from 10 wearable manufacturers found HRV in 86% of them and resting heart rate in 79% [1].",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1515/teb-2025-0001",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY. Checked against abstract text: '14 CHS across 10 major wearable manufacturers'; 86 % and 79 %. The following sentence about personal baselines is uncited general background and points to VILO-REC-021."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-REC-100",
+      "claim": "In a laboratory experiment, 59 healthy adults were randomly assigned to a control condition or to a speech task just before sleep. The stressed group showed lower parasympathetic (\"rest and digest\") activity in their heart rhythm during both non-REM and REM sleep [2].",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1097/01.psy.0000106884.58744.09",
+      "evidence_type": "randomized controlled experiment",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY (Europe PMC). Abstract: 'N = 59 ... randomly assigned to a control or stress condition ... speech task ... in the immediate presleep period'; 'decreased levels of parasympathetic modulation during nonrapid eye movement (NREM) and rapid eye movement sleep'. Same description as sibling VILO-STR-037. The short-answer sentence 'Stress close to bedtime can carry into the night's heart rhythm' rests on this one experiment."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-REC-100",
+      "claim": "In a daily study of 326 young adults covering more than 2,500 nights, higher evening stress predicted shorter sleep that night [3].",
+      "source_id": "S3",
+      "url": "https://doi.org/10.1093/sleep/zsz250",
+      "evidence_type": "observational",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY. Abstract: '326 young adults ... >2,500 nights'; 'higher evening stress predicted shorter actigraphic and self-reported TST (both p < .01)'. Within-person association, not proof of cause; young adults, not a working sample. Supports the short-answer clause 'stressed evenings tend to be followed by shorter sleep'."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-REC-100",
+      "claim": "in one diary study of 50 employees, work stress was unrelated to night-time HRV [4]. / work stress at the end of the day was related to more rumination that evening and to less restful sleep the next morning. It was unrelated to HRV during the night [4].",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1037/a0036009",
+      "evidence_type": "observational",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY. Abstract: 'Fifty employees participated in a diary study'; 'significant relationship between work stress measured at the end of a workday, work-related rumination measured during the evening, and restful sleep measured the following morning'; 'Work stress was unrelated to nocturnal heart rate variability.' The abstract also reports that rumination on weekends was positively related to nocturnal HRV, a result the article does not use. Small sample; a null result in 50 people cannot rule out an effect. HRV method and number of nights not visible in the abstract."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-REC-100",
+      "claim": "In a study of 52 healthy people who kept an hourly diary and wore a heart monitor for one day and the following night, stressors and worry were related to higher heart rate and lower HRV while awake, and the effects extended into sleep. How long people worried accounted for the effect of the stressors [5].",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1016/j.ijpsycho.2006.07.016",
+      "evidence_type": "observational",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY. Abstract: 'hourly diary ... during one day in 52 healthy subjects ... ambulatory ECG'; 'Stressors, worry and traits were related to higher HR and lower HRV during waking, and the effects of stressors and worry were extended into the sleeping period. Worry duration mediated the effects of stressors.' 'Accounted for' paraphrases statistical mediation. One day per person."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-REC-100",
+      "claim": "A meta-analysis of 60 studies found that worry and rumination were associated with higher heart rate and lower HRV, with small effect sizes [6].",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1037/bul0000036",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY. Abstract: 'Sixty studies were eligible'; 'higher heart rate (HR) (g = .28 and g = .20) ... and lower heart rate variability (HRV) (g = .15 and g = .27) in experimental and correlational studies'. 'Small' is the writer's label for g of 0.15 to 0.28 by the usual convention; the figures are left out of the article. Healthy subjects; not specific to work or to sleep."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-REC-100",
+      "claim": "Employees of the wearable maker WHOOP analyzed 8,928 periods that 1,778 of its users had logged as high-stress work. HRV was lower from 90 to 300 minutes after those periods ended than in the 30 minutes before them [7].",
+      "source_id": "S7",
+      "url": "https://doi.org/10.1371/journal.pone.0285332",
+      "evidence_type": "observational",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, raw XML. Results: '8928 high-stress work periods (Table 3)'; Table 3 'Overall (N = 1778)'; 'HRV trended towards being lower during high-stress work (P = 0.06) and was significantly lower 90–300 minutes after the event (P<0.05)'; baseline is 'the period within 30 minutes leading up to high-stress work'. Competing interests: all three authors employed by WHOOP. Activities 'logged via manual input from a participant or auto-detect'. Same description as sibling VILO-STR-050. The next sentence in the article is labelled as inference; the paper itself calls its rumination explanation of the 90-minute lag 'only speculative'."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-REC-100",
+      "claim": "a meta-analysis of 11 randomized trials with 549 participants found that sleep deprivation lowered RMSSD, the HRV measure many wearables report, while results for other HRV measures were mixed [8].",
+      "source_id": "S8",
+      "url": "https://doi.org/10.3389/fneur.2025.1556784",
+      "evidence_type": "meta-analysis of RCTs",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY. Abstract: '11 eligible studies involving 549 participants'; 'RMSSD showed a significant decrease'; SDNN and HF changes not significant; LF and LF/HF increased. Deprivation protocols were not checked (abstract only), so the article adds that trial sleep deprivation is not the same as a few short nights. 'The HRV measure many wearables report' is general background consistent with sibling VILO-REC-003. The sentence after it (a short night counting through more than one input) is labelled as inference."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-REC-100",
+      "claim": "In 4,098 Finnish employees wearing a heart monitor, even low alcohol intake was associated with reduced parasympathetic regulation in the first three hours of sleep, compared with the same person's alcohol-free days [9].",
+      "source_id": "S9",
+      "url": "https://doi.org/10.2196/mental.9519",
+      "evidence_type": "observational",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY for this draft. Abstract: '4098 subjects'; 'first 3 hours of sleep'; 'differences in the outcomes between each participant's days with and without alcohol intake'; 'dose-dependently associated with increased sympathetic regulation, decreased parasympathetic regulation'; 'observed also with low alcohol intake (all P<.001)'. Stated qualitatively; sibling VILO-REC-003 gives RMSSD figures from the full text. Self-reported intake."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-REC-100",
+      "claim": "A systematic review of 10 studies concluded that higher occupational stress was associated with lower HRV, specifically reduced parasympathetic activity. Nine of the 10 were cross-sectional, meaning each compared people at a single point in time, and the review focused on HRV during work, not during sleep [10].",
+      "source_id": "S10",
+      "url": "https://doi.org/10.2486/indhealth.2017-0190",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, raw XML. Abstract: 'A total of 10 articles met the inclusion criteria'; 'cross-sectional (n=9) studies and one longitudinal study'; aim 'association between occupational stress and heart rate variability (HRV) during work'; conclusion 'occupational stress is associated with lowered HRV, specifically with reduced parasympathetic activation'. Most included studies used 24-hour recordings and a few analysed night periods separately, so 'focused on HRV during work' describes the review's aim and inclusion rule, not every analysis in it. Authors call the picture 'a fragmented puzzle' and ask for longitudinal designs."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-REC-100",
+      "claim": "Among 657 US information workers who wore a fitness band for eight weeks, HRV explained about 1% of the variation in their stress ratings on average, and 2.2% when it was calculated across work hours. The authors conclude that wearable HRV \"should not be considered a proxy for perceived stress.\" [11]",
+      "source_id": "S11",
+      "url": "https://doi.org/10.2196/33754",
+      "evidence_type": "observational",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, raw XML. Abstract: '657 participants wore a fitness tracker and completed 14,695 ecological momentary assessments ... across 8 weeks'; 'models explained an average of 1% (SD 0.5%; marginal R2) of the variance'; '8 AM to 6 PM time window (namely work hours) ... still explained a small amount (2.2%)'; quotation checked verbatim: 'should not be considered a proxy for perceived stress but rather a component of a complex phenomenon'. Conclusions: 'information workers from multiple organizations across the United States'. Device named in the paper (a wrist fitness band); the article does not name it. Daytime HRV against momentary stress ratings, not overnight HRV or a recovery score. Conflicts of interest: none declared."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-REC-100",
+      "claim": "A meta-analysis of 86 publications covering 38,124 employees found that mentally detaching from work in off-hours went with better self-reported sleep and less fatigue. Only three studies examined physiological stress indicators, and the average effect was not significant [12].",
+      "source_id": "S12",
+      "url": "https://doi.org/10.3389/fpsyg.2016.02072",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, raw XML. Abstract: '86 publications, k = 91 independent study samples, N = 38,124 employees'; 'average positive correlations between detachment and self-reported mental (i.e., less exhaustion, higher life satisfaction, more well-being, better sleep) ... state well-being (i.e., less fatigue ...)'. Results: 'Only three studies examined relationships between detachment and physiological stress indicators and the average effect was non-significant.' Correlational; the bullet heading was changed in QA from 'helps' to 'goes with'. High heterogeneity reported for most outcomes."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-REC-100",
+      "claim": "Few manufacturers have published evidence validating the composite score itself [1].",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1515/teb-2025-0001",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY. Abstract: 'few provided empirical validation or peer-reviewed evidence supporting the accuracy or clinical relevance of their scores'."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-REC-100",
+      "claim": "The National Institute of Mental Health suggests sticking to a sleep routine, exercising, eating regular meals and avoiding excess caffeine as ways to cope with stress [13].",
+      "source_id": "S13",
+      "url": "https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page read in raw HTML on 2026-12-17: 'Exercise, and make sure you are eating healthy, regular meals. Stick to a sleep routine, and make sure you are getting enough sleep. Avoid drinking excess caffeine such as soft drinks or coffee.' The list on the page covers coping with stress and anxiety and has other items (journal, relaxation app, challenging negative thoughts, reaching out) that the article does not list. No revision date is shown on the page."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-REC-100",
+      "claim": "NIMH advises talking to a professional if you are struggling to cope or if symptoms of stress or anxiety will not go away. In the US, call or text 988 if you are in immediate distress or thinking about hurting yourself [13].",
+      "source_id": "S13",
+      "url": "https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page text: 'If you are struggling to cope, or the symptoms of your stress or anxiety won't go away, it may be time to talk to a professional.' 'If you are in immediate distress or are thinking about hurting yourself, call or text the 988 Suicide & Crisis Lifeline at 988 or chat at 988lifeline.org.' Same wording as sibling VILO-STR-031. The sentence on chest pain, fainting and shortness of breath is uncited general safety advice, as in VILO-STR-031."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-REC-021",
+    "VILO-STR-037",
+    "VILO-HRV-013",
+    "VILO-STR-031"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-REC-021",
+      "slug": "what-is-a-readiness-score",
+      "url": "/blog/what-is-a-readiness-score/",
+      "anchor": "what a readiness score is",
+      "placement": "body and keep-reading",
+      "relation": "parent (recovery, Recovery Scores hub)",
+      "target_status": "SCHEDULED 2026-12-18"
+    },
+    {
+      "article_id": "VILO-STR-037",
+      "slug": "how-stress-affects-sleep",
+      "url": "/blog/how-stress-affects-sleep/",
+      "anchor": "how stress affects sleep",
+      "placement": "body and keep-reading",
+      "relation": "related (stress), the sleep route",
+      "target_status": "SCHEDULED 2027-01-11"
+    },
+    {
+      "article_id": "VILO-HRV-013",
+      "slug": "how-alcohol-affects-hrv-and-sleep",
+      "url": "/blog/how-alcohol-affects-hrv-and-sleep/",
+      "anchor": "how alcohol affects HRV and sleep",
+      "placement": "body and keep-reading",
+      "relation": "related (hrv), the habits route",
+      "target_status": "PUBLISHED 2026-11-23"
+    },
+    {
+      "article_id": "VILO-STR-031",
+      "slug": "acute-vs-chronic-stress",
+      "url": "/blog/acute-vs-chronic-stress/",
+      "anchor": "acute versus chronic stress",
+      "placement": "body and keep-reading",
+      "relation": "related (stress), whether the strain ends",
+      "target_status": "SCHEDULED 2027-01-02"
+    }
+  ],
+  "internal_links_note": "All four targets are PUBLISHED or scheduled before 2027-04-15 in registry.json as read on 2026-12-17.",
+  "knowledge_graph": {
+    "parent": "VILO-REC-021",
+    "role": "Long-tail question in the Recovery Scores cluster: a non-training cause of a falling score",
+    "siblings": [
+      "VILO-REC-003",
+      "VILO-REC-089",
+      "VILO-REC-048"
+    ],
+    "related": [
+      "VILO-STR-037",
+      "VILO-STR-031",
+      "VILO-HRV-013",
+      "VILO-STR-050",
+      "VILO-STR-019",
+      "VILO-STR-023",
+      "VILO-STR-090"
+    ],
+    "later_related": []
+  },
+  "faq": [
+    {
+      "question": "Can work stress lower HRV?",
+      "answer": "It is associated with lower HRV in some studies. A review of 10 studies linked higher occupational stress with lower HRV measured during work, but nine of them compared people at a single point in time. In a diary study of 50 employees, work stress was unrelated to HRV during the following night."
+    },
+    {
+      "question": "How long does a recovery score take to bounce back after a stressful week?",
+      "answer": "We found no study that tracked a composite recovery score through a work week and afterwards, so there is no evidence-based number of days. If the score stays below your usual range after the week has ended, look at sleep, illness, alcohol and training before blaming work, and see a clinician about any symptoms."
+    },
+    {
+      "question": "Does a low recovery score mean I am burned out?",
+      "answer": "No. A recovery score is built mainly from overnight heart signals and sleep, and it cannot diagnose burnout or any mental health condition. If you are struggling to cope, or symptoms of stress will not go away, NIMH advises talking to a professional."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessment by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 21,
+        "max": 25,
+        "note": "Every figure checked against abstract or full-text wording; eight of thirteen sources abstract-only; inferences labelled in the text."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "No study tests the exact question (a composite recovery score across a stressful work week). Support is one lab experiment, small diary studies, three meta-analyses and reviews, and one vendor-authored analysis. The article states that the one direct test of work stress against nocturnal HRV was null."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Names the three routes in the first paragraph and says what the score cannot show."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Sets the null diary result and the 1% information-worker result beside the usual stress-lowers-HRV account; no original data."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Short answer block, descriptive headings, numbered steps, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; the evidence bullets are dense with study details."
+      }
+    },
+    "total": 86,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "Self-assessed after an evidence QA pass on 2026-12-17. Every cited source was opened. S7, S10, S11 and S12 were checked in raw PMC full-text XML and S13 in raw page HTML; S1 to S6, S8 and S9 against their abstract text. Corrections made in QA: 'The one study that tested it directly' changed to 'A study that tested it directly' (no basis for claiming it is the only one); the sentence on the WHOOP analysis now says it followed people for 300 minutes and does not say what the work was; a caveat was added that trial sleep deprivation is not a few short nights; 'the review examined HRV during work' changed to 'focused on'; the double-counting sentence is labelled as inference.",
+    "safety_check": "pass",
+    "safety_check_note": "Self-assessed. No diagnosis from wearable data; the article says a score cannot identify a cause or diagnose burnout, anxiety or any condition; persistent stress symptoms are directed to a professional and 988 in NIMH wording; acute symptoms are directed to medical attention; associations are described as associations and the null result is reported; no medication or supplement advice; coping suggestions quote NIMH; no Vilo product claims; the only named brand is WHOOP, limited to what its employees' paper reports.",
+    "word_count": 1071,
+    "word_count_note": "Body from the short answer to the end of 'What to observe', counted by whitespace split of article.md (Markdown markers and the callout included). Scenario line, dek, FAQ and references excluded.",
+    "known_gaps": [
+      "No study was found that follows a composite recovery or readiness score through a stressful work week; the evidence is about HRV, heart rate and sleep.",
+      "Eight sources were read as abstracts only: Doherty 2025, Hall 2004, Yap 2020, Vahle-Hinz 2014, Brosschot 2007, Ottaviani 2016, Zhang 2025 and Pietilä 2018.",
+      "Vahle-Hinz 2014, the key null result, was read as an abstract only (paywalled); its HRV method, number of nights and power are unknown to the writer.",
+      "Community context is missing: reddit.com blocked the fetch tool, and four searches of the WHOOP Community forum returned no thread about work stress and recovery. No anecdote is cited.",
+      "Caffeine timing, skipped exercise and late meals are named as things to check without citations; only alcohol is cited.",
+      "Cropley 2017 (work rumination and evening HRV, 36 people), de Vries 2021 (26 interns) and Kubo 2021 (after-hours email and actigraphic sleep) were read and left out as small single studies.",
+      "No search volume or difficulty data was available; none is stated."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "content_hash": "d4fd24afa6c855893ce9d358148835217030f14e489ff3b81a924f0aefe3942d",
+  "versions": [],
+  "cover_image": "/images/blog/why-does-work-stress-lower-recovery.jpg",
+  "scheduled_for": "2027-04-15"
+}

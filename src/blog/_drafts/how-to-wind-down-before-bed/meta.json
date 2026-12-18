@@ -1,0 +1,506 @@
+{
+  "article_id": "VILO-SLP-093",
+  "title": "How Should You Wind Down Before Bed?",
+  "slug": "how-to-wind-down-before-bed",
+  "meta_title": "How to Wind Down Before Bed: What the Evidence Supports",
+  "meta_description": "Keep the last 30 to 60 minutes dim and quiet, then add a warm shower, a to-do list, a book or calm music. What trials and US sleep guidance support.",
+  "category": "sleep",
+  "pillar": "sleep",
+  "cluster": "Sleep Habits",
+  "format": "action-lab",
+  "primary_query": "How Should You Wind Down Before Bed?",
+  "secondary_queries": [
+    "how to wind down before bed",
+    "bedtime routine for adults",
+    "does a hot shower before bed help you sleep",
+    "is it bad to read in bed",
+    "how long before bed should you start winding down",
+    "writing a to-do list before bed"
+  ],
+  "research_brief": "src/blog/_drafts/how-to-wind-down-before-bed/brief.md",
+  "body_markdown": "src/blog/_drafts/how-to-wind-down-before-bed/article.md",
+  "source_ids": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+  ],
+  "sources": [
+    {
+      "id": "1",
+      "title": "Sleep Deprivation and Deficiency: Healthy Sleep Habits",
+      "authors": "National Heart, Lung, and Blood Institute",
+      "year": 2022,
+      "publisher": "NIH",
+      "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits",
+      "evidence_type": "guideline",
+      "access": "full page text read (raw HTML)"
+    },
+    {
+      "id": "2",
+      "title": "Healthy Sleep Habits",
+      "authors": "American Academy of Sleep Medicine (reviewed by Shelley Hershner, MD and Imran Shaikh, MD)",
+      "year": 2020,
+      "publisher": "Sleep Education by the AASM",
+      "url": "https://sleepeducation.org/healthy-sleep/healthy-sleep-habits/",
+      "evidence_type": "guideline",
+      "access": "full page text read (raw HTML)"
+    },
+    {
+      "id": "3",
+      "title": "Before-bedtime passive body heating by warm shower or bath to improve sleep: A systematic review and meta-analysis",
+      "authors": "Haghayegh S, Khoshnevis S, Smolensky MH, Diller KR, Castriotta RJ",
+      "year": 2019,
+      "journal": "Sleep Medicine Reviews",
+      "citation": "2019;46:124-135",
+      "url": "https://doi.org/10.1016/j.smrv.2019.04.008",
+      "evidence_type": "systematic review and meta-analysis",
+      "sample_size": "17 studies included; 13 in meta-analyses",
+      "access": "abstract only (Europe PMC record, PMID 31102877)"
+    },
+    {
+      "id": "4",
+      "title": "The effects of bedtime writing on difficulty falling asleep: A polysomnographic study comparing to-do lists and completed activity lists",
+      "authors": "Scullin MK, Krueger ML, Ballard HK, Pruett N, Bliwise DL",
+      "year": 2018,
+      "journal": "Journal of Experimental Psychology: General",
+      "citation": "2018;147(1):139-146",
+      "url": "https://doi.org/10.1037/xge0000374",
+      "evidence_type": "randomized laboratory experiment",
+      "sample_size": "57 (28 to-do list, 29 completed list)",
+      "access": "full text (PMC5758411 author manuscript, via NCBI E-utilities)"
+    },
+    {
+      "id": "5",
+      "title": "Does reading a book in bed make a difference to sleep in comparison to not reading a book in bed? The People's Trial-an online, pragmatic, randomised trial",
+      "authors": "Finucane E, O'Brien A, Treweek S, Newell J, Das K, Chapman S, Wicks P, Galvin S, Healy P, Biesty L, Gillies K, et al.",
+      "year": 2021,
+      "journal": "Trials",
+      "citation": "2021;22(1):873",
+      "url": "https://doi.org/10.1186/s13063-021-05831-3",
+      "evidence_type": "RCT",
+      "sample_size": "991 randomized; 774 provided outcome data",
+      "access": "full text (PMC8740874, via NCBI E-utilities)"
+    },
+    {
+      "id": "6",
+      "title": "Listening to music for insomnia in adults",
+      "authors": "Jespersen KV, Pando-Naude V, Koenig J, Jennum P, Vuust P",
+      "year": 2022,
+      "journal": "Cochrane Database of Systematic Reviews",
+      "citation": "2022;8:CD010459",
+      "url": "https://doi.org/10.1002/14651858.CD010459.pub3",
+      "evidence_type": "systematic review and meta-analysis",
+      "sample_size": "13 trials, 1,007 participants",
+      "access": "abstract only (the structured Cochrane abstract; the PMC record returned no body text)"
+    },
+    {
+      "id": "7",
+      "title": "Recommendations for daytime, evening, and nighttime indoor light exposure to best support physiology, sleep, and wakefulness in healthy adults",
+      "authors": "Brown TM, Brainard GC, Cajochen C, et al.",
+      "year": 2022,
+      "journal": "PLoS Biology",
+      "citation": "2022;20(3):e3001571",
+      "url": "https://doi.org/10.1371/journal.pbio.3001571",
+      "evidence_type": "guideline (expert consensus)",
+      "access": "full text (PMC8929548 page)"
+    },
+    {
+      "id": "8",
+      "title": "Behavioral and psychological treatments for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline",
+      "authors": "Edinger JD, Arnedt JT, Bertisch SM, et al.",
+      "year": 2021,
+      "journal": "Journal of Clinical Sleep Medicine",
+      "citation": "2021;17(2):255-262",
+      "url": "https://doi.org/10.5664/jcsm.8986",
+      "evidence_type": "guideline",
+      "access": "full text (PMC7853203 page)"
+    },
+    {
+      "id": "9",
+      "title": "The effect of mindfulness meditation on sleep quality: a systematic review and meta-analysis of randomized controlled trials",
+      "authors": "Rusch HL, Rosario M, Levison LM, Olivera A, Livingston WS, Wu T, Gill JM",
+      "year": 2019,
+      "journal": "Annals of the New York Academy of Sciences",
+      "citation": "2019;1445(1):5-16",
+      "url": "https://doi.org/10.1111/nyas.13996",
+      "evidence_type": "systematic review and meta-analysis",
+      "sample_size": "18 trials, 1,654 participants",
+      "access": "full text (PMC6557693 page)"
+    },
+    {
+      "id": "10",
+      "title": "What Is Insomnia?",
+      "authors": "National Heart, Lung, and Blood Institute",
+      "year": 2022,
+      "publisher": "NIH",
+      "url": "https://www.nhlbi.nih.gov/health/insomnia",
+      "evidence_type": "guideline",
+      "access": "full page text read (raw HTML)"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-SLP-093",
+      "claim": "US health guidance recommends using the hour before bed for quiet time, away from bright light and intense exercise",
+      "source_id": "1",
+      "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw page text checked: 'Use the hour before bed for quiet time. Avoid intense exercise and bright artificial light, such as from a TV or computer screen.'"
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-SLP-093",
+      "claim": "turning off electronic devices at least 30 minutes before bedtime",
+      "source_id": "2",
+      "url": "https://sleepeducation.org/healthy-sleep/healthy-sleep-habits/",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw page text checked; wording matches the AASM list."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-SLP-093",
+      "claim": "Bright light in the evening may signal the brain that it is time to be awake",
+      "source_id": "1",
+      "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page: 'The light may signal the brain that it's time to be awake.' The page says 'bright artificial light, such as from a TV or computer screen' in the hour before bed; 'in the evening' is the article's paraphrase."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-SLP-093",
+      "claim": "An international expert group recommends keeping light at the eye below 10 lux melanopic EDI ... starting at least three hours before bedtime",
+      "source_id": "7",
+      "url": "https://doi.org/10.1371/journal.pbio.3001571",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text checked: 'starting at least 3 hours before bedtime, the recommended maximum melanopic EDI is 10 lux measured at the eye'. The gloss 'a daylight-equivalent measure of the light that affects the body clock' is the article's plain-language definition of melanopic equivalent daylight illuminance."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-SLP-093",
+      "claim": "Researchers describe bedtime worry, including worry about unfinished tasks, as a significant contributor to difficulty falling asleep",
+      "source_id": "4",
+      "url": "https://doi.org/10.1037/xge0000374",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract first sentence. This is the authors' framing of earlier research, not a result of this experiment."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-SLP-093",
+      "claim": "A review of 17 studies, 13 of them pooled, found that bathing in water of 40 to 42.5 °C (104 to 108.5 °F) was associated with better self-rated sleep quality and sleep efficiency; when scheduled one to two hours before bedtime, for as little as 10 minutes, falling asleep faster",
+      "source_id": "3",
+      "url": "https://doi.org/10.1016/j.smrv.2019.04.008",
+      "evidence_type": "systematic review, meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY. All figures are from the abstract. Fahrenheit values are the article's conversion. No minutes-of-improvement figure is given because the abstract has none. Same wording as VILO-DSR-066."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-SLP-093",
+      "claim": "The authors link this to the drop in core body temperature that follows, and say the best timing and duration still need research",
+      "source_id": "3",
+      "url": "https://doi.org/10.1016/j.smrv.2019.04.008",
+      "evidence_type": "systematic review, meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only; both points are in the abstract."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-SLP-093",
+      "claim": "57 healthy adults aged 18 to 30 wrote for five minutes before lights out; to-do list group fell asleep in about 16 minutes on average, completed-list group about 25",
+      "source_id": "4",
+      "url": "https://doi.org/10.1037/xge0000374",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text Table 1 checked: sleep onset latency 15.82 (SD 14.07) min, To-Do List N=28; 25.09 (15.94) min, Completed List N=29; t(55)=2.32, p=0.02, d=0.63. Rounded in the article."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-SLP-093",
+      "claim": "The more specific the to-do list, the faster its writer fell asleep. This was one night, with no group that wrote nothing",
+      "source_id": "4",
+      "url": "https://doi.org/10.1037/xge0000374",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract and Results checked. Correlational secondary analysis; the authors call the sample too small for individual-differences conclusions. Two conditions only; the paper discusses the absence of a no-writing control."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-SLP-093",
+      "claim": "991 adults were asked either to read a book in bed for 15 to 30 minutes before sleep, or not to, for seven nights. Of the 774 who finished, 42% of readers and 28% of non-readers said their sleep had improved",
+      "source_id": "5",
+      "url": "https://doi.org/10.1186/s13063-021-05831-3",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text checked: 991 randomized (496/495), participants 18 or over, 774 provided data, 156/369 (42%) vs 112/405 (28%); 'Read a book for 15-30 min immediately before trying to go to sleep for seven nights'."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-SLP-093",
+      "claim": "Sleep was self-rated, participants knew their group, and more readers than non-readers dropped out",
+      "source_id": "5",
+      "url": "https://doi.org/10.1186/s13063-021-05831-3",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text checked: single-item sleep quality scale online; blinding of participants not possible; 127 (25.6%) vs 90 (18.18%) did not finish."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-SLP-093",
+      "claim": "A Cochrane review pooled 13 trials with 1,007 adults who had insomnia symptoms. Listening to recorded music for 25 to 60 minutes a day improved self-rated sleep quality (moderate-certainty evidence)",
+      "source_id": "6",
+      "url": "https://doi.org/10.1002/14651858.CD010459.pub3",
+      "evidence_type": "systematic review, meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "ABSTRACT ONLY (Cochrane structured abstract). PSQI mean difference -2.79 (95% CI -3.86 to -1.72; 10 studies, 708 participants). Interventions lasted three days to three months. The abstract says 'adults complaining of sleep difficulties' and 'adults with symptoms of insomnia'."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-SLP-093",
+      "claim": "In the three trials that measured sleep objectively, music did not clearly improve it",
+      "source_id": "6",
+      "url": "https://doi.org/10.1002/14651858.CD010459.pub3",
+      "evidence_type": "systematic review, meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: 'three studies (136 participants) included objective measures ... listening to music may not improve these outcomes'."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-SLP-093",
+      "claim": "For chronic insomnia, the AASM conditionally suggests relaxation therapy: structured exercises such as abdominal breathing, progressive muscle relaxation, guided imagery and meditation. It rates the supporting evidence as low quality",
+      "source_id": "8",
+      "url": "https://doi.org/10.5664/jcsm.8986",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text checked: Recommendation 5 (CONDITIONAL); definition table lists abdominal breathing, progressive muscle relaxation, autogenic training, guided imagery training, meditation; 'small body of low quality evidence from 5 studies'."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-SLP-093",
+      "claim": "A meta-analysis of 18 trials (1,654 adults with disturbed sleep) found that structured mindfulness programs improved sleep quality compared with attention-matched control activities, but not compared with established sleep treatments. These were taught courses",
+      "source_id": "9",
+      "url": "https://doi.org/10.1111/nyas.13996",
+      "evidence_type": "systematic review, meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text checked: ES 0.33 (95% CI 0.17-0.48) vs nonspecific active controls, moderate strength of evidence; ES 0.03 (-0.43 to 0.49) vs specific active controls, low strength of evidence. Inclusion: in-person, structured mindfulness meditation; internet administration excluded. Effect sizes left out of the article on purpose."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-SLP-093",
+      "claim": "If you are not asleep after about 20 minutes, the AASM advises getting up and doing something quiet in low light",
+      "source_id": "2",
+      "url": "https://sleepeducation.org/healthy-sleep/healthy-sleep-habits/",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page: 'If you don't fall asleep after 20 minutes, get out of bed. Go do a quiet activity without a lot of light exposure.'"
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-SLP-093",
+      "claim": "Both guidance pages advise against alcohol before bed",
+      "source_id": "1, 2",
+      "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "NHLBI: 'avoid alcoholic drinks before bed'. AASM: 'Avoid consuming alcohol before bedtime.'"
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-SLP-093",
+      "claim": "In a limited search, we found no randomized trial of a complete wind-down routine in adults",
+      "source_id": "none",
+      "url": null,
+      "evidence_type": "none (statement about the search)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Not a sourced claim. Searches run 2026-12-17 (Europe PMC, web search); labelled in the text as a limited search. A reviewer who knows of such a trial should correct this."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-SLP-093",
+      "claim": "The AASM suggests that clinicians not use sleep hygiene alone for chronic insomnia, and strongly recommends CBT-I",
+      "source_id": "8",
+      "url": "https://doi.org/10.5664/jcsm.8986",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text checked: Recommendation 6 (CONDITIONAL, against sleep hygiene as single-component therapy); Recommendation 1 (STRONG) for multicomponent CBT-I."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-SLP-093",
+      "claim": "Trouble sleeping three or more nights a week for more than three months is how NHLBI describes chronic insomnia",
+      "source_id": "10",
+      "url": "https://www.nhlbi.nih.gov/health/insomnia",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Page: 'Chronic (long-term) insomnia occurs 3 or more nights a week, lasts more than 3 months, and cannot be fully explained by another health problem.'"
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-SLP-093",
+      "claim": "The AASM's habit list says to use your bed only for sleep and sex; reading in a chair first is the more cautious choice if you often lie awake",
+      "source_id": "2",
+      "url": "https://sleepeducation.org/healthy-sleep/healthy-sleep-habits/",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "First half is the page's wording. The second half is the article's own inference and is labelled so in the text."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-SLP-010",
+    "VILO-SLP-073",
+    "VILO-SLP-049",
+    "VILO-STR-014"
+  ],
+  "parent_article_id": null,
+  "sibling_article_ids": [
+    "VILO-SLP-010",
+    "VILO-SLP-073",
+    "VILO-SLP-049"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-SLP-010",
+      "href": "/blog/how-to-build-a-consistent-sleep-schedule/",
+      "anchor": "consistent sleep schedule",
+      "placement": "body (step 1) and Keep reading",
+      "relation": "sibling action lab",
+      "target_status": "PUBLISHED 2026-11-13"
+    },
+    {
+      "article_id": "VILO-SLP-073",
+      "href": "/blog/does-screen-time-before-bed-affect-sleep/",
+      "anchor": "what screens do to sleep",
+      "placement": "body (step 2) and Keep reading",
+      "relation": "sibling (evidence for the screen step)",
+      "target_status": "SCHEDULED 2027-03-06"
+    },
+    {
+      "article_id": "VILO-SLP-049",
+      "href": "/blog/why-does-it-take-so-long-to-fall-asleep/",
+      "anchor": "take a long time to fall asleep",
+      "placement": "body (limits) and Keep reading",
+      "relation": "sibling (the problem this routine addresses)",
+      "target_status": "SCHEDULED 2027-01-29"
+    },
+    {
+      "article_id": "VILO-STR-014",
+      "href": "/blog/slow-breathing-and-stress/",
+      "anchor": "how slow breathing influences stress",
+      "placement": "body (relaxation exercises) and Keep reading",
+      "relation": "related action in another pillar",
+      "target_status": "PUBLISHED 2026-11-26"
+    }
+  ],
+  "internal_links_note": "All four targets are PUBLISHED or scheduled before 2027-04-05. Not linked although related: nothing scheduled later than this article.",
+  "faq": [
+    {
+      "question": "How long before bed should you start winding down?",
+      "answer": "No trial has established a required length. NHLBI recommends using the hour before bed for quiet time, and the AASM advises turning off electronic devices at least 30 minutes before bedtime. For light alone, an expert group recommends dim conditions from at least three hours before bed."
+    },
+    {
+      "question": "Does a hot shower before bed help you sleep?",
+      "answer": "It may help you fall asleep faster. A review of 17 studies linked a warm bath or shower at 40 to 42.5 °C (104 to 108.5 °F), taken one to two hours before bedtime for as little as 10 minutes, to shorter time to fall asleep. The authors say the best timing and duration need more research."
+    },
+    {
+      "question": "Is it bad to read in bed?",
+      "answer": "Probably not if you sleep well. In a one-week randomized trial, 42% of people who read a book in bed said their sleep improved, against 28% of those who did not read. The AASM's habit list says to use your bed only for sleep and sex. If you often lie awake in bed, reading in a chair first is the more cautious choice (our reading of the two sources, not a tested comparison)."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessed by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure re-checked on 2026-12-17 against raw abstract text, PMC XML or raw page text, not a tool summary. Two sources are abstract only (3, 6)."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "Three systematic reviews, one online RCT, one small lab experiment, two guidelines, three official pages. No trial of a complete routine; most outcomes are self-rated and unblinded; several studies are in people with insomnia symptoms, not ordinary sleepers."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Direct recommendation in the first sentence, a menu of tested options, numbered steps, a tracking plan."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Separates what guidance says from what each trial tested, states that the routine as a whole is untested, and names the tension between reading in bed and the 'bed only for sleep' advice."
+      },
+      "geo_answer_clarity": {
+        "score": 13,
+        "max": 15,
+        "note": "Short answer block, descriptive headings, numbered steps, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; melanopic EDI, sleep efficiency and CBT-I explained on first use. The relaxation paragraph is dense."
+      }
+    },
+    "total": 86,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "Self-check only. All ten sources opened: five read in full text (4, 5, 7, 8, 9), three official pages read in full (1, 2, 10), two abstract only (3, 6). One sentence (no trial of a complete routine) reports the agent's own limited search and is labelled so. One FAQ sentence is labelled as the article's inference.",
+    "safety_check": "pass",
+    "safety_check_note": "No diagnosis from wearable data; associations worded as associations; no supplement, medication or dose advice; alcohol mentioned only to repeat official advice against it; chronic insomnia pointed to a clinician and CBT-I; no Vilo product features and no named competitor devices.",
+    "word_count_body": 989,
+    "reviewer_priorities": [
+      "C6: the warm-bath figures come from the abstract only (paywalled review); confirm against the full text.",
+      "C18: 'no randomized trial of a complete wind-down routine in adults' reflects a limited search."
+    ]
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-04-05",
+  "content_hash": "1b40edb3a23aed4b4a4b46a6d4910fa5d0adf029970d41e9fb449c564f62dd6c",
+  "versions": [],
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "cover_image": "/images/blog/how-to-wind-down-before-bed.jpg"
+}

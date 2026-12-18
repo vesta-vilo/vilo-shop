@@ -1,0 +1,502 @@
+{
+  "article_id": "VILO-REC-096",
+  "title": "How Do You Plan a Deload Week?",
+  "slug": "how-to-plan-a-deload-week",
+  "meta_title": "How to Plan a Deload Week",
+  "meta_description": "Keep your usual days and exercises, do fewer sets and stop further from failure. What coaches agree on, what one trial found, and how to plan the week.",
+  "category": "recovery",
+  "pillar": "recovery",
+  "cluster": "Training Load",
+  "format": "action-lab",
+  "primary_query": "How Do You Plan a Deload Week?",
+  "secondary_queries": [
+    "how to do a deload week",
+    "how often should you deload",
+    "what to do during a deload week",
+    "deload week vs week off",
+    "will I lose muscle during a deload week",
+    "deload vs taper"
+  ],
+  "research_brief": "src/blog/_drafts/how-to-plan-a-deload-week/brief.md",
+  "body_markdown": "src/blog/_drafts/how-to-plan-a-deload-week/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "title": "Integrating Deloading into Strength and Physique Sports Training Programmes: An International Delphi Consensus Approach",
+      "authors": "Bell L, Strafford BW, Coleman M, Androulakis Korakakis P, Nolan D",
+      "year": 2023,
+      "journal": "Sports Medicine - Open",
+      "citation": "2023;9:87",
+      "doi": "10.1186/s40798-023-00633-0",
+      "url": "https://doi.org/10.1186/s40798-023-00633-0",
+      "read_at": "PMC10511399 (page fetch, then full-text XML via NCBI E-utilities, text-searched)",
+      "evidence_type": "Delphi consensus (expert opinion)",
+      "sample_size": "34 coaches in round 1, 29 in round 2, 21 in round 3",
+      "access": "full text (abstract, methods on consensus threshold, results table, discussion and limitations passages read; not read end to end)"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "title": "Deloading Practices in Strength and Physique Sports: A Cross-sectional Survey",
+      "authors": "Rogerson D, Nolan D, Androulakis Korakakis P, Immonen V, Wolf M, Bell L",
+      "year": 2024,
+      "journal": "Sports Medicine - Open",
+      "citation": "2024;10:26",
+      "doi": "10.1186/s40798-024-00691-y",
+      "url": "https://doi.org/10.1186/s40798-024-00691-y",
+      "read_at": "PMC10948666 (page fetch, then full-text XML via NCBI E-utilities, text-searched)",
+      "evidence_type": "cross-sectional survey",
+      "sample_size": "246 competitive strength and physique athletes",
+      "access": "full text (abstract, results text and Tables 2-9, limitations read; not read end to end)"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "title": "Gaining more from doing less? The effects of a one-week deload period during supervised resistance training on muscular adaptations",
+      "authors": "Coleman M, Burke R, Augustin F, Pinero A, Maldonado J, Fisher JP, Israetel M, Androulakis Korakakis P, Swinton P, Oberlin D, Schoenfeld BJ",
+      "year": 2024,
+      "journal": "PeerJ",
+      "citation": "2024;12:e16777",
+      "doi": "10.7717/peerj.16777",
+      "url": "https://doi.org/10.7717/peerj.16777",
+      "read_at": "PMC10809978 (page fetch, then full-text XML via NCBI E-utilities, text-searched)",
+      "evidence_type": "RCT",
+      "sample_size": "50 enrolled, 39 completed (18 deload, 21 continuous)",
+      "access": "full text (abstract, methods, results incl. Table 1, readiness and limitations passages, funding statement read; not read end to end)"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "title": "Effects of tapering on performance in endurance athletes: A systematic review and meta-analysis",
+      "authors": "Wang Z, Wang Y, Gao W, Zhong Y",
+      "year": 2023,
+      "journal": "PLoS One",
+      "citation": "2023;18(5):e0282838",
+      "doi": "10.1371/journal.pone.0282838",
+      "url": "https://doi.org/10.1371/journal.pone.0282838",
+      "read_at": "PMC10171681 (page fetch, then full-text XML via NCBI E-utilities, text-searched)",
+      "evidence_type": "systematic review and meta-analysis",
+      "sample_size": "14 studies, 174 athletes",
+      "access": "full text (abstract, inclusion criteria, results incl. Table 2 subgroup rows, limitations read; not read end to end)"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "title": "Comparison of muscle hypertrophy following 6-month of continuous and periodic strength training",
+      "authors": "Ogasawara R, Yasuda T, Ishii N, Abe T",
+      "year": 2013,
+      "journal": "European Journal of Applied Physiology",
+      "citation": "2013;113(4):975-985",
+      "doi": "10.1007/s00421-012-2511-9",
+      "url": "https://doi.org/10.1007/s00421-012-2511-9",
+      "read_at": "PubMed record PMID 23053130 (NCBI E-utilities)",
+      "evidence_type": "RCT",
+      "sample_size": "14 young men",
+      "access": "abstract only (subscription journal)"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "title": "Overtraining Syndrome: A Practical Guide",
+      "authors": "Kreher JB, Schwartz JB",
+      "year": 2012,
+      "journal": "Sports Health",
+      "citation": "2012;4(2):128-138",
+      "doi": "10.1177/1941738111434406",
+      "url": "https://doi.org/10.1177/1941738111434406",
+      "read_at": "PMC3435910 full-text XML via NCBI E-utilities, text-searched",
+      "evidence_type": "narrative clinical review",
+      "sample_size": null,
+      "access": "full text (definitions table, differential diagnosis list, prevention passage read; not read end to end)"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "title": "How many training load weeks before recovery week",
+      "authors": "TrainerRoad Forum members",
+      "year": 2020,
+      "journal": "TrainerRoad Forum (user forum thread, anecdotal)",
+      "citation": "June 2020",
+      "doi": null,
+      "url": "https://www.trainerroad.com/forum/t/how-many-training-load-weeks-before-recovery-week/37088",
+      "read_at": "thread JSON at the same forum (/t/37088.json)",
+      "evidence_type": "community anecdote",
+      "sample_size": null,
+      "access": "all 7 posts read"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-REC-096",
+      "claim": "Expert strength coaches agreed on those principles in a 2023 consensus study (keep usual days and exercises, fewer sets, stop further from failure)",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1186/s40798-023-00633-0",
+      "evidence_type": "expert consensus",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, round 3 table: 'reduce volume by lowering sets' 100.0; 'reduction in proximity to failure' 100.0; 'exercise selection could remain unchanged' 100.0. Keeping the usual training days is weaker: 'normal training frequency may not change unless the athlete's lifestyle is very busy' reached consensus, but 'reduce training volume by cutting days training' also reached 100.0. The article's 'keep your usual days' leans on the survey (C6, 63.0% no change). Reviewer should look at this."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-REC-096",
+      "claim": "competitive lifters in a survey reported deloading for about six days every five to six weeks / deloads lasted 6.4 days on average and came every 5.6 weeks / range of 1 to 12",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1186/s40798-024-00691-y",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Results: 'every 5.6 ± 2.3 weeks (Range = 11, Min = 1, Max = 12 weeks)'; '6.4 ± 1.7 days'. The paper's Discussion gives 5.8 ± 3.4 weeks and 6.4 ± 1.8 days; Abstract and Results figures used."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-REC-096",
+      "claim": "The one randomized trial so far tested a full week without lifting and found no added benefit, with somewhat smaller strength gains",
+      "source_id": "S3",
+      "url": "https://doi.org/10.7717/peerj.16777",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. Abstract: 'no appreciable differences in increases of lower body muscle size, local endurance, and power'; 'TRAD showed greater improvements in both isometric and dynamic lower body strength'. Results: posterior probability favouring continuous training 0.851 (1RM) and 0.924 (isometric); 95% credible intervals for the group differences include zero, so 'somewhat smaller' is deliberately soft. 'The one randomized trial so far' rests on the authors' statement that it is the first study to directly assess a 1-week deload, plus my search on 2026-12-17; a later trial may exist."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-REC-096",
+      "claim": "The coaches' panel defined deloading as a period of reduced training stress, meant to ease physical and mental fatigue, promote recovery and prepare the athlete for the training that follows",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1186/s40798-023-00633-0",
+      "evidence_type": "expert consensus",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Conclusions: paraphrase of the consensus definition ('reduced training stress designed to mitigate physiological and psychological fatigue, promote recovery, and enhance preparedness for subsequent training')."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-REC-096",
+      "claim": "A meta-analysis of 14 studies in 174 endurance athletes found that tapers which cut training volume by 41% to 60%, while keeping intensity and frequency unchanged, improved time-trial performance",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1371/journal.pone.0282838",
+      "evidence_type": "meta-analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. '14 studies included 174 athletes'. Table 2 subgroups: volume 41-60% SMD -0.77 (-1.23, -0.30), P 0.001; intensity unchanged SMD -0.55 (-0.79, -0.31); frequency unchanged SMD -0.53 (-0.82, -0.25). These are separate subgroup analyses that the authors combine in their conclusion; the article follows the authors' combined wording. Taper is defined there as a reduction of 6 days or more before competition."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-REC-096",
+      "claim": "Thirty-four coaches began a three-round consensus survey and 21 finished it. Among those who gave a view in the final round, all agreed that volume could be cut by lowering sets, that sets could stop further from failure, that exercise selection could stay the same, and that a deload could be planned in advance, taken in response to fatigue, or both. The authors concluded there is no standardized way to design a deload",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1186/s40798-023-00633-0",
+      "evidence_type": "expert consensus",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. Abstract: 34, 29, 21 completers. Methods: 'don't know' responses excluded, consensus at 70% or more. Table round 3: lowering sets 100.0; proximity to failure 100.0; exercise selection unchanged 100.0; pre-planned 100.0; autoregulatory 100.0; both 100.0. Discussion: 'no standardized way to design and integrate deloading'."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-REC-096",
+      "claim": "In a survey of 246 competitive strength and physique athletes, mostly powerlifters ... 78.9% did fewer weekly sets, 83.7% used lighter loads on multi-joint lifts and 84.9% trained with less effort on those lifts, while 63.0% kept the same number of sessions. Even so, 65.0% thought they could progress without deloads",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1186/s40798-024-00691-y",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. n = 246; powerlifting 156 (63.4%). Table 5: weekly sets decrease 194 (78.9%); weekly sessions no change 155 (63.0%). Table 6: load on multi-joint decrease 206 (83.7%); effort/proximity to failure multi-joint decrease 208 (84.9%). Table 2: could progress without deloads, yes 160 (65.0%). Convenience sample recruited online; self-report."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-REC-096",
+      "claim": "39 resistance-trained young adults completed a nine-week, high-volume lifting program. One group did no lifting in week five; the other trained straight through. Gains in lower-body muscle size, muscular endurance and jump power were similar. ... average squat one-repetition maximum rose from 95.9 to 112.3 kg, against 92.8 to 105.8 kg in the deload group. The trial tested complete rest ... and was funded by a commercial training company that had a role in its design",
+      "source_id": "S3",
+      "url": "https://doi.org/10.7717/peerj.16777",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. 'Of the initial 50 participants who volunteered to participate, 39 completed' (18 deload, 21 continuous). Deload group 'instructed to refrain from resistance training of any kind during the fifth week'; aerobic and sport training allowed. Table 1 1RM (kg): DELOAD 92.8 -> 105.8, TRAD 95.9 -> 112.3 (group means; SDs 21 to 39 kg; Smith machine squat). Funding: grant from Renaissance Periodization, LLC, which 'had a role in the study design and preparation of the manuscript'. The between-group credible interval includes zero; the article says 'favored', not 'significantly'. Review first."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-REC-096",
+      "claim": "An older trial had 14 young men train the bench press for 24 weeks, either continuously or in six-week blocks separated by three weeks off. Overall gains in muscle size and strength were similar",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1007/s00421-012-2511-9",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. Abstract: 14 young men, bench press 75% 1RM, 3 x 10, 3 days a week; continuous 24 weeks vs three 6-week cycles with 3-week detraining; 'overall improvements in muscle CSA and strength were similar between the groups'. Group sizes and variance not in the abstract. Labelled 'abstract only' in the article."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-REC-096",
+      "claim": "In the survey, 62.6% deloaded when they felt beat up and 54.1% when performance stalled",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1186/s40798-024-00691-y",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Table 4 text: 'when feeling beat up (muscle soreness, joint aches, or pain) (62.6%) and when performance stalled or decreased (54.1%)'. Multiple answers allowed."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-REC-096",
+      "claim": "A clinical review names a usual workload feeling harder as one of the first signs of overreaching",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1177/1941738111434406",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'one of the initial signs of overreaching is increased rating of perceived exertion for a given workload'. Same source and wording as siblings VILO-REC-053 and VILO-REC-072."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-REC-096",
+      "claim": "On a cycling forum, one rider advised starting with a plan's three hard weeks and one easy week, then adjusting; another, five weeks into a block, said they still felt fine physically but had lost motivation",
+      "source_id": "S7",
+      "url": "https://www.trainerroad.com/forum/t/how-many-training-load-weeks-before-recovery-week/37088",
+      "evidence_type": "anecdote",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Anecdote only. Post 3 (2020-06-04): if the plan recommends 3-1 work to rest, start there and see how you feel after several weeks. Post 5 (2020-06-04): in a fifth loading week, 'physically still fine' but 'not feeling motivated anymore'. Not used as evidence."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-REC-096",
+      "claim": "Familiar movements avoid the soreness new ones can bring, a point the coaches agreed on",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1186/s40798-023-00633-0",
+      "evidence_type": "expert consensus",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, round 3 table: 'Deloading could use the same exercises to avoid muscle soreness caused by novel stimulus' 100.0. Opinion, not a tested effect."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-REC-096",
+      "claim": "Cut sets. About half is a reasonable starting point. That figure is our inference from the taper research; we found no trial that tests it for lifting",
+      "source_id": null,
+      "url": null,
+      "evidence_type": "editorial inference (no direct source)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "No source gives a tested reduction for a deload. S2 reports no percentage. The 41-60% range in S4 is for pre-competition tapers in endurance athletes. The article labels 'about half' as an inference. Review first: a reviewer may prefer to drop the figure."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-REC-096",
+      "claim": "Most surveyed lifters also lowered the weight / In the survey, 55.3% said they build back progressively",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1186/s40798-024-00691-y",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text. Table 6: load decrease on multi-joint 83.7%, single-joint 60.2%. Table 8: 'Progressively make training hard again 136 (55.3%)'; 'Start a new training block' 67.9% was the most common answer and is not stated in the article."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-REC-096",
+      "claim": "Surveyed athletes most often judged a deload by whether fatigue went away (87.8%)",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1186/s40798-024-00691-y",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Table 9: 'Fatigue dissipates 216 (87.8%)', the highest of the listed answers."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-REC-096",
+      "claim": "Resting heart rate and heart rate variability from a wearable add context if you read them as trends, but they cannot tell you on their own that you need a deload",
+      "source_id": null,
+      "url": null,
+      "evidence_type": "editorial caution (no source)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Not sourced. A cautionary statement consistent with siblings VILO-REC-048 and VILO-REC-072. I did not search for studies of wearable-triggered deloads; the sentence makes no positive claim about wearables."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-REC-096",
+      "claim": "See a clinician if fatigue or falling performance lasts for weeks despite easier training; conditions such as thyroid disease, iron deficiency and infection can cause the same picture",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1177/1941738111434406",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: organic diseases that can result in underperformance include 'undiagnosed asthma/bronchial hyperreactivity, thyroid disease, adrenal disease, diabetes mellitus or insipidus, iron deficiency with or without anemia, infection ... and malnutrition'. Nonfunctional overreaching is defined there as a decrement of weeks to months. 'See a clinician' is the article's safety advice."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-REC-096",
+      "claim": "The consensus paper's background describes deloads as generally taken every four to six weeks; that is common practice, not a tested interval",
+      "source_id": "S1",
+      "url": "https://doi.org/10.1186/s40798-023-00633-0",
+      "evidence_type": "expert consensus (background)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text, Background: 'Deloading is generally undertaken every 4-6 weeks for a period of ~ 7 days'. This is the authors' description of earlier coaching literature, not a consensus item."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-REC-096",
+      "claim": "In an older 24-week study of 14 young men, training blocks separated by three-week breaks produced overall muscle gains similar to continuous training / It is unlikely [that you lose muscle in a deload week], on limited evidence",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1007/s00421-012-2511-9",
+      "evidence_type": "RCT",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only for S5; S3 full text for the one-week result (group difference estimates for muscle thickness close to zero, credible intervals overlapping zero). 'Unlikely' is the article's inference from two small studies of full rest in young adults; neither measured muscle during the rest week itself."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-REC-072",
+    "VILO-REC-048",
+    "VILO-WEA-086",
+    "VILO-REC-053"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-REC-072",
+      "slug": "how-many-rest-days-per-week",
+      "url": "/blog/how-many-rest-days-per-week/",
+      "anchor": "how many rest days you need",
+      "placement": "body and keep-reading",
+      "relation": "sibling (Training Load, weekly scale)",
+      "target_status_on_2026_12_17": "SCHEDULED 2027-03-04"
+    },
+    {
+      "article_id": "VILO-REC-048",
+      "slug": "should-you-train-with-a-low-recovery-score",
+      "url": "/blog/should-you-train-with-a-low-recovery-score/",
+      "anchor": "training with a low recovery score",
+      "placement": "body and keep-reading",
+      "relation": "sibling (recovery decisions, single day)",
+      "target_status_on_2026_12_17": "SCHEDULED 2027-01-27"
+    },
+    {
+      "article_id": "VILO-WEA-086",
+      "slug": "how-to-read-wearable-trends",
+      "url": "/blog/how-to-read-wearable-trends/",
+      "anchor": "read them as trends",
+      "placement": "body and keep-reading",
+      "relation": "related (trend reading)",
+      "target_status_on_2026_12_17": "SCHEDULED 2027-03-25"
+    },
+    {
+      "article_id": "VILO-REC-053",
+      "slug": "overtraining-early-signs",
+      "url": "/blog/overtraining-early-signs/",
+      "anchor": "the early signs of overtraining",
+      "placement": "body and keep-reading",
+      "relation": "parent (Training Load)",
+      "target_status_on_2026_12_17": "SCHEDULED 2027-02-04"
+    }
+  ],
+  "internal_links_note": "All four targets are scheduled before this article's date (2027-04-09) in registry.json on 2026-12-17.",
+  "knowledge_graph": {
+    "parent": "VILO-REC-053",
+    "role": "Planning article of the Training Load cluster at the scale of weeks and training blocks",
+    "siblings": [
+      "VILO-REC-072",
+      "VILO-REC-048",
+      "VILO-REC-081"
+    ],
+    "later_related": [
+      "VILO-REC-100"
+    ]
+  },
+  "faq": [
+    {
+      "question": "How often should you take a deload week?",
+      "answer": "There is no tested interval. Competitive strength and physique athletes in one survey reported deloading every 5.6 weeks on average, with answers ranging from every week to every 12 weeks. Expert coaches agreed that the timing can be planned ahead, decided by how the athlete feels, or both. The consensus paper's background describes deloads as generally taken every four to six weeks; that is common practice, not a tested interval."
+    },
+    {
+      "question": "Is it better to take the whole week off?",
+      "answer": "Not on current evidence. In a nine-week trial of 39 trained young adults, a full week without lifting at the midpoint did not improve muscle growth, endurance or power, and strength gains were somewhat smaller than with continuous training. A week off and an easier week have not been compared directly."
+    },
+    {
+      "question": "Will I lose muscle during a deload week?",
+      "answer": "It is unlikely, on limited evidence. In the same trial, the group that took a full week off lifting gained about as much lower-body muscle over nine weeks as the group that trained throughout. In an older 24-week study of 14 young men, training blocks separated by three-week breaks produced overall muscle gains similar to continuous training. Both studies were small and involved young adults."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessment by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure matched to source text; one source is abstract-only; the 'about half' set reduction is an inference and is labelled as one."
+      },
+      "evidence_quality": {
+        "score": 14,
+        "max": 20,
+        "note": "One Delphi consensus, one cross-sectional survey, one RCT of a week off, one taper meta-analysis in endurance athletes, one small abstract-only RCT, one clinical review. No trial tests a reduced-load deload against continued training."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "The first sentence says what to keep and what to cut; numbered plan follows."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Separates what coaches agree on from what has been tested, reports the trial's funding, and distinguishes deload from taper; no original data."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Direct answer block, descriptive headings, numbered steps, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; a cluster of percentages in the survey bullet."
+      }
+    },
+    "total": 86,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "Self-assessed after an evidence QA pass on 2026-12-17. Sources S1 to S4 and S6 were read as PMC full-text XML and each figure was matched by text search to the source's own text or tables, not to a tool summary; S5 was read as the PubMed abstract; S7 as the forum's thread JSON. Corrections in QA: Wang's second author corrected from 'Wang YT' to 'Wang Y'; a forum paraphrase changed from 'legs were fine' to 'felt fine physically' to match the post; an unsourced sentence that many plans use one easy week in four to six was replaced by the consensus paper's background statement (C19); 'a week off is not harmful on this evidence' was deleted as an overstatement; 'made no measurable difference' to muscle growth was reworded to a comparison of groups. Noted source inconsistencies: S2 gives slightly different frequency and duration figures in its Discussion than in Results (Results used), and contradictory shares of coached athletes (not cited); S3's Discussion interval limits differ from its tables (no interval cited). Open for a human: C1 ('keep your usual days'), C8 (strength result wording), C14 (the 'about half' inference), full text of S5.",
+    "safety_check": "pass",
+    "safety_check_note": "Self-assessed. No diagnosis from wearable data; persistent fatigue, falling performance and pain are sent to a clinician; a deload is stated not to be a treatment; no single-study wearable-to-disease associations; no medication or supplement advice; no Vilo product claims; no named competitor devices.",
+    "word_count": 974,
+    "word_count_note": "Body from the short answer to the end of the limits section, whitespace split of article.md with Markdown markers included. Dek, FAQ and references excluded. Close to the 1,000-word ceiling for Action Lab.",
+    "known_gaps": [
+      "No trial was found comparing a reduced-load deload week with continued training; the only RCT tested a full week without lifting.",
+      "The 'about half' set reduction has no direct source (C14).",
+      "Ogasawara 2013 was read as an abstract only.",
+      "The taper meta-analysis concerns pre-competition tapers in trained endurance athletes; no study of routine recovery weeks in endurance training was found or cited.",
+      "Evidence comes from competitive strength athletes, coaches and young trained adults; nothing specific to beginners, older adults or women (the RCT included 10 women of 39).",
+      "Bosquet 2007 (the earlier taper meta-analysis) was seen only as a search summary and is not cited.",
+      "Reddit blocked the fetch tool (one attempt). Community context is one TrainerRoad thread from 2020.",
+      "Competing articles (Cleveland Clinic, Peloton, Nike and others) were seen only as search-result summaries. No search volume or difficulty data was available; none is stated."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "content_hash": "be6a1685c1034c6e6a59c89dbbcadc551ed2f4af8f497f872dbc18753f4622f6",
+  "versions": [],
+  "cover_image": "/images/blog/how-to-plan-a-deload-week.jpg",
+  "scheduled_for": "2027-04-09"
+}

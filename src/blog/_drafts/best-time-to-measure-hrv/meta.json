@@ -1,0 +1,444 @@
+{
+  "article_id": "VILO-HRV-091",
+  "title": "When Is the Best Time to Measure HRV?",
+  "slug": "best-time-to-measure-hrv",
+  "meta_title": "Best Time to Measure HRV: Overnight or on Waking?",
+  "meta_description": "Measure HRV during sleep or right after waking, the same way every day. What studies comparing overnight and morning readings show, and how to apply it.",
+  "category": "hrv",
+  "pillar": "hrv",
+  "cluster": "HRV Trends",
+  "format": "action-lab",
+  "primary_query": "When Is the Best Time to Measure HRV?",
+  "secondary_queries": [
+    "best time to measure HRV",
+    "morning HRV vs overnight HRV",
+    "should I measure HRV in the morning or at night",
+    "why is my HRV different during the day",
+    "HRV measurement lying down or sitting",
+    "does time of day affect HRV"
+  ],
+  "research_brief": "src/blog/_drafts/best-time-to-measure-hrv/brief.md",
+  "body_markdown": "src/blog/_drafts/best-time-to-measure-hrv/article.md",
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "sources": [
+    {
+      "source_id": 1,
+      "title": "Morning versus Nocturnal Heart Rate and Heart Rate Variability Responses to Intensified Training in Recreational Runners",
+      "authors": "Nuuttila OP, Kyröläinen H, Kokkonen VP, Uusitalo A",
+      "year": 2024,
+      "journal": "Sports Medicine - Open 10(1):120",
+      "url": "https://doi.org/10.1186/s40798-024-00779-5",
+      "evidence_type": "longitudinal experimental study (single group, baseline and overload periods)",
+      "sample": "24 recreational runners (10 female), aged 28 to 48",
+      "access": "full text read (PMC11541970 XML): abstract, key points, methods, 3000-m results text, limitations, funding. Tables and figures not read. A correction notice exists (PMC11685333); its content was not opened."
+    },
+    {
+      "source_id": 2,
+      "title": "Circadian profile of cardiac autonomic nervous modulation in healthy subjects: differing effects of aging and gender on heart rate variability",
+      "authors": "Bonnemeier H, Richardt G, Potratz J, Wiegand UK, Brandes A, Kluge N, Katus HA",
+      "year": 2003,
+      "journal": "Journal of Cardiovascular Electrophysiology 14(8):791-799",
+      "url": "https://doi.org/10.1046/j.1540-8167.2003.03078.x",
+      "evidence_type": "cross-sectional (24-hour Holter)",
+      "sample": "166 healthy volunteers aged 20 to 70",
+      "access": "abstract only (PubMed 12890036)"
+    },
+    {
+      "source_id": 3,
+      "title": "Heart rate variability with photoplethysmography in 8 million individuals: a cross-sectional study",
+      "authors": "Natarajan A, Pantelopoulos A, Emir-Farinas H, Natarajan P",
+      "year": 2020,
+      "journal": "The Lancet Digital Health 2(12):e650-e657",
+      "url": "https://doi.org/10.1016/S2589-7500(20)30246-6",
+      "evidence_type": "cross-sectional",
+      "sample": "8,203,261 users of one brand of wrist tracker, one day",
+      "access": "abstract only (PubMed 33328029). Funded by the device maker; three authors are its employees."
+    },
+    {
+      "source_id": 4,
+      "title": "Heart Rate Variability and Cardiac Vagal Tone in Psychophysiological Research – Recommendations for Experiment Planning, Data Analysis, and Data Reporting",
+      "authors": "Laborde S, Mosley E, Thayer JF",
+      "year": 2017,
+      "journal": "Frontiers in Psychology 8:213",
+      "url": "https://doi.org/10.3389/fpsyg.2017.00213",
+      "evidence_type": "methods recommendations (narrative review)",
+      "sample": null,
+      "access": "full text (PMC5316555 XML): passages on transient variables, time of day, posture and baseline read"
+    },
+    {
+      "source_id": 5,
+      "title": "Evaluation of nocturnal vs. morning measures of heart rate indices in young athletes",
+      "authors": "Mishica C, Kyröläinen H, Hynynen E, Nummela A, Holmberg HC, Linnamo V",
+      "year": 2022,
+      "journal": "PLoS ONE 17(1):e0262333",
+      "url": "https://doi.org/10.1371/journal.pone.0262333",
+      "evidence_type": "observational, within-person",
+      "sample": "11 endurance athletes aged 16 ± 1 years, 3 weeks",
+      "access": "full text (PMC8730395 XML): abstract, limitations and conclusions read"
+    },
+    {
+      "source_id": 6,
+      "title": "Monitoring training status with HR measures: do all roads lead to Rome?",
+      "authors": "Buchheit M",
+      "year": 2014,
+      "journal": "Frontiers in Physiology 5:73",
+      "url": "https://doi.org/10.3389/fphys.2014.00073",
+      "evidence_type": "narrative review",
+      "sample": null,
+      "access": "full text (PMC3936188 XML): passages on night recordings, waking measurements, posture and weekly frequency read"
+    },
+    {
+      "source_id": 7,
+      "title": "Reproducibility of Heart Rate Variability Is Parameter and Sleep Stage Dependent",
+      "authors": "Herzig D, Eser P, Omlin X, Riener R, Wilhelm M, Achermann P",
+      "year": 2018,
+      "journal": "Frontiers in Physiology 8:1100",
+      "url": "https://doi.org/10.3389/fphys.2017.01100",
+      "evidence_type": "experimental (polysomnography, repeated nights)",
+      "sample": "15 healthy young men, 3 nights each",
+      "access": "full text (PMC5767731 XML): abstract methods, subjects, discussion passage on reproducibility by sleep stage read"
+    },
+    {
+      "source_id": 8,
+      "title": "Validation of nocturnal resting heart rate and heart rate variability in consumer wearables",
+      "authors": "Dial MB, Hollander ME, Vatne EA, Emerson AM, Edwards NA, Hagen JA",
+      "year": 2025,
+      "journal": "Physiological Reports 13(16):e70527",
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "evidence_type": "validation study",
+      "sample": null,
+      "access": "full text (PMC12367097 XML): device description and methods passages read; author list taken from the sibling drafts VILO-HRV-038 and VILO-WEA-047, not re-extracted"
+    },
+    {
+      "source_id": 9,
+      "title": "Heart-Rate Variability Recording Time and Performance in Collegiate Female Rowers",
+      "authors": "Sherman SR, Holmes CJ, Hornikel B, MacDonald HV, Fedewa MV, Esco MR",
+      "year": 2021,
+      "journal": "International Journal of Sports Physiology and Performance 16(4):550-556",
+      "url": "https://doi.org/10.1123/ijspp.2019-0587",
+      "evidence_type": "observational, within-person",
+      "sample": "31 NCAA Division I female rowers, 6 days",
+      "access": "full text of the author manuscript (PMC8768029 XML): abstract, methods passage on T1/T2, conclusion read"
+    },
+    {
+      "source_id": 10,
+      "title": "Overnight HRV versus daytime (user forum thread)",
+      "authors": "Garmin Forums users",
+      "year": null,
+      "journal": "forums.garmin.com; posts shown as 'over 3 years ago' on 2026-12-17",
+      "url": "https://forums.garmin.com/sports-fitness/running-multisport/f/forerunner-965/340133/overnight-hrv-versus-daytime",
+      "evidence_type": "community anecdote",
+      "sample": null,
+      "access": "page opened through the fetch tool only (tool summary with short quotes); anecdote, not evidence"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-HRV-091",
+      "claim": "In 24 recreational runners, overnight and morning readings correlated moderately to highly during normal training, but they did not always react the same way to hard efforts.",
+      "source_id": 1,
+      "url": "https://doi.org/10.1186/s40798-024-00779-5",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: matches the abstract conclusion ('correlated moderately or highly in the majority of cases during the BL, but their responses to intensive training were not similarly aligned'). n = 24 confirmed in methods."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-HRV-091",
+      "claim": "In 166 healthy adults aged 20 to 70 who wore an ECG recorder for 24 hours, vagus-related HRV measures peaked at night and levelled off during the day.",
+      "source_id": 2,
+      "url": "https://doi.org/10.1046/j.1540-8167.2003.03078.x",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only. 166 volunteers, 24-hour Holter, 'peak at nighttime and a plateau at daytime' match the abstract. Participants woke around 7 a.m. and slept 6 to 8 hours. Overall-HRV measures (SDNN) behaved differently (low at night); the sentence is limited to vagus-associated measures."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-HRV-091",
+      "claim": "A one-day snapshot of about 8.2 million users of one brand of wrist tracker also found strong variation by time of day.",
+      "source_id": 3,
+      "url": "https://doi.org/10.1016/S2589-7500(20)30246-6",
+      "evidence_type": "cross-sectional",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: 8,203,261 users, Sept 1 2018, 'strong diurnal variation'. Direction and size not given in the abstract and not stated. Funded by the device maker. Consistent with VILO-HRV-038."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-HRV-091",
+      "claim": "Methods guidance for HRV research tells investigators to test at the same time of day, with no meal, coffee or tea in the two hours before, no alcohol for 24 hours, and a fixed body position held for at least five minutes first.",
+      "source_id": 4,
+      "url": "https://doi.org/10.3389/fpsyg.2017.00213",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: each item re-read in the full text ('No meal the last 2 h', 'No coffee ... or tea in the 2 h before', 'No alcohol for 24 h', time of day held constant, posture held 'at least for 5 min'). These are recommendations for experiments in psychophysiology, said so in the text. Also supports the short-answer clause and FAQ 2 ('research protocols control for meals, caffeine and posture')."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-HRV-091",
+      "claim": "Twenty-four recreational runners aged 28 to 48 wore a wrist optical sensor at night and did a chest-strap test (two minutes lying, two minutes standing) every morning. Over three weeks of regular training, every overnight heart rate and HRV measure correlated with the morning ones (r = 0.42 to 0.91).",
+      "source_id": 1,
+      "url": "https://doi.org/10.1186/s40798-024-00779-5",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: age range, devices, orthostatic test and 3-week baseline confirmed in methods; r range from the abstract ('All nocturnal HR and LnRMSSD segments correlated with supine and standing segments at BL, r = 0.42 to 0.91'). The range covers heart rate and HRV together; the HRV-only range was not extracted."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-HRV-091",
+      "claim": "In 11 teenage endurance athletes followed for three weeks, weekly averages from a sleep sensor and a morning heart rate monitor correlated strongly (r = 0.90 and 0.88) and did not differ significantly.",
+      "source_id": 5,
+      "url": "https://doi.org/10.1371/journal.pone.0262333",
+      "evidence_type": "observational",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: abstract gives RMSSD r = 0.895 (week 1) and 0.878 (week 3), rounded; 'did not differ significantly' is the abstract conclusion. Sleep sensor is a ballistocardiographic device whose accuracy the authors say is not yet determined; morning values came from orthostatic tests with a heart rate monitor."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-HRV-091",
+      "claim": "After an all-out 3,000-meter run, the runners' HRV fell that night in the full-night average, but not in the next morning's reading. Sleep began about 6 hours after the run on average; the morning test came about 14 hours after it. The authors conclude that the two should not be assumed to respond alike.",
+      "source_id": 1,
+      "url": "https://doi.org/10.1186/s40798-024-00779-5",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: abstract: LnRMSSD decreased only in SleepStart, Sleep4h and SleepFull segments (not SleepEnd, not morning supine or standing). Results text: sleep 6.1 ± 2.8 h and orthostatic test 14.0 ± 3.1 h after the test. Conclusion paraphrased from 'Practitioners should not automatically assume ...'. The sentence that follows in the article is labelled as the article's own untested reading."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-HRV-091",
+      "claim": "A 2014 review of heart rate monitoring in athletes calls night recordings the most standardized in theory, but notes that sleep patterns and sleep quality change HRV independently of training. It describes a short reading on waking as the usual practice for athletes.",
+      "source_id": 6,
+      "url": "https://doi.org/10.3389/fphys.2014.00073",
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: passages re-read ('night recordings represent theoretically the best (more standardized) recording condition'; effects of sleep patterns and quality 'independent of training-related changes'; 'best practice for athletes tends to be short-term (5–10 min) measurements ... upon awakening'). Single-author narrative review, written before ring-type overnight wearables were common."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-HRV-091",
+      "claim": "In a sleep-lab study of 15 healthy young men, HRV was most reproducible in deep sleep and least in REM sleep.",
+      "source_id": 7,
+      "url": "https://doi.org/10.3389/fphys.2017.01100",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: discussion: lowest residual variance (best reproducibility) for heart rate and HF power in slow wave sleep, then stage 2, poorest in REM; ICCs excellent for HF power and RMSSD in SWS. Stated qualitatively, no figure. Consistent with VILO-HRV-038."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-HRV-091",
+      "claim": "a 2025 validation study describes some that average the whole night, one that uses the first four hours of sleep, and one that weights its value toward the last period of deep sleep.",
+      "source_id": 8,
+      "url": "https://doi.org/10.14814/phy2.70527",
+      "evidence_type": "validation study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: device-description passages re-read. Brands deliberately not named in the article. The study is quoting manufacturers' own documentation for these windows."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-HRV-091",
+      "claim": "In 31 collegiate rowers, the average of one-minute seated readings taken at home after waking agreed strongly with the average of readings taken within an hour, before practice (intraclass correlation 0.82).",
+      "source_id": 9,
+      "url": "https://doi.org/10.1123/ijspp.2019-0587",
+      "evidence_type": "observational",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: abstract: 31 rowers, 1-minute seated RMSSD on at least 3 mornings by smartphone app, ICC .82 (95% CI .63 to .92) for the RMSSD mean; methods: T2 'within 1 hour of T1', collected 5:30 to 6:00 AM. Bland-Altman limits were wide for individuals (-0.83 to 0.76 log units); not stated in the article. Both readings were very early morning, so this does not test later times of day."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-HRV-091",
+      "claim": "On a device maker's user forum, one runner reported an overnight average near 40 ms and late-evening spot checks of 70 to 90 ms.",
+      "source_id": 10,
+      "url": "https://forums.garmin.com/sports-fitness/running-multisport/f/forerunner-965/340133/overnight-hrv-versus-daytime",
+      "evidence_type": "community anecdote",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Anecdote only, labelled as such in the text. Figures as returned by the fetch tool's summary of the thread; reviewer should open the thread to confirm them."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-HRV-091",
+      "claim": "The athlete review advises at least three to four morning readings a week.",
+      "source_id": 6,
+      "url": "https://doi.org/10.3389/fphys.2014.00073",
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: 'endurance athletes might be advised to collect HRV upon awakening at least 3–4 times a week'. Consistent with VILO-HRV-038 and VILO-WEA-086."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-HRV-091",
+      "claim": "The runner study used an optical wrist sensor at night and a chest strap in the morning, which the authors say may have affected the comparison. The maker of both devices supplied the monitors and part of the funding.",
+      "source_id": 1,
+      "url": "https://doi.org/10.1186/s40798-024-00779-5",
+      "evidence_type": "experimental",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA: limitations and funding statements re-read ('supported by Polar Electro Oy (HR monitors and partial funding for the study)'). Authors declare no conflicts of interest."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-HRV-091",
+      "claim": "Research guidance describes HRV as very sensitive to body position and asks for the posture to be held for at least five minutes before a baseline reading.",
+      "source_id": 4,
+      "url": "https://doi.org/10.3389/fpsyg.2017.00213",
+      "evidence_type": "guideline",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "FAQ 3. QA: 'HRV measurement is very sensitive to ... the body position baseline is taken from'; 'in this posture at least for 5 min'."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-HRV-091",
+      "claim": "An athlete review notes that lying and standing are both used, that athletes tolerate lying better, and that sitting is a comfortable alternative.",
+      "source_id": 6,
+      "url": "https://doi.org/10.3389/fphys.2014.00073",
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "FAQ 3. QA: passage re-read (supine and standing both used; supine 'better tolerated'; seated recordings 'of great interest for athletes' comfort')."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-HRV-004",
+    "VILO-HRV-038",
+    "VILO-WEA-047",
+    "VILO-WEA-086"
+  ],
+  "parent_article": "VILO-HRV-004",
+  "sibling_article_ids": [
+    "VILO-HRV-038",
+    "VILO-WEA-047",
+    "VILO-WEA-086"
+  ],
+  "internal_links": [
+    {
+      "slug": "what-is-heart-rate-variability",
+      "url": "/blog/what-is-heart-rate-variability/",
+      "anchor": "what heart rate variability measures",
+      "placement": "body and Keep reading"
+    },
+    {
+      "slug": "how-accurate-is-wearable-hrv",
+      "url": "/blog/how-accurate-is-wearable-hrv/",
+      "anchor": "how accurate wearable HRV is",
+      "placement": "body and Keep reading"
+    },
+    {
+      "slug": "how-to-read-wearable-trends",
+      "url": "/blog/how-to-read-wearable-trends/",
+      "anchor": "how to read trends instead of single nights",
+      "placement": "body and Keep reading"
+    },
+    {
+      "slug": "why-does-my-hrv-change-every-day",
+      "url": "/blog/why-does-my-hrv-change-every-day/",
+      "anchor": "Why HRV is different every day",
+      "placement": "body and Keep reading"
+    }
+  ],
+  "internal_links_note": "All four targets are PUBLISHED or scheduled before 2027-04-02 (latest: how-to-read-wearable-trends, 2027-03-25).",
+  "faq": [
+    {
+      "question": "Is morning HRV more accurate than overnight HRV?",
+      "answer": "Neither has been shown to be more accurate for everyday tracking. In 24 recreational runners the two correlated during regular training, but only the overnight values dropped after an all-out run. They are different measurements taken under different conditions, so choose one and compare it with itself."
+    },
+    {
+      "question": "Why is my HRV lower or higher during the day than at night?",
+      "answer": "HRV follows a 24-hour pattern. In 166 healthy adults, vagus-related HRV measures peaked at night and levelled off during the day. Research protocols also control for posture, meals and caffeine, so a daytime spot check and a sleeping average are not directly comparable."
+    },
+    {
+      "question": "Should I measure HRV lying down, sitting or standing?",
+      "answer": "Any of them, as long as it is the same each time. Research guidance describes HRV as very sensitive to body position and asks for the posture to be held for at least five minutes before a baseline reading. An athlete review notes that lying and standing are both used, that athletes tolerate lying better, and that sitting is a comfortable alternative."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "scheduled_for": "2027-04-02",
+  "quality_report": {
+    "label": "Self-assessment by the drafting agent; not a review.",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure re-checked against the source text (full text for 1, 4, 5, 6, 7, 8, 9; abstract for 2 and 3). Inferences are labelled as ours in the text."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "No systematic review or trial addresses the question. The direct comparisons are three small athlete studies (11, 24, 31 people); the rest is a methods paper, a narrative review and two abstracts. The article says so."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers when to measure in the first sentence and gives steps for both overnight devices and manual readings."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Reports the 2024 night-versus-morning comparison with its timing detail and funding, and says plainly that neither method is shown to be better; search summaries seen were dominated by one app developer's opinion pieces."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Direct answer in the first sentence, descriptive headings, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; RMSSD and intraclass correlation appear with brief context. Two correlation ranges kept."
+      }
+    },
+    "total": 87,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "Every cited source was opened on 2026-12-17 (full text or abstract, as labelled) and each citation supports its sentence as far as the agent could verify. QA changes: the r = 0.42 to 0.91 range relabelled as covering heart rate and HRV; the rower ICC restated as agreement of averages; 'sensitive to meals, caffeine' changed to 'research protocols control for' to match what source 4 says; funding sentence matched to the funding statement. Caveats: sources 2 and 3 abstract only; forum thread seen through the fetch tool only; tables and figures of source 1 not read.",
+    "safety_check": "pass",
+    "safety_check_note": "No diagnosis from wearable data; symptom list with clinician referral; no medication or supplement advice; no single-study link between a wearable pattern and a disease or mental-health outcome; no Vilo product claims; competitor brands are not named in the body and device behaviour is reported only as the cited study describes it; forum post labelled anecdote.",
+    "word_count": 987,
+    "word_count_note": "Article body from the short answer through the limits section, excluding headings, citation markers, FAQ and references. Format range 600 to 1,000.",
+    "known_gaps": [
+      "reddit.com was not searched (blocked for these tools per the playbook); one public device-maker forum thread is used as anecdote.",
+      "Sources 2 and 3 read as abstracts only.",
+      "No study found comparing measurement times in the general public or against health outcomes.",
+      "Evening pre-sleep readings and the standing (orthostatic) test are not covered.",
+      "Competing pages were assessed from search summaries, not opened in full."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "content_hash": "f4dbf1b198dd268976f370350a8dddba70b2e9c6869fcef14365eb5c64cec44d",
+  "versions": []
+}

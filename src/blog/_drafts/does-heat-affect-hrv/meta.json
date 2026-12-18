@@ -1,0 +1,533 @@
+{
+  "article_id": "VILO-HRV-098",
+  "title": "Why Does My HRV Drop on Hot Days?",
+  "slug": "does-heat-affect-hrv",
+  "meta_title": "Why Does My HRV Drop on Hot Days?",
+  "meta_description": "Heat makes the heart work harder to cool the body, and HRV falls while it does. What lab and bedroom studies measured, and when heat needs medical help.",
+  "category": "hrv",
+  "pillar": "hrv",
+  "cluster": "Lifestyle and HRV",
+  "format": "real-world-signal",
+  "primary_query": "Why Does My HRV Drop on Hot Days?",
+  "secondary_queries": [
+    "does heat affect HRV",
+    "why is my HRV low in summer",
+    "HRV low during heat wave",
+    "does a hot bedroom lower HRV",
+    "does heat raise resting heart rate"
+  ],
+  "research_brief": "src/blog/_drafts/does-heat-affect-hrv/brief.md",
+  "body_markdown": "src/blog/_drafts/does-heat-affect-hrv/article.md",
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10"
+  ],
+  "sources": [
+    {
+      "source_id": "S1",
+      "ref_number": 1,
+      "title": "Cardiac Parasympathetic Withdrawal and Sympathetic Activity: Effect of Heat Exposure on Heart Rate Variability",
+      "authors": "Abellán-Aynés O, Manonelles P, Alacid F",
+      "year": 2021,
+      "journal": "International Journal of Environmental Research and Public Health",
+      "citation": "2021;18(11):5934",
+      "doi": "10.3390/ijerph18115934",
+      "url": "https://doi.org/10.3390/ijerph18115934",
+      "read_at": "PMC8198543 page, text and Tables 2-3 extracted locally",
+      "evidence_type": "controlled experiment (randomized condition order, separate control group)",
+      "sample_size": "22 (12 experimental, 10 control)",
+      "access": "full text"
+    },
+    {
+      "source_id": "S2",
+      "ref_number": 2,
+      "title": "Human cardiovascular responses to passive heat stress",
+      "authors": "Crandall CG, Wilson TE",
+      "year": 2015,
+      "journal": "Comprehensive Physiology",
+      "citation": "2015;5(1):17-43",
+      "doi": "10.1002/cphy.c140015",
+      "url": "https://doi.org/10.1002/cphy.c140015",
+      "read_at": "PMC4950975 page, text extracted locally",
+      "evidence_type": "narrative review",
+      "sample_size": "n/a",
+      "access": "full text"
+    },
+    {
+      "source_id": "S3",
+      "ref_number": 3,
+      "title": "Heart rate variability during high ambient heat exposure",
+      "authors": "Bruce-Low SS, Cotterrell D, Jones GE",
+      "year": 2006,
+      "journal": "Aviation, Space, and Environmental Medicine",
+      "citation": "2006;77(9):915-920",
+      "doi": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16964740/",
+      "read_at": "NCBI E-utilities efetch, PMID 16964740",
+      "evidence_type": "uncontrolled pre/during experiment",
+      "sample_size": "10 men",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S4",
+      "ref_number": 4,
+      "title": "Fluid Loss during Exercise-Heat Stress Reduces Cardiac Vagal Autonomic Modulation",
+      "authors": "Macartney MJ, Meade RD, Notley SR, Herry CL, Seely AJE, Kenny GP",
+      "year": 2020,
+      "journal": "Medicine & Science in Sports & Exercise",
+      "citation": "2020;52(2):362-369",
+      "doi": "10.1249/MSS.0000000000002136",
+      "url": "https://doi.org/10.1249/MSS.0000000000002136",
+      "read_at": "NCBI E-utilities efetch, PMID 31469711",
+      "evidence_type": "crossover experiment",
+      "sample_size": "11 men",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S5",
+      "ref_number": 5,
+      "title": "Effect of nighttime bedroom temperature on heart rate variability in older adults: an observational study",
+      "authors": "O'Connor FK, Bach AJE, Forbes C, Rutherford S, Binnewies S, Sabapathy S, Morris NR",
+      "year": 2025,
+      "journal": "BMC Medicine",
+      "citation": "2025;23:703",
+      "doi": "10.1186/s12916-025-04513-0",
+      "url": "https://doi.org/10.1186/s12916-025-04513-0",
+      "read_at": "Europe PMC full-text XML (PMC12751657), text and Tables 2-3 extracted locally",
+      "evidence_type": "observational repeated-measures study",
+      "sample_size": "47 adults aged 65+, 14,179 valid night-time hours",
+      "access": "full text"
+    },
+    {
+      "source_id": "S6",
+      "ref_number": 6,
+      "title": "Effects of thermal environment on sleep and circadian rhythm",
+      "authors": "Okamoto-Mizuno K, Mizuno K",
+      "year": 2012,
+      "journal": "Journal of Physiological Anthropology",
+      "citation": "2012;31(1):14",
+      "doi": "10.1186/1880-6805-31-14",
+      "url": "https://doi.org/10.1186/1880-6805-31-14",
+      "read_at": "PMC3427038 page, text extracted locally",
+      "evidence_type": "narrative review",
+      "sample_size": "n/a",
+      "access": "full text (abstract and opening section used)"
+    },
+    {
+      "source_id": "S7",
+      "ref_number": 7,
+      "title": "Effect of sauna-based heat acclimation on plasma volume and heart rate variability",
+      "authors": "Stanley J, Halliday A, D'Auria S, Buchheit M, Leicht AS",
+      "year": 2015,
+      "journal": "European Journal of Applied Physiology",
+      "citation": "2015;115(4):785-794",
+      "doi": "10.1007/s00421-014-3060-1",
+      "url": "https://doi.org/10.1007/s00421-014-3060-1",
+      "read_at": "NCBI E-utilities efetch, PMID 25432420",
+      "evidence_type": "single-group before/after study",
+      "sample_size": "7 trained male cyclists",
+      "access": "abstract only"
+    },
+    {
+      "source_id": "S8",
+      "ref_number": 8,
+      "title": "Feature idea: Correlate outside temperature for HR and HRV",
+      "authors": "WHOOP Community forum user",
+      "year": 2025,
+      "journal": "WHOOP Community (user forum)",
+      "citation": "Posted June 23, 2025",
+      "doi": null,
+      "url": "https://www.community.whoop.com/t/feature-idea-correlate-outside-temperature-for-hr-and-hrv/3687",
+      "read_at": "forum thread markdown (.md) fetched and read locally",
+      "evidence_type": "anecdote (community post)",
+      "sample_size": "1 user",
+      "access": "full text"
+    },
+    {
+      "source_id": "S9",
+      "ref_number": 9,
+      "title": "Heat Cramps, Exhaustion, Stroke",
+      "authors": "National Weather Service",
+      "year": null,
+      "journal": "weather.gov",
+      "citation": "Undated page, accessed December 17, 2026",
+      "doi": null,
+      "url": "https://www.weather.gov/safety/heat-illness",
+      "read_at": "weather.gov page, text extracted locally",
+      "evidence_type": "official guidance",
+      "sample_size": "n/a",
+      "access": "full text"
+    },
+    {
+      "source_id": "S10",
+      "ref_number": 10,
+      "title": "Heat Illness",
+      "authors": "MedlinePlus, National Library of Medicine",
+      "year": 2024,
+      "journal": "MedlinePlus",
+      "citation": "Last updated November 15, 2024",
+      "doi": null,
+      "url": "https://medlineplus.gov/heatillness.html",
+      "read_at": "medlineplus.gov page, text extracted locally",
+      "evidence_type": "official guidance",
+      "sample_size": "n/a",
+      "access": "full text"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-HRV-098",
+      "claim": "In one lab study, young adults resting in a 35°C (95°F) room averaged an RMSSD of 52 ms, against 79 ms at 19°C (66°F)",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3390/ijerph18115934",
+      "evidence_type": "controlled experiment",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text Table 3 (minutes 5-10): RMSSD EG 79.38 ± 32.51 vs 52.37 ± 26.70 ms, pairwise p = 0.042. Experimental group n = 12, age 25 ± 3. This is the second 5-minute segment; the first-segment difference was not significant, which the body states. The group-by-condition interaction for RMSSD was p = 0.072, so the result rests on the pairwise comparison. 19°C = 66.2°F, 35°C = 95°F."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-HRV-098",
+      "claim": "HRV, which largely reflects that [parasympathetic] input, falls / RMSSD ... a marker of parasympathetic activity",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3390/ijerph18115934",
+      "evidence_type": "controlled experiment",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text treats RMSSD, pNN50 and HF as parasympathetic indices and concludes the reduction of HRV in heat \"appears to be produced mostly by a parasympathetic withdrawal rather than a sympathetic activation\". \"Largely reflects\" is a simplification a reviewer may want to qualify."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-HRV-098",
+      "claim": "during heat stress the amount of blood the heart pumps per minute can rise up to twofold, through a faster heart rate, and describes heat stress as a state of raised sympathetic signaling",
+      "source_id": "S2",
+      "url": "https://doi.org/10.1002/cphy.c140015",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text abstract: \"during heat stress cardiac output increases up to twofold, by increases in heart rate and an active maintenance of stroke volume\"; body: \"Heat stress can be described as a global hyperadrenergic state, resulting in increases in both noradrenergic signaling and circulating catecholamines\". Review covers passive whole-body heating, often more intense than a hot day."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-HRV-098",
+      "claim": "Twelve healthy, active adults in their mid-twenties lay down for 10 minutes in a 19°C room and, on another day, in a 35°C room, in random order ... The average gap between beats shortened from 1,079 to 933 ms, which by our arithmetic is about 56 versus 64 beats per minute. A comparison group of ten, measured twice at 19°C, showed no significant change.",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3390/ijerph18115934",
+      "evidence_type": "controlled experiment",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text: 22 physically active, healthy non-smokers randomly divided into EG (n = 12) and CG (n = 10); two consecutive days at 15:00; 10 min lying; order random; relative humidity 51%. Table 3 RR: EG 1078.84 vs 932.56 ms (p < 0.001); CG 1018.06 vs 1048.88 (p = 0.163); CG RMSSD 61.50 vs 61.45. Beats per minute are our conversion (60000/1078.84 = 55.6; 60000/932.56 = 64.3) and are labelled as such. Polar H7 chest strap."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-HRV-098",
+      "claim": "participants were not used to heat, and in the first five minutes the RMSSD difference (76 versus 53 ms) was not statistically significant",
+      "source_id": "S1",
+      "url": "https://doi.org/10.3390/ijerph18115934",
+      "evidence_type": "controlled experiment",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text Table 2 (minutes 0-5): RMSSD EG 76.14 ± 28.92 vs 52.85 ± 29.46, p = 0.096. Discussion: \"the sample in this study was not acclimatized to heat\". Authors name sample size and specificity as limitations."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-HRV-098",
+      "claim": "ten men who spent 15 minutes in dry heat of about 74°C (166°F) ... saw heart rate rise from 66.5 to 106 beats per minute and RMSSD fall by 83%",
+      "source_id": "S3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16964740/",
+      "evidence_type": "uncontrolled experiment",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract only: \"10 healthy male subjects ... 15-min exposure (74.3 +/- 5.9 degrees C)\"; \"HR increased ... from 66.5 bpm pre-exposure to 106.0 bpm\"; \"an 83.4 +/- 7.0% decrease in ... RMSSD\". Posture is not stated in the abstract. 74.3°C = 165.7°F. Text states abstract-only access."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-HRV-098",
+      "claim": "Eleven young men cycled for 90 minutes at 40°C (104°F), once with fluid replacement and once without. RMSSD fell during exercise both times, and fell further when they did not drink and lost about 3.4% of body mass",
+      "source_id": "S4",
+      "url": "https://doi.org/10.1249/MSS.0000000000002136",
+      "evidence_type": "crossover experiment",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract only: \"Eleven young and healthy men performed 90 min of semi-recumbent cycling in dry heat (40°C; 20% relative humidity)\"; No-FR \"~3.4% reduction in body mass\"; RMSSD \"attenuated throughout exercise relative to baseline in both conditions ... magnitude of the reduction greater in the No-FR condition\". Text labels it indirect evidence."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-HRV-098",
+      "claim": "47 adults aged 65 and older wore a wrist tracker while sensors logged bedroom temperature, giving 14,179 valid night-time hours. Compared with hours below 24°C (75°F), a large drop in RMSSD (at least 1.5 standard deviations below the person's own average) was 1.4 times as likely at 24 to 26°C, 2.0 times at 26 to 28°C and 2.9 times at 28 to 32°C (82 to 90°F)",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1186/s12916-025-04513-0",
+      "evidence_type": "observational study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text: 47 community-dwelling adults ≥ 65, southeast Queensland, Dec 2024 to Mar 2025; 14,179 valid hours of 22,682; ORs 1.4 [1.2, 1.6], 2.0 [1.8, 2.3], 2.9 [2.5, 3.4] vs < 24°C; outcome \"≥ 1.5 standard deviation change from each participant's mean\". These are odds ratios; \"times as likely\" is the usual plain-language rendering and slightly overstates a risk ratio when the outcome is common. The 28-32°C band used 44 participants. The paper prints the reference band once as \"< 24 °C (79 °F)\", an apparent typo for 75°F; we use 75°F. The outcome is measured on log RMSSD."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-HRV-098",
+      "claim": "Typical values hardly moved: the median log RMSSD was 3.1 or 3.2 in every band. What changed was how often large drops occurred",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1186/s12916-025-04513-0",
+      "evidence_type": "observational study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text Table 3: lnRMSSD median 3.1, 3.2, 3.2, 3.1 across the four bands. The interpretation sentence is ours."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-HRV-098",
+      "claim": "That study is observational ... Its participants were older, many had health conditions, and fan or window use was not recorded",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1186/s12916-025-04513-0",
+      "evidence_type": "observational study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text Table 2: median age 72; cardiac disorder (hypertension) 43%; 70% on prescribed medication. Limitations: could not determine use of fans or natural ventilation; small homogeneous sample in a subtropical climate."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-HRV-098",
+      "claim": "with normal bedding and sleepwear, heat exposure increases wakefulness and reduces deep and REM sleep",
+      "source_id": "S6",
+      "url": "https://doi.org/10.1186/1880-6805-31-14",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text abstract: \"In real-life situations where bedding and clothing are used, heat exposure increases wakefulness and decreases slow wave sleep and rapid eye movement sleep.\" Consistent with VILO-SLP-030."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-HRV-098",
+      "claim": "Seven trained cyclists added a 30-minute sauna after training for 10 days. Blood plasma volume rose by about 18% after four sessions and waking heart rate fell by about 10%. The change in waking RMSSD was rated trivial to small",
+      "source_id": "S7",
+      "url": "https://doi.org/10.1007/s00421-014-3060-1",
+      "evidence_type": "single-group before/after study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: abstract only: seven well-trained male cyclists; 10 days training plus sauna, 30 min at 87°C; \"peak PV expansion after four exposures ... +17.8%\"; HRwake -10.2% (trivial-to-moderate); \"trivial-to-small changes for ln rMSSDwake [4.3%]\". Sauna after exercise is not the same as living through hot weather. Consistent with VILO-REC-057."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-HRV-098",
+      "claim": "On a WHOOP community forum, one user described HRV dropping \"a lot\" in a sudden week-long heat wave and climbing back through that week",
+      "source_id": "S8",
+      "url": "https://www.community.whoop.com/t/feature-idea-correlate-outside-temperature-for-hr-and-hrv/3687",
+      "evidence_type": "anecdote",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: thread read directly: \"my HRV just dropped a lot during a suddenly heat wave we had here during a week and through the week the HRV went up\". The user was describing data from another brand of watch. Used as anecdote only and labelled so."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-HRV-098",
+      "claim": "The lab studies used chest sensors or ECG. The bedroom study used a wrist tracker, and its authors note that such devices derive HRV with proprietary algorithms",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1186/s12916-025-04513-0",
+      "evidence_type": "observational study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: S1 full text: Polar H7 chest sensor. S4 abstract: ECG recorded throughout. S5 full text: wrist-worn consumer tracker using photoplethysmography; \"HRV metrics were computed via a proprietary algorithm embedded within the device firmware\". The device brand is not named in the article."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-HRV-098",
+      "claim": "The National Weather Service lists heavy sweating, weakness or tiredness, cool, pale, clammy skin, a fast, weak pulse, muscle cramps, dizziness, nausea or vomiting, headache and fainting as symptoms of heat exhaustion. Its first aid: move to a cooler place, loosen clothing, apply cool, wet cloths and offer sips of water. It says to seek immediate medical attention if the person vomits, or if symptoms worsen or last longer than one hour",
+      "source_id": "S9",
+      "url": "https://www.weather.gov/safety/heat-illness",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: page text read directly; symptom list and first-aid steps match. The page also offers \"have person sit in a cool bath\" and \"preferably a well air-conditioned room\", omitted for length."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-HRV-098",
+      "claim": "throbbing headache, confusion, slurred speech, body temperature above 103°F, hot, red, dry or damp skin, a rapid, strong pulse, fainting and loss of consciousness, and calls heat stroke a severe medical emergency. It says to cool the person and not to give fluids",
+      "source_id": "S9",
+      "url": "https://www.weather.gov/safety/heat-illness",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: page text read directly: \"Call 911 or get the victim to a hospital immediately. Heat stroke is a severe medical emergency. Delay can be fatal.\" \"Reduce body temperature with cool cloths or bath.\" \"Do NOT give fluids.\" The page also lists nausea and dizziness, omitted for length. cdc.gov heat pages could not be fetched (HTTP 404 or blocked); a reviewer should compare with current CDC wording."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-HRV-098",
+      "claim": "MedlinePlus says older adults, young children and people who are sick or overweight are most at risk, and that certain medicines and alcohol can raise risk",
+      "source_id": "S10",
+      "url": "https://medlineplus.gov/heatillness.html",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: page text read directly: \"Older adults, young children, and those who are sick or overweight are most at risk. Taking certain medicines or drinking alcohol can also raise your risk.\""
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-HRV-098",
+      "claim": "In older adults monitored at home, median night-time heart rate was 59 beats per minute in bedrooms below 28°C and 63 at 28 to 32°C",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1186/s12916-025-04513-0",
+      "evidence_type": "observational study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text Table 3: heart rate median 59 [53, 64], 59 [54, 66], 59 [54, 65], 63 [57, 69] across the four bands."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-HRV-098",
+      "claim": "large night-time drops in RMSSD became more frequent once bedrooms were above 24°C (75°F)",
+      "source_id": "S5",
+      "url": "https://doi.org/10.1186/s12916-025-04513-0",
+      "evidence_type": "observational study",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "QA pass 2026-12-17: full text conclusion: bedroom temperatures above 24°C \"were associated with greater likelihood of autonomic disruption\". Article labels it an association in one older group."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-HRV-004",
+    "VILO-REC-076",
+    "VILO-SLP-030",
+    "VILO-HRV-038"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-HRV-004",
+      "slug": "what-is-heart-rate-variability",
+      "url": "/blog/what-is-heart-rate-variability/",
+      "anchor": "what heart rate variability measures",
+      "placement": "body and keep-reading",
+      "relation": "definition (hrv)",
+      "target_status": "PUBLISHED 2026-10-25"
+    },
+    {
+      "article_id": "VILO-REC-076",
+      "slug": "does-dehydration-affect-recovery",
+      "url": "/blog/does-dehydration-affect-recovery/",
+      "anchor": "how dehydration affects heart rate and recovery",
+      "placement": "body and keep-reading",
+      "relation": "related (recovery)",
+      "target_status": "SCHEDULED 2027-03-10"
+    },
+    {
+      "article_id": "VILO-SLP-030",
+      "slug": "does-room-temperature-affect-rem-sleep",
+      "url": "/blog/does-room-temperature-affect-rem-sleep/",
+      "anchor": "does room temperature affect REM sleep",
+      "placement": "body and keep-reading",
+      "relation": "related (sleep)",
+      "target_status": "SCHEDULED 2026-12-31"
+    },
+    {
+      "article_id": "VILO-HRV-038",
+      "slug": "why-does-my-hrv-change-every-day",
+      "url": "/blog/why-does-my-hrv-change-every-day/",
+      "anchor": "why HRV is different every day",
+      "placement": "body and keep-reading",
+      "relation": "sibling (hrv)",
+      "target_status": "SCHEDULED 2027-01-12"
+    }
+  ],
+  "internal_links_note": "All four targets are PUBLISHED or scheduled before 2027-04-12 in registry.json on 2026-12-17. VILO-SLP-099 (why-do-i-wake-up-hot-at-night) is scheduled later and is not linked.",
+  "knowledge_graph": {
+    "parent": "VILO-HRV-004",
+    "role": "Long-tail question in the hrv pillar, Lifestyle and HRV cluster",
+    "siblings": [
+      "VILO-HRV-038",
+      "VILO-REC-076",
+      "VILO-REC-057",
+      "VILO-SLP-030",
+      "VILO-SLP-099"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Is it normal for HRV to be lower in summer?",
+      "answer": "A lower reading in hot conditions fits the lab evidence: resting RMSSD was lower at 35°C than at 19°C in a controlled study of young adults. We found no study that gives a typical size for a seasonal drop on consumer wearables, so compare hot spells with your own baseline and not with anyone else's."
+    },
+    {
+      "question": "Does heat raise resting heart rate too?",
+      "answer": "Yes. In the 35°C lab study the average gap between heartbeats shortened in the heat. In older adults monitored at home, median night-time heart rate was 59 beats per minute in bedrooms below 28°C and 63 at 28 to 32°C."
+    },
+    {
+      "question": "What bedroom temperature is best for HRV?",
+      "answer": "No study establishes one. In an observational study of adults aged 65 and older, large night-time drops in RMSSD became more frequent once bedrooms were above 24°C (75°F). That is an association in one older group, not a tested target for everyone."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessment by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure re-read in source text, tables or abstract. Conversions and interpretations are labelled as ours."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "No systematic review of ambient heat and resting HRV was found. Evidence is one small controlled lab study, one observational wearable study in older adults, one review, and three abstract-only studies. No study of nightly wearable HRV in the general public during hot weather."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "States the likely cause and a measured example in the first 100 words."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Separates the direct heat effect from fluid loss and warm nights, reports that typical values barely moved in the bedroom study while large drops became more frequent, and says where adaptation evidence stops."
+      },
+      "geo_answer_clarity": {
+        "score": 14,
+        "max": 15,
+        "note": "Short answer box, descriptive headings, three self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 8,
+        "max": 10,
+        "note": "Study descriptions are number-heavy; the heat-illness list items are long because they quote official wording closely."
+      }
+    },
+    "total": 86,
+    "evidence_check": "pass",
+    "safety_check": "pass",
+    "evidence_check_note": "All 19 ledger rows traced to source text, tables or abstract on 2026-12-17. S3, S4 and S7 are abstract only and the text says so for each. cdc.gov heat pages could not be opened, so heat-illness guidance comes from the National Weather Service and MedlinePlus pages, both read in full.",
+    "safety_check_note": "No diagnosis from wearable data; the article says HRV neither detects nor rules out heat illness. Heat exhaustion and heat stroke signs and actions, including calling 911, are taken from the National Weather Service page. No fluid, medication or supplement dose advice. The bedroom-temperature association is presented as observational, in older adults, and not as a personal target. No Vilo product capability is claimed.",
+    "body_word_count": 1090,
+    "known_weaknesses": [
+      "Body is near the upper limit of the 700 to 1,100 word range.",
+      "The headline lab figure (79 vs 52 ms) comes from 12 people and the second five-minute segment; the first segment was not significant.",
+      "Odds ratios from the bedroom study are worded as \"times as likely\".",
+      "reddit.com could not be fetched (blocked, tried once); the single anecdote is from a WHOOP community thread.",
+      "Humidity and heat index are not covered because no source on their effect on HRV was opened.",
+      "CDC heat pages could not be fetched."
+    ]
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-04-12",
+  "content_hash": "91a6b0bb8816c945ad00732ff99525e56846fa1fd98adf0b8cab7578fe75c48f",
+  "versions": [],
+  "cover_image": "/images/blog/does-heat-affect-hrv.jpg"
+}

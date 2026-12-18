@@ -1,0 +1,541 @@
+{
+  "article_id": "VILO-SLP-099",
+  "title": "Why Do I Wake Up Hot at Night?",
+  "slug": "why-do-i-wake-up-hot-at-night",
+  "meta_title": "Why Do I Wake Up Hot at Night? Causes and What to Check",
+  "meta_description": "Usually the bed has trapped more heat than your body can shed. Hormones, alcohol, medicines and illness can also do it. How to tell them apart and when to get checked.",
+  "category": "sleep",
+  "pillar": "sleep",
+  "cluster": "Sleep Environment",
+  "format": "real-world-signal",
+  "primary_query": "Why Do I Wake Up Hot at Night?",
+  "secondary_queries": [
+    "why do I get so hot when I sleep",
+    "waking up hot but not sweating",
+    "why do I overheat at night",
+    "difference between waking up hot and night sweats",
+    "when to see a doctor about night sweats"
+  ],
+  "research_brief": "src/blog/_drafts/why-do-i-wake-up-hot-at-night/brief.md",
+  "body_markdown": "src/blog/_drafts/why-do-i-wake-up-hot-at-night/article.md",
+  "source_ids": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "sources": [
+    {
+      "id": "1",
+      "title": "Effects of thermal environment on sleep and circadian rhythm",
+      "authors": "Okamoto-Mizuno K, Mizuno K",
+      "year": 2012,
+      "journal": "Journal of Physiological Anthropology",
+      "citation": "2012;31(1):14",
+      "url": "https://doi.org/10.1186/1880-6805-31-14",
+      "evidence_type": "narrative review",
+      "sample_size": "not applicable (review)",
+      "access": "full text (PMC3427038 XML via NCBI E-utilities, raw text read)"
+    },
+    {
+      "id": "2",
+      "title": "Persistent Night Sweats: Diagnostic Evaluation",
+      "authors": "Bryce C",
+      "year": 2020,
+      "journal": "American Family Physician",
+      "citation": "2020;102(7):427-433",
+      "url": "https://www.aafp.org/pubs/afp/issues/2020/1001/p427.html",
+      "evidence_type": "narrative clinical review",
+      "sample_size": "not applicable (review)",
+      "access": "full text (aafp.org article page, raw text read)"
+    },
+    {
+      "id": "3",
+      "title": "Night sweats",
+      "authors": "NHS",
+      "year": 2023,
+      "journal": "NHS website (UK National Health Service)",
+      "citation": "page last reviewed 9 November 2023",
+      "url": "https://www.nhs.uk/symptoms/night-sweats/",
+      "evidence_type": "official guidance",
+      "sample_size": "not applicable",
+      "access": "full page (via fetch tool; quotations returned verbatim)"
+    },
+    {
+      "id": "4",
+      "title": "The Temperature Dependence of Sleep",
+      "authors": "Harding EC, Franks NP, Wisden W",
+      "year": 2019,
+      "journal": "Frontiers in Neuroscience",
+      "citation": "2019;13:336",
+      "url": "https://doi.org/10.3389/fnins.2019.00336",
+      "evidence_type": "narrative review",
+      "sample_size": "not applicable (review)",
+      "access": "full text (PMC6491889 XML via NCBI E-utilities, raw text read)"
+    },
+    {
+      "id": "5",
+      "title": "Nighttime ambient temperature and sleep in community-dwelling older adults",
+      "authors": "Baniassadi A, Manor B, Yu W, Travison T, Lipsitz L",
+      "year": 2023,
+      "journal": "Science of the Total Environment",
+      "citation": "2023;899:165623",
+      "url": "https://doi.org/10.1016/j.scitotenv.2023.165623",
+      "evidence_type": "cohort (observational, longitudinal)",
+      "sample_size": "50 adults aged 65+, 10,903 person-nights",
+      "access": "full text (PMC10529213 XML via NCBI E-utilities, raw text read)"
+    },
+    {
+      "id": "6",
+      "title": "How do sleepwear and bedding fibre types affect sleep quality: A systematic review",
+      "authors": "Li X, Halaki M, Chow CM",
+      "year": 2024,
+      "journal": "Journal of Sleep Research",
+      "citation": "2024;33(6):e14217",
+      "url": "https://doi.org/10.1111/jsr.14217",
+      "evidence_type": "systematic review",
+      "sample_size": "9 included studies",
+      "access": "abstract only (PubMed record incl. conflict-of-interest statement)"
+    },
+    {
+      "id": "7",
+      "title": "Hot Flashes: What Can I Do?",
+      "authors": "National Institute on Aging",
+      "year": 2021,
+      "journal": "NIA website (NIH)",
+      "citation": "content reviewed September 30, 2021",
+      "url": "https://www.nia.nih.gov/health/menopause/hot-flashes-what-can-i-do",
+      "evidence_type": "official guidance",
+      "sample_size": "not applicable",
+      "access": "full page (raw text read)"
+    },
+    {
+      "id": "8",
+      "title": "Night sweats: a systematic review of the literature",
+      "authors": "Mold JW, Holtzclaw BJ, McCarthy L",
+      "year": 2012,
+      "journal": "Journal of the American Board of Family Medicine",
+      "citation": "2012;25(6):878-893",
+      "url": "https://doi.org/10.3122/jabfm.2012.06.120033",
+      "evidence_type": "systematic review",
+      "sample_size": "not stated in abstract",
+      "access": "abstract only (jabfm.org returned HTTP 403)"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-SLP-099",
+      "claim": "Your core temperature falls during the night, and that heat leaves through the skin",
+      "source_id": "1",
+      "url": "https://doi.org/10.1186/1880-6805-31-14",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'Tcore ... decreases during the nocturnal sleep phase'; 'greater inflow of heated blood from the core, thus facilitating heat loss to the environment through the skin surface'."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-SLP-099",
+      "claim": "A warm or humid room, or bedding that insulates too much, blocks that heat loss, and waking up is the body's main way of coping with the extra load",
+      "source_id": "1",
+      "url": "https://doi.org/10.1186/1880-6805-31-14",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'high Ta suppresses heat loss to the environment through the skin surface'; 'wakefulness is the only stage that can cope with an increased thermal load'. 'Main way' is my paraphrase of the review's interpretation; the review is narrative and cites a single source for it."
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-SLP-099",
+      "claim": "Hot flashes, alcohol and some medicines are also linked to it",
+      "source_id": "2",
+      "url": "https://www.aafp.org/pubs/afp/issues/2020/1001/p427.html",
+      "evidence_type": "narrative clinical review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text lists menopause vasomotor symptoms, alcohol use and medications as associated with night sweats. The source is about night sweats, not waking hot in general."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-SLP-099",
+      "claim": "Sweating that soaks your nightclothes and bedding in a cool room is a different symptom, and one to raise with a clinician",
+      "source_id": "3",
+      "url": "https://www.nhs.uk/symptoms/night-sweats/",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "NHS page: 'Night sweats are when you sweat so much that your night clothes and bedding are soaking wet, even though where you're sleeping is cool'; see a GP if regular and waking or worrying you. Quotes came through the fetch tool, not raw HTML (curl returned only a stub)."
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-SLP-099",
+      "claim": "the widening of blood vessels in the hands and feet is a good predictor of falling asleep",
+      "source_id": "4",
+      "url": "https://doi.org/10.3389/fnins.2019.00336",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'the extent of vasodilation, particularly in the hands and feet (distal-skin), is a good predictor of sleep initiation'."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-SLP-099",
+      "claim": "this \"bed climate\" at about 32 to 34°C (90 to 93°F) and 40% to 60% relative humidity during normal sleep",
+      "source_id": "1",
+      "url": "https://doi.org/10.1186/1880-6805-31-14",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'generally maintained around 32°C to 34°C, 40% to 60% relative humidity when normal sleep is obtained'. Fahrenheit conversion is mine (89.6 to 93.2)."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-SLP-099",
+      "claim": "or 31 to 35°C in rooms of roughly 19 to 21°C (66 to 70°F)",
+      "source_id": "4",
+      "url": "https://doi.org/10.3389/fnins.2019.00336",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'In optimal room temperatures, approximately 19–21°C, we attempt to establish skin microclimates between 31 and 35°C'. Same figure as VILO-SLP-030."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-SLP-099",
+      "claim": "Covers hold it fairly constant while the room changes",
+      "source_id": "1",
+      "url": "https://doi.org/10.1186/1880-6805-31-14",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'despite large changes in Ta the bed climate temperature remained relatively constant'. That sentence refers to cool-room studies."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-SLP-099",
+      "claim": "In a hot room the skin cannot pass heat to the air, the fall in core temperature is suppressed, and skin temperature and sweating go up",
+      "source_id": "1",
+      "url": "https://doi.org/10.1186/1880-6805-31-14",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'Heat load suppresses the decrease in Tcore and increases Tsk and whole body sweat loss during sleep'."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-SLP-099",
+      "claim": "sweat that cannot evaporate leaves the skin wet without cooling it",
+      "source_id": "1",
+      "url": "https://doi.org/10.1186/1880-6805-31-14",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'increased humidity does not allow the sweat to evaporate, causing the skin to remain wet'."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-SLP-099",
+      "claim": "A clinical review of night sweats lists excessive bedding, clothing and room heating as causes to rule out first",
+      "source_id": "2",
+      "url": "https://www.aafp.org/pubs/afp/issues/2020/1001/p427.html",
+      "evidence_type": "narrative clinical review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'Elevation of core temperature can be caused by excessive bedding, clothing, or environmental heating'; 'After ruling out environmental factors, physicians should consider...'."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-SLP-099",
+      "claim": "50 adults aged 65 and over in Boston for 10,903 nights in total ... sleep was most efficient and least restless at 20 to 25°C (68 to 77°F), and efficiency fell by 5% to 10% as the bedroom warmed from 25 to 30°C",
+      "source_id": "5",
+      "url": "https://doi.org/10.1016/j.scitotenv.2023.165623",
+      "evidence_type": "cohort (observational, longitudinal)",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract and full text: '10,903 person-nights of data from 50 participants'; 'most efficient and restful when nighttime ambient temperature ranged between 20 and 25 °C, with a clinically relevant 5-10 % drop in sleep efficiency when the temperature increased from 25 °C to 30 °C'; 'substantial between-subject variations'. Source does not say whether 5-10% is percentage points. Sleep measured by a finger-worn ring (device named in the source, not in the article)."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-SLP-099",
+      "claim": "A 2024 systematic review found only nine eligible studies ... benefits for wool sleepwear in older adults and linen sheets in young adults under warm conditions ... Two of its three authors declared funding from Australian Wool Innovation",
+      "source_id": "6",
+      "url": "https://doi.org/10.1111/jsr.14217",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: 'nine eligible articles'; 'Wool sleepwear showed benefits for sleep onset ... in older adults (warm conditions). Linen bedsheets improved sleep quality under warm conditions in young adults'; 'The interplay ... is complex'. COI statement: CMC research funding and XL scholarship from Australian Wool Innovation Ltd."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-SLP-099",
+      "claim": "Hot flashes that happen at night are called night sweats, and they are a common symptom of the menopausal transition",
+      "source_id": "7",
+      "url": "https://www.nia.nih.gov/health/menopause/hot-flashes-what-can-i-do",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full page: 'Hot flashes, a common symptom of the menopausal transition...'; 'When they happen at night, hot flashes are called night sweats'."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-SLP-099",
+      "claim": "In primary care, night sweats are most common between ages 41 and 55",
+      "source_id": "2",
+      "url": "https://www.aafp.org/pubs/afp/issues/2020/1001/p427.html",
+      "evidence_type": "narrative clinical review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'with the highest prevalence occurring between 41 and 55 years of age' (AFP citing the 2012 systematic review)."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-SLP-099",
+      "claim": "Drinking three or more alcoholic drinks a day was associated with night sweats in the clinical review",
+      "source_id": "2",
+      "url": "https://www.aafp.org/pubs/afp/issues/2020/1001/p427.html",
+      "evidence_type": "narrative clinical review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'Current smoking and drinking three or more alcoholic drinks per day were associated with night sweats'. Primary study not opened; attributed to the review."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-SLP-099",
+      "claim": "Those associated with night sweats include SSRI antidepressants, corticosteroids, thyroid hormone and angiotensin II receptor blockers",
+      "source_id": "2",
+      "url": "https://www.aafp.org/pubs/afp/issues/2020/1001/p427.html",
+      "evidence_type": "narrative clinical review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'Medications associated with night sweats include selective serotonin reuptake inhibitors, angiotensin II receptor blockers, corticosteroids, and thyroid hormone supplements'. 'A class of blood pressure medicine' is my gloss."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-SLP-099",
+      "claim": "The same review links night sweats with an overactive thyroid, mood disorders, reflux and obesity, and says the link with sleep apnea is unclear",
+      "source_id": "2",
+      "url": "https://www.aafp.org/pubs/afp/issues/2020/1001/p427.html",
+      "evidence_type": "narrative clinical review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract: 'Conditions commonly associated with night sweats include menopause, mood disorders, gastroesophageal reflux disease, hyperthyroidism, and obesity'. Body: 'The association with sleep apnea is unclear'. Note the body also says two primary care cohorts found no GERD association; the article does not go into that."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-SLP-099",
+      "claim": "most people who report persistent night sweats in primary care do not have a serious underlying disorder",
+      "source_id": "2",
+      "url": "https://www.aafp.org/pubs/afp/issues/2020/1001/p427.html",
+      "evidence_type": "narrative clinical review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract, verbatim in substance."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-SLP-099",
+      "claim": "An earlier systematic review concluded that most proposed causes are not well supported and that the symptom is nonspecific",
+      "source_id": "8",
+      "url": "https://doi.org/10.3122/jabfm.2012.06.120033",
+      "evidence_type": "systematic review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: 'Although many clinical causes have been suggested, most are not well supported'; 'The symptom, night sweats, appears to be nonspecific'."
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-SLP-099",
+      "claim": "Finger temperature largely follows blood flow to the skin",
+      "source_id": "4",
+      "url": "https://doi.org/10.3389/fnins.2019.00336",
+      "evidence_type": "narrative review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'A change in temperature in the fingers is a good measure of change in blood flow'. The following sentence about a hand under the pillow or a heavier duvet is labeled in the text as an inference, with no source."
+    },
+    {
+      "claim_id": "C22",
+      "article_id": "VILO-SLP-099",
+      "claim": "The National Institute on Aging suggests layered bedding, a fan and a cooler bedroom for hot flashes at night",
+      "source_id": "7",
+      "url": "https://www.nia.nih.gov/health/menopause/hot-flashes-what-can-i-do",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full page: 'lower the temperature in your bedroom ... Layer your bedding so it can be adjusted as needed and turn on a fan'."
+    },
+    {
+      "claim_id": "C23",
+      "article_id": "VILO-SLP-099",
+      "claim": "The NHS advises seeing a doctor if you regularly have night sweats that wake or worry you, if they come with a very high temperature, a cough or diarrhea, or if you are losing weight for no reason",
+      "source_id": "3",
+      "url": "https://www.nhs.uk/symptoms/night-sweats/",
+      "evidence_type": "official guidance",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "NHS 'See a GP if' list, as returned verbatim by the fetch tool. UK source; 'GP' rendered as 'doctor'."
+    },
+    {
+      "claim_id": "C24",
+      "article_id": "VILO-SLP-099",
+      "claim": "Clinicians treat weight loss, fever and swollen lymph nodes alongside night sweats as findings that need evaluation",
+      "source_id": "2",
+      "url": "https://www.aafp.org/pubs/afp/issues/2020/1001/p427.html",
+      "evidence_type": "narrative clinical review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'Clinicians should identify patients at high risk of infection or malignancy by the presence of weight loss, objective fever, or lymphadenopathy'."
+    },
+    {
+      "claim_id": "C25",
+      "article_id": "VILO-SLP-099",
+      "claim": "night sweats affect up to 41% of primary care patients ... and that night sweats alone do not indicate a higher risk of death",
+      "source_id": "2",
+      "url": "https://www.aafp.org/pubs/afp/issues/2020/1001/p427.html",
+      "evidence_type": "narrative clinical review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'a prevalence of up to 41% among primary care patients'; 'The presence of night sweats alone does not indicate an increased risk of death'."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-SLP-030",
+    "VILO-WH-034",
+    "VILO-WH-045",
+    "VILO-SLP-002"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-SLP-030",
+      "href": "/blog/does-room-temperature-affect-rem-sleep/",
+      "anchor": "room temperature and REM sleep",
+      "placement": "body (Possible explanations) and Keep reading",
+      "relation": "sibling in the Sleep Environment cluster; scheduled 2026-12-31"
+    },
+    {
+      "article_id": "VILO-WH-034",
+      "href": "/blog/how-perimenopause-affects-sleep/",
+      "anchor": "how perimenopause affects sleep",
+      "placement": "body (Hormones) and Keep reading",
+      "relation": "covers hot flashes and sleep in detail; scheduled 2027-01-06"
+    },
+    {
+      "article_id": "VILO-WH-045",
+      "href": "/blog/night-sweats-before-period/",
+      "anchor": "night sweats before a period",
+      "placement": "body (Hormones) and Keep reading",
+      "relation": "monthly pattern; scheduled 2027-01-23"
+    },
+    {
+      "article_id": "VILO-SLP-002",
+      "href": "/blog/why-do-i-wake-up-at-3am/",
+      "anchor": "Why Do I Wake Up at 3 AM Every Night?",
+      "placement": "Keep reading",
+      "relation": "sibling night-waking question; PUBLISHED"
+    }
+  ],
+  "parent_article_id": "VILO-SLP-030",
+  "sibling_article_ids": [
+    "VILO-SLP-002",
+    "VILO-WH-045",
+    "VILO-WH-034"
+  ],
+  "faq": [
+    {
+      "question": "What is the difference between waking up hot and night sweats?",
+      "answer": "Waking up warm under heavy covers or in a warm room is the body responding to its surroundings. The NHS describes night sweats as sweating so much that your nightclothes and bedding are soaking wet even though where you are sleeping is cool. Clinicians rule out bedding and room heat before looking for other causes."
+    },
+    {
+      "question": "Are night sweats usually a sign of something serious?",
+      "answer": "Usually not. A clinical review reports that night sweats affect up to 41% of primary care patients, that most of those with persistent night sweats have no serious underlying disorder, and that night sweats alone do not indicate a higher risk of death. They still deserve a visit if they are regular, or come with fever, a cough or unexplained weight loss."
+    },
+    {
+      "question": "What bedroom temperature stops you waking up hot?",
+      "answer": "No study gives one number. In adults aged 65 and over, sleep was most efficient at 20 to 25°C (68 to 77°F), with large differences between people. Humidity and bedding matter as well as the thermostat, because they decide whether heat can leave the bed."
+    },
+    {
+      "question": "Why do I wake up hot but not sweaty?",
+      "answer": "Waking is itself a response to heat, so you can wake before sweating much. That is an interpretation of laboratory findings, not something measured in people at home. Either way, the room and the bedding are the first things to rule out."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessed by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 21,
+        "max": 25,
+        "note": "Every figure re-checked against raw source text, except the NHS page, whose wording came through the fetch tool's verbatim quotes. Physiology rests on two narrative reviews, not primary studies."
+      },
+      "evidence_quality": {
+        "score": 15,
+        "max": 20,
+        "note": "Two narrative reviews, one clinical review, two systematic reviews (abstract only), one observational cohort in older adults, two official pages. No study tests why people wake hot at home."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers in the short-answer block; separates environmental heat from night sweats; says when to see a clinician."
+      },
+      "originality": {
+        "score": 12,
+        "max": 15,
+        "note": "Frames the bed microclimate as the mechanism, flags the thin and partly industry-funded fabric evidence, and states what a skin temperature reading cannot distinguish."
+      },
+      "geo_answer_clarity": {
+        "score": 13,
+        "max": 15,
+        "note": "Short answer block, descriptive headings, four self-contained FAQ answers, Celsius and Fahrenheit."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Plain language; terms defined on first use."
+      }
+    },
+    "total": 84,
+    "minimum_target": 85,
+    "total_note": "One point under the 85 target because the evidence on this exact question is indirect. Not inflated.",
+    "evidence_check": "pass",
+    "evidence_check_note": "All eight sources opened; each cited sentence matches text I read; abstract-only access for sources 6 and 8 is recorded; one unsourced inference (hand under pillow / heavier duvet) is labeled as an inference in the article.",
+    "safety_check": "pass",
+    "safety_check_note": "No diagnosis from wearable data; associations labeled as associations; no dose advice; reader told not to stop prescribed medicine and when to see a clinician; no Vilo feature claimed; no competitor device named.",
+    "word_count": 937,
+    "word_count_note": "Body from the scenario sentence to the end of 'What to observe'; excludes title, dek, headings, FAQ and references. Range for real-world-signal: 700-1,100.",
+    "known_gaps": [
+      "Sources 6 and 8 read as abstract only (jabfm.org returned HTTP 403).",
+      "NHS wording taken from the fetch tool's verbatim quotes; direct curl returned a stub page.",
+      "reddit.com blocked (one attempt); one web search for forum threads found none, so no community source is used.",
+      "No US official page defining night sweats was retrieved (the MedlinePlus URL tried was the wrong article), so the UK NHS definition is used.",
+      "No search volume or difficulty data.",
+      "No study found on the timing of heat-related waking within the night; the article does not claim one."
+    ],
+    "reviewer_priorities": [
+      "C2: 'waking up is the body's main way of coping with the extra load' paraphrases one narrative review's interpretation ('wakefulness is the only stage that can cope with an increased thermal load').",
+      "C12: the 5% to 10% efficiency drop is from one observational study of adults 65+; the source does not say whether it is percentage points."
+    ],
+    "qa_pass": "2026-12-17: all ledger rows re-checked against source text; removed a claim that finger temperature rises through sleep (the review reports conflicting findings) and a claim about REM timing that I had not verified."
+  },
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-04-14",
+  "content_hash": "1a648ba27df545b5453fc5db44180212384d674980405ca1bbb92623cf73aca0",
+  "versions": [],
+  "cover_image": "/images/blog/why-do-i-wake-up-hot-at-night.jpg"
+}

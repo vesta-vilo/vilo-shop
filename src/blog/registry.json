@@ -1668,12 +1668,13 @@
       "primary_query": "When Is the Best Time to Measure HRV?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 10,
       "scheduled_for": "2027-04-02",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/best-time-to-measure-hrv.jpg"
     },
     {
       "article_id": "VILO-DSR-092",
@@ -1685,12 +1686,13 @@
       "primary_query": "How Long Is a Sleep Cycle, and Is It Really 90 Minutes?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 10,
       "scheduled_for": "2027-04-03",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/how-long-is-a-sleep-cycle.jpg"
     },
     {
       "article_id": "VILO-SLP-093",
@@ -1702,12 +1704,13 @@
       "primary_query": "How Should You Wind Down Before Bed?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 10,
       "scheduled_for": "2027-04-05",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/how-to-wind-down-before-bed.jpg"
     },
     {
       "article_id": "VILO-WH-094",
@@ -1719,12 +1722,13 @@
       "primary_query": "How Can You Track Your Cycle Alongside Sleep and HRV?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 10,
       "scheduled_for": "2027-04-06",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/how-to-track-cycle-with-sleep-and-hrv.jpg"
     },
     {
       "article_id": "VILO-CIR-095",
@@ -1736,12 +1740,13 @@
       "primary_query": "How Does Shift Work Affect Sleep and Health?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 10,
       "scheduled_for": "2027-04-08",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/how-shift-work-affects-sleep.jpg"
     },
     {
       "article_id": "VILO-REC-096",
@@ -1753,12 +1758,13 @@
       "primary_query": "How Do You Plan a Deload Week?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 10,
       "scheduled_for": "2027-04-09",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/how-to-plan-a-deload-week.jpg"
     },
     {
       "article_id": "VILO-STR-097",
@@ -1770,12 +1776,13 @@
       "primary_query": "How Should You Take Breaks During the Workday?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 10,
       "scheduled_for": "2027-04-11",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/how-to-take-recovery-breaks-during-work.jpg"
     },
     {
       "article_id": "VILO-HRV-098",
@@ -1787,12 +1794,13 @@
       "primary_query": "Why Does My HRV Drop on Hot Days?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 10,
       "scheduled_for": "2027-04-12",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/does-heat-affect-hrv.jpg"
     },
     {
       "article_id": "VILO-SLP-099",
@@ -1804,12 +1812,13 @@
       "primary_query": "Why Do I Wake Up Hot at Night?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 10,
       "scheduled_for": "2027-04-14",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/why-do-i-wake-up-hot-at-night.jpg"
     },
     {
       "article_id": "VILO-REC-100",
@@ -1821,12 +1830,13 @@
       "primary_query": "Why Does a Stressful Work Week Lower My Recovery Score?",
       "author": "Vilo Editorial Team",
       "reviewer": null,
-      "publication_status": "RESEARCH_REQUIRED",
-      "evidence_status": "pending",
+      "publication_status": "SCHEDULED",
+      "evidence_status": "agent_checked_human_review_pending",
       "batch": 10,
       "scheduled_for": "2027-04-15",
       "published_at": null,
-      "updated_at": null
+      "updated_at": null,
+      "cover_image": "/images/blog/why-does-work-stress-lower-recovery.jpg"
     }
   ]
 }

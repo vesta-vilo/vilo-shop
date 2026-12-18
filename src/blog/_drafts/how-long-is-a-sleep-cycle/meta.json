@@ -1,0 +1,486 @@
+{
+  "article_id": "VILO-DSR-092",
+  "title": "How Long Is a Sleep Cycle, and Is It Really 90 Minutes?",
+  "slug": "how-long-is-a-sleep-cycle",
+  "meta_title": "How Long Is a Sleep Cycle? Is It Really 90 Minutes?",
+  "meta_description": "A sleep cycle averages about 90 minutes, but lab recordings show a median of 96 and a wide spread. What 6,064 measured cycles say about planning sleep in blocks.",
+  "category": "deep-sleep-rem",
+  "pillar": "deep-sleep-rem",
+  "cluster": "Sleep Stages",
+  "format": "evidence-brief",
+  "primary_query": "How Long Is a Sleep Cycle, and Is It Really 90 Minutes?",
+  "secondary_queries": [
+    "is a sleep cycle really 90 minutes",
+    "how many sleep cycles per night",
+    "should I sleep in 90 minute multiples",
+    "is the first sleep cycle shorter",
+    "is it better to wake up at the end of a sleep cycle"
+  ],
+  "research_brief": "src/blog/_drafts/how-long-is-a-sleep-cycle/brief.md",
+  "body_markdown": "src/blog/_drafts/how-long-is-a-sleep-cycle/article.md",
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "sources": [
+    {
+      "source_id": 1,
+      "title": "Ultradian sleep cycles: Frequency, duration, and associations with individual and environmental factors—A retrospective study",
+      "authors": "Cajochen C, Reichert CF, Münch M, Gabel V, Stefani O, Chellappa SL, Schmidt C",
+      "year": 2024,
+      "journal": "Sleep Health 10(1S):S52-S62",
+      "url": "https://doi.org/10.1016/j.sleh.2023.09.002",
+      "evidence_type": "retrospective analysis of laboratory polysomnography",
+      "sample": "369 healthy adults (19-35 and 55-80 years), 6,064 cycles",
+      "access": "full text (open-access publisher PDF from the University of Liège repository, converted to text; PubMed abstract PMID 37914631 also read). Supplementary tables not opened."
+    },
+    {
+      "source_id": 2,
+      "title": "How Sleep Works: Sleep Phases and Stages",
+      "authors": "National Heart, Lung, and Blood Institute",
+      "year": 2022,
+      "journal": "NHLBI web page, last updated March 24, 2022",
+      "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+      "evidence_type": "guideline (official health information)",
+      "sample": null,
+      "access": "full page text (downloaded and read as raw text)"
+    },
+    {
+      "source_id": 3,
+      "title": "An Asymmetrical Hypothesis for the NREM-REM Sleep Alternation—What Is the NREM-REM Cycle?",
+      "authors": "Le Bon O",
+      "year": 2021,
+      "journal": "Frontiers in Neuroscience 15:627193",
+      "url": "https://doi.org/10.3389/fnins.2021.627193",
+      "evidence_type": "narrative review / hypothesis paper",
+      "sample": null,
+      "access": "full text (PMC8060555 XML via NCBI E-utilities)"
+    },
+    {
+      "source_id": 4,
+      "title": "Physiology, Sleep Stages",
+      "authors": "Patel AK, Reddy V, Shumway KR, Araujo JF",
+      "year": 2024,
+      "journal": "StatPearls (StatPearls Publishing), updated January 26, 2024",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK526132/",
+      "evidence_type": "medical reference chapter",
+      "sample": null,
+      "access": "abstract only (PubMed PMID 30252388 via NCBI E-utilities; the NCBI Bookshelf page returned a CAPTCHA)"
+    },
+    {
+      "source_id": 5,
+      "title": "Sleep inertia: current insights",
+      "authors": "Hilditch CJ, McHill AW",
+      "year": 2019,
+      "journal": "Nature and Science of Sleep 11:155-165",
+      "url": "https://doi.org/10.2147/NSS.S188911",
+      "evidence_type": "narrative review",
+      "sample": null,
+      "access": "full text (PMC6710480 XML via NCBI E-utilities)"
+    },
+    {
+      "source_id": 6,
+      "title": "Evaluating reliability in wearable devices for sleep staging",
+      "authors": "Birrer V, Elgendi M, Lambercy O, Menon C",
+      "year": 2024,
+      "journal": "npj Digital Medicine 7:74",
+      "url": "https://doi.org/10.1038/s41746-024-01016-9",
+      "evidence_type": "scoping review",
+      "sample": "35 articles, 62 wearable setups",
+      "access": "full text (PMC10948771 XML via NCBI E-utilities)"
+    }
+  ],
+  "citation_ledger": [
+    {
+      "claim_id": "C1",
+      "article_id": "VILO-DSR-092",
+      "claim": "6,064 cycles from 369 healthy adults, the median was 96 minutes, and the authors give a 95% interval of 60 to 150 minutes",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.sleh.2023.09.002",
+      "evidence_type": "retrospective PSG analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'median sleep cycle duration was 96 minutes ... (6064 sleep cycles) ... (369 individuals)'; Discussion: 'the median duration and the 95% interval range of 60-150 minutes'. The paper does not state whether the interval is over single cycles or night averages (Fig. 1 legend refers to night averages), so the article attributes it to the authors without further gloss."
+    },
+    {
+      "claim_id": "C2",
+      "article_id": "VILO-DSR-092",
+      "claim": "The National Heart, Lung, and Blood Institute puts it at 80 to 100 minutes",
+      "source_id": 2,
+      "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+      "evidence_type": "official information",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw page text: 'The cycle starts over every 80 to 100 minutes.'"
+    },
+    {
+      "claim_id": "C3",
+      "article_id": "VILO-DSR-092",
+      "claim": "The first cycle of the night tends to be the shortest, and length varies more from one cycle to the next than from one person to the next",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.sleh.2023.09.002",
+      "evidence_type": "retrospective PSG analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'The first sleep cycle was shorter than subsequent cycles'; intercycle CV 29.3% vs interindividual CV 12.7%."
+    },
+    {
+      "claim_id": "C4",
+      "article_id": "VILO-DSR-092",
+      "claim": "Sleep has two phases ... non-REM sleep, which has three stages ... you may wake briefly between cycles",
+      "source_id": 2,
+      "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+      "evidence_type": "official information",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw page text: two phases; 'Non-REM sleep has three stages'; 'Dreaming usually happens during REM sleep'; 'You may wake up briefly between cycles.'"
+    },
+    {
+      "claim_id": "C5",
+      "article_id": "VILO-DSR-092",
+      "claim": "In adults the sequence always begins with non-REM sleep",
+      "source_id": 3,
+      "url": "https://doi.org/10.3389/fnins.2021.627193",
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'The alternation always begins with a NREM sleep episode.' The cycle = NREM episode + following REM episode is the Feinberg and Floyd convention as used in source 1; the 1979 paper itself was not opened (no abstract on PubMed)."
+    },
+    {
+      "claim_id": "C6",
+      "article_id": "VILO-DSR-092",
+      "claim": "the standard manual for scoring sleep studies does not mention the sleep cycle, and that the rules researchers use to mark cycles come from a single 1979 paper. They call those rules \"rather arbitrary\" but still useful",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.sleh.2023.09.002",
+      "evidence_type": "retrospective PSG analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: cycle 'is not mentioned in the Manual for the Scoring of Sleep and Associated Events of the AASM'; 'a single publication by Feinberg and Floyd in 1979 has been the basis for the rules'; 'rather arbitrary, but still useful for basic human sleep research'. Quotation checked."
+    },
+    {
+      "claim_id": "C7",
+      "article_id": "VILO-DSR-092",
+      "claim": "the body cycles through all stages about four to six times a night, \"averaging 90 minutes for each cycle\"",
+      "source_id": 4,
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK526132/",
+      "evidence_type": "reference chapter",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract only: 'cycles through all stages approximately 4 to 6 times each night, averaging 90 minutes for each cycle'. Quotation checked against the PubMed abstract."
+    },
+    {
+      "claim_id": "C8",
+      "article_id": "VILO-DSR-092",
+      "claim": "A 2021 review describes the most common pattern as four to five cycles of about 90 minutes, within a range of two to eight cycles a night",
+      "source_id": 3,
+      "url": "https://doi.org/10.3389/fnins.2021.627193",
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'Humans have between 2 and 8 such cycles during the course of a night and the most common pattern is 4-5 cycles of about 90 min'."
+    },
+    {
+      "claim_id": "C9",
+      "article_id": "VILO-DSR-092",
+      "claim": "369 healthy good sleepers, aged 19 to 35 or 55 to 80, who took part in lab studies in Basel, Switzerland, and were given eight hours in bed at their usual bedtime",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.sleh.2023.09.002",
+      "evidence_type": "retrospective PSG analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text Methods. The Methods give the study period once as 1994-2000 and elsewhere as 1994-2020; the article gives no dates."
+    },
+    {
+      "claim_id": "C10",
+      "article_id": "VILO-DSR-092",
+      "claim": "The mean was 99.5 minutes, and the distribution was skewed toward longer cycles",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.sleh.2023.09.002",
+      "evidence_type": "retrospective PSG analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'mean = 99.5 minutes'; 'right-skewed distribution'."
+    },
+    {
+      "claim_id": "C11",
+      "article_id": "VILO-DSR-092",
+      "claim": "The coefficient of variation was 29.3% from cycle to cycle and 12.7% between individuals",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.sleh.2023.09.002",
+      "evidence_type": "retrospective PSG analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: intercycle CV 29.3% (6064 cycles), interindividual CV 12.7% (369 individuals). Internight CV 18.5% not used."
+    },
+    {
+      "claim_id": "C12",
+      "article_id": "VILO-DSR-092",
+      "claim": "The first REM episode was shorter than later ones, and REM episodes lengthened progressively across the night",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.sleh.2023.09.002",
+      "evidence_type": "retrospective PSG analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'first REM episode was shorter than the others'; 'REM sleep episode duration increased significantly and progressively across sleep cycles'. The paper also notes a methodological reason (first NREM episode starts at N2)."
+    },
+    {
+      "claim_id": "C13",
+      "article_id": "VILO-DSR-092",
+      "claim": "Most eight-hour nights contained three or four complete cycles",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.sleh.2023.09.002",
+      "evidence_type": "retrospective PSG analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'Most nights contained either 3 or 4 complete sleep cycles'."
+    },
+    {
+      "claim_id": "C14",
+      "article_id": "VILO-DSR-092",
+      "claim": "Older adults had longer non-REM episodes and a smaller rise in REM across the night. Women had longer non-REM episodes than men. The reported effect sizes were small to medium",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.sleh.2023.09.002",
+      "evidence_type": "retrospective PSG analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text and Table 1: age NREM small; age x cycle REM medium; sex NREM small. No sex difference in REM episode duration."
+    },
+    {
+      "claim_id": "C15",
+      "article_id": "VILO-DSR-092",
+      "claim": "After 40 hours awake, the non-REM part of the first cycle was longer. After a 40-hour schedule of repeated naps, REM episodes were longer",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.sleh.2023.09.002",
+      "evidence_type": "retrospective PSG analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: '40 hours of prior wakefulness' led to longer NREM episodes in the first cycle; 'multiple nap protocol for 40 hours' led to longer REM episodes."
+    },
+    {
+      "claim_id": "C16",
+      "article_id": "VILO-DSR-092",
+      "claim": "No detectable effect of moderate evening light or night-time traffic noise on cycle length",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.sleh.2023.09.002",
+      "evidence_type": "retrospective PSG analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text and Table 1: no significant effects of noise or light (250 lx vs 8 lx). Authors note the exposures were moderate."
+    },
+    {
+      "claim_id": "C17",
+      "article_id": "VILO-DSR-092",
+      "claim": "the gaps between REM episodes, especially in animals that sleep in many short bouts, are too variable to fit a simple oscillator, and that in humans a REM episode is sometimes \"skipped\" early in the night",
+      "source_id": 3,
+      "url": "https://doi.org/10.3389/fnins.2021.627193",
+      "evidence_type": "review / hypothesis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'the high variability of inter-REM intervals, especially in polyphasic sleep, argues against a simple oscillator model'; 'skipped' or 'aborted' cycles at the beginning of human nights when NREM pressure is very high. Labelled in the article as one researcher's hypothesis."
+    },
+    {
+      "claim_id": "C18",
+      "article_id": "VILO-DSR-092",
+      "claim": "The 2024 authors still conclude that cycles are internally generated rhythms, shaped by age, sex and sleep debt",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.sleh.2023.09.002",
+      "evidence_type": "retrospective PSG analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Abstract conclusion: 'endogenous biological rhythms modulated by age, sex, and sleep homeostasis'. 'Sleep debt' is the article's plain-language rendering of sleep homeostasis."
+    },
+    {
+      "claim_id": "C19",
+      "article_id": "VILO-DSR-092",
+      "claim": "screened good sleepers who avoided alcohol and caffeine and slept in windowless rooms for a fixed eight hours ... two-thirds men and no adults aged 36 to 54",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.sleh.2023.09.002",
+      "evidence_type": "retrospective PSG analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text Methods: 'windowless bedrooms'; 'abstain from alcohol and caffeine'; '2/3 were males'; age groups 19-35 and 55-80."
+    },
+    {
+      "claim_id": "C20",
+      "article_id": "VILO-DSR-092",
+      "claim": "slightly different cycle definitions, and different lengths of time in bed, may explain why their distributions disagree with an earlier dataset",
+      "source_id": 1,
+      "url": "https://doi.org/10.1016/j.sleh.2023.09.002",
+      "evidence_type": "retrospective PSG analysis",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text Discussion: discrepancy with Le Bon et al 2019 'could be due to slightly different definitions of sleep cycles and duration of sleep opportunities'."
+    },
+    {
+      "claim_id": "C21",
+      "article_id": "VILO-DSR-092",
+      "claim": "A 2019 review found mixed results on whether the sleep stage you wake from changes sleep inertia, and reports that the largest effects fall within the first 30 minutes after waking",
+      "source_id": 5,
+      "url": "https://doi.org/10.2147/NSS.S188911",
+      "evidence_type": "review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'Mixed observations have been reported on whether the depth of sleep, or the stage of sleep, at awakening has a significant effect on sleep inertia'; 'the most significant effects occurring within 30 mins of waking'. The review's summary also says waking from deeper stages 'can exacerbate' inertia; 'mixed' is the fair reading of its dedicated section."
+    },
+    {
+      "claim_id": "C22",
+      "article_id": "VILO-DSR-092",
+      "claim": "Consumer devices infer stages from movement and pulse ... four-stage classification averaged 65.2% accuracy across the nine device setups that reported it",
+      "source_id": 6,
+      "url": "https://doi.org/10.1038/s41746-024-01016-9",
+      "evidence_type": "scoping review",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Full text: 'for 4-stage classification (wake vs. light vs. deep vs. REM), it was 65.2% (d = 9)'; trend toward accelerometer plus PPG. Same figure as VILO-WEA-008."
+    },
+    {
+      "claim_id": "C23",
+      "article_id": "VILO-DSR-092",
+      "claim": "deep sleep is concentrated early, and REM sleep takes up more of the later hours",
+      "source_id": 2,
+      "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+      "evidence_type": "official information",
+      "verification": "Pending",
+      "reviewer": null,
+      "notes": "Raw page text: stage 3 'more time in this stage early in the night'; 'more REM sleep later in the night'. Source 1 shows REM episodes lengthening."
+    }
+  ],
+  "related_article_ids": [
+    "VILO-DSR-001",
+    "VILO-DSR-027",
+    "VILO-SLP-060",
+    "VILO-WEA-008"
+  ],
+  "parent_article_id": "VILO-DSR-001",
+  "sibling_article_ids": [
+    "VILO-DSR-027",
+    "VILO-DSR-039"
+  ],
+  "internal_links": [
+    {
+      "article_id": "VILO-DSR-001",
+      "href": "/blog/what-happens-during-deep-sleep/",
+      "anchor": "deep sleep",
+      "placement": "body and Keep reading",
+      "relation": "parent (the stage concentrated in early cycles)"
+    },
+    {
+      "article_id": "VILO-DSR-027",
+      "href": "/blog/what-does-rem-sleep-do/",
+      "anchor": "REM sleep",
+      "placement": "body and Keep reading",
+      "relation": "sibling (the stage that lengthens in later cycles)"
+    },
+    {
+      "article_id": "VILO-SLP-060",
+      "href": "/blog/how-long-should-a-nap-be/",
+      "anchor": "the 90-minute nap",
+      "placement": "body and Keep reading",
+      "relation": "applies the cycle idea to naps"
+    },
+    {
+      "article_id": "VILO-WEA-008",
+      "href": "/blog/how-accurate-are-wearable-sleep-stages/",
+      "anchor": "how accurate wearable sleep stages are",
+      "placement": "body and Keep reading",
+      "relation": "limits of device stage estimates"
+    }
+  ],
+  "internal_links_note": "All four targets are PUBLISHED or scheduled before 2027-04-03 (VILO-DSR-027 on 2026-12-27, VILO-SLP-060 on 2027-02-14).",
+  "faq": [
+    {
+      "question": "How many sleep cycles do you need per night?",
+      "answer": "There is no recommended number. NHLBI says there are usually four to six cycles a night. In a lab study of healthy adults given eight hours in bed, most nights contained three or four complete cycles. Neither source sets a target number."
+    },
+    {
+      "question": "Is the first sleep cycle shorter than the rest?",
+      "answer": "Usually, yes. In 369 healthy adults recorded in a sleep lab, the first cycle was shorter than later ones, mainly because the first REM episode was shorter. REM episodes then lengthened across the night."
+    },
+    {
+      "question": "Is it better to wake up at the end of a sleep cycle?",
+      "answer": "It is unproven. A 2019 review found mixed evidence on whether the stage you wake from affects sleep inertia, the grogginess after waking, and reports that the largest effects fall within the first 30 minutes after waking. Cycle lengths also vary too much to predict the end of a cycle hours ahead."
+    },
+    {
+      "question": "Can a wearable measure my sleep cycles?",
+      "answer": "Only roughly. Wearables estimate sleep stages from movement and pulse. In a scoping review, four-stage classification averaged 65.2% accuracy across nine device setups. Cycle boundaries built on those estimates are approximate."
+    }
+  ],
+  "author": "Vilo Editorial Team",
+  "reviewer": null,
+  "publication_status": "SCHEDULED",
+  "evidence_status": "pending",
+  "quality_report": {
+    "assessment_type": "self-assessed by the drafting agent; not a human review",
+    "scores": {
+      "scientific_accuracy": {
+        "score": 22,
+        "max": 25,
+        "note": "Every figure and quotation re-checked against the source's own text (PDF text, PMC XML, raw page text or PubMed abstract). One source is abstract only."
+      },
+      "evidence_quality": {
+        "score": 16,
+        "max": 20,
+        "note": "One large laboratory dataset carries most of the numbers (369 adults, 6,064 cycles); it is retrospective and single-center. Supported by an NIH page, two narrative reviews, one scoping review and a reference chapter. No trial of cycle-timed waking exists to cite."
+      },
+      "search_intent_relevance": {
+        "score": 14,
+        "max": 15,
+        "note": "Answers both halves of the query in the first paragraph, then the practical 90-minute-multiples question."
+      },
+      "originality": {
+        "score": 13,
+        "max": 15,
+        "note": "Uses measured distribution data instead of repeating the 90-minute figure; points out that the cycle is defined by convention and absent from the scoring manual; shows within-person variation exceeds between-person variation."
+      },
+      "geo_answer_clarity": {
+        "score": 13,
+        "max": 15,
+        "note": "Short answer block with numbers, descriptive headings, four self-contained FAQ answers."
+      },
+      "readability": {
+        "score": 9,
+        "max": 10,
+        "note": "Terms defined on first use (REM, ultradian, PSG, coefficient of variation, sleep inertia). The findings list is dense."
+      }
+    },
+    "total": 87,
+    "minimum_target": 85,
+    "evidence_check": "pass",
+    "evidence_check_note": "Self-check only. All six sources opened: five in full text (1, 2, 3, 5, 6), one abstract only (4). Three statements are the article's own and labelled as such in the text: the 50-minute arithmetic example, the statement that we found no trial of 90-minute timing, and the inference that a shortened night loses proportionally more REM.",
+    "safety_check": "pass",
+    "safety_check_note": "No diagnosis from wearable or cycle data; cycle length stated not to be diagnostic; readers with persistent exhaustion, unintended daytime sleep or observed breathing pauses pointed to a clinician; no medication or supplement advice; no Vilo product capability claimed; no competitor device named.",
+    "word_count": 1069,
+    "word_count_note": "Body from the short answer to the end of the last section before 'Related questions'; excludes title, dek, FAQ and references. Range for evidence-brief: 800-1,200.",
+    "known_gaps": [
+      "Source 4 (StatPearls) read as abstract only; the Bookshelf page returned a CAPTCHA.",
+      "Feinberg and Floyd 1979, the paper that defines cycle scoring rules, has no abstract on PubMed and was not opened; it is described only through source 1 and is not in the reference list.",
+      "Supplementary tables of source 1 not opened.",
+      "No community posts: reddit.com blocked the fetch tool and one forum search returned only calculator sites and publisher articles.",
+      "No evidence reviewed for children, whose cycles may differ, or for people with sleep disorders.",
+      "'We found no trial' reflects this session's searches, not a systematic search."
+    ],
+    "reviewer_priorities": [
+      "C1: the '95% interval of 60 to 150 minutes' is quoted from the Discussion of source 1; the paper does not say clearly whether it describes single cycles or per-night averages. Check against Fig. 1 or drop the range.",
+      "C21 and the paragraph around it: 'mixed results' on sleep stage at waking and sleep inertia follows the review's dedicated section, while its summary says deeper stages 'can exacerbate' inertia. Also check the statement that no trial has tested waking in 90-minute multiples."
+    ],
+    "qa_pass": "2026-12-17: figures, sample sizes and quotations for C1-C23 checked against the publisher PDF text (source 1), downloaded page text (source 2), PMC XML (sources 3, 5, 6) and the PubMed abstract (source 4). Corrections made during the pass: 'the scoring manual does not define it' attributed to the authors of source 1; age and sex effect sizes restated from 'small' to 'small to medium' after Table 1; the oscillator argument narrowed to match the source's 'especially in polyphasic sleep'; the sleep-inertia timing restated from '15 to 30 minutes' to the review's 'within 30 mins'; an uncited comparison of total sleep versus cycle timing and an uncited statement about sleep recommendations removed; number of nights left out because the paper prints two different values (1,054 and 1,567)."
+  },
+  "created_at": "2026-12-17",
+  "updated_at": "2026-12-17",
+  "published_at": null,
+  "scheduled_for": "2027-04-03",
+  "content_hash": "19ff0af0073e57da4a62bc4ae37317a42b3b3b274ccfcc91ea0b9edb828b26b9",
+  "versions": [],
+  "approval": {
+    "approved_by": "Site owner (instruction to generate and upload all 80 scheduled articles, given in chat on 2026-12-17)",
+    "approved_at": "2026-12-17",
+    "editorial_reviewer": null,
+    "scientific_reviewer": null,
+    "notes": "Scheduled on the owner's instruction without independent human editorial or scientific review. Citation ledger rows remain Pending. Evidence QA was done by the drafting agent only."
+  },
+  "cover_image": "/images/blog/how-long-is-a-sleep-cycle.jpg"
+}
